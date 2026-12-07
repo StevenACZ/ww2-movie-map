@@ -257,7 +257,10 @@ export default defineNuxtConfig({
 
   experimental: {
     defaults: {
-      nuxtLink: { trailingSlash: "append", prefetchOn: { interaction: true } },
+      nuxtLink: {
+        trailingSlash: "append",
+        prefetchOn: { visibility: false, interaction: true },
+      },
     },
     payloadExtraction: true,
     renderJsonPayloads: true,
