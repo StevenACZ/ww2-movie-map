@@ -7,7 +7,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
-# Cloudflare internal endpoints (email-protection, RUM) — not real pages
+# Cloudflare internal endpoints (email-protection, RUM), not real pages
 Disallow: /cdn-cgi/
 
 User-agent: OAI-SearchBot
@@ -16,6 +16,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: GPTBot
 Allow: /
@@ -23,6 +24,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: ChatGPT-User
 Allow: /
@@ -30,6 +32,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: ClaudeBot
 Allow: /
@@ -37,6 +40,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: anthropic-ai
 Allow: /
@@ -44,6 +48,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: PerplexityBot
 Allow: /
@@ -51,6 +56,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: Google-Extended
 Allow: /
@@ -58,6 +64,7 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 User-agent: CCBot
 Allow: /
@@ -65,5 +72,14 @@ Allow: /data/
 Allow: /geo/
 Disallow: /api/
 Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
+
+User-agent: Bingbot
+Allow: /
+Allow: /data/
+Allow: /geo/
+Disallow: /api/
+Disallow: /_nuxt/builds/
+Disallow: /cdn-cgi/
 
 Sitemap: https://ww2.stevenacz.com/sitemap_index.xml
