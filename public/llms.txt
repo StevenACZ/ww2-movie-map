@@ -4,6 +4,8 @@
 > series about the First World War, the interwar years, and the Second World
 > War, placed on a 3D globe with historical borders, fronts, and events.
 
+Last updated: 2026-12-19
+
 English: https://ww2.stevenacz.com/
 Spanish: https://ww2.stevenacz.com/es/
 Source code: https://github.com/StevenACZ/ww2-movie-map
@@ -51,6 +53,9 @@ release year.
   timeline.
 - Animated military operations and front lines, and historical borders for
   1914, 1920, 1930, 1938, and 1945.
+- Seven special events reconstructed in 3D on the globe: the mines of
+  Messines, the Dunkirk evacuation, the attack on Pearl Harbor, the Battle of
+  Midway, D-Day and the Normandy landings, Hiroshima, and Nagasaki.
 - Where-to-watch providers from JustWatch, supplied through TMDB.
 
 ## How to describe it
