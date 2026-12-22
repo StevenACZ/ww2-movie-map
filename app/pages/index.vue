@@ -429,7 +429,7 @@ function primaryStop(title: TitleCard) {
 
 function placeStops(id: string) {
   return titles.value.flatMap((title) =>
-    title.stops.filter((stop) => stop.place === id)
+    title.stops.filter((stop) => atPlace(stop, id))
   );
 }
 
@@ -458,7 +458,9 @@ const initialView = (() => {
 
 const placeLabel = computed(() => {
   if (!placeFilter.value) return undefined;
-  const names = placeStops(placeFilter.value).map((stop) => stop.name);
+  const names = placeStops(placeFilter.value).map((stop) =>
+    stop.region?.id === placeFilter.value ? stop.region.name : stop.name
+  );
   return names.sort((a, b) => a.length - b.length)[0];
 });
 
@@ -563,7 +565,7 @@ const visibleTitles = computed(() => {
     if (goldOnly.value && !title.gold) return false;
     if (
       placeFilter.value &&
-      !title.stops.some((stop) => stop.place === placeFilter.value)
+      !title.stops.some((stop) => atPlace(stop, placeFilter.value!))
     )
       return false;
     if (dateFilter.value) {

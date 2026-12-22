@@ -7,6 +7,7 @@ import type {
   EventsFile,
   FrontsFile,
   OperationsFile,
+  PlacesFile,
   Title,
   TitlesFile,
 } from "../../types/data";
@@ -380,6 +381,49 @@ function checkFronts(path: string) {
   console.log(`${path}: ${data.frontlines.length} frontlines`);
 }
 
+const COMMON_NOUN = {
+  en: /^(the (?!hague)|strait|river|gulf|bay|forest|sea|north|south|english|arctic)\b| (pass|front|route|forest|channel|lair|sea|desert)$/i,
+  es: /^(el (?!cairo|alamein)|la (?!rochelle|haya)|estrecho|playa|bosque|paso|río|canal|frente|lago|ruta|velódromo|atlántico|mar|bahía|golfo|isla|desierto|stalag)\b/i,
+};
+
+function checkPlaces(path: string) {
+  const data = readJson<PlacesFile>(path);
+  if (!data) return;
+  const stops = new Set(
+    jsonFiles("data/titles").flatMap(
+      (file) =>
+        readJson<TitlesFile>(file)?.titles.flatMap((t) =>
+          t.journey.map((stop) => stop.place)
+        ) ?? []
+    )
+  );
+  const regions = new Map<string, string>();
+  for (const [id, place] of Object.entries(data.places)) {
+    const w = `${path} ${id}`;
+    if (!KEBAB.test(id)) err(w, "id must be kebab-case");
+    if (!stops.has(id) && !place.includes) err(w, "no title has this place");
+    checkLocalized(`${w}.name`, place.name, 2, 80);
+    if (place.coordinates) checkCoords(`${w}.coordinates`, place.coordinates);
+    if (place.preposition && !["on", "at"].includes(place.preposition))
+      err(w, `unknown preposition ${place.preposition}`);
+    for (const locale of ["en", "es"] as const) {
+      const name = place.name?.[locale] ?? "";
+      const inName = place.inName?.[locale];
+      if (!inName && COMMON_NOUN[locale].test(name))
+        err(w, `"${name}" needs inName.${locale}`);
+      if (inName && !inName.toLowerCase().endsWith(name.toLowerCase()))
+        err(w, `inName.${locale} must end with "${name}"`);
+    }
+    for (const member of place.includes ?? []) {
+      const mw = `${w}.includes ${member}`;
+      if (!stops.has(member)) err(mw, "no title has this place");
+      if (regions.has(member)) err(mw, `already in ${regions.get(member)}`);
+      regions.set(member, id);
+    }
+  }
+  console.log(`${path}: ${Object.keys(data.places).length} places`);
+}
+
 const args = process.argv.slice(2);
 const jsonFiles = (dir: string) =>
   existsSync(join(ROOT, dir))
@@ -392,6 +436,7 @@ const all = [
   join(ROOT, "data/events.json"),
   ...jsonFiles("data/operations"),
   join(ROOT, "data/fronts.json"),
+  join(ROOT, "data/places.json"),
 ];
 const targets = args.length ? args.map((a) => join(ROOT, a)) : all;
 
@@ -417,6 +462,7 @@ for (const path of targets) {
   else if (path.endsWith("events.json")) checkEvents(path);
   else if (path.includes("/operations/")) checkOperations(path);
   else if (path.endsWith("fronts.json")) checkFronts(path);
+  else if (path.endsWith("places.json")) checkPlaces(path);
 }
 
 warnings.forEach((w) => console.log(`warn  ${w}`));

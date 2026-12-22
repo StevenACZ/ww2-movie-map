@@ -58,6 +58,8 @@ Invariants:
 - Borders derive from historical-basemaps (GPL-3.0). Keep `public/geo/LICENSE-historical-basemaps.txt` and the About credit; rebuild only with `scripts/geo/build-borders.ts`.
 - Any page showing TMDB data keeps the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." and credits JustWatch for watch providers.
 - A place page exists only for places referenced by two or more titles; links to other places break static generation.
+- A region page (`/places/normandy`) is an entry of `data/places.json` with `includes`: the listed places count as stops of the region in the dataset, the atlas, and the globe filter.
+- A place whose name needs an article inside a sentence carries `inName` ("the River Kwai", "el río Kwai"), and `preposition` when English does not say "in".
 
 ## Commands
 
@@ -72,7 +74,8 @@ bun scripts/tmdb/sync.ts
 bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 ```
 
-- `bun run verify` runs format check, Nuxt typecheck, build, static generation, and `bun run audit:deps`.
+- `bun run verify` runs format check, data checks, Nuxt typecheck, build, static generation, `bun run check:seo`, and `bun run audit:deps`.
+- `check:seo` reads `dist/public`: titles (60 characters, no duplicates), place sentences, place links on the timeline and eras, region links, sitemaps, and `404.html`. Add `--places` to print every place sentence.
 - `audit:deps` is `bun audit` minus GHSA-86w9-cpqp-85rv (`node-forge`, no patched release; it only reaches the dev server through `listhen` and never ships in the static output). Drop the ignore once a fixed `node-forge` exists.
 - TMDB sync reads `TMDB_API_KEY` or `TMDB_READ_TOKEN`; supports `--only <id,id>` and `--fixture <dir>`.
 - Never run `nuxt build`, `generate`, `typecheck`, or `prepare` while `nuxt dev` runs on the same checkout; they share `.nuxt`. Typecheck against a running dev server with `bunx vue-tsc -b --noEmit`.
@@ -80,6 +83,7 @@ bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 
 ## SEO and Structured Data
 
+- `brandedTitle()` adds the site name only when the title stays within 60 characters.
 - Every page calls `usePageSeo()` with the locale-agnostic path; it owns title, description, canonical, hreflang, Open Graph, robots, and JSON-LD.
 - `nuxt.config.ts` owns CSP, i18n, sitemap, prerender routes, and head defaults.
 - Keep structured data truthful. No fake ratings, reviews, awards, availability, or claims absent from the data.

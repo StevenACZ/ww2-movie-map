@@ -39,6 +39,17 @@
 
     <CollectionBrowser :titles="titles" :locked-era="era" />
 
+    <section class="places container" :aria-labelledby="placesId">
+      <h2 :id="placesId" class="others__heading">
+        {{ t("filmsPage.places") }}
+      </h2>
+      <ul class="places__list">
+        <li v-for="place in places" :key="place.id">
+          <PlaceCard :place="place" />
+        </li>
+      </ul>
+    </section>
+
     <section class="others container" :aria-labelledby="othersId">
       <h2 :id="othersId" class="others__heading">
         {{ t("filmsPage.otherEras") }}
@@ -67,6 +78,7 @@
 
 <script setup lang="ts">
 import type { Era, Locale } from "~~/types/data";
+import type { PlaceSummary } from "~~/types/view";
 
 const ERAS: Era[] = ["ww1", "interwar", "ww2"];
 
@@ -79,6 +91,11 @@ const era = param as Era;
 
 const { t, locale } = useI18n();
 const { data } = await useIndexData();
+const { data: places } = await useFetch<PlaceSummary[]>(
+  () => `/api/eras/${locale.value}/${era}`,
+  { key: `era-places-${locale.value}-${era}` }
+);
+const placesId = useId();
 const othersId = useId();
 
 const all = computed(() => data.value?.titles ?? []);
@@ -282,6 +299,27 @@ usePageSeo(() => {
 
   .stats__item:first-child & {
     color: var(--accent);
+  }
+}
+
+.places {
+  padding-bottom: clamp(56px, 8vw, 96px);
+}
+
+.places__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+  list-style: none;
+
+  @include up($bp-md) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  @include up($bp-lg) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 

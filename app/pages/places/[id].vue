@@ -59,7 +59,7 @@
 
     <section class="place__section container" aria-labelledby="place-titles">
       <h2 id="place-titles" class="place__h2">
-        {{ t("places.setHere", { place: place.name }) }}
+        {{ t("places.setHere", inPlace) }}
       </h2>
       <ol class="place__titles">
         <li v-for="title in place.titles" :key="title.id" class="place__title">
@@ -74,7 +74,7 @@
       aria-labelledby="place-events"
     >
       <h2 id="place-events" class="place__h2">
-        {{ t("places.events", { place: place.name }) }}
+        {{ t("places.events", inPlace) }}
       </h2>
       <ol class="place__events">
         <li v-for="event in place.events" :key="event.id" class="place__event">
@@ -140,6 +140,12 @@ if (!place.value) {
   });
 }
 
+const inPlace = computed(() => ({
+  preposition: place.value?.preposition ?? "in",
+  place: place.value?.inName ?? "",
+  name: place.value?.name ?? "",
+}));
+
 const GLOBE_LAYERS = { units: true, fronts: true, events: false, labels: true };
 const globeStops = computed(() =>
   place.value
@@ -163,18 +169,18 @@ const paragraphs = computed(() =>
 );
 
 function seoDescription(detail: PlaceDetail): string {
-  const names = detail.titles.map((title) => title.title);
+  const names = [...new Set(detail.titles.map((title) => title.title))];
   for (let take = Math.min(3, names.length); take >= 1; take--) {
     const text = t("placesPage.seoDescription", {
       n: detail.count,
-      place: detail.name,
+      ...inPlace.value,
       titles: names.slice(0, take).join(", "),
-    });
+    }).replace(/([!?])\. /, "$1 ");
     if (text.length <= 155) return text;
   }
   return t("placesPage.seoDescriptionShort", {
     n: detail.count,
-    place: detail.name,
+    ...inPlace.value,
   }).slice(0, 155);
 }
 
@@ -185,7 +191,7 @@ usePageSeo(() => {
   const description = seoDescription(detail);
   return {
     path,
-    title: t("places.setHere", { place: detail.name }),
+    title: detail.seoTitle ?? t("places.setHere", inPlace.value),
     description,
     jsonLd: [
       {
@@ -203,7 +209,7 @@ usePageSeo(() => {
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: t("places.setHere", { place: detail.name }),
+        name: t("places.setHere", inPlace.value),
         numberOfItems: detail.titles.length,
         itemListElement: detail.titles.map((title, index) => ({
           "@type": "ListItem",

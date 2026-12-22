@@ -239,11 +239,11 @@
     "title": "World War II places in film",
     "h1": "Places",
     "intro": "The cities, beaches, camps and battlefields that appear in more than one war film. Pick a place to see every story set there.",
-    "count": "{n} titles",
-    "setHere": "Films and series set in {place}",
+    "count": "{n} titles | {n} title | {n} titles",
+    "setHere": "Films and series set {preposition} {place}",
     "whatHappened": "What happened here",
     "nearby": "Nearby places",
-    "events": "Events at {place}",
+    "events": "What happened in and around {place}",
     "here": "Here in the story"
   },
   "timeline": {

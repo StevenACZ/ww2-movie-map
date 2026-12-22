@@ -4,7 +4,7 @@
 > series about the First World War, the interwar years, and the Second World
 > War, placed on a 3D globe with historical borders, fronts, and events.
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
 
 English: https://ww2.stevenacz.com/
 Spanish: https://ww2.stevenacz.com/es/
@@ -19,6 +19,7 @@ Sitemap: https://ww2.stevenacz.com/sitemap_index.xml
 - Interwar era: https://ww2.stevenacz.com/era/interwar/
 - World War II era: https://ww2.stevenacz.com/era/ww2/
 - Places: https://ww2.stevenacz.com/places/
+- D-Day and Normandy: https://ww2.stevenacz.com/places/normandy/
 - Timeline: https://ww2.stevenacz.com/timeline/
 - About and credits: https://ww2.stevenacz.com/about/
 

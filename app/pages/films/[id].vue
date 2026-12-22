@@ -107,7 +107,6 @@
 import type { Locale } from "~~/types/data";
 import type { TitleDetail } from "~~/types/view";
 
-const SEO_TITLE_MAX = 65;
 const SEO_DESCRIPTION_MAX = 155;
 
 const route = useRoute();
@@ -181,8 +180,7 @@ usePageSeo(() => {
   const path = `/films/${f.id}`;
   const base = `${f.title} (${f.year})`;
   const long = `${base}${t("titlePage.seoSuffix")}`;
-  const title =
-    long.length + SITE_NAME.length + 3 <= SEO_TITLE_MAX ? long : base;
+  const title = long.length <= SEO_TITLE_MAX ? long : base;
   const image = f.backdrop
     ? {
         image: tmdbImage(f.backdrop, "w1280"),

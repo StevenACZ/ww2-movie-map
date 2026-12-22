@@ -2,6 +2,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { regionIndex } from "./shared/utils/places";
 
 const siteUrl = "https://ww2.stevenacz.com";
 
@@ -18,9 +19,19 @@ const titles: { id: string; journey: { place: string }[] }[] = readdirSync(
       }[]
   );
 
+const readData = (path: string) =>
+  JSON.parse(
+    readFileSync(fileURLToPath(new URL(path, import.meta.url)), "utf8")
+  );
+
+const regionOf = regionIndex(readData("./data/places.json").places);
 const placeCounts = new Map<string, number>();
 for (const title of titles) {
-  for (const place of new Set(title.journey.map((stop) => stop.place))) {
+  const ids = title.journey.flatMap(({ place }) => {
+    const region = regionOf.get(place);
+    return region ? [place, region] : [place];
+  });
+  for (const place of new Set(ids)) {
     placeCounts.set(place, (placeCounts.get(place) ?? 0) + 1);
   }
 }
@@ -39,10 +50,6 @@ const pagePaths = [
   ...places.map((place) => `/places/${place}`),
 ];
 
-const readData = (path: string) =>
-  JSON.parse(
-    readFileSync(fileURLToPath(new URL(path, import.meta.url)), "utf8")
-  );
 const eventCount: number = readData("./data/events.json").events.length;
 const operationCount: number = ["europe", "world"].reduce(
   (sum, file) =>
@@ -62,6 +69,23 @@ const localeFiles = (code: string) => [
   `${code}.json`,
   ...localeAreas.map((area) => `${code}.${area}.json`),
 ];
+
+const notFoundPage = (html: string) => {
+  const section = (code: "en" | "es", home: string, tag: "h1" | "h2") => {
+    const { common } = readData(`./i18n/locales/${code}.json`);
+    return `<section class="container" lang="${code}"><${tag}>${common.notFound}</${tag}><p>${common.notFoundText}</p><a class="btn btn--gold" href="${home}">${common.home}</a></section>`;
+  };
+  return html
+    .replace("<html", '<html lang="en"')
+    .replace(
+      /<title>[^<]*<\/title>/,
+      `<title>${readData("./i18n/locales/en.json").common.notFound} | WW2 Film Map</title><meta name="robots" content="noindex, follow"><style>.not-found{display:grid;align-content:center;gap:56px;min-height:100dvh;text-align:center}.not-found p{margin:12px 0 24px}</style>`
+    )
+    .replace(
+      '<div id="__nuxt"></div>',
+      `<div id="__nuxt"><main class="not-found">${section("en", "/", "h1")}${section("es", "/es/", "h2")}</main></div>`
+    );
+};
 
 const contentSecurityPolicy = [
   "default-src 'self'",
@@ -216,6 +240,12 @@ export default defineNuxtConfig({
         ]),
         "/sitemap.xml",
       ],
+    },
+    hooks: {
+      "prerender:generate"(route) {
+        if (route.route === "/404.html" && route.contents)
+          route.contents = notFoundPage(route.contents);
+      },
     },
     compressPublicAssets: true,
     output: {

@@ -239,11 +239,11 @@
     "title": "Lugares de la Segunda Guerra Mundial en el cine",
     "h1": "Lugares",
     "intro": "Las ciudades, playas, campos y campos de batalla que aparecen en más de una película de guerra. Elige un lugar para ver todas las historias que ocurren allí.",
-    "count": "{n} títulos",
+    "count": "{n} títulos | {n} título | {n} títulos",
     "setHere": "Películas y series ambientadas en {place}",
     "whatHappened": "Qué pasó aquí",
     "nearby": "Lugares cercanos",
-    "events": "Hechos en {place}",
+    "events": "Hechos históricos: {name}",
     "here": "Aquí en la historia"
   },
   "timeline": {

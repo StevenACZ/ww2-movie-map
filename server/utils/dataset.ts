@@ -1,10 +1,12 @@
 import type {
+  Era,
   EventsFile,
   FrontsFile,
   Locale,
   Localized,
   LonLat,
   OperationsFile,
+  PlacesFile,
   PostersFile,
   Stop,
   Title,
@@ -13,6 +15,7 @@ import type {
 import type {
   EventCard,
   PlaceDetail,
+  PlaceLink,
   PlaceSummary,
   StopCard,
   StopDetail,
@@ -57,11 +60,9 @@ const TITLES: Title[] = (
 const EVENTS = (eventsFile as EventsFile).events;
 const TMDB = (tmdbFile as TmdbFile).titles;
 const POSTERS = postersFile as PostersFile;
-const PLACES = (
-  placesFile as {
-    places: Record<string, { name?: Localized; description?: Localized }>;
-  }
-).places;
+const PLACES = (placesFile as unknown as PlacesFile).places;
+const REGION_OF = regionIndex(PLACES);
+const EVENT_RADIUS_KM = 60;
 
 const byId = new Map(TITLES.map((title) => [title.id, title]));
 
@@ -69,6 +70,10 @@ export const LOCALES: Locale[] = ["en", "es"];
 
 export function isLocale(value: unknown): value is Locale {
   return value === "en" || value === "es";
+}
+
+export function isEra(value: unknown): value is Era {
+  return value === "ww1" || value === "interwar" || value === "ww2";
 }
 
 function pick(value: Localized, locale: Locale): string {
@@ -80,6 +85,7 @@ function localTitle(title: Title, locale: Locale): string {
 }
 
 function stopCard(stop: Stop, locale: Locale): StopCard {
+  const region = PLACE_INDEX.get(REGION_OF.get(stop.place) ?? "");
   return {
     place: stop.place,
     name: pick(stop.name, locale),
@@ -87,6 +93,7 @@ function stopCard(stop: Stop, locale: Locale): StopCard {
     date: stop.date,
     kind: stop.kind,
     ...(stop.primary ? { primary: true } : {}),
+    ...(region ? { region: placeLink(region, locale) } : {}),
   };
 }
 
@@ -152,7 +159,15 @@ export function eventCard(
 }
 
 export function allEvents(locale: Locale): EventCard[] {
-  return EVENTS.map((event) => eventCard(event, locale));
+  return EVENTS.map((event) => {
+    const places = nearbyPlaces(event.coordinates, EVENT_RADIUS_KM);
+    return {
+      ...eventCard(event, locale),
+      ...(places.length
+        ? { places: places.map((place) => placeLink(place, locale)) }
+        : {}),
+    };
+  });
 }
 
 function distanceKm(a: LonLat, b: LonLat): number {
@@ -176,16 +191,19 @@ const PLACE_INDEX: Map<string, PlaceAggregate> = (() => {
   const map = new Map<string, PlaceAggregate>();
   for (const title of TITLES) {
     for (const stop of title.journey) {
-      const entry = map.get(stop.place);
-      if (!entry) {
-        map.set(stop.place, {
-          id: stop.place,
-          coordinates: stop.coordinates,
-          names: stop.name,
-          titles: [title],
-        });
-      } else if (!entry.titles.includes(title)) {
-        entry.titles.push(title);
+      const region = REGION_OF.get(stop.place);
+      for (const id of region ? [stop.place, region] : [stop.place]) {
+        const entry = map.get(id);
+        if (!entry) {
+          map.set(id, {
+            id,
+            coordinates: PLACES[id]?.coordinates ?? stop.coordinates,
+            names: stop.name,
+            titles: [title],
+          });
+        } else if (!entry.titles.includes(title)) {
+          entry.titles.push(title);
+        }
       }
     }
   }
@@ -209,6 +227,23 @@ function placeName(place: PlaceAggregate, locale: Locale): string {
   return names.sort((a, b) => a.length - b.length)[0] ?? place.id;
 }
 
+function placeLink(place: PlaceAggregate, locale: Locale): PlaceLink {
+  return { id: place.id, name: placeName(place, locale) };
+}
+
+function nearbyPlaces(
+  from: LonLat | undefined,
+  radius = Infinity
+): PlaceAggregate[] {
+  if (!from) return [];
+  return [...PLACE_INDEX.values()]
+    .filter((p) => p.titles.length >= 2)
+    .map((p) => ({ p, d: distanceKm(p.coordinates, from) }))
+    .filter(({ d }) => d < radius)
+    .sort((a, b) => a.d - b.d)
+    .map(({ p }) => p);
+}
+
 function placeSummary(place: PlaceAggregate, locale: Locale): PlaceSummary {
   const gold = place.titles.find((t) => t.gold) ?? place.titles[0];
   const poster = gold
@@ -230,6 +265,18 @@ export function allPlaces(locale: Locale): PlaceSummary[] {
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
 
+export function eraPlaces(era: Era, locale: Locale): PlaceSummary[] {
+  return [...PLACE_INDEX.values()]
+    .filter((p) => p.titles.length >= 2)
+    .map((p) => ({
+      ...placeSummary(p, locale),
+      count: p.titles.filter((title) => title.era === era).length,
+    }))
+    .filter((p) => p.count > 0)
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .slice(0, 12);
+}
+
 export function placeDetail(
   id: string,
   locale: Locale
@@ -237,18 +284,21 @@ export function placeDetail(
   const place = PLACE_INDEX.get(id);
   if (!place || place.titles.length < 2) return undefined;
   const summary = placeSummary(place, locale);
-  const description = PLACES[id]?.description;
+  const { description, inName, preposition, seoTitle } = PLACES[id] ?? {};
   const events = EVENTS.filter(
-    (e) => e.coordinates && distanceKm(e.coordinates, place.coordinates) < 60
+    (e) =>
+      e.coordinates &&
+      distanceKm(e.coordinates, place.coordinates) < EVENT_RADIUS_KM
   ).map((e) => eventCard(e, locale));
-  const nearby = [...PLACE_INDEX.values()]
-    .filter((p) => p.id !== id && p.titles.length >= 2)
-    .map((p) => ({ p, d: distanceKm(p.coordinates, place.coordinates) }))
-    .sort((a, b) => a.d - b.d)
+  const nearby = nearbyPlaces(place.coordinates)
+    .filter((p) => p.id !== id)
     .slice(0, 6)
-    .map(({ p }) => placeSummary(p, locale));
+    .map((p) => placeSummary(p, locale));
   return {
     ...summary,
+    inName: inName ? pick(inName, locale) : summary.name,
+    preposition: preposition ?? "in",
+    ...(seoTitle ? { seoTitle: pick(seoTitle, locale) } : {}),
     ...(description ? { description: pick(description, locale) } : {}),
     titles: place.titles
       .slice()
@@ -256,8 +306,8 @@ export function placeDetail(
       .map((title) => ({
         ...titleCard(title, locale),
         here: title.journey
-          .filter((s) => s.place === id)
-          .map((s) => stopDetail(s, locale)),
+          .map((s) => stopDetail(s, locale))
+          .filter((s) => atPlace(s, id)),
       })),
     events,
     nearby,

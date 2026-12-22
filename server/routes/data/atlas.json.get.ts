@@ -270,7 +270,7 @@ type CountryMeta = { name: Localized; timeline: [string, string][] };
 const COUNTRIES = (
   countriesFile as unknown as { countries: Record<string, CountryMeta> }
 ).countries;
-const NOTES = (placesFile as PlacesFile).places;
+const NOTES = (placesFile as unknown as PlacesFile).places;
 
 function tone(id: string): string {
   const status =
@@ -358,7 +358,7 @@ function build() {
     const [x, y] = projectLonLat(lon, lat);
     const here = en
       .map((card, i) => ({ card, i }))
-      .filter(({ card }) => card.stops.some((stop) => stop.place === place.id))
+      .filter(({ card }) => card.stops.some((stop) => atPlace(stop, place.id)))
       .sort(
         (a, b) =>
           Number(b.card.gold) - Number(a.card.gold) || a.card.year - b.card.year
