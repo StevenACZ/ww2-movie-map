@@ -150,6 +150,12 @@ export interface EventsFile {
 
 export interface PlaceNote {
   name?: Localized;
+  inName?: Localized;
+  /** English preposition of the place; "in" when absent. */
+  preposition?: "on" | "at";
+  seoTitle?: Localized;
+  coordinates?: LonLat;
+  includes?: string[];
   description?: Localized;
   aliases?: string[];
 }

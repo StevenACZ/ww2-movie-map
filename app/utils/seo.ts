@@ -2,6 +2,7 @@ import type { Locale } from "~~/types/data";
 
 export const SITE_URL = "https://ww2.stevenacz.com";
 export const SITE_NAME = "WW2 Film Map";
+export const SEO_TITLE_MAX = 60;
 export const AUTHOR = "Steven Coaila Zaa";
 export const OG_IMAGE = `${SITE_URL}/og-image-20260926.png`;
 export const OG_IMAGE_WIDTH = 1200;
@@ -10,6 +11,11 @@ export const INDEXABLE_ROBOTS =
   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 export const NOINDEX_FOLLOW_ROBOTS = "noindex, follow";
 export const TMDB_IMAGE = "https://image.tmdb.org/t/p";
+
+export function brandedTitle(title = ""): string {
+  const branded = `${title} | ${SITE_NAME}`;
+  return branded.length <= SEO_TITLE_MAX ? branded : title;
+}
 
 /** Localized path with the trailing slash the static host serves. */
 export function localizedPath(path: string, locale: Locale): string {

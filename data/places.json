@@ -9,6 +9,7 @@
     },
     "english-channel": {
       "name": { "en": "English Channel", "es": "Canal de la Mancha" },
+      "inName": { "en": "the English Channel", "es": "el canal de la Mancha" },
       "description": {
         "en": "After the fall of France in June 1940, the Channel became Britain's front line. The Luftwaffe opened the Battle of Britain in July by attacking shipping in the Strait of Dover, and RAF Fighter Command fought over these waters until October, joined from September 1940 by American volunteers of the Eagle Squadrons. Four years later the same crossing carried the D-Day invasion fleet to Normandy.",
         "es": "Tras la caída de Francia en junio de 1940, el canal se convirtió en la primera línea británica. La Luftwaffe abrió la batalla de Inglaterra en julio atacando convoyes en el estrecho de Dover, y el Mando de Caza de la RAF combatió sobre estas aguas hasta octubre, con voluntarios estadounidenses de los Eagle Squadrons desde septiembre de 1940. Cuatro años después, esa misma travesía llevó la flota del Día D a Normandía."
@@ -37,6 +38,7 @@
     },
     "north-atlantic": {
       "name": { "en": "North Atlantic", "es": "Atlántico Norte" },
+      "inName": { "en": "the North Atlantic", "es": "el Atlántico Norte" },
       "description": {
         "en": "The Battle of the Atlantic, fought from 1939 to 1945, pitted German U-boat wolf packs against the convoys that kept Britain supplied from North America. Thousands of merchant ships were sunk, many in the mid-ocean air gap beyond the reach of land-based aircraft. Long-range Liberators, escort carriers, radar and broken Enigma traffic closed that gap in spring 1943, when 41 U-boats were lost in 'Black May' alone.",
         "es": "La batalla del Atlántico, librada entre 1939 y 1945, enfrentó a las manadas de U-Boote alemanes con los convoyes que abastecían a Gran Bretaña desde Norteamérica. Miles de mercantes se hundieron, muchos en el hueco central del océano, fuera del alcance de la aviación terrestre. Los Liberator de largo alcance, los portaaviones de escolta, el radar y el descifrado de Enigma cerraron ese hueco en la primavera de 1943, cuando solo en el llamado Mayo Negro se perdieron 41 submarinos."
@@ -44,6 +46,10 @@
     },
     "strait-of-gibraltar": {
       "name": { "en": "Strait of Gibraltar", "es": "Estrecho de Gibraltar" },
+      "inName": {
+        "en": "the Strait of Gibraltar",
+        "es": "el estrecho de Gibraltar"
+      },
       "description": {
         "en": "The narrow strait between Spain and Morocco was guarded by the British fortress of Gibraltar, base of Force H and of constant anti-submarine patrols. From September 1941 Germany sent U-boats through it to support Italy in the Mediterranean, using the inflowing current to slip past submerged. About 60 boats made the passage, several were sunk or damaged in the attempt, and none ever returned to the Atlantic.",
         "es": "El angosto paso entre España y Marruecos estaba vigilado por la fortaleza británica de Gibraltar, base de la Fuerza H y de patrullas antisubmarinas constantes. Desde septiembre de 1941, Alemania envió U-Boote por el estrecho para apoyar a Italia en el Mediterráneo, aprovechando la corriente entrante para cruzar sumergidos. Unos 60 submarinos lo lograron, varios fueron hundidos o dañados en el intento y ninguno volvió jamás al Atlántico."
@@ -65,6 +71,7 @@
     },
     "stalag-luft-iii": {
       "name": { "en": "Stalag Luft III", "es": "Stalag Luft III" },
+      "inName": { "en": "Stalag Luft III", "es": "el Stalag Luft III" },
       "description": {
         "en": "Opened by the Luftwaffe in 1942 near Sagan, in today's Żagań in Poland, this camp held captured Allied airmen, including thousands of Americans in its later compounds. Its sandy soil was chosen to defeat tunnelling, yet on the night of 24 March 1944 seventy-six prisoners escaped through the tunnel 'Harry'. Only three reached freedom and fifty were executed on Hitler's orders; in January 1945 the camp was marched west.",
         "es": "Abierto por la Luftwaffe en 1942 cerca de Sagan, hoy Żagań, en Polonia, este campo retenía a aviadores aliados capturados, entre ellos miles de estadounidenses en sus últimos recintos. Su suelo arenoso debía impedir los túneles, pero la noche del 24 de marzo de 1944 setenta y seis prisioneros escaparon por el túnel Harry. Solo tres llegaron a la libertad y cincuenta fueron fusilados por orden de Hitler; en enero de 1945 el campo fue evacuado a pie hacia el oeste."
@@ -72,6 +79,7 @@
     },
     "bletchley-park": {
       "name": { "en": "Bletchley Park", "es": "Bletchley Park" },
+      "preposition": "at",
       "description": {
         "en": "In August 1939 Britain's Government Code and Cypher School moved to this Buckinghamshire estate. Building on Polish work, Alan Turing and Gordon Welchman designed the electromechanical bombe, which from 1940 broke German Enigma settings daily; Hut 8 attacked the naval traffic vital to the Atlantic convoys. By 1945 nearly 10,000 people worked there, and the Colossus computers were cracking Hitler's high-level Lorenz cipher.",
         "es": "En agosto de 1939, la Escuela de Códigos y Cifrado del gobierno británico se trasladó a esta finca de Buckinghamshire. Sobre la base del trabajo polaco, Alan Turing y Gordon Welchman diseñaron la bomba electromecánica, que desde 1940 descifraba a diario la configuración de Enigma; el Barracón 8 atacaba el tráfico naval clave para los convoyes del Atlántico. En 1945 trabajaban allí casi 10.000 personas y las computadoras Colossus rompían el cifrado Lorenz del alto mando."
@@ -93,6 +101,8 @@
     },
     "river-plate": {
       "name": { "en": "River Plate", "es": "Río de la Plata" },
+      "inName": { "en": "the River Plate", "es": "el Río de la Plata" },
+      "preposition": "on",
       "description": {
         "en": "On 13 December 1939 the German pocket battleship Admiral Graf Spee, which had been raiding merchant shipping in the South Atlantic, met the British cruisers Exeter, Ajax and Achilles off the estuary. After a running battle she took refuge in neutral Montevideo. Believing a larger British force was waiting, Captain Hans Langsdorff scuttled his ship in the estuary on 17 December and took his own life three days later.",
         "es": "El 13 de diciembre de 1939, el acorazado de bolsillo alemán Admiral Graf Spee, que venía hundiendo mercantes en el Atlántico Sur, se enfrentó frente al estuario a los cruceros británicos Exeter, Ajax y Achilles. Tras un combate en persecución se refugió en el puerto neutral de Montevideo. Convencido de que lo esperaba una fuerza británica mayor, el capitán Hans Langsdorff hundió su propio barco en el estuario el 17 de diciembre y se quitó la vida tres días después."
@@ -110,6 +120,15 @@
         "en": "Arctic convoy route",
         "es": "Ruta de los convoyes árticos"
       },
+      "inName": {
+        "en": "the Arctic convoy route",
+        "es": "la ruta de los convoyes árticos"
+      },
+      "preposition": "on",
+      "seoTitle": {
+        "en": "Films and series set on the Arctic convoy route",
+        "es": "Películas y series sobre los convoyes árticos"
+      },
       "description": {
         "en": "From August 1941 to May 1945, Allied convoys carried tanks, aircraft and supplies around northern Norway to the Soviet ports of Murmansk and Arkhangelsk. Ships faced pack ice, polar storms, U-boats, Luftwaffe bombers from Norwegian airfields and the threat of the battleship Tirpitz. The worst disaster came in July 1942, when convoy PQ 17 was ordered to scatter and lost 24 of its 35 merchant ships.",
         "es": "Entre agosto de 1941 y mayo de 1945, los convoyes aliados llevaron tanques, aviones y suministros bordeando el norte de Noruega hasta los puertos soviéticos de Múrmansk y Arcángel. Los barcos enfrentaban hielo a la deriva, tormentas polares, U-Boote, bombarderos de la Luftwaffe con base en Noruega y la amenaza del acorazado Tirpitz. El peor desastre llegó en julio de 1942, cuando el convoy PQ 17 recibió la orden de dispersarse y perdió 24 de sus 35 mercantes."
@@ -124,6 +143,8 @@
     },
     "hardangervidda": {
       "name": { "en": "Hardangervidda", "es": "Hardangervidda" },
+      "inName": { "en": "the Hardangervidda", "es": "Hardangervidda" },
+      "preposition": "on",
       "aliases": ["Telemark", "heavy water"],
       "description": {
         "en": "This vast, treeless mountain plateau in southern Norway was the staging ground for the sabotage of German heavy water production. Four Norwegian commandos of Operation Grouse parachuted onto it on 18 October 1942 and survived the winter hidden in remote cabins, at times living on reindeer moss. In February 1943 the Gunnerside team dropped in to join them, and the combined group descended on the Vemork plant below.",
@@ -132,6 +153,7 @@
     },
     "vemork": {
       "name": { "en": "Vemork", "es": "Vemork" },
+      "preposition": "at",
       "aliases": ["Telemark", "heavy water"],
       "description": {
         "en": "Norsk Hydro's power plant at Vemork, above Rjukan, was the only large-scale producer of heavy water in occupied Europe, a key material for Germany's nuclear research. A British glider assault, Operation Freshman, ended in disaster in November 1942. On the night of 27 to 28 February 1943, Norwegian commandos of Operation Gunnerside climbed the gorge, destroyed the high-concentration cells and escaped without firing a shot.",
@@ -140,6 +162,8 @@
     },
     "lake-tinn": {
       "name": { "en": "Lake Tinn", "es": "Lago Tinn" },
+      "inName": { "en": "Lake Tinn", "es": "el lago Tinn" },
+      "preposition": "on",
       "aliases": ["Telemark", "heavy water"],
       "description": {
         "en": "In February 1944 the Germans tried to move Vemork's remaining heavy water stock to Germany by rail and across Lake Tinn on the ferry SF Hydro. On 20 February, explosives planted by Norwegian saboteur Knut Haukelid and his team sank the ferry in the lake's deepest water, sending the heavy water to the bottom. Eighteen people died, fourteen of them Norwegian crew and passengers.",
@@ -190,6 +214,7 @@
     },
     "pearl-harbor": {
       "name": { "en": "Pearl Harbor", "es": "Pearl Harbor" },
+      "preposition": "at",
       "aliases": ["Hawaii", "Hawái"],
       "description": {
         "en": "Home of the US Pacific Fleet since 1940, the base on Oahu was struck without warning on the morning of 7 December 1941 by 353 aircraft from six Japanese carriers. All eight battleships in the harbour were damaged and four sunk, including USS Arizona, and 2,403 Americans were killed. The American carriers were at sea and escaped. The next day the United States declared war on Japan.",
@@ -226,6 +251,8 @@
     },
     "wolfs-lair": {
       "name": { "en": "Wolf's Lair", "es": "La Guarida del Lobo" },
+      "inName": { "en": "the Wolf's Lair", "es": "la Guarida del Lobo" },
+      "preposition": "at",
       "aliases": ["Wolfsschanze", "Rastenburg"],
       "description": {
         "en": "Hidden in the forests of East Prussia near Rastenburg, today's Kętrzyn in Poland, the Wolfsschanze was Hitler's main headquarters from the invasion of the Soviet Union in June 1941, and he spent more than 800 days there. On 20 July 1944 Colonel Claus von Stauffenberg set off a briefcase bomb in its conference hut; Hitler survived. He left in November 1944, and the bunkers were blown up in January 1945.",
@@ -263,6 +290,7 @@
     },
     "monte-cassino": {
       "name": { "en": "Monte Cassino", "es": "Montecassino" },
+      "preposition": "at",
       "description": {
         "en": "The hilltop abbey of Monte Cassino anchored Germany's Gustav Line across Italy. Between January and May 1944 the Allies fought four battles to break through, with American, British, New Zealand, Indian and French colonial troops, including Algerian and Moroccan units. The abbey was destroyed by bombing on 15 February 1944. Polish II Corps finally raised its flag over the ruins on 18 May, opening the road to Rome.",
         "es": "La abadía en lo alto de Montecassino era el eje de la Línea Gustav alemana en Italia. Entre enero y mayo de 1944, los Aliados libraron cuatro batallas para romperla, con tropas estadounidenses, británicas, neozelandesas, indias y coloniales francesas, entre ellas unidades argelinas y marroquíes. Los bombardeos destruyeron la abadía el 15 de febrero de 1944. El II Cuerpo polaco izó por fin su bandera sobre las ruinas el 18 de mayo y abrió el camino a Roma."
@@ -277,6 +305,7 @@
     },
     "iwo-jima": {
       "name": { "en": "Iwo Jima", "es": "Iwo Jima" },
+      "preposition": "on",
       "description": {
         "en": "General Tadamichi Kuribayashi turned this small volcanic island into a fortress of tunnels and bunkers. The 3rd, 4th and 5th Marine Divisions landed on 19 February 1945, and on 23 February Marines raised the flag on Mount Suribachi in the photograph that became an icon. The battle lasted until 26 March; almost all of the roughly 21,000 Japanese defenders died, and US casualties exceeded 26,000.",
         "es": "El general Tadamichi Kuribayashi convirtió esta pequeña isla volcánica en una fortaleza de túneles y búnkeres. Las divisiones 3.ª, 4.ª y 5.ª de Marines desembarcaron el 19 de febrero de 1945, y el 23 de febrero izaron la bandera en el monte Suribachi, en la fotografía que se volvió un ícono. La batalla duró hasta el 26 de marzo; murieron casi todos los cerca de 21.000 defensores japoneses y las bajas estadounidenses superaron las 26.000."
@@ -291,6 +320,7 @@
     },
     "kwajalein": {
       "name": { "en": "Kwajalein", "es": "Kwajalein" },
+      "preposition": "on",
       "description": {
         "en": "Kwajalein Atoll in the Marshall Islands was a Japanese naval and air base, raided by American carriers on 1 February 1942 in one of the first US offensives of the Pacific War. Captured Allied airmen were held and some executed on a small island of the atoll. In early February 1944 the 7th Infantry and 4th Marine Divisions took the atoll in a week of fighting.",
         "es": "El atolón de Kwajalein, en las islas Marshall, era una base aeronaval japonesa, atacada por portaaviones estadounidenses el 1 de febrero de 1942 en una de las primeras ofensivas de Estados Unidos en el Pacífico. En un islote del atolón se retenía a aviadores aliados capturados, y algunos fueron ejecutados. A comienzos de febrero de 1944, la 7.ª División de Infantería y la 4.ª División de Marines tomaron el atolón en una semana de combates."
@@ -305,6 +335,7 @@
     },
     "okinawa": {
       "name": { "en": "Okinawa", "es": "Okinawa" },
+      "preposition": "on",
       "description": {
         "en": "The last great battle of the Pacific War began on 1 April 1945 with the largest amphibious landing of the campaign. American soldiers and Marines ground their way south against the Shuri Line and positions such as the Maeda Escarpment, while kamikazes battered the fleet offshore. By the end on 22 June, more than 12,000 Americans, some 100,000 Japanese troops and a huge share of Okinawa's civilians had died.",
         "es": "La última gran batalla de la guerra del Pacífico comenzó el 1 de abril de 1945 con el mayor desembarco anfibio de la campaña. Soldados y marines estadounidenses avanzaron hacia el sur contra la Línea Shuri y posiciones como la escarpadura de Maeda, mientras los kamikazes golpeaban a la flota frente a la costa. Al terminar, el 22 de junio, habían muerto más de 12.000 estadounidenses, unos 100.000 soldados japoneses y una enorme parte de la población civil de Okinawa."
@@ -312,6 +343,7 @@
     },
     "guadalcanal": {
       "name": { "en": "Guadalcanal", "es": "Guadalcanal" },
+      "preposition": "on",
       "description": {
         "en": "On 7 August 1942 the 1st Marine Division landed on Guadalcanal, in the Solomon Islands, and seized the unfinished Japanese airfield that became Henderson Field. For six months both sides fed troops and ships into a battle of jungle fighting, disease and night naval clashes. Army divisions took over in late 1942 and cleared the hills inland, and Japan evacuated its last troops in February 1943.",
         "es": "El 7 de agosto de 1942, la 1.ª División de Marines desembarcó en Guadalcanal, en las islas Salomón, y tomó el aeródromo japonés sin terminar que se convirtió en Henderson Field. Durante seis meses, ambos bandos lanzaron tropas y barcos a una batalla de combates en la selva, enfermedades y choques navales nocturnos. Divisiones del ejército relevaron a los marines a fines de 1942 y limpiaron las colinas del interior, y Japón evacuó sus últimas tropas en febrero de 1943."
@@ -327,6 +359,8 @@
     },
     "river-kwai": {
       "name": { "en": "River Kwai", "es": "Río Kwai" },
+      "inName": { "en": "the River Kwai", "es": "el río Kwai" },
+      "preposition": "on",
       "description": {
         "en": "To supply its army in Burma, Japan built a 415-kilometre railway from Thailand in 1942 and 1943 using about 60,000 Allied prisoners of war and more than 200,000 Asian labourers. At Tha Makham near Kanchanaburi, prisoners built wooden and steel bridges over the Khwae Yai. Some 12,000 prisoners and up to 90,000 labourers died of disease, starvation and abuse, and Allied bombers attacked the bridges in 1945.",
         "es": "Para abastecer a su ejército en Birmania, Japón construyó en 1942 y 1943 un ferrocarril de 415 kilómetros desde Tailandia con unos 60.000 prisioneros de guerra aliados y más de 200.000 trabajadores asiáticos. En Tha Makham, cerca de Kanchanaburi, los prisioneros levantaron puentes de madera y de acero sobre el río Khwae Yai. Murieron unos 12.000 prisioneros y hasta 90.000 trabajadores por enfermedades, hambre y maltratos, y en 1945 los bombarderos aliados atacaron los puentes."
@@ -357,6 +391,8 @@
     },
     "omaha-beach": {
       "name": { "en": "Omaha Beach", "es": "Playa de Omaha" },
+      "inName": { "en": "Omaha Beach", "es": "la playa de Omaha" },
+      "preposition": "on",
       "aliases": ["Normandy", "Normandía", "D-Day", "Día D"],
       "description": {
         "en": "On 6 June 1944 the US 1st and 29th Infantry Divisions, with Army Rangers, landed on this eight-kilometre stretch of the Normandy coast beneath bluffs held by the German 352nd Infantry Division. Most amphibious tanks sank, and the first waves were cut down on sectors such as Dog Green. Small groups of soldiers finally climbed the bluffs through the draws, at a cost of about 2,400 casualties.",
@@ -408,6 +444,8 @@
     },
     "vel-d-hiv": {
       "name": { "en": "Vel' d'Hiv", "es": "Velódromo de Invierno" },
+      "inName": { "en": "the Vel' d'Hiv", "es": "el Velódromo de Invierno" },
+      "preposition": "at",
       "aliases": ["Vélodrome d'Hiver"],
       "description": {
         "en": "On 16 and 17 July 1942, French police acting on German demands arrested 13,152 Jews in Paris, more than 4,000 of them children. Families were packed into the Vélodrome d'Hiver, an indoor cycling track near the Eiffel Tower, for days with almost no water, food or sanitation, then sent to camps in the Loiret and to Drancy. Nearly all were deported to Auschwitz, and very few survived.",
@@ -443,6 +481,8 @@
     },
     "aragon-front": {
       "name": { "en": "Aragon front", "es": "Frente de Aragón" },
+      "inName": { "en": "the Aragon front", "es": "el frente de Aragón" },
+      "preposition": "on",
       "description": {
         "en": "In July and August 1936, anarchist, POUM and socialist militias marched from Catalonia into Aragon to retake Zaragoza and Huesca from the Nationalist rebels. The advance stalled, and a static front ran through the Sierra de Alcubierre, where volunteers such as George Orwell served in the trenches. The militias were folded into the Republican army in 1937, and the Nationalist Aragon Offensive broke the front in March 1938.",
         "es": "En julio y agosto de 1936, milicias anarquistas, del POUM y socialistas partieron de Cataluña hacia Aragón para arrebatar Zaragoza y Huesca a los sublevados. El avance se estancó y se formó un frente estático en la sierra de Alcubierre, donde voluntarios como George Orwell sirvieron en las trincheras. En 1937 las milicias se integraron al ejército republicano, y la ofensiva nacional de Aragón rompió el frente en marzo de 1938."
@@ -478,6 +518,8 @@
     },
     "kasserine-pass": {
       "name": { "en": "Kasserine Pass", "es": "Paso de Kasserine" },
+      "inName": { "en": "the Kasserine Pass", "es": "el paso de Kasserine" },
+      "preposition": "at",
       "description": {
         "en": "This gap in Tunisia's Atlas Mountains saw the US Army's first major clash with the Germans. Between 19 and 24 February 1943, Rommel's veteran panzer forces overran inexperienced troops of the American II Corps, inflicting heavy losses before Allied reinforcements and artillery stopped the drive. The defeat led Eisenhower to replace General Fredendall with George S. Patton, and the lessons reshaped American training and command.",
         "es": "Este paso en los montes Atlas de Túnez fue escenario del primer gran choque del ejército estadounidense con los alemanes. Entre el 19 y el 24 de febrero de 1943, las veteranas fuerzas blindadas de Rommel arrollaron a las tropas inexpertas del II Cuerpo estadounidense y le causaron grandes pérdidas antes de que los refuerzos y la artillería aliados detuvieran el avance. La derrota llevó a Eisenhower a reemplazar al general Fredendall por George S. Patton."
@@ -527,6 +569,7 @@
     },
     "pianosa": {
       "name": { "en": "Pianosa", "es": "Pianosa" },
+      "preposition": "on",
       "description": {
         "en": "A flat island south of Elba, Pianosa had held a penal colony since 1856, and future Italian president Sandro Pertini was imprisoned there in 1932. German troops occupied it in September 1943. In 1944 the B-25 Mitchell groups of the 57th Bomb Wing flew from nearby Corsica against targets in Italy; one of their bombardiers, Joseph Heller, later set his fictional air base on Pianosa.",
         "es": "Isla llana al sur de Elba, Pianosa albergaba una colonia penal desde 1856, y allí estuvo preso en 1932 el futuro presidente italiano Sandro Pertini. Las tropas alemanas la ocuparon en septiembre de 1943. En 1944, los grupos de B-25 Mitchell del 57.º Ala de Bombardeo operaban desde la cercana Córcega contra objetivos en Italia; uno de sus bombarderos, Joseph Heller, situó luego en Pianosa su base aérea de ficción."
@@ -548,6 +591,8 @@
     },
     "the-somme": {
       "name": { "en": "The Somme", "es": "El Somme" },
+      "inName": { "en": "the Somme", "es": "el Somme" },
+      "preposition": "on",
       "description": {
         "en": "The Anglo-French offensive on the Somme opened on 1 July 1916 with the bloodiest day in British military history: 57,470 casualties, including more than 19,000 dead. Tanks appeared for the first time on 15 September. By mid-November the Allies had advanced about ten kilometres at a cost of more than a million casualties on both sides, while fighter aces such as Manfred von Richthofen dueled above Bapaume.",
         "es": "La ofensiva franco-británica del Somme comenzó el 1 de julio de 1916 con el día más sangriento de la historia militar británica: 57.470 bajas, más de 19.000 de ellas muertos. Los tanques aparecieron por primera vez el 15 de septiembre. A mediados de noviembre, los Aliados habían avanzado unos diez kilómetros con más de un millón de bajas entre ambos bandos, mientras ases como Manfred von Richthofen se batían en duelo sobre Bapaume."
@@ -555,6 +600,7 @@
     },
     "argonne": {
       "name": { "en": "Argonne Forest", "es": "Bosque de Argonne" },
+      "inName": { "en": "the Argonne Forest", "es": "el bosque de Argonne" },
       "description": {
         "en": "The Meuse-Argonne Offensive, from 26 September to 11 November 1918, was the largest battle in American history, with 1.2 million US soldiers and some 26,000 killed. In the Charlevaux ravine, the 'Lost Battalion' of the 77th Division was cut off from 2 to 7 October. On 8 October, near Châtel-Chéhéry, Corporal Alvin York of the 82nd Division silenced German machine guns and captured 132 prisoners.",
         "es": "La ofensiva Mosa-Argonne, del 26 de septiembre al 11 de noviembre de 1918, fue la batalla más grande de la historia de Estados Unidos, con 1,2 millones de soldados y unos 26.000 muertos. En el barranco de Charlevaux, el Batallón Perdido de la 77.ª División quedó aislado del 2 al 7 de octubre. El 8 de octubre, cerca de Châtel-Chéhéry, el cabo Alvin York, de la 82.ª División, silenció ametralladoras alemanas y capturó a 132 prisioneros."
@@ -566,6 +612,31 @@
       "description": {
         "en": "Throughout the First World War this Seine port was one of the main British bases in France, with depots, camps and a cluster of general hospitals where British, Australian and other Dominion nurses treated the wounded from the Somme and Flanders. Thousands who died in its hospitals lie in the St Sever cemetery. In the Second World War Allied bombing in April 1944 badly damaged the old city.",
         "es": "Durante toda la Primera Guerra Mundial, este puerto del Sena fue una de las principales bases británicas en Francia, con depósitos, campamentos y numerosos hospitales generales donde enfermeras británicas, australianas y de otros dominios atendían a los heridos del Somme y de Flandes. Miles de fallecidos en esos hospitales descansan en el cementerio de Saint-Sever. En la Segunda Guerra Mundial, los bombardeos aliados de abril de 1944 dañaron gravemente el casco antiguo."
+      }
+    },
+    "normandy": {
+      "name": { "en": "Normandy", "es": "Normandía" },
+      "seoTitle": {
+        "en": "D-Day and Normandy Movies and Series",
+        "es": "Películas del desembarco de Normandía y el Día D"
+      },
+      "coordinates": [-0.9909, 49.3607],
+      "includes": [
+        "omaha-beach",
+        "utah-beach",
+        "pointe-du-hoc",
+        "pegasus-bridge",
+        "ouistreham",
+        "sainte-mere-eglise",
+        "neuville-au-plain",
+        "merderet-river",
+        "brecourt-manor",
+        "carentan"
+      ],
+      "aliases": ["D-Day", "Día D"],
+      "description": {
+        "en": "On 6 June 1944 American, British, Canadian and other Allied troops landed on five Normandy beaches in the largest seaborne invasion in history. Shortly after midnight, Major John Howard's glider-borne company had captured the Caen Canal bridge at Bénouville, and early that day the 82nd Airborne took Sainte-Mère-Église, the first town liberated in Normandy.\n\nCurrents pushed the 4th Infantry Division onto a weakly defended stretch of Utah, while the 2nd Ranger Battalion scaled the 30 m cliffs of Pointe du Hoc. Omaha cost the Americans about 2,400 casualties, the heaviest toll of any Normandy beach. On 12 June the 101st Airborne captured Carentan, the town linking Utah and Omaha. The long-awaited second front began the liberation of Western Europe.",
+        "es": "El 6 de junio de 1944, tropas estadounidenses, británicas, canadienses y de otros países aliados desembarcaron en cinco playas de Normandía en la mayor invasión marítima de la historia. Poco después de la medianoche, la compañía en planeadores del mayor John Howard había tomado el puente del canal de Caen en Bénouville, y esa madrugada la 82.ª Aerotransportada tomó Sainte-Mère-Église, el primer pueblo liberado en Normandía.\n\nLas corrientes empujaron a la 4.ª División de Infantería a un tramo poco defendido de Utah, mientras el 2.º Batallón de Rangers escalaba los acantilados de 30 m de Pointe du Hoc. Omaha les costó a los estadounidenses unas 2.400 bajas, el precio más alto de todas las playas de Normandía. El 12 de junio, la 101.ª Aerotransportada tomó Carentan, la ciudad que une Utah y Omaha. El esperado segundo frente dio inicio a la liberación de Europa Occidental."
       }
     }
   }

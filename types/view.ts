@@ -32,6 +32,11 @@ export interface TmdbFile {
   titles: Record<string, TmdbExtra>;
 }
 
+export interface PlaceLink {
+  id: string;
+  name: string;
+}
+
 /** Stop as sent to lists and the globe: localized, compact. */
 export interface StopCard {
   place: string;
@@ -39,6 +44,7 @@ export interface StopCard {
   coordinates: LonLat;
   date: IsoDate;
   kind: StopKind;
+  region?: PlaceLink;
   primary?: boolean;
 }
 
@@ -106,6 +112,9 @@ export interface PlaceSummary {
 }
 
 export interface PlaceDetail extends PlaceSummary {
+  inName: string;
+  preposition: string;
+  seoTitle?: string;
   description?: string;
   titles: (TitleCard & { here: StopDetail[] })[];
   events: EventCard[];
@@ -124,6 +133,7 @@ export interface EventCard {
   place?: string;
   wikipedia: string;
   major?: boolean;
+  places?: PlaceLink[];
 }
 
 export interface IndexPayload {

@@ -22,6 +22,7 @@ export function usePageSeo(input: () => PageSeo) {
     const page = input();
     const current = locale.value as Locale;
     return {
+      titleTemplate: brandedTitle,
       link: [
         { rel: "canonical", href: absoluteUrl(page.path, current) },
         {

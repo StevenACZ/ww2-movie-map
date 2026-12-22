@@ -289,6 +289,16 @@
       <p v-if="event.place" class="ev__place">
         <Icon name="pin" />{{ event.place }}
       </p>
+      <div v-if="event.places" class="ev__places">
+        <p class="ev__films-label eyebrow">{{ t("places.nearby") }}</p>
+        <ul class="ev__places-list">
+          <li v-for="place in event.places" :key="place.id">
+            <NuxtLinkLocale :to="`/places/${place.id}`" class="chip">
+              {{ place.name }}
+            </NuxtLinkLocale>
+          </li>
+        </ul>
+      </div>
       <a
         class="ev__link"
         :href="event.wikipedia"
@@ -854,6 +864,18 @@ const uid = useId();
     color: var(--gold);
     flex: none;
   }
+}
+
+.ev__places {
+  margin-top: 14px;
+}
+
+.ev__places-list {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
 }
 
 .ev__link {

@@ -43,6 +43,13 @@
               </NuxtLinkLocale>
               <template v-else>{{ stop.name }}</template>
             </h3>
+            <NuxtLinkLocale
+              v-if="stop.region"
+              :to="`/places/${stop.region.id}`"
+              class="stop__region"
+            >
+              <Icon name="pin" />{{ stop.region.name }}
+            </NuxtLinkLocale>
             <p v-if="stop.primary" class="stop__primary">
               <Icon name="crosshair" />{{ t("titlePage.primaryStop") }}
             </p>
@@ -289,6 +296,26 @@ const { t, locale } = useI18n();
         transform: translateX(4px);
       }
     }
+  }
+}
+
+.stop__region {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-size: 0.86rem;
+  color: var(--text);
+  transition: color 0.2s $ease-out;
+
+  svg {
+    width: 15px;
+    height: 15px;
+    color: var(--gold);
+  }
+
+  &:hover {
+    color: var(--gold-2);
   }
 }
 

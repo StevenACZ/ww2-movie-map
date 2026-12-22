@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2026-12-21]
+
+### Added
+
+- Added a Normandy page that gathers the five D-Day and Normandy titles with their stops.
+- Added links from timeline events to nearby places, and a row of the most filmed places to each era page.
+- Added readable content to `404.html` for visitors and crawlers without JavaScript.
+- Added `check:seo`, a check of titles, place sentences, place links, and sitemaps in the generated site.
+
+### Changed
+
+- Made film titles keep their description and drop the site name when both do not fit in 60 characters.
+- Corrected articles and prepositions in the place titles, headings, and descriptions in English and Spanish.
+
 ## [2026-09-27]
 
 ### Changed

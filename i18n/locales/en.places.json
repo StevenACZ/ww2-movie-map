@@ -8,8 +8,8 @@
     "results": "{n} of {total} places",
     "noResults": "No place matches “{q}”.",
     "back": "All places",
-    "seoDescription": "{n} war films and series set in {place}, including {titles}. See where each story happens on the map.",
-    "seoDescriptionShort": "{n} war films and series set in {place}. See where each story happens on the map.",
+    "seoDescription": "{n} war films and series set {preposition} {place}, including {titles}. See where each story happens on the map.",
+    "seoDescriptionShort": "{n} war films and series set {preposition} {place}. See where each story happens on the map.",
     "eraFilter": "Filter by era",
     "map": {
       "label": "Interactive atlas of the places in the films",
