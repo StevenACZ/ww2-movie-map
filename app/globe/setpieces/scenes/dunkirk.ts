@@ -1,3 +1,4 @@
+import { staged } from "../cine/staged";
 import { plume, trail } from "../fx";
 import { airFire, wingShot, type AirShot } from "./air-fire";
 import {
@@ -640,4 +641,17 @@ function waterHit(
   }
 }
 
-export default scene;
+export default staged(scene, {
+  heavy: 40,
+  mood: {
+    azimuth: 200,
+    elevation: 38,
+    sun: 0xffe6c4,
+    sunPower: 3.1,
+    zenith: 0x3c68a6,
+    horizon: 0xb4c6d2,
+    ground: 0x565340,
+    haze: 0.004,
+    hazeHeight: 6,
+  },
+});

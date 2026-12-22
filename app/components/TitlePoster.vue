@@ -23,7 +23,7 @@
       :aria-label="alt"
     >
       <span class="poster__ph-top mono"
-        >{{ t(`era.short.${era}`) }} · {{ t(`kind.${kind}`) }}</span
+        >{{ t(`era.short.${era}`) }}, {{ t(`kind.${kind}`) }}</span
       >
       <span class="poster__ph-title">{{ title }}</span>
       <span class="poster__ph-year mono">{{ year }}</span>
@@ -125,7 +125,7 @@ const local = computed(() => !!props.path?.startsWith("/img/posters/"));
   font-family: var(--font-stencil);
   font-size: 14cqi;
   font-weight: 800;
-  line-height: 0.95;
+  line-height: var(--lh-display);
   text-transform: uppercase;
   color: var(--paper);
   display: -webkit-box;

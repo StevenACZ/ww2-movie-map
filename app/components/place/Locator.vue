@@ -1,75 +1,67 @@
 <template>
   <svg
     class="locator"
-    viewBox="0 0 360 180"
+    viewBox="-20 -10 40 20"
+    preserveAspectRatio="xMidYMid slice"
     aria-hidden="true"
     focusable="false"
   >
-    <rect
-      class="locator__frame"
-      x="0.5"
-      y="0.5"
-      width="359"
-      height="179"
-      rx="4"
-    />
-    <path class="locator__grid" :d="GRID" />
-    <path class="locator__equator" d="M0 90H360M180 0V180" />
-    <path class="locator__cross" :d="`M${x} 0V180M0 ${y}H360`" />
-    <g :transform="`translate(${x} ${y})`">
-      <circle class="locator__ping" r="9" />
-      <circle class="locator__halo" r="14" />
-      <circle class="locator__dot" r="6" />
+    <g :transform="`scale(${squeeze} 1) translate(${-x} ${-y})`">
+      <image
+        href="/img/globe/coast-1938.svg"
+        x="-180"
+        y="-90"
+        width="360"
+        height="180"
+      />
+      <path class="locator__grid" :d="grid" />
     </g>
+    <circle class="locator__ping" r="1" />
+    <circle class="locator__halo" r="1.5" />
+    <circle class="locator__dot" r="0.62" />
   </svg>
 </template>
 
 <script setup lang="ts">
 import type { LonLat } from "~~/types/data";
 
-const GRID = [
-  ...[30, 60, 90, 120, 150, 210, 240, 270, 300, 330].map((x) => `M${x} 0V180`),
-  ...[30, 60, 120, 150].map((y) => `M0 ${y}H360`),
-].join("");
+const STEP = 10;
+const REACH = 6;
 
 const props = defineProps<{ coordinates: LonLat }>();
 
-const x = computed(() => (props.coordinates[0] + 180).toFixed(2));
-const y = computed(() => (90 - props.coordinates[1]).toFixed(2));
+const x = computed(() => props.coordinates[0]);
+const y = computed(() => -props.coordinates[1]);
+const squeeze = computed(() =>
+  Math.max(0.35, Math.cos((y.value * Math.PI) / 180)).toFixed(4)
+);
+const grid = computed(() => {
+  const west = Math.floor(x.value / STEP) * STEP;
+  const north = Math.floor(y.value / STEP) * STEP;
+  let d = "";
+  for (let i = -REACH; i <= REACH; i++) {
+    d += `M${west + i * STEP} ${north - 30}v70`;
+    if (Math.abs(i) < 3) d += `M${west - 60} ${north + i * STEP}h130`;
+  }
+  return d;
+});
 </script>
 
 <style lang="scss" scoped>
 .locator {
+  display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 2 / 1;
-  overflow: visible;
-}
-
-.locator__frame {
-  fill: rgb(236 230 214 / 0.025);
-  stroke: var(--line-strong);
-  vector-effect: non-scaling-stroke;
-}
-
-.locator__grid,
-.locator__equator,
-.locator__cross {
-  fill: none;
-  vector-effect: non-scaling-stroke;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: #121812;
 }
 
 .locator__grid {
-  stroke: var(--line);
-}
-
-.locator__equator {
-  stroke: var(--line-strong);
-  stroke-dasharray: 3 4;
-}
-
-.locator__cross {
-  stroke: rgb(216 174 82 / 0.28);
+  fill: none;
+  stroke: rgb(236 230 214 / 0.09);
+  vector-effect: non-scaling-stroke;
 }
 
 .locator__dot {

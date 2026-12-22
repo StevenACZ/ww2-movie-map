@@ -29,6 +29,16 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Russian_prisoners_tannenberg.jpg"
   },
+  "siege-of-tsingtao": {
+    "src": "/img/events/siege-of-tsingtao.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Battle of Tsingtao Germans.jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Tsingtao_Germans.jpg"
+  },
   "first-battle-of-the-marne": {
     "src": "/img/events/first-battle-of-the-marne.webp",
     "width": 501,
@@ -39,15 +49,45 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:German_soldiers_Battle_of_Marne_WWI.jpg"
   },
+  "battle-of-the-falkland-islands": {
+    "src": "/img/events/battle-of-the-falkland-islands.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Battle of the Falkland Islands, 1914 (retouched).jpg",
+    "author": "William Lionel Wyllie",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Falkland_Islands,_1914_(retouched).jpg"
+  },
+  "christmas-truce": {
+    "src": "/img/events/christmas-truce.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Illustrated London News - Christmas Truce 1914.jpg",
+    "author": "A. C. Michael (Arthur Cadwgan Michael, 1881‒1965)",
+    "license": "PD-US",
+    "licenseUrl": "",
+    "source": "https://en.wikipedia.org/wiki/File:Illustrated_London_News_-_Christmas_Truce_1914.jpg"
+  },
   "second-battle-of-ypres": {
     "src": "/img/events/second-battle-of-ypres.webp",
     "width": 720,
     "height": 405,
     "title": "File:RJB18 – Ypernbogen.jpg",
-    "author": "Unknown author Unknown author - Author wrote the Story but he used and didn't create the…",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:RJB18_%E2%80%93_Ypernbogen.jpg"
+  },
+  "armenian-genocide": {
+    "src": "/img/events/armenian-genocide.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Column of deportees walking through Harput vilayet during the Armenian genocide (cropped).jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Column_of_deportees_walking_through_Harput_vilayet_during_the_Armenian_genocide_(cropped).jpg"
   },
   "gallipoli-campaign": {
     "src": "/img/events/gallipoli-campaign.webp",
@@ -64,10 +104,20 @@
     "width": 720,
     "height": 405,
     "title": "File:Bundesarchiv DVM 10 Bild-23-61-17, Untergang der \"Lusitania\".jpg",
-    "author": "Unknown Unknown",
+    "author": "Bundesarchiv, DVM 10 Bild-23-61-17",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-61-17,_Untergang_der_%22Lusitania%22.jpg"
+  },
+  "italy-enters-ww1": {
+    "src": "/img/events/italy-enters-ww1.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:WWI - Fifth Battle of the Isonzo - Italian lines.jpg",
+    "author": "Italian Army Photographers 1915-1918",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:WWI_-_Fifth_Battle_of_the_Isonzo_-_Italian_lines.jpg"
   },
   "battle-of-verdun": {
     "src": "/img/events/battle-of-verdun.webp",
@@ -79,6 +129,16 @@
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Verdun_map.png"
   },
+  "easter-rising": {
+    "src": "/img/events/easter-rising.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:James Connolly2.jpg",
+    "author": "David Granville",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Connolly2.jpg"
+  },
   "battle-of-jutland": {
     "src": "/img/events/battle-of-jutland.webp",
     "width": 720,
@@ -88,6 +148,26 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Battle_of_Jutland,_1916.svg"
+  },
+  "brusilov-offensive": {
+    "src": "/img/events/brusilov-offensive.webp",
+    "width": 600,
+    "height": 338,
+    "title": "File:Казаки в галицийской деревне (1916).jpg",
+    "author": "штабс-капитан Сергей Александрович Корсаков",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BA%D0%B8_%D0%B2_%D0%B3%D0%B0%D0%BB%D0%B8%D1%86%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5_(1916).jpg"
+  },
+  "arab-revolt": {
+    "src": "/img/events/arab-revolt.webp",
+    "width": 600,
+    "height": 338,
+    "title": "File:030Arab.jpg",
+    "author": "Maurice Bauche (1878–1956)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:030Arab.jpg"
   },
   "battle-of-the-somme": {
     "src": "/img/events/battle-of-the-somme.webp",
@@ -114,20 +194,50 @@
     "width": 720,
     "height": 405,
     "title": "File:Zimmermann Telegram as Received by the German Ambassador to Mexico - NARA - 302025.jpg",
-    "author": "Unknown author Unknown author or not provided",
+    "author": "Unknown author or not provided",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Zimmermann_Telegram_as_Received_by_the_German_Ambassador_to_Mexico_-_NARA_-_302025.jpg"
+  },
+  "february-revolution": {
+    "src": "/img/events/february-revolution.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:ManifestaciónAFavorDeLaRepúblicaPetrogrado1917--russiainrevolut00jone.jpg",
+    "author": "Jones, Stinton",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Manifestaci%C3%B3nAFavorDeLaRep%C3%BAblicaPetrogrado1917--russiainrevolut00jone.jpg"
   },
   "us-enters-ww1": {
     "src": "/img/events/us-enters-ww1.webp",
     "width": 720,
     "height": 405,
     "title": "File:President Woodrow Wilson asking Congress to declare war on Germany, 2 April 1917.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany,_2_April_1917.jpg"
+  },
+  "battle-of-vimy-ridge": {
+    "src": "/img/events/battle-of-vimy-ridge.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Richard Jack-The Taking of Vimy Ridge (CWM 19710261-0160).jpg",
+    "author": "Richard Jack",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Jack-The_Taking_of_Vimy_Ridge_(CWM_19710261-0160).jpg"
+  },
+  "battle-of-messines": {
+    "src": "/img/events/battle-of-messines.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Australian military truck travelling to Hill 63 during an attack on the ANZAC batteries in Messines (AWM E00649).jpg",
+    "author": "Unknown (Taken by an Australian official photographer)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Australian_military_truck_travelling_to_Hill_63_during_an_attack_on_the_ANZAC_batteries_in_Messines_(AWM_E00649).jpg"
   },
   "battle-of-passchendaele": {
     "src": "/img/events/battle-of-passchendaele.webp",
@@ -138,6 +248,16 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Chateauwood.jpg"
+  },
+  "battle-of-caporetto": {
+    "src": "/img/events/battle-of-caporetto.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:WWI - Eleventh Battle of the Isonzo - Italian 75mm anti-aircraft gun.jpg",
+    "author": "Italian Army Photographers 1915-1918",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:WWI_-_Eleventh_Battle_of_the_Isonzo_-_Italian_75mm_anti-aircraft_gun.jpg"
   },
   "october-revolution": {
     "src": "/img/events/october-revolution.webp",
@@ -159,12 +279,32 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:CWRArticleImage.jpg"
   },
+  "fourteen-points": {
+    "src": "/img/events/fourteen-points.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:President Woodrow Wilson Harris & Ewing (3x4 cropped b).jpg",
+    "author": "Harris & Ewing, photographer",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg"
+  },
+  "flu-pandemic-1918": {
+    "src": "/img/events/flu-pandemic-1918.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg",
+    "author": "Otis Historical Archives, National Museum of Health and Medicine",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg"
+  },
   "treaty-of-brest-litovsk": {
     "src": "/img/events/treaty-of-brest-litovsk.webp",
     "width": 720,
     "height": 405,
     "title": "File:Traktat brzeski 1918.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Traktat_brzeski_1918.jpg"
@@ -189,12 +329,32 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Western_front_1918_allied.jpg"
   },
+  "battle-of-megiddo": {
+    "src": "/img/events/battle-of-megiddo.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:AWMA02794NablusPrisoners.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:AWMA02794NablusPrisoners.jpg"
+  },
+  "battle-of-vittorio-veneto": {
+    "src": "/img/events/battle-of-vittorio-veneto.webp",
+    "width": 696,
+    "height": 392,
+    "title": "File:Italian Arditi.jpg",
+    "author": "An unknown serviceman of the Regio Esercito",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Italian_Arditi.jpg"
+  },
   "armistice-1918": {
     "src": "/img/events/armistice-1918.webp",
     "width": 504,
     "height": 284,
     "title": "File:Armisticetrain (slight crop).jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Armisticetrain_(slight_crop).jpg"
@@ -219,15 +379,55 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Paris_Peace_Conference.jpg"
   },
+  "battle-of-warsaw-1920": {
+    "src": "/img/events/battle-of-warsaw-1920.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Battle of Warsaw 1920.png",
+    "author": "patrickgom0",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Warsaw_1920.png"
+  },
   "march-on-rome": {
     "src": "/img/events/march-on-rome.webp",
     "width": 720,
     "height": 405,
     "title": "File:Naples Fascist rally on 24 October 1922 (2).jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Naples_Fascist_rally_on_24_October_1922_(2).jpg"
+  },
+  "occupation-of-the-ruhr": {
+    "src": "/img/events/occupation-of-the-ruhr.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 183-R09876, Ruhrbesetzung.jpg",
+    "author": "Bundesarchiv, Bild 183-R09876",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R09876,_Ruhrbesetzung.jpg"
+  },
+  "republic-of-turkey": {
+    "src": "/img/events/republic-of-turkey.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:10th Anniversary Speech.jpg",
+    "author": "Republic of Turkey",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:10th_Anniversary_Speech.jpg"
+  },
+  "beer-hall-putsch": {
+    "src": "/img/events/beer-hall-putsch.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 119-1486, Hitler-Putsch, München, Marienplatz.jpg",
+    "author": "Bundesarchiv, Bild 119-1486",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-1486,_Hitler-Putsch,_M%C3%BCnchen,_Marienplatz.jpg"
   },
   "wall-street-crash": {
     "src": "/img/events/wall-street-crash.webp",
@@ -249,12 +449,22 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Japanese_troops_entering_Tsitsihar.jpg"
   },
+  "holodomor": {
+    "src": "/img/events/holodomor.webp",
+    "width": 600,
+    "height": 338,
+    "title": "File:HolodomorKharkiv 1933 Wienerberger.jpg",
+    "author": "Alexander Wienerberger",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:HolodomorKharkiv_1933_Wienerberger.jpg"
+  },
   "hitler-becomes-chancellor": {
     "src": "/img/events/hitler-becomes-chancellor.webp",
     "width": 720,
     "height": 405,
     "title": "File:Bundesarchiv Bild 183-H28422, Reichskabinett Adolf Hitler.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Bundesarchiv, Bild 183-H28422",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H28422,_Reichskabinett_Adolf_Hitler.jpg"
@@ -264,7 +474,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Reichstagsbrand.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Reichstagsbrand.jpg"
@@ -274,7 +484,7 @@
     "width": 700,
     "height": 394,
     "title": "File:KZDachau1945.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:KZDachau1945.jpg"
@@ -284,10 +494,20 @@
     "width": 720,
     "height": 405,
     "title": "File:Bundesarchiv Bild 102-14886, Kurt Daluege, Heinrich Himmler, Ernst Röhm.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Bundesarchiv, Bild 102-14886",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14886,_Kurt_Daluege,_Heinrich_Himmler,_Ernst_R%C3%B6hm.jpg"
+  },
+  "long-march": {
+    "src": "/img/events/long-march.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Eighth Route Army fighting on Futuyu Great Wall, 1938.jpg",
+    "author": "Sha Fei",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Eighth_Route_Army_fighting_on_Futuyu_Great_Wall,_1938.jpg"
   },
   "nuremberg-laws": {
     "src": "/img/events/nuremberg-laws.webp",
@@ -304,10 +524,20 @@
     "width": 720,
     "height": 405,
     "title": "File:Passo Uarieu.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Passo_Uarieu.jpg"
+  },
+  "february-26-incident": {
+    "src": "/img/events/february-26-incident.webp",
+    "width": 570,
+    "height": 321,
+    "title": "File:Masaki Jinzaburo.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Masaki_Jinzaburo.jpg"
   },
   "rhineland-remilitarization": {
     "src": "/img/events/rhineland-remilitarization.webp",
@@ -324,10 +554,20 @@
     "width": 512,
     "height": 288,
     "title": "File:Испанская 11 интербригада в бою под Бельчите. 1937-edit.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_11_%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B0_%D0%B2_%D0%B1%D0%BE%D1%8E_%D0%BF%D0%BE%D0%B4_%D0%91%D0%B5%D0%BB%D1%8C%D1%87%D0%B8%D1%82%D0%B5._1937-edit.jpg"
+  },
+  "berlin-olympics": {
+    "src": "/img/events/berlin-olympics.webp",
+    "width": 560,
+    "height": 315,
+    "title": "File:Berliinin olympialaiset.jpg",
+    "author": "Weilin-Göös",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Berliinin_olympialaiset.jpg"
   },
   "great-purge": {
     "src": "/img/events/great-purge.webp",
@@ -344,7 +584,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Bundesarchiv Bild 183-H25224, Guernica, Ruinen.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Bundesarchiv, Bild 183-H25224",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H25224,_Guernica,_Ruinen.jpg"
@@ -358,6 +598,16 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Marco_Polo_Bridge_air_view.PNG"
+  },
+  "battle-of-shanghai": {
+    "src": "/img/events/battle-of-shanghai.webp",
+    "width": 500,
+    "height": 281,
+    "title": "File:Shanghai1937KMT machine gun nest.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Shanghai1937KMT_machine_gun_nest.jpg"
   },
   "nanjing-massacre": {
     "src": "/img/events/nanjing-massacre.webp",
@@ -379,12 +629,42 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Anschluss_Heldenplatz1.jpg"
   },
+  "battle-of-taierzhuang": {
+    "src": "/img/events/battle-of-taierzhuang.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Taierzhuang.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Taierzhuang.jpg"
+  },
+  "evian-conference": {
+    "src": "/img/events/evian-conference.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Myron Taylor addresses the Évian Conference.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg"
+  },
+  "battle-of-the-ebro": {
+    "src": "/img/events/battle-of-the-ebro.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Gottwaldova dělostřelecká baterie.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Gottwaldova_d%C4%9Blost%C5%99eleck%C3%A1_baterie.jpg"
+  },
   "munich-agreement": {
     "src": "/img/events/munich-agreement.webp",
     "width": 720,
     "height": 405,
     "title": "File:Munich Agreement Bundesarchiv Bild 183-R69173.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Bundesarchiv, Bild 183-R69173",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg"
@@ -398,6 +678,16 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_destroyed_Fasanenstrasse_Synagogue,_Berlin.jpg"
+  },
+  "occupation-of-czechoslovakia": {
+    "src": "/img/events/occupation-of-czechoslovakia.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 146-1972-026-51, Anschluss sudetendeutscher Gebiete.jpg",
+    "author": "Bundesarchiv, Bild 146-1972-026-51",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-026-51,_Anschluss_sudetendeutscher_Gebiete.jpg"
   },
   "battles-of-khalkhin-gol": {
     "src": "/img/events/battles-of-khalkhin-gol.webp",
@@ -414,7 +704,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Bundesarchiv Bild 183-H27337, Moskau, Stalin und Ribbentrop im Kreml.jpg",
-    "author": "Template:Helmut Laux",
+    "author": "Helmut Laux, Bundesarchiv, Bild 183-H27337",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg"
@@ -464,17 +754,27 @@
     "width": 720,
     "height": 405,
     "title": "File:Wartime picture of a Bletchley Park Bombe.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Wartime_picture_of_a_Bletchley_Park_Bombe.jpg"
+  },
+  "katyn-massacre": {
+    "src": "/img/events/katyn-massacre.webp",
+    "width": 439,
+    "height": 247,
+    "title": "File:Katyn Massacre - Mass Graves 2.jpg",
+    "author": "unknown, probably Polish Red Cross delegation",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Katyn_Massacre_-_Mass_Graves_2.jpg"
   },
   "norwegian-campaign": {
     "src": "/img/events/norwegian-campaign.webp",
     "width": 699,
     "height": 393,
     "title": "File:Battle of Norway.jpg",
-    "author": "User:Dybdal / Bagn Bygdesamling - Valdres Folkemuseum, Norway / British Armed Forces.",
+    "author": "User:Dybdal, Bagn Bygdesamling (Valdres Folkemuseum, Norway), British Armed Forces",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Norway.jpg"
@@ -494,7 +794,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Dunkirk 26-29 May 1940 NYP68075.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Dunkirk_26-29_May_1940_NYP68075.jpg"
@@ -539,25 +839,85 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/at/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Magnetron2.jpg"
   },
+  "greco-italian-war": {
+    "src": "/img/events/greco-italian-war.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Greek-Italian war collage.jpg",
+    "author": "SJCAmerican",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Greek-Italian_war_collage.jpg"
+  },
+  "battle-of-taranto": {
+    "src": "/img/events/battle-of-taranto.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:The Italian battleship CONTE DI CAVOUR after the attack. Only her funnels and super-structure remain above the water.jpg",
+    "author": "Photographer not identified.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Italian_battleship_CONTE_DI_CAVOUR_after_the_attack._Only_her_funnels_and_super-structure_remain_above_the_water.jpg"
+  },
   "lend-lease": {
     "src": "/img/events/lend-lease.webp",
     "width": 720,
     "height": 405,
     "title": "File:Aidroutes.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Aidroutes.jpg"
+  },
+  "invasion-of-yugoslavia": {
+    "src": "/img/events/invasion-of-yugoslavia.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 141-1005, Belgrad, Zerstörungen.jpg",
+    "author": "Bundesarchiv, Bild 141-1005",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-1005,_Belgrad,_Zerst%C3%B6rungen.jpg"
+  },
+  "battle-of-crete": {
+    "src": "/img/events/battle-of-crete.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 141-0864, Kreta, Landung von Fallschirmjägern.jpg",
+    "author": "Bundesarchiv, Bild 141-0864",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-0864,_Kreta,_Landung_von_Fallschirmj%C3%A4gern.jpg"
+  },
+  "sinking-of-the-bismarck": {
+    "src": "/img/events/sinking-of-the-bismarck.webp",
+    "width": 615,
+    "height": 346,
+    "title": "File:Battleship Bismarck burning and sinking 1941.jpg",
+    "author": "Lt. J.H. Smith, Royal Navy official photographer.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Battleship_Bismarck_burning_and_sinking_1941.jpg"
   },
   "operation-barbarossa": {
     "src": "/img/events/operation-barbarossa.webp",
     "width": 720,
     "height": 405,
     "title": "File:Operation Barbarossa collage.jpg",
-    "author": "Bundesarchiv, Bild 146-1974-099-19 / Kempe / CC-BY-SA 3.0 Samaryi Guraryi / Самарий Гурар…",
+    "author": "Bundesarchiv (Kempe and Zoll, CC BY-SA 3.0), Samariy Guraryi, Alexander Ustinov",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Operation_Barbarossa_collage.jpg"
+  },
+  "battle-of-raseiniai": {
+    "src": "/img/events/battle-of-raseiniai.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Vormarsch in Litauen.jpg",
+    "author": "Werner Laudon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vormarsch_in_Litauen.jpg"
   },
   "atlantic-charter": {
     "src": "/img/events/atlantic-charter.webp",
@@ -594,7 +954,7 @@
     "width": 720,
     "height": 405,
     "title": "File:RIAN archive 887721 Defense of Moscow.jpg",
-    "author": "Knorring / Олег Кнорринг",
+    "author": "Oleg Knorring, RIA Novosti",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_887721_Defense_of_Moscow.jpg"
@@ -608,6 +968,16 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg"
+  },
+  "battle-of-hong-kong": {
+    "src": "/img/events/battle-of-hong-kong.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Battle of HK 03.jpg",
+    "author": "Mainichi Newpaper, Japan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_HK_03.jpg"
   },
   "wannsee-conference": {
     "src": "/img/events/wannsee-conference.webp",
@@ -624,7 +994,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Surrender Singapore.jpg",
-    "author": "Photographer not identified. \"Official photograph\". Post-Work: User:W.wolny",
+    "author": "Official photograph, photographer not identified, Imperial War Museums",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg"
@@ -639,12 +1009,42 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Instructions_to_japanese.png"
   },
+  "battle-of-the-java-sea": {
+    "src": "/img/events/battle-of-the-java-sea.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Haguro-1942.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Haguro-1942.jpg"
+  },
+  "bataan-death-march": {
+    "src": "/img/events/bataan-death-march.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Photograph of American Prisoners Using Improvised Litters to Carry Comrades, 05-1942 - NARA - 535564.jpg",
+    "author": "Unknown author or not provided",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_American_Prisoners_Using_Improvised_Litters_to_Carry_Comrades,_05-1942_-_NARA_-_535564.jpg"
+  },
+  "doolittle-raid": {
+    "src": "/img/events/doolittle-raid.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:B-25 bomber by James Doolittle took off from the USS Hornet for Doolittle Raid in 1942.jpg",
+    "author": "Anonymous Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:B-25_bomber_by_James_Doolittle_took_off_from_the_USS_Hornet_for_Doolittle_Raid_in_1942.jpg"
+  },
   "battle-of-the-coral-sea": {
     "src": "/img/events/battle-of-the-coral-sea.webp",
     "width": 720,
     "height": 405,
     "title": "File:Large explosion aboard USS Lexington (CV-2), 8 May 1942 (80-G-16651).jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Large_explosion_aboard_USS_Lexington_(CV-2),_8_May_1942_(80-G-16651).jpg"
@@ -659,6 +1059,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Propaganda_anti-Nazi_mexicana.jpg"
   },
+  "operation-anthropoid": {
+    "src": "/img/events/operation-anthropoid.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 146-1972-039-44, Heydrich-Attentat.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-039-44,_Heydrich-Attentat.jpg"
+  },
   "battle-of-midway": {
     "src": "/img/events/battle-of-midway.webp",
     "width": 720,
@@ -669,12 +1079,22 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg"
   },
+  "vel-d-hiv-roundup": {
+    "src": "/img/events/vel-d-hiv-roundup.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Rafle du Vel d'Hiv plaque.JPG",
+    "author": "Djampa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rafle_du_Vel_d%27Hiv_plaque.JPG"
+  },
   "battle-of-stalingrad": {
     "src": "/img/events/battle-of-stalingrad.webp",
     "width": 720,
     "height": 405,
     "title": "File:Расчет советской 76,2-мм пушки ЗиС-3 ведет огонь в Сталинграде. Ноябрь 1942 г.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76,2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg"
@@ -698,6 +1118,16 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Marines_rest_in_the_field_on_Guadalcanal.jpg"
+  },
+  "dieppe-raid": {
+    "src": "/img/events/dieppe-raid.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 101I-362-2211-04, Dieppe, Landungsversuch, englischer Spähpanzer.jpg",
+    "author": "Jörgensen, Bundesarchiv, Bild 101I-362-2211-04",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-362-2211-04,_Dieppe,_Landungsversuch,_englischer_Sp%C3%A4hpanzer.jpg"
   },
   "brazil-enters-war": {
     "src": "/img/events/brazil-enters-war.webp",
@@ -729,6 +1159,16 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Operation_Torch_-_map.jpg"
   },
+  "operation-uranus": {
+    "src": "/img/events/operation-uranus.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 101I-218-0501-27, Russland-Süd, rumänische Soldaten.jpg",
+    "author": "Lechner, Bundesarchiv, Bild 101I-218-0501-27",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0501-27,_Russland-S%C3%BCd,_rum%C3%A4nische_Soldaten.jpg"
+  },
   "chicago-pile-1": {
     "src": "/img/events/chicago-pile-1.webp",
     "width": 720,
@@ -739,25 +1179,55 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg"
   },
+  "bengal-famine": {
+    "src": "/img/events/bengal-famine.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Dead or dying children on a Calcutta street (the Statesman 22 August 1943).jpg",
+    "author": "The Statesman, Calcutta, India",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Dead_or_dying_children_on_a_Calcutta_street_(the_Statesman_22_August_1943).jpg"
+  },
+  "heavy-water-sabotage": {
+    "src": "/img/events/heavy-water-sabotage.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Rjukan - no-nb digifoto 20160511 00012 NB MIT FNR 04361 (cropped).jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Rjukan_-_no-nb_digifoto_20160511_00012_NB_MIT_FNR_04361_(cropped).jpg"
+  },
   "warsaw-ghetto-uprising": {
     "src": "/img/events/warsaw-ghetto-uprising.webp",
     "width": 720,
     "height": 405,
     "title": "File:Stroop Report - Warsaw Ghetto Uprising BW.jpg",
-    "author": "Unknown author Unknown author ( Franz Konrad confessed to taking some of the photographs,…",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_BW.jpg"
   },
-  "battle-of-kursk": {
-    "src": "/img/events/battle-of-kursk.webp",
-    "width": 605,
-    "height": 340,
-    "title": "File:Battle of Kursk (map).jpg",
-    "author": "Unknown",
+  "operation-chastise": {
+    "src": "/img/events/operation-chastise.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Mohne Dam Breached.jpg",
+    "author": "Flying Officer Jerry Fray RAF",
     "license": "Public domain",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Kursk_(map).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Mohne_Dam_Breached.jpg"
+  },
+  "battle-of-kursk": {
+    "src": "/img/events/battle-of-kursk-prokhorovka.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Soviet troops and T-34 tanks counterattacking Kursk Voronezh Front July 1943.jpg",
+    "author": "Mil.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Soviet_troops_and_T-34_tanks_counterattacking_Kursk_Voronezh_Front_July_1943.jpg"
   },
   "invasion-of-sicily": {
     "src": "/img/events/invasion-of-sicily.webp",
@@ -774,10 +1244,30 @@
     "width": 720,
     "height": 405,
     "title": "File:General Castellano signs the armistice on behalf of Badoglio.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:General_Castellano_signs_the_armistice_on_behalf_of_Badoglio.jpg"
+  },
+  "bombing-of-berlin": {
+    "src": "/img/events/bombing-of-berlin.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 183-J30142, Berlin, Brände nach Luftangriff.jpg",
+    "author": "Bundesarchiv, Bild 183-J30142",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J30142,_Berlin,_Br%C3%A4nde_nach_Luftangriff.jpg"
+  },
+  "battle-of-tarawa": {
+    "src": "/img/events/battle-of-tarawa.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Marines Advance on Japanese Pill Boxes, Tarawa, November 1943 (10962107133).jpg",
+    "author": "USMC Archives from Quantico, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marines_Advance_on_Japanese_Pill_Boxes,_Tarawa,_November_1943_(10962107133).jpg"
   },
   "tehran-conference": {
     "src": "/img/events/tehran-conference.webp",
@@ -794,7 +1284,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Cassino008.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Cassino008.jpg"
@@ -804,10 +1294,20 @@
     "width": 720,
     "height": 405,
     "title": "File:Gurkhas advancing with Lee tanks to clear the Japanese from Imphal-Kohima road.jpg",
-    "author": "British Information Service, information service operated by UK government during WW2.",
+    "author": "British Information Service",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Gurkhas_advancing_with_Lee_tanks_to_clear_the_Japanese_from_Imphal-Kohima_road.jpg"
+  },
+  "operation-ichi-go": {
+    "src": "/img/events/operation-ichi-go.webp",
+    "width": 473,
+    "height": 266,
+    "title": "File:Battle of Changsha (1944).jpg",
+    "author": "Imperial Japanese Army",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Changsha_(1944).jpg"
   },
   "d-day": {
     "src": "/img/events/d-day.webp",
@@ -819,6 +1319,16 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
   },
+  "battle-of-the-philippine-sea": {
+    "src": "/img/events/battle-of-the-philippine-sea.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Japanese aircraft carrier Zuikaku and two destroyers under attack on 20 June 1944 (80-G-238025).jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Zuikaku_and_two_destroyers_under_attack_on_20_June_1944_(80-G-238025).jpg"
+  },
   "operation-bagration": {
     "src": "/img/events/operation-bagration.webp",
     "width": 720,
@@ -829,6 +1339,26 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:BagrationMap2.jpg"
   },
+  "battle-of-tali-ihantala": {
+    "src": "/img/events/battle-of-tali-ihantala.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Tali-Ihantala.jpg",
+    "author": "Hedenström",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Tali-Ihantala.jpg"
+  },
+  "july-20-plot": {
+    "src": "/img/events/july-20-plot.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Bundesarchiv Bild 146-1972-025-10, Hitler-Attentat, 20. Juli 1944.jpg",
+    "author": "Bundesarchiv, Bild 146-1972-025-10",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-025-10,_Hitler-Attentat,_20._Juli_1944.jpg"
+  },
   "warsaw-uprising": {
     "src": "/img/events/warsaw-uprising.webp",
     "width": 720,
@@ -838,6 +1368,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Warsaw_Uprising.png"
+  },
+  "operation-dragoon": {
+    "src": "/img/events/operation-dragoon.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Operation Dragoon invasion fleet 1944.jpg",
+    "author": "USN",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Operation_Dragoon_invasion_fleet_1944.jpg"
   },
   "liberation-of-paris": {
     "src": "/img/events/liberation-of-paris.webp",
@@ -864,20 +1404,50 @@
     "width": 720,
     "height": 405,
     "title": "File:Waves of paratroops land in Holland.jpg",
-    "author": "This file is a work of a U.S. Army soldier or employee, taken or made as part of that per…",
+    "author": "U.S. Army",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Waves_of_paratroops_land_in_Holland.jpg"
+  },
+  "battle-of-the-scheldt": {
+    "src": "/img/events/battle-of-the-scheldt.webp",
+    "width": 600,
+    "height": 338,
+    "title": "File:Acrossthescheldt.jpg",
+    "author": "Donald I. Grant (Dept. of National Defence)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Acrossthescheldt.jpg"
   },
   "battle-of-leyte-gulf": {
     "src": "/img/events/battle-of-leyte-gulf.webp",
     "width": 720,
     "height": 405,
     "title": "File:USS Princeton (CVL-23) burning on 24 October 1944 (80-G-287970).jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:USS_Princeton_(CVL-23)_burning_on_24_October_1944_(80-G-287970).jpg"
+  },
+  "dutch-hunger-winter": {
+    "src": "/img/events/dutch-hunger-winter.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Twee deelnemers aan de hongertochten tijdens de hongerwinter.jpg",
+    "author": "Unknown photographer, Anefo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Twee_deelnemers_aan_de_hongertochten_tijdens_de_hongerwinter.jpg"
+  },
+  "battle-of-monte-castello": {
+    "src": "/img/events/battle-of-monte-castello.webp",
+    "width": 550,
+    "height": 309,
+    "title": "File:Soldados da FEB no segundo assalto da batalha de Monte Castelo.jpg",
+    "author": "Força Expedicionária Brasileira - Exército Brasileiro",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Soldados_da_FEB_no_segundo_assalto_da_batalha_de_Monte_Castelo.jpg"
   },
   "battle-of-the-bulge": {
     "src": "/img/events/battle-of-the-bulge.webp",
@@ -894,10 +1464,20 @@
     "width": 720,
     "height": 405,
     "title": "File:Auschwitz I (22 May 2010) b.jpg",
-    "author": "File:Auschwitz I (22 May 2010).jpg : xiquinhosilva derivative work: Georgfotoart",
+    "author": "xiquinhosilva, derivative work by Georgfotoart",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg"
+  },
+  "battle-of-manila": {
+    "src": "/img/events/battle-of-manila.webp",
+    "width": 520,
+    "height": 293,
+    "title": "File:Manila Walled City Destruction May 1945.jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Manila_Walled_City_Destruction_May_1945.jpg"
   },
   "yalta-conference": {
     "src": "/img/events/yalta-conference.webp",
@@ -914,7 +1494,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Bundesarchiv Bild 146-1994-041-07, Dresden, zerstörtes Stadtzentrum.jpg",
-    "author": "Unknown author Unknown author",
+    "author": "Bundesarchiv, Bild 146-1994-041-07",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1994-041-07,_Dresden,_zerst%C3%B6rtes_Stadtzentrum.jpg"
@@ -929,6 +1509,26 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg"
   },
+  "battle-of-remagen": {
+    "src": "/img/events/battle-of-remagen.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:CROSS THE RHINE WITH DRY FEET COURTESY OF 9TH ARM'D DIV-LUDENDORFF BRIDGE.jpg",
+    "author": "US Army",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:CROSS_THE_RHINE_WITH_DRY_FEET_COURTESY_OF_9TH_ARM%27D_DIV-LUDENDORFF_BRIDGE.jpg"
+  },
+  "bombing-of-tokyo": {
+    "src": "/img/events/bombing-of-tokyo.webp",
+    "width": 640,
+    "height": 360,
+    "title": "File:Tokyo kushu 1945-4.jpg",
+    "author": "Ishikawa Kōyō",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_kushu_1945-4.jpg"
+  },
   "battle-of-okinawa": {
     "src": "/img/events/battle-of-okinawa.webp",
     "width": 720,
@@ -939,15 +1539,35 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Ww2_158.jpg"
   },
+  "liberation-of-bergen-belsen": {
+    "src": "/img/events/liberation-of-bergen-belsen.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:The Liberation of Bergen-belsen Concentration Camp, April 1945 BU4711 (cropped).jpg",
+    "author": "No 5 Army Film & Photographic Unit, Oakes, H (Sgt)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Liberation_of_Bergen-belsen_Concentration_Camp,_April_1945_BU4711_(cropped).jpg"
+  },
   "battle-of-berlin": {
     "src": "/img/events/battle-of-berlin.webp",
     "width": 720,
     "height": 405,
     "title": "File:Raising a flag over the Reichstag - Restoration.jpg",
-    "author": "Yevgeny Khaldei / Adam Cuerden",
+    "author": "Yevgeny Khaldei, restored by Adam Cuerden",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Raising_a_flag_over_the_Reichstag_-_Restoration.jpg"
+  },
+  "elbe-day": {
+    "src": "/img/events/elbe-day.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Ivan Stepanovich Konev (cropped).jpg",
+    "author": "Mil.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Stepanovich_Konev_(cropped).jpg"
   },
   "death-of-hitler": {
     "src": "/img/events/death-of-hitler.webp",
@@ -984,7 +1604,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Trinity shot color.jpg",
-    "author": "Jack W. Aeby , July 16, 1945, Civilian worker at Los Alamos laboratory, working under the…",
+    "author": "Jack W. Aeby",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Trinity_shot_color.jpg"
@@ -1004,7 +1624,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Atomic bombing of Japan.jpg",
-    "author": "George R. Caron / Charles Levy",
+    "author": "George R. Caron and Charles Levy",
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg"
@@ -1024,7 +1644,7 @@
     "width": 720,
     "height": 405,
     "title": "File:Manchuria Operation map-en.svg",
-    "author": "Manchuria Operation map.svg : Tazadeperla derivative work: SilverStar54 ( talk )",
+    "author": "Tazadeperla, derivative work by SilverStar54",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Manchuria_Operation_map-en.svg"
@@ -1038,5 +1658,15 @@
     "license": "Public domain",
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg"
+  },
+  "nuremberg-trials": {
+    "src": "/img/events/nuremberg-trials.webp",
+    "width": 720,
+    "height": 405,
+    "title": "File:Defendants in the dock at the Nuremberg Trials.jpg",
+    "author": "Work of the United States Government",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Defendants_in_the_dock_at_the_Nuremberg_Trials.jpg"
   }
 }

@@ -2,6 +2,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { hardSpacesPlugin } from "./scripts/build/hard-spaces";
+import lastmod from "./shared/lastmod.json";
 import { regionIndex } from "./shared/utils/places";
 
 const siteUrl = "https://ww2.stevenacz.com";
@@ -37,8 +39,18 @@ for (const title of titles) {
 }
 const places = [...placeCounts].filter(([, n]) => n >= 2).map(([id]) => id);
 
+const scenes = [
+  ...readFileSync(
+    fileURLToPath(new URL("./app/globe/setpieces/catalog.ts", import.meta.url)),
+    "utf8"
+  ).matchAll(/\n    id: "([a-z0-9-]+)",/g),
+].map(([, id]) => id!);
+
 const pagePaths = [
   "/",
+  "/events",
+  ...scenes.map((id) => `/events/${id}`),
+  "/curiosities",
   "/films",
   "/timeline",
   "/about",
@@ -64,6 +76,7 @@ const localeAreas = [
   "timeline",
   "about",
   "setpieces",
+  "events",
 ];
 const localeFiles = (code: string) => [
   `${code}.json`,
@@ -150,6 +163,16 @@ export default defineNuxtConfig({
 
   sitemap: {
     xsl: false,
+    urls: () =>
+      pagePaths.flatMap((path) => {
+        const date = (lastmod as Record<string, string>)[path];
+        return date
+          ? ["", "/es"].map((prefix) => ({
+              loc: `${prefix}${path === "/" ? "" : path}/`,
+              lastmod: date,
+            }))
+          : [];
+      }),
   },
 
   site: {
@@ -159,7 +182,6 @@ export default defineNuxtConfig({
   },
 
   app: {
-    pageTransition: { name: "page", mode: "out-in" },
     head: {
       titleTemplate: "%s | WW2 Film Map",
       meta: [
@@ -233,15 +255,21 @@ export default defineNuxtConfig({
         ...pagePaths,
         ...pagePaths.map((path) => (path === "/" ? "/es" : `/es${path}`)),
         "/data/world.json",
+        "/data/index/en.json",
+        "/data/index/es.json",
         "/data/atlas.json",
         ...titles.flatMap((title) => [
           `/data/titles/en/${title.id}.json`,
           `/data/titles/es/${title.id}.json`,
         ]),
+        "/llms.txt",
         "/sitemap.xml",
       ],
     },
     hooks: {
+      "rollup:before"(_nitro, config) {
+        (config.plugins as unknown[]).unshift(hardSpacesPlugin());
+      },
       "prerender:generate"(route) {
         if (route.route === "/404.html" && route.contents)
           route.contents = notFoundPage(route.contents);
@@ -273,8 +301,11 @@ export default defineNuxtConfig({
   },
 
   vite: {
+    plugins: [hardSpacesPlugin()],
     build: {
       cssTarget: ["chrome111", "edge111", "firefox114", "safari16.4"],
+      // The CSP blocks fetch() of data: URLs, and the engine fetches its relief maps.
+      assetsInlineLimit: (file) => (file.endsWith(".webp") ? false : undefined),
     },
     css: {
       preprocessorOptions: {
@@ -286,6 +317,7 @@ export default defineNuxtConfig({
   },
 
   experimental: {
+    viewTransition: true,
     defaults: {
       nuxtLink: {
         trailingSlash: "append",

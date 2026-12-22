@@ -147,6 +147,7 @@ const open = defineModel<boolean>("open", { default: false });
 
   .chip {
     min-height: 30px;
+    @include tap;
     font-size: 0.78rem;
   }
 }

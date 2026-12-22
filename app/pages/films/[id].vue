@@ -8,11 +8,13 @@
           {{ t("title.journey") }}
         </h2>
         <p class="section__intro">
-          {{ t("title.journeyIntro", { n: film.journey.length }) }}
+          {{ t("title.journeyIntro", { n: placeCount }) }}
         </p>
       </header>
       <TitleJourney :journey="film.journey" :place-pages="film.placePages" />
     </section>
+
+    <SceneSection :scenes="scenes" label="of" />
 
     <section
       v-if="film.history.length"
@@ -34,6 +36,8 @@
         </p>
       </div>
     </section>
+
+    <ShortRail :shorts="shorts" />
 
     <section id="watch" class="section container" aria-labelledby="watch-title">
       <header class="section__head">
@@ -125,6 +129,13 @@ if (!data.value) {
 }
 
 const film = computed(() => data.value);
+const { scenesOfStops } = useScenes();
+const { shortsAbout } = useShorts();
+const scenes = computed(() => scenesOfStops(film.value?.journey ?? []));
+const placeCount = computed(
+  () => new Set(film.value?.journey.map((stop) => stop.name)).size
+);
+const shorts = computed(() => shortsAbout([id]));
 
 function displayName(type: "region" | "language", code: string): string {
   try {
@@ -276,14 +287,6 @@ usePageSeo(() => {
   font-size: clamp(2rem, 5vw, 3.4rem);
   text-transform: uppercase;
   color: var(--paper);
-
-  &::before {
-    content: "";
-    flex: none;
-    width: clamp(24px, 4vw, 48px);
-    height: 3px;
-    background: var(--red);
-  }
 }
 
 .section__intro {

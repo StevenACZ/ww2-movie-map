@@ -42,6 +42,27 @@ const PREFER: Record<string, string[]> = {
   "lend-lease": ["Persian Corridor"],
   "tizard-mission": ["Cavity magnetron"],
   "atomic-bombing-of-nagasaki": ["Fat Man"],
+  "italy-enters-ww1": ["Fifth Battle of the Isonzo"],
+  "brusilov-offensive": ["Great Retreat (Russian)"],
+  "battle-of-caporetto": ["Eleventh Battle of the Isonzo"],
+  "battle-of-megiddo": ["Battle of Nablus (1918)"],
+  "battle-of-vittorio-veneto": ["Arditi"],
+  "fourteen-points": ["Woodrow Wilson"],
+  "easter-rising": ["James Connolly"],
+  "republic-of-turkey": ["One-party period of the Republic of Turkey"],
+  "long-march": ["Eighth Route Army"],
+  "february-26-incident": ["Jinzaburō Masaki"],
+  "berlin-olympics": ["1936 Summer Olympics opening ceremony"],
+  "occupation-of-czechoslovakia": ["Sudetendeutsches Freikorps"],
+  "invasion-of-yugoslavia": ["Operation Retribution (1941)"],
+  "battle-of-raseiniai": ["Baltic operation"],
+  "operation-uranus": ["Third Army (Romania)"],
+  "operation-ichi-go": ["Defense of Hengyang"],
+  "elbe-day": ["Ivan Konev"],
+  "nuremberg-trials": ["Nuremberg principles"],
+  "battle-of-messines": [
+    "File:Australian military truck travelling to Hill 63 during an attack on the ANZAC batteries in Messines (AWM E00649).jpg",
+  ],
 };
 const SYMBOL = /^File:(Flag of|Great Seal|Coat of arms)|logo/i;
 

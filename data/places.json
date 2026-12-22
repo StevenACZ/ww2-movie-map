@@ -403,7 +403,7 @@
       "name": { "en": "Bastogne", "es": "Bastogne" },
       "description": {
         "en": "When Germany launched the Ardennes offensive on 16 December 1944, this Belgian road junction became its key obstacle. The 101st Airborne Division and armoured units were surrounded from 20 December in freezing cold; asked to surrender on 22 December, General McAuliffe replied 'Nuts!'. Patton's 4th Armored Division broke through on 26 December, and fighting around the town, including at Foy, lasted into January 1945.",
-        "es": "Cuando Alemania lanzó la ofensiva de las Ardenas el 16 de diciembre de 1944, este cruce de caminos belga se volvió su principal obstáculo. La 101.ª División Aerotransportada y unidades blindadas quedaron cercadas desde el 20 de diciembre en medio de un frío extremo; cuando le exigieron rendirse, el 22 de diciembre, el general McAuliffe respondió «Nuts!». La 4.ª División Blindada de Patton rompió el cerco el 26 de diciembre, y los combates alrededor, incluido Foy, siguieron hasta enero de 1945."
+        "es": "Cuando Alemania lanzó la ofensiva de las Ardenas el 16 de diciembre de 1944, este cruce de caminos belga se volvió su principal obstáculo. La 101.ª División Aerotransportada y unidades blindadas quedaron cercadas desde el 20 de diciembre en medio de un frío extremo; cuando le exigieron rendirse, el 22 de diciembre, el general McAuliffe respondió “Nuts!”. La 4.ª División Blindada de Patton rompió el cerco el 26 de diciembre, y los combates alrededor, incluido Foy, siguieron hasta enero de 1945."
       }
     },
     "berchtesgaden": {
@@ -543,7 +543,7 @@
       "name": { "en": "El Alamein", "es": "El Alamein" },
       "description": {
         "en": "At this railway halt between the sea and the impassable Qattara Depression, Britain's Eighth Army stopped Rommel's advance on Egypt in July 1942. Under Montgomery it then launched the Second Battle of El Alamein on 23 October 1942, a set-piece assault through deep minefields. By 11 November the Axis army was in full retreat, and Churchill hailed the victory as 'the end of the beginning'.",
-        "es": "En este apeadero ferroviario entre el mar y la infranqueable depresión de Qattara, el Octavo Ejército británico frenó en julio de 1942 el avance de Rommel hacia Egipto. Bajo el mando de Montgomery, lanzó el 23 de octubre de 1942 la segunda batalla de El Alamein, un asalto metódico a través de extensos campos minados. Para el 11 de noviembre, el ejército del Eje estaba en plena retirada, y Churchill celebró la victoria como «el fin del principio»."
+        "es": "En este apeadero ferroviario entre el mar y la infranqueable depresión de Qattara, el Octavo Ejército británico frenó en julio de 1942 el avance de Rommel hacia Egipto. Bajo el mando de Montgomery, lanzó el 23 de octubre de 1942 la segunda batalla de El Alamein, un asalto metódico a través de extensos campos minados. Para el 11 de noviembre, el ejército del Eje estaba en plena retirada, y Churchill celebró la victoria como “el fin del principio”."
       }
     },
     "cairo": {
@@ -637,6 +637,409 @@
       "description": {
         "en": "On 6 June 1944 American, British, Canadian and other Allied troops landed on five Normandy beaches in the largest seaborne invasion in history. Shortly after midnight, Major John Howard's glider-borne company had captured the Caen Canal bridge at Bénouville, and early that day the 82nd Airborne took Sainte-Mère-Église, the first town liberated in Normandy.\n\nCurrents pushed the 4th Infantry Division onto a weakly defended stretch of Utah, while the 2nd Ranger Battalion scaled the 30 m cliffs of Pointe du Hoc. Omaha cost the Americans about 2,400 casualties, the heaviest toll of any Normandy beach. On 12 June the 101st Airborne captured Carentan, the town linking Utah and Omaha. The long-awaited second front began the liberation of Western Europe.",
         "es": "El 6 de junio de 1944, tropas estadounidenses, británicas, canadienses y de otros países aliados desembarcaron en cinco playas de Normandía en la mayor invasión marítima de la historia. Poco después de la medianoche, la compañía en planeadores del mayor John Howard había tomado el puente del canal de Caen en Bénouville, y esa madrugada la 82.ª Aerotransportada tomó Sainte-Mère-Église, el primer pueblo liberado en Normandía.\n\nLas corrientes empujaron a la 4.ª División de Infantería a un tramo poco defendido de Utah, mientras el 2.º Batallón de Rangers escalaba los acantilados de 30 m de Pointe du Hoc. Omaha les costó a los estadounidenses unas 2.400 bajas, el precio más alto de todas las playas de Normandía. El 12 de junio, la 101.ª Aerotransportada tomó Carentan, la ciudad que une Utah y Omaha. El esperado segundo frente dio inicio a la liberación de Europa Occidental."
+      }
+    },
+    "atsugi": {
+      "name": {
+        "en": "Atsugi",
+        "es": "Atsugi"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "From this naval air base southwest of Tokyo, fighters rose against the B-29 raids on the capital. When the emperor announced the surrender on 15 August 1945, Captain Yasuna Kozono refused to obey, and his pilots dropped leaflets calling on the country to fight on. The mutiny lasted about a week. On 30 August General Douglas MacArthur landed here to begin the occupation.",
+        "es": "Desde esta base aeronaval al suroeste de Tokio despegaban los cazas contra los bombardeos de los B-29 a la capital. Cuando el emperador anunció la rendición, el 15 de agosto de 1945, el capitán Yasuna Kozono se negó a obedecer y sus pilotos lanzaron volantes que llamaban a seguir luchando. El motín duró cerca de una semana. El 30 de agosto aterrizó aquí el general Douglas MacArthur para iniciar la ocupación."
+      }
+    },
+    "birmingham": {
+      "name": {
+        "en": "Birmingham",
+        "es": "Birmingham"
+      },
+      "description": {
+        "en": "Birmingham made rifles, motorcycles and shells in the First World War and Spitfires in the Second, at the great plant of Castle Bromwich. German raids from August 1940 to 1943 killed more than 2,200 people. In February 1945 the 6888th Battalion, a unit of Black American women, set up in a school here and cleared a mountain of delayed army mail in three months.",
+        "es": "Birmingham fabricó fusiles, motocicletas y proyectiles en la Primera Guerra Mundial, y Spitfire en la Segunda, en la gran planta de Castle Bromwich. Los bombardeos alemanes, entre agosto de 1940 y 1943, mataron a más de 2.200 personas. En febrero de 1945, el Batallón 6888, una unidad de mujeres negras estadounidenses, se instaló en una escuela de la ciudad y despachó en tres meses una montaña de correo militar atrasado."
+      }
+    },
+    "cabanatuan": {
+      "name": {
+        "en": "Cabanatuan",
+        "es": "Cabanatuan"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "The largest camp for American prisoners in the Philippines received thousands of survivors of Bataan and Corregidor, and more than 2,500 of them died here of hunger and disease. On the night of 30 January 1945, some 120 Rangers, with Alamo Scouts and Filipino guerrillas, crossed the lines and freed over 500 men who were too weak to have been moved to Japan.",
+        "es": "El mayor campo de prisioneros estadounidenses en Filipinas recibió a miles de supervivientes de Bataán y Corregidor, y más de 2.500 murieron aquí de hambre y enfermedad. La noche del 30 de enero de 1945, unos 120 Rangers, con los Alamo Scouts y guerrilleros filipinos, cruzaron las líneas y liberaron a más de 500 hombres, demasiado débiles para haber sido trasladados a Japón."
+      }
+    },
+    "dachau": {
+      "name": {
+        "en": "Dachau",
+        "es": "Dachau"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "Opened on 22 March 1933 in a disused munitions factory near Munich, Dachau was the first lasting concentration camp and the model for the rest. More than 200,000 people passed through it and its subcamps, and at least 41,500 died. Georg Elser, who had tried to kill Hitler in 1939, was shot here on 9 April 1945. American troops freed the camp on 29 April.",
+        "es": "Abierto el 22 de marzo de 1933 en una antigua fábrica de municiones cerca de Múnich, Dachau fue el primer campo de concentración permanente y el modelo de los demás. Por él y sus subcampos pasaron más de 200.000 personas, y murieron al menos 41.500. Georg Elser, que había intentado matar a Hitler en 1939, fue fusilado aquí el 9 de abril de 1945. Las tropas estadounidenses liberaron el campo el 29 de abril."
+      }
+    },
+    "dresden": {
+      "name": {
+        "en": "Dresden",
+        "es": "Dresde"
+      },
+      "description": {
+        "en": "The baroque capital of Saxony was almost untouched until the last winter of the war. Between 13 and 15 February 1945, when it was crowded with refugees from the east, British and American bombers set the centre on fire. A commission of historians concluded in 2010 that up to 25,000 people had died. Among the prisoners who dug out the bodies was the American soldier Kurt Vonnegut.",
+        "es": "La capital barroca de Sajonia estuvo casi intacta hasta el último invierno de la guerra. Entre el 13 y el 15 de febrero de 1945, cuando estaba llena de refugiados del este, bombarderos británicos y estadounidenses incendiaron el centro. Una comisión de historiadores concluyó en 2010 que habían muerto hasta 25.000 personas. Entre los prisioneros que sacaron los cadáveres estaba el soldado estadounidense Kurt Vonnegut."
+      }
+    },
+    "essen": {
+      "name": {
+        "en": "Essen",
+        "es": "Essen"
+      },
+      "description": {
+        "en": "Coal from the mines of Essen and steel from Krupp armed Germany in both world wars. French troops occupied the city in 1923 and shot thirteen workers at the Krupp gates. The attack of 5 March 1943 opened the Battle of the Ruhr, the long British bombing campaign against its factories, where tens of thousands of foreigners were working by force.",
+        "es": "El carbón de las minas de Essen y el acero de Krupp armaron a Alemania en las dos guerras mundiales. Las tropas francesas ocuparon la ciudad en 1923 y mataron a tiros a trece obreros a las puertas de Krupp. El ataque del 5 de marzo de 1943 abrió la batalla del Ruhr, la larga campaña de bombardeos británicos contra sus fábricas, donde decenas de miles de extranjeros trabajaban a la fuerza."
+      }
+    },
+    "gallipoli": {
+      "name": {
+        "en": "Gallipoli",
+        "es": "Galípoli"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "On 25 April 1915 British, French, Australian and New Zealand troops landed on this Turkish peninsula to open the way to Constantinople. The Ottoman defenders, among them Mustafa Kemal, held the heights, and the front froze into trenches a few metres apart. The last Allied soldiers left in January 1916. About 130,000 men had died, two thirds of them Ottoman.",
+        "es": "El 25 de abril de 1915, tropas británicas, francesas, australianas y neozelandesas desembarcaron en esta península turca para abrir el camino a Constantinopla. Los defensores otomanos, entre ellos Mustafa Kemal, conservaron las alturas, y el frente se congeló en trincheras separadas por pocos metros. Los últimos soldados aliados se fueron en enero de 1916. Habían muerto unos 130.000 hombres, dos tercios de ellos otomanos."
+      }
+    },
+    "gorizia": {
+      "name": {
+        "en": "Gorizia",
+        "es": "Gorizia"
+      },
+      "description": {
+        "en": "This Austro-Hungarian town on the Isonzo was the goal of Italy's first offensives, fought from June 1915 on bare limestone under heavy fire. The Italians took it on 9 August 1916, in the sixth battle of the river, and lost it again in October 1917, when the front collapsed at Caporetto. Ernest Hemingway set the opening of A Farewell to Arms here.",
+        "es": "Esta ciudad austrohúngara a orillas del Isonzo fue el objetivo de las primeras ofensivas de Italia, libradas desde junio de 1915 sobre piedra caliza desnuda y bajo un fuego intenso. Los italianos la tomaron el 9 de agosto de 1916, en la sexta batalla del río, y la perdieron en octubre de 1917, cuando el frente se derrumbó en Caporetto. Ernest Hemingway situó aquí el comienzo de Adiós a las armas."
+      }
+    },
+    "haarlem": {
+      "name": {
+        "en": "Haarlem",
+        "es": "Haarlem"
+      },
+      "description": {
+        "en": "Haarlem had one of the most active resistance groups in the occupied Netherlands, with fighters such as Hannie Schaft, shot in the nearby dunes in April 1945. After the killing of the policeman Fake Krist in October 1944, the Germans burned houses and executed ten hostages. The banker of the resistance, Walraven van Hall, was shot here on 12 February 1945, in the last winter of hunger.",
+        "es": "Haarlem tuvo uno de los grupos de resistencia más activos de los Países Bajos ocupados, con combatientes como Hannie Schaft, fusilada en las dunas cercanas en abril de 1945. Tras la muerte del policía Fake Krist, en octubre de 1944, los alemanes quemaron casas y ejecutaron a diez rehenes. Walraven van Hall, el banquero de la resistencia, fue fusilado aquí el 12 de febrero de 1945, en el último invierno de hambre."
+      }
+    },
+    "istanbul": {
+      "name": {
+        "en": "Istanbul",
+        "es": "Estambul"
+      },
+      "description": {
+        "en": "As Constantinople it was the capital of the Ottoman Empire, which entered the First World War in 1914 on the side of Germany. On 24 April 1915 the arrest here of more than 200 Armenian leaders and writers marked the start of the genocide. Allied troops occupied the city from 1918 to 1923. In the Second World War neutral Istanbul was a crossroads for spies and refugees.",
+        "es": "Con el nombre de Constantinopla fue la capital del Imperio otomano, que entró en la Primera Guerra Mundial en 1914 junto a Alemania. El 24 de abril de 1915, la detención aquí de más de 200 dirigentes y escritores armenios marcó el inicio del genocidio. Tropas aliadas ocuparon la ciudad entre 1918 y 1923. En la Segunda Guerra Mundial, la Estambul neutral fue un cruce de espías y refugiados."
+      }
+    },
+    "karelia": {
+      "name": {
+        "en": "Karelia",
+        "es": "Carelia"
+      },
+      "description": {
+        "en": "Finland lost much of Karelia to the Soviet Union in March 1940, after the Winter War, and more than 400,000 people left their homes. In the summer of 1941 the Finnish army, fighting beside Germany, took it back and went on into Soviet Karelia. The front stayed in the forests until the Soviet offensive of June 1944 pushed the Finns back to the border of 1940.",
+        "es": "Finlandia perdió gran parte de Carelia ante la Unión Soviética en marzo de 1940, tras la guerra de Invierno, y más de 400.000 personas dejaron sus casas. En el verano de 1941, el ejército finlandés, que combatía junto a Alemania, la recuperó y siguió avanzando por la Carelia soviética. El frente quedó detenido en los bosques hasta que la ofensiva soviética de junio de 1944 empujó a los finlandeses hasta la frontera de 1940."
+      }
+    },
+    "kure": {
+      "name": {
+        "en": "Kure",
+        "es": "Kure"
+      },
+      "description": {
+        "en": "Kure, near Hiroshima, was one of the great bases of the Imperial Navy, and the battleship Yamato was built in its arsenal in secret. American aircraft attacked the port again and again from March 1945. A fire raid on the night of 1 July killed about 2,000 people, and at the end of that month carrier planes sank most of the large ships that Japan had left.",
+        "es": "Kure, cerca de Hiroshima, era una de las grandes bases de la Armada Imperial, y en su arsenal se construyó en secreto el acorazado Yamato. Los aviones estadounidenses atacaron el puerto una y otra vez desde marzo de 1945. Un bombardeo incendiario, la noche del 1 de julio, mató a unas 2.000 personas, y a fines de ese mes los aviones de los portaaviones hundieron casi todos los grandes buques que le quedaban a Japón."
+      }
+    },
+    "kursk": {
+      "name": {
+        "en": "Kursk",
+        "es": "Kursk"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "On 5 July 1943 Germany attacked the bulge in the front around Kursk from north and south, in its last great offensive in the east. The Red Army was waiting behind deep belts of mines, trenches and anti-tank guns. After the tank battle of Prokhorovka on 12 July the attack was called off, and the Soviet counteroffensive freed Oryol and Kharkiv in August.",
+        "es": "El 5 de julio de 1943, Alemania atacó por el norte y por el sur el saliente del frente en torno a Kursk, en su última gran ofensiva en el este. El Ejército Rojo esperaba tras profundas franjas de minas, trincheras y cañones antitanque. Después de la batalla de tanques de Prójorovka, el 12 de julio, el ataque se suspendió, y la contraofensiva soviética liberó Oriol y Járkov en agosto."
+      }
+    },
+    "kyiv": {
+      "name": {
+        "en": "Kyiv",
+        "es": "Kiev"
+      },
+      "description": {
+        "en": "Between 1918 and 1920 Ukrainian, Bolshevik, German, White and Polish forces took Kyiv in turn. In September 1941 the German Army captured it together with more than 600,000 Soviet soldiers. On 29 and 30 September, in the ravine of Babi Yar, the occupiers shot 33,771 Jews. The Red Army returned on 6 November 1943 and found the city in ruins.",
+        "es": "Entre 1918 y 1920, fuerzas ucranianas, bolcheviques, alemanas, blancas y polacas tomaron Kiev por turnos. En septiembre de 1941, el ejército alemán la capturó junto con más de 600.000 soldados soviéticos. El 29 y el 30 de septiembre, en el barranco de Babi Yar, los ocupantes fusilaron a 33.771 judíos. El Ejército Rojo volvió el 6 de noviembre de 1943 y encontró la ciudad en ruinas."
+      }
+    },
+    "leyte": {
+      "name": {
+        "en": "Leyte",
+        "es": "Leyte"
+      },
+      "preposition": "on",
+      "description": {
+        "en": "General MacArthur waded ashore on Leyte on 20 October 1944 to begin the liberation of the Philippines. In the following days the largest naval battle of the war was fought around the island, and the first organised kamikaze attacks took place. On land the Japanese fought on through the rains until the end of the year, and more than 60,000 of them died, many of hunger.",
+        "es": "El general MacArthur desembarcó en Leyte el 20 de octubre de 1944 para iniciar la liberación de Filipinas. En los días siguientes se libró en torno a la isla la mayor batalla naval de la guerra, y se produjeron los primeros ataques kamikaze organizados. En tierra, los japoneses siguieron combatiendo bajo las lluvias hasta fin de año, y murieron más de 60.000, muchos de hambre."
+      }
+    },
+    "lorraine": {
+      "name": {
+        "en": "Lorraine",
+        "es": "Lorena"
+      },
+      "description": {
+        "en": "Germany annexed part of Lorraine in 1871, and France opened the war of 1914 with a costly attack to win it back. The region returned to France in 1918 and was annexed once more in 1940. In September 1944 Patton's Third Army reached it without petrol: Nancy fell on the 15th, but Metz, ringed with forts, held out until 22 November.",
+        "es": "Alemania se anexionó parte de Lorena en 1871, y Francia abrió la guerra de 1914 con un costoso ataque para recuperarla. La región volvió a Francia en 1918 y fue anexionada otra vez en 1940. En septiembre de 1944, el Tercer Ejército de Patton llegó a ella sin gasolina: Nancy cayó el día 15, pero Metz, rodeada de fuertes, resistió hasta el 22 de noviembre."
+      }
+    },
+    "manila": {
+      "name": {
+        "en": "Manila",
+        "es": "Manila"
+      },
+      "description": {
+        "en": "At the end of the 1930s President Manuel Quezon opened the Philippines to some 1,200 Jewish refugees from Europe. Japanese troops entered Manila on 2 January 1942 and turned the dungeons of Fort Santiago into a prison. In the battle of February 1945 the defenders murdered civilians district by district while American artillery levelled the old town. About 100,000 inhabitants died.",
+        "es": "A fines de los años treinta, el presidente Manuel Quezon abrió las Filipinas a unos 1.200 refugiados judíos de Europa. Las tropas japonesas entraron en Manila el 2 de enero de 1942 y convirtieron los calabozos del Fuerte Santiago en prisión. En la batalla de febrero de 1945, los defensores asesinaron a civiles barrio por barrio mientras la artillería estadounidense arrasaba la ciudad vieja. Murieron unos 100.000 habitantes."
+      }
+    },
+    "nuremberg": {
+      "name": {
+        "en": "Nuremberg",
+        "es": "Núremberg"
+      },
+      "description": {
+        "en": "Nuremberg was the city of the great Nazi Party rallies, and the racial laws of September 1935 carry its name. British bombers destroyed the old town on 2 January 1945. From 20 November of that year, in Courtroom 600 of the Palace of Justice, the four Allied powers tried 22 leaders of the regime. Twelve more American trials, of doctors, judges and industrialists, followed until 1949.",
+        "es": "Núremberg fue la ciudad de los grandes congresos del partido nazi, y las leyes raciales de septiembre de 1935 llevan su nombre. Los bombarderos británicos destruyeron el casco antiguo el 2 de enero de 1945. Desde el 20 de noviembre de ese año, en la sala 600 del Palacio de Justicia, las cuatro potencias aliadas juzgaron a 22 jerarcas del régimen. Siguieron otros doce procesos estadounidenses, contra médicos, jueces e industriales, hasta 1949."
+      }
+    },
+    "ouistreham": {
+      "name": {
+        "en": "Ouistreham",
+        "es": "Ouistreham"
+      },
+      "description": {
+        "en": "Ouistreham marks the eastern end of Sword Beach, where the British 3rd Division landed on 6 June 1944. Commandos under Lord Lovat came ashore with it and marched inland to relieve the paratroopers at Pegasus Bridge. Among them were 177 French volunteers led by Philippe Kieffer, who took the strongpoint built on the ruins of the town's casino.",
+        "es": "Ouistreham marca el extremo oriental de la playa Sword, donde desembarcó la 3.ª División británica el 6 de junio de 1944. Con ella llegaron los comandos de Lord Lovat, que marcharon tierra adentro para relevar a los paracaidistas del puente Pegasus. Entre ellos iban 177 voluntarios franceses al mando de Philippe Kieffer, que tomaron la posición construida sobre las ruinas del casino."
+      }
+    },
+    "passchendaele": {
+      "name": {
+        "en": "Passchendaele",
+        "es": "Passchendaele"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "The third battle of Ypres began on 31 July 1917 and ended on 10 November around this village on a low ridge. Rain and millions of shells turned the drained fields into a swamp in which men and horses drowned. Canadian troops took the ruins of Passchendaele on 6 November. The front had moved about eight kilometres, at a cost of several hundred thousand casualties on both sides.",
+        "es": "La tercera batalla de Ypres empezó el 31 de julio de 1917 y terminó el 10 de noviembre en torno a este pueblo, sobre una loma baja. La lluvia y millones de proyectiles convirtieron los campos drenados en un pantano donde se ahogaban hombres y caballos. Las tropas canadienses tomaron las ruinas de Passchendaele el 6 de noviembre. El frente había avanzado unos ocho kilómetros, con varios cientos de miles de bajas entre ambos bandos."
+      }
+    },
+    "perm": {
+      "name": {
+        "en": "Perm",
+        "es": "Perm"
+      },
+      "description": {
+        "en": "In June 1918 Grand Duke Michael, the brother of the last tsar, was murdered near Perm. Admiral Kolchak's White army took the city in December, and the Red Army recovered it in July 1919. Boris Pasternak used it as the model for the Yuriatin of Doctor Zhivago. In the Second World War the region received evacuated factories and held labour camps.",
+        "es": "En junio de 1918, el gran duque Miguel, hermano del último zar, fue asesinado cerca de Perm. El ejército blanco del almirante Kolchak tomó la ciudad en diciembre, y el Ejército Rojo la recuperó en julio de 1919. Boris Pasternak la usó como modelo de la Yuriatin de Doctor Zhivago. En la Segunda Guerra Mundial, la región recibió fábricas evacuadas y tuvo campos de trabajo."
+      }
+    },
+    "petrozavodsk": {
+      "name": {
+        "en": "Petrozavodsk",
+        "es": "Petrozavodsk"
+      },
+      "description": {
+        "en": "The capital of Soviet Karelia fell to the Finnish army on 1 October 1941 and was renamed Äänislinna. The occupiers interned about 24,000 civilians, most of them ethnic Russians, in camps in the city and its region, and more than 4,000 died, above all of hunger in 1942. The Finns left at the end of June 1944, when the Soviet offensive broke their lines.",
+        "es": "La capital de la Carelia soviética cayó en manos del ejército finlandés el 1 de octubre de 1941 y pasó a llamarse Äänislinna. Los ocupantes internaron a unos 24.000 civiles, en su mayoría de origen ruso, en campos de la ciudad y su región, y murieron más de 4.000, sobre todo de hambre en 1942. Los finlandeses se fueron a fines de junio de 1944, cuando la ofensiva soviética rompió sus líneas."
+      }
+    },
+    "prague": {
+      "name": {
+        "en": "Prague",
+        "es": "Praga"
+      },
+      "description": {
+        "en": "German troops entered Prague on 15 March 1939, and Hitler proclaimed the Protectorate from the castle. In the months before, Nicholas Winton and his friends had organised trains that took 669 children to Britain. On 27 May 1942 parachutists sent from London mortally wounded Reinhard Heydrich on a bend in the road. The city rose on 5 May 1945, four days before the Red Army arrived.",
+        "es": "Las tropas alemanas entraron en Praga el 15 de marzo de 1939, y Hitler proclamó el Protectorado desde el castillo. Nicholas Winton y sus amigos organizaron por entonces trenes que llevaron a 669 niños a Gran Bretaña. El 27 de mayo de 1942, unos paracaidistas enviados desde Londres hirieron de muerte a Reinhard Heydrich en una curva de la carretera. La ciudad se alzó el 5 de mayo de 1945, cuatro días antes de que llegara el Ejército Rojo."
+      }
+    },
+    "rio-de-janeiro": {
+      "name": {
+        "en": "Rio de Janeiro",
+        "es": "Río de Janeiro"
+      },
+      "inName": {
+        "en": "Rio de Janeiro",
+        "es": "Río de Janeiro"
+      },
+      "description": {
+        "en": "In 1936, in what was then the capital of Brazil, the police of Getúlio Vargas arrested the communist leader Luís Carlos Prestes and his companion Olga Benário, and handed her over to Nazi Germany while she was pregnant. In August 1942, after German submarines sank ships off the coast, the country entered the war. From July 1944 some 25,000 Brazilian soldiers sailed from this port to fight in Italy.",
+        "es": "En 1936, en la entonces capital de Brasil, la policía de Getúlio Vargas detuvo al líder comunista Luís Carlos Prestes y a su compañera, Olga Benário, y la entregó embarazada a la Alemania nazi. En agosto de 1942, después de que submarinos alemanes hundieran barcos frente a la costa, el país entró en la guerra. Desde julio de 1944, unos 25.000 soldados brasileños zarparon de este puerto para combatir en Italia."
+      }
+    },
+    "rjukan": {
+      "name": {
+        "en": "Rjukan",
+        "es": "Rjukan"
+      },
+      "description": {
+        "en": "This industrial town in a narrow valley of Telemark lived from the Vemork power station, the only large source of heavy water in Europe. Norwegian commandos blew up the cells on the night of 27 February 1943. An American raid in November killed 21 civilians, and on 20 February 1944 saboteurs sank the ferry that was carrying the last stocks to Germany. Gunnar Sønsteby, leader of the Oslo Gang, was born here.",
+        "es": "Esta ciudad industrial en un valle estrecho de Telemark vivía de la central de Vemork, la única gran fuente de agua pesada de Europa. Comandos noruegos volaron las celdas la noche del 27 de febrero de 1943. Un bombardeo estadounidense mató en noviembre a 21 civiles, y el 20 de febrero de 1944 unos saboteadores hundieron el transbordador que llevaba las últimas reservas a Alemania. Aquí nació Gunnar Sønsteby, jefe de la Banda de Oslo."
+      }
+    },
+    "saint-malo": {
+      "name": {
+        "en": "Saint-Malo",
+        "es": "Saint-Malo"
+      },
+      "description": {
+        "en": "American troops reached this walled port in Brittany in early August 1944 and needed two weeks to take it. Shells and fires destroyed about 80 per cent of the old town. Colonel Andreas von Aulock surrendered the citadel on 17 August, and the island of Cézembre, attacked with napalm, on 2 September. The photographer Lee Miller was the only reporter inside. The town was rebuilt stone by stone after the war.",
+        "es": "Las tropas estadounidenses llegaron a este puerto amurallado de Bretaña a principios de agosto de 1944 y necesitaron dos semanas para tomarlo. Los proyectiles y los incendios destruyeron cerca del 80 por ciento de la ciudad vieja. El coronel Andreas von Aulock rindió la ciudadela el 17 de agosto, y la isla de Cézembre, atacada con napalm, cayó el 2 de septiembre. La fotógrafa Lee Miller fue la única periodista en el lugar. La ciudad se reconstruyó piedra a piedra después de la guerra."
+      }
+    },
+    "saint-mihiel": {
+      "name": {
+        "en": "Saint-Mihiel",
+        "es": "Saint-Mihiel"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "From September 1914 a German wedge in the French lines passed through this town on the Meuse. On 12 September 1918 General Pershing attacked it in the first great offensive under American command, supported by almost 1,500 aircraft, the largest air fleet gathered until then. The Germans were already withdrawing, and in four days the salient was gone and some 15,000 of them were prisoners.",
+        "es": "Desde septiembre de 1914, una cuña alemana en las líneas francesas pasaba por esta ciudad a orillas del Mosa. El 12 de septiembre de 1918, el general Pershing la atacó en la primera gran ofensiva bajo mando estadounidense, con el apoyo de casi 1.500 aviones, la mayor flota aérea reunida hasta entonces. Los alemanes ya se retiraban, y en cuatro días el saliente desapareció y unos 15.000 cayeron prisioneros."
+      }
+    },
+    "saint-quentin": {
+      "name": {
+        "en": "Saint-Quentin",
+        "es": "San Quintín"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "The Germans held this town from August 1914 and built the Hindenburg Line beside it. At 4:40 on the morning of 21 March 1918 their guns opened Operation Michael and fired more than a million shells in five hours at the British trenches before Saint-Quentin. The infantry advanced in the fog and broke through, but the offensive died out near Amiens. French troops entered the ruined town in October.",
+        "es": "Los alemanes ocuparon esta ciudad desde agosto de 1914 y construyeron junto a ella la línea Hindenburg. A las 4:40 de la madrugada del 21 de marzo de 1918, sus cañones abrieron la Operación Michael y lanzaron más de un millón de proyectiles en cinco horas contra las trincheras británicas frente a San Quintín. La infantería avanzó entre la niebla y rompió el frente, pero la ofensiva se agotó cerca de Amiens. Las tropas francesas entraron en la ciudad en ruinas en octubre."
+      }
+    },
+    "schnee-eifel": {
+      "name": {
+        "en": "Schnee Eifel",
+        "es": "Schnee Eifel"
+      },
+      "inName": {
+        "en": "the Schnee Eifel",
+        "es": "la Schnee Eifel"
+      },
+      "description": {
+        "en": "The American 106th Infantry Division had been only a few days on this wooded ridge on the German border when the Ardennes offensive began on 16 December 1944. Two of its regiments were surrounded and on 19 December laid down their arms, the largest mass surrender of American troops in the European war. Among the prisoners taken in those days was Kurt Vonnegut.",
+        "es": "La 106.ª División de Infantería estadounidense llevaba apenas unos días en esta sierra boscosa de la frontera alemana cuando empezó la ofensiva de las Ardenas, el 16 de diciembre de 1944. Dos de sus regimientos quedaron rodeados y el 19 de diciembre depusieron las armas, la mayor rendición en masa de tropas estadounidenses en la guerra de Europa. Entre los prisioneros de aquellos días estaba Kurt Vonnegut."
+      }
+    },
+    "seoul": {
+      "name": {
+        "en": "Seoul",
+        "es": "Seúl"
+      },
+      "description": {
+        "en": "Japan annexed Korea in 1910 and ruled it from Seoul, which it renamed Keijō. On 1 March 1919 a declaration of independence read in a city park set off protests all over the country, and thousands died in the repression. In the 1930s the colonial government banned the Korean language from schools, and during the war it conscripted labourers, soldiers and women for military brothels. Japanese rule ended in 1945.",
+        "es": "Japón se anexionó Corea en 1910 y la gobernó desde Seúl, a la que llamó Keijō. El 1 de marzo de 1919, una declaración de independencia leída en un parque de la ciudad desató protestas en todo el país, y miles de personas murieron en la represión. En los años treinta, el gobierno colonial expulsó el coreano de las escuelas, y durante la guerra reclutó a la fuerza a trabajadores, soldados y mujeres para burdeles militares. El dominio japonés terminó en 1945."
+      }
+    },
+    "souain": {
+      "name": {
+        "en": "Souain",
+        "es": "Souain"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "This village in Champagne lay on the front line for most of the First World War. In March 1915 four French corporals were shot here as an example, after an attack in which their company had refused to leave the trench. Their case inspired Paths of Glory. The great French offensive that began here on 25 September 1915 gained three or four kilometres and cost some 145,000 casualties.",
+        "es": "Este pueblo de Champaña estuvo en primera línea durante casi toda la Primera Guerra Mundial. En marzo de 1915, cuatro cabos franceses fueron fusilados aquí para dar ejemplo, tras un ataque en el que su compañía se negó a salir de la trinchera. Su caso inspiró La patrulla infernal. La gran ofensiva francesa que empezó en este sector el 25 de septiembre de 1915 ganó tres o cuatro kilómetros y costó unas 145.000 bajas."
+      }
+    },
+    "stockholm": {
+      "name": {
+        "en": "Stockholm",
+        "es": "Estocolmo"
+      },
+      "description": {
+        "en": "Sweden stayed out of both world wars, and in the second its capital filled with diplomats, spies and people in flight. In October 1943 most of the Jews of Denmark, more than 7,000, were rowed across to Sweden. Norwegians crossed the long border by the thousand, and resistance leaders met their contacts from London in the hotels of Stockholm. At the same time Swedish iron ore fed German industry.",
+        "es": "Suecia se mantuvo fuera de las dos guerras mundiales, y en la segunda su capital se llenó de diplomáticos, espías y gente que huía. En octubre de 1943, la mayoría de los judíos de Dinamarca, más de 7.000, cruzó en barca a Suecia. Miles de noruegos pasaron la larga frontera, y los jefes de la resistencia se reunían con sus contactos de Londres en los hoteles de Estocolmo. Al mismo tiempo, el hierro sueco alimentaba la industria alemana."
+      }
+    },
+    "svir-river": {
+      "name": {
+        "en": "Svir River",
+        "es": "Río Svir"
+      },
+      "inName": {
+        "en": "the Svir River",
+        "es": "el río Svir"
+      },
+      "preposition": "on",
+      "description": {
+        "en": "The Svir joins Lakes Onega and Ladoga, north of Leningrad. The Finnish army reached it in September 1941 and crossed to the southern bank, but went no farther, and the Germans never came close enough to meet it. For almost three years both sides lived in dugouts in the forest. On 21 June 1944 the Red Army crossed the river after a huge bombardment, and the Finns fell back.",
+        "es": "El Svir une los lagos Onega y Ladoga, al norte de Leningrado. El ejército finlandés lo alcanzó en septiembre de 1941 y cruzó a la orilla sur, pero no siguió, y los alemanes nunca se acercaron lo suficiente para unirse a él. Durante casi tres años, ambos bandos vivieron en refugios excavados en el bosque. El 21 de junio de 1944, el Ejército Rojo cruzó el río tras un enorme bombardeo, y los finlandeses se replegaron."
+      }
+    },
+    "verdun": {
+      "name": {
+        "en": "Verdun",
+        "es": "Verdún"
+      },
+      "preposition": "at",
+      "description": {
+        "en": "The German attack on the forts of Verdun began on 21 February 1916 and the battle lasted until 18 December. Almost the whole French army served there in turns, supplied by a single road. About 300,000 men died, and the front ended where it had started. On 10 November 1920, in the citadel, a young soldier chose among eight coffins the one that would rest under the Arc de Triomphe.",
+        "es": "El ataque alemán contra los fuertes de Verdún empezó el 21 de febrero de 1916 y la batalla duró hasta el 18 de diciembre. Casi todo el ejército francés pasó por allí por turnos, abastecido por una sola carretera. Murieron unos 300.000 hombres, y el frente terminó donde había empezado. El 10 de noviembre de 1920, en la ciudadela, un joven soldado eligió entre ocho ataúdes el que descansaría bajo el Arco de Triunfo."
+      }
+    },
+    "vienna": {
+      "name": {
+        "en": "Vienna",
+        "es": "Viena"
+      },
+      "description": {
+        "en": "The capital of a vanished empire saw street fighting between the government and the socialists in February 1934. In March 1938 huge crowds welcomed Hitler in the Heldenplatz, while Jewish neighbours were forced to scrub the pavements. Some 65,000 Austrian Jews were murdered in the following years. The Red Army took Vienna on 13 April 1945 after a week of combat.",
+        "es": "La capital de un imperio desaparecido vivió combates en las calles entre el gobierno y los socialistas en febrero de 1934. En marzo de 1938, una multitud enorme recibió a Hitler en la Heldenplatz, mientras obligaban a los vecinos judíos a fregar las aceras. Unos 65.000 judíos austriacos fueron asesinados en los años siguientes. El Ejército Rojo tomó Viena el 13 de abril de 1945 tras una semana de combates."
+      }
+    },
+    "warsaw-ghetto": {
+      "name": {
+        "en": "Warsaw Ghetto",
+        "es": "Gueto de Varsovia"
+      },
+      "inName": {
+        "en": "the Warsaw Ghetto",
+        "es": "el gueto de Varsovia"
+      },
+      "description": {
+        "en": "In November 1940 the Germans closed a wall around more than 400,000 Jews in the centre of Warsaw. Hunger and typhus killed over 80,000. Between July and September 1942 about 265,000 people were deported to Treblinka and murdered. When the SS came for the rest, on 19 April 1943, several hundred fighters met them with pistols and home-made bombs and held out for almost a month.",
+        "es": "En noviembre de 1940, los alemanes cerraron un muro en torno a más de 400.000 judíos en el centro de Varsovia. El hambre y el tifus mataron a más de 80.000. Entre julio y septiembre de 1942, unas 265.000 personas fueron deportadas a Treblinka y asesinadas. Cuando las SS llegaron por los demás, el 19 de abril de 1943, varios cientos de combatientes las recibieron con pistolas y bombas caseras y resistieron casi un mes."
+      }
+    },
+    "western-front": {
+      "name": {
+        "en": "Western Front",
+        "es": "Frente occidental"
+      },
+      "inName": {
+        "en": "the Western Front",
+        "es": "el frente occidental"
+      },
+      "preposition": "on",
+      "description": {
+        "en": "From the autumn of 1914 two lines of trenches ran for some 700 kilometres from the North Sea to Switzerland. For four years poison gas, tanks and offensives such as Verdun and the Somme moved them only a few kilometres, at the price of millions of lives. The German attacks of the spring of 1918 broke the deadlock, and the Allied advance that followed led to the armistice of 11 November.",
+        "es": "Desde el otoño de 1914, dos líneas de trincheras corrían a lo largo de unos 700 kilómetros, desde el mar del Norte hasta Suiza. Durante cuatro años, el gas venenoso, los tanques y ofensivas como las de Verdún y el Somme apenas las movieron unos kilómetros, al precio de millones de vidas. Los ataques alemanes de la primavera de 1918 rompieron el estancamiento, y el avance aliado que vino después condujo al armisticio del 11 de noviembre."
       }
     }
   }

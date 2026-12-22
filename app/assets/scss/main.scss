@@ -1,3 +1,16 @@
+// Stand-ins as wide as each web font, so text keeps its lines when the font arrives.
+@font-face {
+  font-family: "Condensed Fallback";
+  src: local("Arial"), local("Roboto"), local("Liberation Sans");
+  size-adjust: 62%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Roboto"), local("Liberation Sans");
+  size-adjust: 107%;
+}
+
 :root {
   --bg: #0b0c09;
   --bg-2: #101209;
@@ -19,14 +32,17 @@
   --paper: #e9e1c9;
 
   --font-display:
-    "Big Shoulders Display Variable", "Oswald", "Arial Narrow", sans-serif;
+    "Big Shoulders Display Variable", "Condensed Fallback", sans-serif;
   --font-stencil:
-    "Big Shoulders Stencil Display Variable", "Big Shoulders Display Variable",
-    "Arial Narrow", sans-serif;
+    "Big Shoulders Stencil Display Variable", "Condensed Fallback", sans-serif;
   --font-body:
-    "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    "Inter Variable", "Inter Fallback", system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
   --font-mono:
-    "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+    "JetBrains Mono Variable", "Courier New", ui-monospace, "SF Mono", Menlo,
+    monospace;
+
+  --lh-display: 1.03;
 
   --radius: 14px;
   --radius-sm: 9px;
@@ -126,13 +142,17 @@ button {
   color: #16130a;
 }
 
+:root:lang(es) {
+  --lh-display: 1.08;
+}
+
 h1,
 h2,
 h3,
 h4 {
   font-family: var(--font-display);
   font-weight: 800;
-  line-height: 0.95;
+  line-height: var(--lh-display);
   letter-spacing: -0.005em;
   text-wrap: balance;
 }
@@ -281,6 +301,17 @@ p {
   }
 }
 
+a.chip,
+button.chip {
+  @include tap;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.9em;
+}
+
 .gold-badge {
   display: inline-flex;
   align-items: center;
@@ -302,24 +333,16 @@ p {
   }
 }
 
-.page-enter-active,
-.page-leave-active {
-  transition:
-    opacity 0.32s $ease-out,
-    transform 0.32s $ease-out,
-    filter 0.32s $ease-out;
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.28s;
+  animation-timing-function: $ease-out;
 }
 
-.page-enter-from {
-  opacity: 0;
-  transform: translateY(14px);
-  filter: blur(6px);
-}
-
-.page-leave-to {
-  opacity: 0;
-  transform: translateY(-8px);
-  filter: blur(4px);
+::view-transition-group(poster),
+::view-transition-group(scene) {
+  animation-duration: 0.45s;
+  animation-timing-function: $ease-out;
 }
 
 @keyframes reveal-up {

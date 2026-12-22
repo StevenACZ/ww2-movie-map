@@ -35,7 +35,9 @@
       </dl>
     </section>
 
-    <CollectionGold v-if="gold.length" :titles="gold" />
+    <SceneSection :scenes="scenes" label="era" />
+
+    <CollectionGold v-if="gold.length" class="era__gold" :titles="gold" />
 
     <CollectionBrowser :titles="titles" :locked-era="era" />
 
@@ -49,6 +51,8 @@
         </li>
       </ul>
     </section>
+
+    <ShortRail :shorts="shorts" />
 
     <section class="others container" :aria-labelledby="othersId">
       <h2 :id="othersId" class="others__heading">
@@ -95,6 +99,12 @@ const { data: places } = await useFetch<PlaceSummary[]>(
   () => `/api/eras/${locale.value}/${era}`,
   { key: `era-places-${locale.value}-${era}` }
 );
+const { scenes: allScenes } = useScenes();
+const { shortsAbout } = useShorts();
+const scenes = computed(() =>
+  allScenes.value.filter((scene) => eraAt(toMonths(scene.date)) === era)
+);
+const shorts = computed(() => shortsAbout([era], 8));
 const placesId = useId();
 const othersId = useId();
 
@@ -161,6 +171,10 @@ usePageSeo(() => {
 </script>
 
 <style lang="scss" scoped>
+.era__gold {
+  margin-top: clamp(48px, 7vw, 96px);
+}
+
 .era {
   --accent: var(--red-2);
 

@@ -17,6 +17,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:1917_(2019)_Film_Poster.jpeg"
   },
+  "1944-2015": {
+    "src": "/img/posters/1944-2015.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:1944_film_poster.jpg"
+  },
   "a-bridge-too-far-1977": {
     "src": "/img/posters/a-bridge-too-far-1977.webp",
     "width": 342,
@@ -29,11 +35,23 @@
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Poster_-_A_Farewell_to_Arms_(1932)_01.jpg"
   },
+  "a-generation-1955": {
+    "src": "/img/posters/a-generation-1955.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:A_generation.jpg"
+  },
   "a-hidden-life-2019": {
     "src": "/img/posters/a-hidden-life-2019.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:HiddenLifePoster.jpeg"
+  },
+  "a-man-escaped-1956": {
+    "src": "/img/posters/a-man-escaped-1956.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:A-man-escaped.jpg"
   },
   "a-special-day-1977": {
     "src": "/img/posters/a-special-day-1977.webp",
@@ -58,6 +76,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Woman_in_berlin.jpg"
+  },
+  "aces-high-1976": {
+    "src": "/img/posters/aces-high-1976.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Aces_High_UK_poster.jpg"
   },
   "action-in-the-north-atlantic-1943": {
     "src": "/img/posters/action-in-the-north-atlantic-1943.webp",
@@ -89,11 +113,35 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:All_the_Light_We_Cannot_See_poster.jpg"
   },
+  "amarcord-1973": {
+    "src": "/img/posters/amarcord-1973.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Amarcord_(film)_poster.jpg"
+  },
+  "and-quiet-flows-the-don-1958": {
+    "src": "/img/posters/and-quiet-flows-the-don-1958.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:QuietDon1958.JPG"
+  },
+  "anthropoid-2016": {
+    "src": "/img/posters/anthropoid-2016.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Anthropoid_(film).png"
+  },
   "anzio-1968": {
     "src": "/img/posters/anzio-1968.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Anzio_1968.jpg"
+  },
+  "april-9th-2015": {
+    "src": "/img/posters/april-9th-2015.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:9._April_(film).jpg"
   },
   "army-of-crime-2009": {
     "src": "/img/posters/army-of-crime-2009.webp",
@@ -106,6 +154,24 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:ARMY_OF_SHADOWS_1SH.jpg"
+  },
+  "arsenal-1929": {
+    "src": "/img/posters/arsenal-1929.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Arsenal_1928_film.jpg"
+  },
+  "ashes-and-diamonds-1958": {
+    "src": "/img/posters/ashes-and-diamonds-1958.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Ashes-and-diamonds-polish-poster.jpg"
+  },
+  "assassination-2015": {
+    "src": "/img/posters/assassination-2015.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Assassination_(poster).jpg"
   },
   "atonement-2007": {
     "src": "/img/posters/atonement-2007.webp",
@@ -125,17 +191,53 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Goodbye,_children_film.jpg"
   },
+  "australia-2008": {
+    "src": "/img/posters/australia-2008.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Australia_ver4.jpg"
+  },
+  "ay-carmela-1990": {
+    "src": "/img/posters/ay-carmela-1990.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Ay_Carmela,_film_poster.jpg"
+  },
   "babylon-berlin-2017": {
     "src": "/img/posters/babylon-berlin-2017.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Babylon_Berlin.png"
   },
+  "back-to-1942-2012": {
+    "src": "/img/posters/back-to-1942-2012.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Back_to_1942.jpg"
+  },
+  "back-to-bataan-1945": {
+    "src": "/img/posters/back-to-bataan-1945.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Back_to_Bataan.jpg"
+  },
+  "ballad-of-a-soldier-1959": {
+    "src": "/img/posters/ballad-of-a-soldier-1959.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:1961_ballada_o_soldate.jpg"
+  },
   "band-of-brothers-2001": {
     "src": "/img/posters/band-of-brothers-2001.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:BandofBrothersIntertitle.jpg"
+  },
+  "barefoot-gen-1983": {
+    "src": "/img/posters/barefoot-gen-1983.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Hadashi-no-gen-japanese-movie-poster-md.jpg"
   },
   "battalion-2015": {
     "src": "/img/posters/battalion-2015.webp",
@@ -167,6 +269,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Bulge_sheet_A.jpg"
   },
+  "battle-of-warsaw-1920-2011": {
+    "src": "/img/posters/battle-of-warsaw-1920-2011.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:Bitwa1920.jpg"
+  },
   "battleground-1949": {
     "src": "/img/posters/battleground-1949.webp",
     "width": 342,
@@ -178,6 +286,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Beneath_Hill_60_Poster.jpg"
+  },
+  "betrayed-2020": {
+    "src": "/img/posters/betrayed-2020.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Betrayed_film.jpg"
   },
   "black-book-2006": {
     "src": "/img/posters/black-book-2006.webp",
@@ -191,17 +305,35 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Kuroi-ame-japanese-movie-poster-md.jpg"
   },
+  "blizzard-of-souls-2019": {
+    "src": "/img/posters/blizzard-of-souls-2019.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Blizzard_of_Souls_poster.png"
+  },
   "brest-fortress-2010": {
     "src": "/img/posters/brest-fortress-2010.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Fortress_of_War_2010.jpg"
   },
+  "butterflys-tongue-1999": {
+    "src": "/img/posters/butterflys-tongue-1999.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Buttefly_1999_dvd.jpg"
+  },
   "cabaret-1972": {
     "src": "/img/posters/cabaret-1972.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Original_movie_poster_for_Cabaret.jpg"
+  },
+  "captain-conan-1996": {
+    "src": "/img/posters/captain-conan-1996.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Capitaine_Conan.jpg"
   },
   "captain-corellis-mandolin-2001": {
     "src": "/img/posters/captain-corellis-mandolin-2001.webp",
@@ -227,11 +359,29 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Catch-22_(miniseries).jpg"
   },
+  "chapaev-1934": {
+    "src": "/img/posters/chapaev-1934.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Chapaev_film_poster.jpg"
+  },
+  "cinema-aspirins-and-vultures-2005": {
+    "src": "/img/posters/cinema-aspirins-and-vultures-2005.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Cinema,_Aspirins_and_Vultures.jpg"
+  },
   "city-of-life-and-death-2009": {
     "src": "/img/posters/city-of-life-and-death-2009.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:CityofLifeandDeath.jpg"
+  },
+  "closely-watched-trains-1966": {
+    "src": "/img/posters/closely-watched-trains-1966.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Closelywatchedtrains.jpg"
   },
   "come-and-see-1985": {
     "src": "/img/posters/come-and-see-1985.webp",
@@ -269,11 +419,29 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Indig-film.jpg"
   },
+  "dead-to-rights-2025": {
+    "src": "/img/posters/dead-to-rights-2025.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Dead_to_Rights.jpg"
+  },
   "defiance-2008": {
     "src": "/img/posters/defiance-2008.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Defianceposter08.jpg"
+  },
+  "devils-on-the-doorstep-2000": {
+    "src": "/img/posters/devils-on-the-doorstep-2000.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Devils-on-the-doorstep-poster.jpg"
+  },
+  "diamonds-of-the-night-1964": {
+    "src": "/img/posters/diamonds-of-the-night-1964.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Diamonds_of_the_Night.png"
   },
   "diplomacy-2014": {
     "src": "/img/posters/diplomacy-2014.webp",
@@ -286,6 +454,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:DrZhivago_Asheet.jpg"
+  },
+  "dongji-rescue-2025": {
+    "src": "/img/posters/dongji-rescue-2025.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Dongji_Rescue_poster.jpg"
   },
   "downfall-2004": {
     "src": "/img/posters/downfall-2004.webp",
@@ -335,6 +509,18 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Europa_Europa_french_poster.jpg"
   },
+  "fate-of-a-man-1959": {
+    "src": "/img/posters/fate-of-a-man-1959.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Fate_of_a_Man.jpg"
+  },
+  "fateless-2005": {
+    "src": "/img/posters/fateless-2005.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Fatelesshungarian.jpg"
+  },
   "fires-on-the-plain-1959": {
     "src": "/img/posters/fires-on-the-plain-1959.webp",
     "width": 342,
@@ -353,17 +539,47 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Flags_of_our_fathers.jpg"
   },
+  "flame-and-citron-2008": {
+    "src": "/img/posters/flame-and-citron-2008.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Flammen_%26_Citronen.jpg"
+  },
+  "flyboys-2006": {
+    "src": "/img/posters/flyboys-2006.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Flyboys_Final1Sheet2.jpg"
+  },
   "for-whom-the-bell-tolls-1943": {
     "src": "/img/posters/for-whom-the-bell-tolls-1943.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:For_whom_movieposter.jpg"
   },
+  "forbidden-games-1952": {
+    "src": "/img/posters/forbidden-games-1952.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Jeux_interdits.jpg"
+  },
+  "four-tank-men-and-a-dog-1966": {
+    "src": "/img/posters/four-tank-men-and-a-dog-1966.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:Premiera_serialu_%22Czterej_Pancerni_i_pies%22_w_Sali_Kongresowej_Pa%C5%82acu_Kultury_i_Nauki_(1966)_(cropped).jpg"
+  },
   "foyles-war-2002": {
     "src": "/img/posters/foyles-war-2002.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Foyle%27s_War_title_card.jpg"
+  },
+  "frantz-2016": {
+    "src": "/img/posters/frantz-2016.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Frantz_2016.jpg"
   },
   "from-here-to-eternity-1953": {
     "src": "/img/posters/from-here-to-eternity-1953.webp",
@@ -407,11 +623,23 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Hacksaw_Ridge_poster.png"
   },
+  "hedd-wyn-1992": {
+    "src": "/img/posters/hedd-wyn-1992.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Hedd_wyn_film_poster.jpg"
+  },
   "hells-angels-1930": {
     "src": "/img/posters/hells-angels-1930.webp",
     "width": 342,
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Poster_-_Hell%27s_Angels_(1930)_04.jpg"
+  },
+  "hiroshima-mon-amour-1959": {
+    "src": "/img/posters/hiroshima-mon-amour-1959.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Hiroshima_Mon_Amour_1959.jpg"
   },
   "hope-and-glory-1987": {
     "src": "/img/posters/hope-and-glory-1987.webp",
@@ -437,6 +665,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:In_Darkness_UK.jpg"
   },
+  "in-the-fog-2012": {
+    "src": "/img/posters/in-the-fog-2012.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:In_the_Fog_poster.jpg"
+  },
   "in-this-corner-of-the-world-2016": {
     "src": "/img/posters/in-this-corner-of-the-world-2016.webp",
     "width": 342,
@@ -455,6 +689,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Inglourious_Basterds_poster.jpg"
   },
+  "ip-man-2008": {
+    "src": "/img/posters/ip-man-2008.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Ipmanposter02.jpg"
+  },
   "is-paris-burning-1966": {
     "src": "/img/posters/is-paris-burning-1966.webp",
     "width": 342,
@@ -467,11 +707,29 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:1962_ivanovo_detstvo.jpg"
   },
+  "jaccuse-1919": {
+    "src": "/img/posters/jaccuse-1919.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:J%27accuse_(1919)_Part_2_poster.jpg"
+  },
+  "japans-longest-day-1967": {
+    "src": "/img/posters/japans-longest-day-1967.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Japan%27s_Longest_Day.jpg"
+  },
   "john-rabe-2009": {
     "src": "/img/posters/john-rabe-2009.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:John-Rabe-poster.jpg"
+  },
+  "jojo-rabbit-2019": {
+    "src": "/img/posters/jojo-rabbit-2019.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Jojo_Rabbit_(2019)_poster.jpg"
   },
   "journeys-end-2017": {
     "src": "/img/posters/journeys-end-2017.webp",
@@ -484,6 +742,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:MerryChristmasfilmPoster3.jpg"
+  },
+  "judgment-at-nuremberg-1961": {
+    "src": "/img/posters/judgment-at-nuremberg-1961.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:Judgment_at_Nuremberg_(1961_film_poster).jpg"
   },
   "julia-1977": {
     "src": "/img/posters/julia-1977.webp",
@@ -502,6 +766,24 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Katyn_movie_poster.jpg"
+  },
+  "kellys-heroes-1970": {
+    "src": "/img/posters/kellys-heroes-1970.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Kelly%27s_Heroes_film_poster.jpg"
+  },
+  "king-and-country-1964": {
+    "src": "/img/posters/king-and-country-1964.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:KingandCountry.Bogarde.png"
+  },
+  "king-petar-the-first-2018": {
+    "src": "/img/posters/king-petar-the-first-2018.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:King_Petar_Film.jpg"
   },
   "king-rat-1965": {
     "src": "/img/posters/king-rat-1965.webp",
@@ -551,17 +833,41 @@
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Lawrence_of_arabia_ver3_xxlg.jpg"
   },
+  "le-silence-de-la-mer-1949": {
+    "src": "/img/posters/le-silence-de-la-mer-1949.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Silencedelamer.jpg"
+  },
+  "lee-2023": {
+    "src": "/img/posters/lee-2023.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Lee_(2023_film_poster).jpg"
+  },
   "letters-from-iwo-jima-2006": {
     "src": "/img/posters/letters-from-iwo-jima-2006.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Letters_from_Iwo_Jima.jpg"
   },
+  "liberation-1970": {
+    "src": "/img/posters/liberation-1970.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Liberation_(film_series).jpg"
+  },
   "libertarias-1996": {
     "src": "/img/posters/libertarias-1996.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Libertarias_Movie_Poster.jpg"
+  },
+  "life-and-nothing-but-1989": {
+    "src": "/img/posters/life-and-nothing-but-1989.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Life_and_Nothing_But_VideoCover.jpeg"
   },
   "life-is-beautiful-1997": {
     "src": "/img/posters/life-is-beautiful-1997.webp",
@@ -604,6 +910,18 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:ManhattanTV.png"
+  },
+  "many-wars-ago-1970": {
+    "src": "/img/posters/many-wars-ago-1970.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Many_Wars_Ago.jpg"
+  },
+  "march-on-the-drina-1964": {
+    "src": "/img/posters/march-on-the-drina-1964.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:March_on_the_Drina_1964_film_poster_Avala.jpeg"
   },
   "masters-of-the-air-2024": {
     "src": "/img/posters/masters-of-the-air-2024.webp",
@@ -659,6 +977,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Mr._Jones_(2019_film).jpg"
   },
+  "mr-klein-1976": {
+    "src": "/img/posters/mr-klein-1976.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Monsieur_Klein_film.jpg"
+  },
   "mrs-miniver-1942": {
     "src": "/img/posters/mrs-miniver-1942.webp",
     "width": 342,
@@ -671,11 +995,71 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Munich_edge_of_war_poster.jpg"
   },
+  "my-way-2011": {
+    "src": "/img/posters/my-way-2011.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:My_Way_(2011_film).jpg"
+  },
+  "nagasaki-memories-of-my-son-2015": {
+    "src": "/img/posters/nagasaki-memories-of-my-son-2015.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Nagasaki_-_Memories_of_My_Son.png"
+  },
   "narvik-2022": {
     "src": "/img/posters/narvik-2022.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Narvik_(film)_poster.png"
+  },
+  "never-look-away-2018": {
+    "src": "/img/posters/never-look-away-2018.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Never_Look_Away_(film).jpg"
+  },
+  "night-and-fog-1956": {
+    "src": "/img/posters/night-and-fog-1956.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Night_and_Fog.jpg"
+  },
+  "nuremberg-2025": {
+    "src": "/img/posters/nuremberg-2025.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Nuremberg_2025_film_theatrical_poster.jpg"
+  },
+  "october-1928": {
+    "src": "/img/posters/october-1928.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Octyabr_poster.jpg"
+  },
+  "oh-what-a-lovely-war-1969": {
+    "src": "/img/posters/oh-what-a-lovely-war-1969.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Oh_what_a_lovely_war.jpg"
+  },
+  "olga-2004": {
+    "src": "/img/posters/olga-2004.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Olga_Film_Poster.jpg"
+  },
+  "one-life-2023": {
+    "src": "/img/posters/one-life-2023.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:One_Life_poster.jpg"
+  },
+  "only-old-men-are-going-into-battle-1973": {
+    "src": "/img/posters/only-old-men-are-going-into-battle-1973.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Only_Old_Men_Are_Going_to_Battle.jpg"
   },
   "operation-mincemeat-2021": {
     "src": "/img/posters/operation-mincemeat-2021.webp",
@@ -688,6 +1072,18 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Oppenheimer_(film).jpg"
+  },
+  "oro-plata-mata-1982": {
+    "src": "/img/posters/oro-plata-mata-1982.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Oro_Plata_Mata_poster.jpg"
+  },
+  "overlord-1975": {
+    "src": "/img/posters/overlord-1975.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Overlordposter.jpg"
   },
   "paisan-1946": {
     "src": "/img/posters/paisan-1946.webp",
@@ -719,6 +1115,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Passchendaele.jpg"
   },
+  "passenger-1963": {
+    "src": "/img/posters/passenger-1963.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Pasazerka.png"
+  },
   "paths-of-glory-1957": {
     "src": "/img/posters/paths-of-glory-1957.webp",
     "width": 342,
@@ -743,17 +1145,35 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Pearl_harbor_movie_poster.jpg"
   },
+  "quezons-game-2018": {
+    "src": "/img/posters/quezons-game-2018.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Quezon%27s_Game.jpg"
+  },
   "race-2016": {
     "src": "/img/posters/race-2016.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Race_2016_film_poster.jpg"
   },
+  "red-sorghum-1988": {
+    "src": "/img/posters/red-sorghum-1988.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Red_Sorghum_movie_poster.jpg"
+  },
   "reds-1981": {
     "src": "/img/posters/reds-1981.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Redsposter.jpg"
+  },
+  "regeneration-1997": {
+    "src": "/img/posters/regeneration-1997.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:A_poster_of_the_1997_Regeneration.jpg"
   },
   "road-47-2013": {
     "src": "/img/posters/road-47-2013.webp",
@@ -766,6 +1186,18 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Open_City_DVD.jpg"
+  },
+  "rose-2011": {
+    "src": "/img/posters/rose-2011.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Rose_(2011_film)_poster.jpg"
+  },
+  "run-silent-run-deep-1958": {
+    "src": "/img/posters/run-silent-run-deep-1958.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:Run_Silent_Run_Deep_1958_Poster.jpg"
   },
   "sahara-1943": {
     "src": "/img/posters/sahara-1943.webp",
@@ -803,17 +1235,53 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Schindler%27s_List_movie.jpg"
   },
+  "see-you-up-there-2017": {
+    "src": "/img/posters/see-you-up-there-2017.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Au_revoir_l%C3%A0-haut_(2017)_Film_Poster.jpg"
+  },
   "sergeant-york-1941": {
     "src": "/img/posters/sergeant-york-1941.webp",
     "width": 342,
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Sergeant_York_(1941_poster).jpg"
   },
+  "seventeen-moments-of-spring-1973": {
+    "src": "/img/posters/seventeen-moments-of-spring-1973.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:17_moments_of_the_spring_dvd_cover.jpg"
+  },
+  "shoah-1985": {
+    "src": "/img/posters/shoah-1985.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Shoah_poster_1985_US.jpg"
+  },
+  "shoulder-arms-1918": {
+    "src": "/img/posters/shoulder-arms-1918.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:Shoulder_Arms_(1918_film).webm"
+  },
   "sink-the-bismarck-1960": {
     "src": "/img/posters/sink-the-bismarck-1960.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Sink_the_Bismarck_poster.jpg"
+  },
+  "sisu-2022": {
+    "src": "/img/posters/sisu-2022.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Sisu_ver2.png"
+  },
+  "slaughterhouse-five-1972": {
+    "src": "/img/posters/slaughterhouse-five-1972.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Original_movie_poster_for_the_film_Slaughterhouse-Five.jpg"
   },
   "soldier-of-orange-1977": {
     "src": "/img/posters/soldier-of-orange-1977.webp",
@@ -833,6 +1301,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:SophieScholl.jpg"
   },
+  "spirits-homecoming-2016": {
+    "src": "/img/posters/spirits-homecoming-2016.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Spirits%E2%80%99_Homecoming_poster.jpeg"
+  },
   "stalag-17-1953": {
     "src": "/img/posters/stalag-17-1953.webp",
     "width": 342,
@@ -851,6 +1325,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Stalingrad_Russian_poster.jpg"
   },
+  "suskind-2012": {
+    "src": "/img/posters/suskind-2012.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:S%C3%BCskind_Poster.jpg"
+  },
   "t-34-2019": {
     "src": "/img/posters/t-34-2019.webp",
     "width": 342,
@@ -862,6 +1342,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:1944-The-Final-Defence.jpg"
+  },
+  "tatlong-taong-walang-diyos-1976": {
+    "src": "/img/posters/tatlong-taong-walang-diyos-1976.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Tatlong_taong_wlang_diyos_poster.jpg"
   },
   "testament-of-youth-2014": {
     "src": "/img/posters/testament-of-youth-2014.webp",
@@ -881,6 +1367,24 @@
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:The_African_Queen_(1952_US_poster).jpg"
   },
+  "the-age-of-shadows-2016": {
+    "src": "/img/posters/the-age-of-shadows-2016.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Age_of_Shadows_(film).jpg"
+  },
+  "the-ascent-1977": {
+    "src": "/img/posters/the-ascent-1977.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Ascent_poster.jpg"
+  },
+  "the-assault-1986": {
+    "src": "/img/posters/the-assault-1986.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Assault_poster.jpg"
+  },
   "the-battle-of-neretva-1969": {
     "src": "/img/posters/the-battle-of-neretva-1969.webp",
     "width": 342,
@@ -892,6 +1396,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Battle_River_Plate_poster.jpg"
+  },
+  "the-battleship-island-2017": {
+    "src": "/img/posters/the-battleship-island-2017.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Battleship_Island_(film).jpg"
   },
   "the-big-parade-1925": {
     "src": "/img/posters/the-big-parade-1925.webp",
@@ -905,11 +1415,35 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Big_red_one_post.jpg"
   },
+  "the-blue-max-1966": {
+    "src": "/img/posters/the-blue-max-1966.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:BlueMax_poster.jpg"
+  },
+  "the-book-thief-2013": {
+    "src": "/img/posters/the-book-thief-2013.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The-Book-Thief_poster.jpg"
+  },
+  "the-boy-and-the-heron-2023": {
+    "src": "/img/posters/the-boy-and-the-heron-2023.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:How_Do_You_Live_poster.jpg"
+  },
   "the-boys-in-the-boat-2023": {
     "src": "/img/posters/the-boys-in-the-boat-2023.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Boys_in_the_boat_poster.jpg"
+  },
+  "the-bridge-1959": {
+    "src": "/img/posters/the-bridge-1959.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:Die_Bruecke_1959.jpg"
   },
   "the-bridge-at-remagen-1969": {
     "src": "/img/posters/the-bridge-at-remagen-1969.webp",
@@ -929,11 +1463,23 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Burmese_Harp_Nikkatsu_1956_poster.jpg"
   },
+  "the-caine-mutiny-1954": {
+    "src": "/img/posters/the-caine-mutiny-1954.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Mutiny_0.jpg"
+  },
   "the-captain-2017": {
     "src": "/img/posters/the-captain-2017.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Captain_(2017_film).jpg"
+  },
+  "the-conformist-1970": {
+    "src": "/img/posters/the-conformist-1970.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Conformist_poster.jpg"
   },
   "the-counterfeiters-2007": {
     "src": "/img/posters/the-counterfeiters-2007.webp",
@@ -953,11 +1499,23 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Cruel_Sea_Film_Poster.jpg"
   },
+  "the-cuckoo-2002": {
+    "src": "/img/posters/the-cuckoo-2002.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Cuckoo_ver2.jpg"
+  },
   "the-dam-busters-1955": {
     "src": "/img/posters/the-dam-busters-1955.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Dam_Busters_1954.jpg"
+  },
+  "the-damned-1969": {
+    "src": "/img/posters/the-damned-1969.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Damned_Poster.jpg"
   },
   "the-dawns-here-are-quiet-1972": {
     "src": "/img/posters/the-dawns-here-are-quiet-1972.webp",
@@ -989,11 +1547,23 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Eight_Hundred.jpg"
   },
+  "the-endless-trench-2019": {
+    "src": "/img/posters/the-endless-trench-2019.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Endless_Trench_poster.jpg"
+  },
   "the-english-patient-1996": {
     "src": "/img/posters/the-english-patient-1996.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_English_Patient_Poster.jpg"
+  },
+  "the-eternal-zero-2013": {
+    "src": "/img/posters/the-eternal-zero-2013.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Eternal_zero_film_poster.jpg"
   },
   "the-flowers-of-war-2011": {
     "src": "/img/posters/the-flowers-of-war-2011.webp",
@@ -1013,6 +1583,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:FinziContini.jpg"
   },
+  "the-great-dictator-1940": {
+    "src": "/img/posters/the-great-dictator-1940.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Dictator_(1940)_poster.jpg"
+  },
   "the-great-escape-1963": {
     "src": "/img/posters/the-great-escape-1963.webp",
     "width": 342,
@@ -1024,6 +1600,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Great_raid.jpg"
+  },
+  "the-great-war-1959": {
+    "src": "/img/posters/the-great-war-1959.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:La_grande_guerra.jpg"
   },
   "the-guernsey-literary-and-potato-peel-pie-society-2018": {
     "src": "/img/posters/the-guernsey-literary-and-potato-peel-pie-society-2018.webp",
@@ -1042,6 +1624,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:TheHeroesofTelemark.jpg"
+  },
+  "the-human-condition-i-no-greater-love-1959": {
+    "src": "/img/posters/the-human-condition-i-no-greater-love-1959.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:No_Greater_Love_(poster).jpg"
   },
   "the-imitation-game-2014": {
     "src": "/img/posters/the-imitation-game-2014.webp",
@@ -1103,6 +1691,12 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Monuments_Men_poster.jpg"
   },
+  "the-night-of-the-shooting-stars-1982": {
+    "src": "/img/posters/the-night-of-the-shooting-stars-1982.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:TheNightOfTheShootingStars.jpg"
+  },
   "the-pacific-2010": {
     "src": "/img/posters/the-pacific-2010.webp",
     "width": 342,
@@ -1114,6 +1708,12 @@
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Pianist_movie.jpg"
+  },
+  "the-promise-2016": {
+    "src": "/img/posters/the-promise-2016.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Promise_(2016_film).jpg"
   },
   "the-railway-man-2013": {
     "src": "/img/posters/the-railway-man-2013.webp",
@@ -1139,11 +1739,29 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Round_Up_poster.jpg"
   },
+  "the-shop-on-main-street-1965": {
+    "src": "/img/posters/the-shop-on-main-street-1965.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_shop_on_main_street_post.jpg"
+  },
+  "the-six-triple-eight-2024": {
+    "src": "/img/posters/the-six-triple-eight-2024.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Six_Triple_Eight_poster.jpg"
+  },
   "the-sound-of-music-1965": {
     "src": "/img/posters/the-sound-of-music-1965.webp",
     "width": 342,
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Sound_of_music.jpg"
+  },
+  "the-star-2002": {
+    "src": "/img/posters/the-star-2002.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Zvezda_poster.JPG"
   },
   "the-story-of-gi-joe-1945": {
     "src": "/img/posters/the-story-of-gi-joe-1945.webp",
@@ -1157,11 +1775,29 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_Thin_Red_Line_Poster.jpg"
   },
+  "the-tin-drum-1979": {
+    "src": "/img/posters/the-tin-drum-1979.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Die_Blechtrommel.jpg"
+  },
   "the-train-1964": {
     "src": "/img/posters/the-train-1964.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:The_train_poster.jpg"
+  },
+  "the-unknown-soldier-1955": {
+    "src": "/img/posters/the-unknown-soldier-1955.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Unknown_soldier_1955_cover.jpg"
+  },
+  "the-water-diviner-2014": {
+    "src": "/img/posters/the-water-diviner-2014.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:The_Water_Diviner_poster.jpg"
   },
   "the-wind-rises-2013": {
     "src": "/img/posters/the-wind-rises-2013.webp",
@@ -1205,17 +1841,41 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Their_Finest.jpg"
   },
+  "they-fought-for-their-country-1975": {
+    "src": "/img/posters/they-fought-for-their-country-1975.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:They_Fought_for_Their_Country.jpg"
+  },
   "they-shall-not-grow-old-2018": {
     "src": "/img/posters/they-shall-not-grow-old-2018.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:They_Shall_Not_Grow_Old.jpg"
   },
+  "thirty-seconds-over-tokyo-1944": {
+    "src": "/img/posters/thirty-seconds-over-tokyo-1944.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:ThirtySecondsOverTokyo.jpg"
+  },
+  "to-be-or-not-to-be-1942": {
+    "src": "/img/posters/to-be-or-not-to-be-1942.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://commons.wikimedia.org/wiki/File:To_Be_or_Not_to_Be_(1942_film_poster).jpg"
+  },
   "tobruk-1967": {
     "src": "/img/posters/tobruk-1967.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Tobruk_-_Film_Poster.jpg"
+  },
+  "tolkien-2019": {
+    "src": "/img/posters/tolkien-2019.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Tolkien_film_promotional_poster.jpg"
   },
   "tora-tora-tora-1970": {
     "src": "/img/posters/tora-tora-tora-1970.webp",
@@ -1240,6 +1900,12 @@
     "width": 342,
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Twelve_O%27Clock_High_(1949_poster).jpg"
+  },
+  "twenty-four-eyes-1954": {
+    "src": "/img/posters/twenty-four-eyes-1954.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Twenty-Four_Eyes_(Nij%C5%AB-shi_no_Hitomi,_1954)_poster.jpg"
   },
   "two-women-1960": {
     "src": "/img/posters/two-women-1960.webp",
@@ -1271,11 +1937,29 @@
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:War-horse-poster.jpg"
   },
+  "war-sailor-2022": {
+    "src": "/img/posters/war-sailor-2022.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:War_Sailor_poster.jpg"
+  },
   "warsaw-44-2014": {
     "src": "/img/posters/warsaw-44-2014.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:Warsaw_44_poster.jpg"
+  },
+  "westfront-1918-1930": {
+    "src": "/img/posters/westfront-1918-1930.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Westfront-1918-vier-von-der-infanterie-german-movie-poster-md.jpg"
+  },
+  "where-eagles-dare-1968": {
+    "src": "/img/posters/where-eagles-dare-1968.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Where_Eagles_Dare_poster.jpg"
   },
   "while-at-war-2019": {
     "src": "/img/posters/while-at-war-2019.webp",
@@ -1295,10 +1979,28 @@
     "height": 513,
     "source": "https://commons.wikimedia.org/wiki/File:Wings_(1927)_poster.jpg"
   },
+  "winter-in-wartime-2008": {
+    "src": "/img/posters/winter-in-wartime-2008.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Winter_in_Wartime_(film).jpg"
+  },
+  "wooden-crosses-1932": {
+    "src": "/img/posters/wooden-crosses-1932.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Wooden_crosses_(1932_film)_poster.jpg"
+  },
   "world-on-fire-2019": {
     "src": "/img/posters/world-on-fire-2019.webp",
     "width": 342,
     "height": 513,
     "source": "https://en.wikipedia.org/wiki/File:World_on_Fire.jpg"
+  },
+  "yamato-2005": {
+    "src": "/img/posters/yamato-2005.webp",
+    "width": 342,
+    "height": 513,
+    "source": "https://en.wikipedia.org/wiki/File:Poster_YAMATO.jpg"
   }
 }

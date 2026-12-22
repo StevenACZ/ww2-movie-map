@@ -937,6 +937,7 @@ onBeforeUnmount(() => {
 .atlas__region {
   flex: none;
   min-height: 34px;
+  @include tap;
   padding: 0 14px;
   border-radius: 999px;
   font-family: var(--font-mono);
@@ -982,6 +983,7 @@ onBeforeUnmount(() => {
     place-items: center;
     width: 38px;
     height: 38px;
+    @include tap;
     color: var(--text);
 
     & + button {
@@ -1104,6 +1106,7 @@ onBeforeUnmount(() => {
   justify-content: center;
   gap: 8px;
   min-height: 38px;
+  @include tap;
   margin-top: 2px;
   border: 1px solid var(--line-strong);
   border-radius: 999px;

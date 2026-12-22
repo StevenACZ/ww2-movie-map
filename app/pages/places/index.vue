@@ -196,7 +196,7 @@ const art = computed(() => {
 
 const fold = (text: string) =>
   text
-    .normalize("NFD")
+    .normalize("NFKD")
     .replace(/\p{Diacritic}/gu, "")
     .toLowerCase()
     .trim();
@@ -306,7 +306,7 @@ usePageSeo(() => {
 .places__h1 {
   font-size: clamp(4.2rem, 2rem + 11vw, 11rem);
   font-weight: 800;
-  line-height: 0.84;
+  line-height: var(--lh-display);
   text-transform: uppercase;
   color: var(--paper);
 }

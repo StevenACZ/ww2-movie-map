@@ -5,6 +5,7 @@
     :class="{ 'tile--gold': title.gold }"
     @pointermove="tilt"
     @pointerleave="reset"
+    @click="morphFrom(media, 'poster')"
   >
     <div ref="media" class="tile__media">
       <TitlePoster
@@ -25,13 +26,15 @@
       <component :is="`h${level}`" class="tile__title">{{
         title.title
       }}</component>
-      <p class="tile__meta mono">
-        {{ title.endYear ? `${title.year}–${title.endYear}` : title.year }} ·
-        {{ t(`kind.${title.kind}`) }}
-        <template v-if="title.vote">
-          · <Icon name="star" class="tile__star" />{{
+      <p class="tile__meta">
+        <span>{{
+          title.endYear ? `${title.year}–${title.endYear}` : title.year
+        }}</span>
+        <span>{{ t(`kind.${title.kind}`) }}</span>
+        <span v-if="title.vote" class="tile__vote"
+          ><Icon name="star" class="tile__star" />{{
             title.vote.toFixed(1)
-          }}</template
+          }}</span
         >
       </p>
     </div>
@@ -139,7 +142,7 @@ function reset() {
   font-family: var(--font-display);
   font-size: 1.24rem;
   font-weight: 700;
-  line-height: 1.05;
+  line-height: var(--lh-display);
   letter-spacing: 0.01em;
   text-transform: uppercase;
   transition: color 0.2s $ease-out;
@@ -152,10 +155,17 @@ function reset() {
 .tile__meta {
   margin-top: 4px;
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.tile__vote {
+  display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 0.74rem;
-  color: var(--faint);
 }
 
 .tile__star {

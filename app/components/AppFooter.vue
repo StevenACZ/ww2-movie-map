@@ -3,7 +3,7 @@
     <div class="footer__marquee" aria-hidden="true">
       <div class="footer__track">
         <span v-for="n in 2" :key="n" class="footer__run">
-          <template v-for="mark in MARKS" :key="`${n}-${mark}`">
+          <template v-for="mark in marks" :key="`${n}-${mark}`">
             <span>{{ mark }}</span
             ><i />
           </template>
@@ -21,9 +21,11 @@
       <nav class="footer__col" :aria-label="t('nav.menu')">
         <p class="eyebrow">{{ t("nav.menu") }}</p>
         <NuxtLinkLocale to="/">{{ t("nav.map") }}</NuxtLinkLocale>
+        <NuxtLinkLocale to="/events">{{ t("nav.events") }}</NuxtLinkLocale>
         <NuxtLinkLocale to="/films">{{ t("nav.films") }}</NuxtLinkLocale>
         <NuxtLinkLocale to="/timeline">{{ t("nav.timeline") }}</NuxtLinkLocale>
         <NuxtLinkLocale to="/places">{{ t("nav.places") }}</NuxtLinkLocale>
+        <NuxtLinkLocale to="/curiosities">{{ t("shorts.nav") }}</NuxtLinkLocale>
         <NuxtLinkLocale to="/about">{{ t("nav.about") }}</NuxtLinkLocale>
       </nav>
 
@@ -43,7 +45,8 @@
           <a href="https://stevenacz.com" rel="author">{{
             t("footer.made")
           }}</a>
-          ·
+        </p>
+        <p>
           <a
             href="https://github.com/StevenACZ/ww2-movie-map"
             rel="noopener"
@@ -61,27 +64,27 @@
 
 <script setup lang="ts">
 const ERAS = ["ww1", "interwar", "ww2"] as const;
-const MARKS = [
-  "1914",
-  "Sarajevo",
-  "1918",
-  "Versailles",
-  "1939",
-  "Dunkirk",
-  "1942",
-  "Stalingrad",
-  "1944",
-  "Normandy",
-  "1945",
-];
 
 const { t } = useI18n();
+const marks = computed(() => [
+  "1914",
+  t("footer.marks.sarajevo"),
+  "1918",
+  t("footer.marks.versailles"),
+  "1939",
+  t("footer.marks.dunkirk"),
+  "1942",
+  t("footer.marks.stalingrad"),
+  "1944",
+  t("footer.marks.normandy"),
+  "1945",
+]);
 </script>
 
 <style lang="scss" scoped>
 .footer {
   position: relative;
-  margin-top: 120px;
+  margin-top: 40px;
   border-top: 1px solid var(--line);
   background: linear-gradient(to bottom, var(--bg-2), var(--bg));
   overflow: hidden;
@@ -190,6 +193,7 @@ const { t } = useI18n();
     .mono {
       margin-left: 6px;
       font-size: 0.76rem;
+      white-space: nowrap;
       color: var(--faint);
     }
   }

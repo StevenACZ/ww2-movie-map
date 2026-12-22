@@ -1,6 +1,6 @@
 {
   "placesPage": {
-    "eyebrow": "The atlas · {n} places",
+    "eyebrow": "The atlas of {n} places",
     "atlas": "Every place, most filmed first",
     "search": "Search places",
     "searchPlaceholder": "City, beach, camp or sea…",
@@ -34,7 +34,7 @@
       },
       "zoomIn": "Zoom in",
       "zoomOut": "Zoom out",
-      "hint": "Drag to move · scroll or pinch to zoom",
+      "hint": "Drag to move, scroll or pinch to zoom",
       "loading": "Unfolding the atlas…",
       "open": "Open place",
       "atSea": "At sea"

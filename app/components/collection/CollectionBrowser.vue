@@ -166,18 +166,11 @@
     </div>
 
     <div class="container">
-      <TransitionGroup
-        v-if="results.length"
-        tag="ul"
-        name="grid"
-        class="grid"
-        @before-leave="pin"
-      >
+      <ul v-if="results.length" class="grid" :class="{ 'is-live': live }">
         <li
           v-for="item in items"
           :key="item.key"
           :class="item.type === 'divider' ? 'grid__divider' : 'grid__cell'"
-          :style="{ '--i': item.order }"
         >
           <h3
             v-if="item.type === 'divider'"
@@ -200,7 +193,7 @@
             sizes="(min-width: 1200px) 230px, (min-width: 900px) 22vw, (min-width: 640px) 30vw, 45vw"
           />
         </li>
-      </TransitionGroup>
+      </ul>
 
       <div v-else class="empty">
         <Icon name="search" class="empty__icon" />
@@ -275,6 +268,8 @@ const tags = ref<Tag[]>([]);
 const goldOnly = ref(false);
 const sort = ref<SortOption>("story");
 const panelOpen = ref<boolean | null>(null);
+const live = ref(false);
+let syncTimer: ReturnType<typeof setTimeout> | undefined;
 const panelExpanded = computed(() => panelOpen.value ?? false);
 
 const theaterOptions = computed(() =>
@@ -290,7 +285,7 @@ const tagOptions = computed(() =>
 
 function fold(text: string) {
   return text
-    .normalize("NFD")
+    .normalize("NFKD")
     .replace(/\p{Diacritic}/gu, "")
     .toLowerCase();
 }
@@ -348,14 +343,13 @@ const showDividers = computed(
 );
 
 type Item =
-  | { type: "divider"; key: string; era: Era; count: number; order: number }
-  | { type: "title"; key: string; title: TitleCard; order: number };
+  | { type: "divider"; key: string; era: Era; count: number }
+  | { type: "title"; key: string; title: TitleCard };
 
 const items = computed<Item[]>(() => {
   const list: Item[] = [];
   let previous: Era | undefined;
-  results.value.forEach((title, index) => {
-    const order = Math.min(index, 12);
+  for (const title of results.value) {
     if (showDividers.value && title.era !== previous) {
       previous = title.era;
       const count = results.value.filter(
@@ -366,11 +360,10 @@ const items = computed<Item[]>(() => {
         key: `era-${title.era}`,
         era: title.era,
         count,
-        order,
       });
     }
-    list.push({ type: "title", key: title.id, title, order });
-  });
+    list.push({ type: "title", key: title.id, title });
+  }
   return list;
 });
 
@@ -387,14 +380,6 @@ function clearFilters() {
   theaters.value = [];
   tags.value = [];
   goldOnly.value = false;
-}
-
-function pin(el: Element) {
-  const node = el as HTMLElement;
-  node.style.width = `${node.offsetWidth}px`;
-  node.style.height = `${node.offsetHeight}px`;
-  node.style.left = `${node.offsetLeft}px`;
-  node.style.top = `${node.offsetTop}px`;
 }
 
 function pick<T extends string>(
@@ -417,8 +402,7 @@ function pickList<T extends string>(
     .filter((part): part is T => (allowed as readonly string[]).includes(part));
 }
 
-onMounted(() => {
-  const params = route.query;
+function readFilters(params: typeof route.query) {
   if (typeof params.q === "string") query.value = params.q;
   if (!props.lockedEra) era.value = pick(params.era, ERAS) ?? "all";
   kind.value = pick(params.kind, ["film", "series"] as const) ?? "all";
@@ -428,25 +412,48 @@ onMounted(() => {
   sort.value =
     pick(params.sort, ["year", "rating", "title"] as const) ?? "story";
   if (tags.value.length) panelOpen.value = true;
-  else panelOpen.value = window.matchMedia("(min-width: 900px)").matches;
+}
+
+let written = "{}";
+watch(
+  () => route.query,
+  (value) => {
+    if (JSON.stringify(value) !== written) readFilters(value);
+  }
+);
+
+onMounted(() => {
+  panelOpen.value = window.matchMedia("(min-width: 900px)").matches;
+  readFilters(route.query);
 
   watch(
     [query, era, kind, theaters, tags, goldOnly, sort],
     () => {
-      const next: Record<string, string> = {};
-      const q = query.value.trim();
-      if (q) next.q = q;
-      if (!props.lockedEra && era.value !== "all") next.era = era.value;
-      if (kind.value !== "all") next.kind = kind.value;
-      if (theaters.value.length) next.theater = theaters.value.join(",");
-      if (tags.value.length) next.tag = tags.value.join(",");
-      if (goldOnly.value) next.gold = "1";
-      if (sort.value !== "story") next.sort = sort.value;
-      router.replace({ query: next });
+      clearTimeout(syncTimer);
+      syncTimer = setTimeout(syncUrl, 250);
     },
     { deep: true }
   );
+  requestAnimationFrame(() => {
+    live.value = true;
+  });
 });
+
+onBeforeUnmount(() => clearTimeout(syncTimer));
+
+function syncUrl() {
+  const next: Record<string, string> = {};
+  const q = query.value.trim();
+  if (q) next.q = q;
+  if (!props.lockedEra && era.value !== "all") next.era = era.value;
+  if (kind.value !== "all") next.kind = kind.value;
+  if (theaters.value.length) next.theater = theaters.value.join(",");
+  if (tags.value.length) next.tag = tags.value.join(",");
+  if (goldOnly.value) next.gold = "1";
+  if (sort.value !== "story") next.sort = sort.value;
+  written = JSON.stringify(next);
+  void router.replace({ query: next });
+}
 </script>
 
 <style lang="scss" scoped>
@@ -546,6 +553,7 @@ onMounted(() => {
   place-items: center;
   width: 32px;
   height: 32px;
+  @include tap;
   border-radius: 50%;
   color: var(--muted);
   transform: translateY(-50%);
@@ -572,9 +580,10 @@ onMounted(() => {
 
 .bar__seg {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.5em;
   min-height: 30px;
+  @include tap;
   padding: 0 0.85em;
   border-radius: 999px;
   color: var(--muted);
@@ -832,32 +841,19 @@ onMounted(() => {
   color: var(--faint);
 }
 
+.grid__cell {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 340px;
+  overflow-clip-margin: 48px;
+}
+
 @include motion {
-  .grid-move,
-  .grid-enter-active,
-  .grid-leave-active {
-    transition:
-      opacity 0.4s $ease-out,
-      transform 0.5s $ease-out;
-  }
+  .is-live > .grid__cell {
+    transition: opacity 0.22s $ease-out;
 
-  .grid-enter-active {
-    transition-delay: calc(var(--i, 0) * 25ms);
-  }
-
-  .grid-enter-from {
-    opacity: 0;
-    transform: translateY(18px) scale(0.96);
-  }
-
-  .grid-leave-active {
-    position: absolute;
-    transition-duration: 0.25s;
-  }
-
-  .grid-leave-to {
-    opacity: 0;
-    transform: scale(0.94);
+    @starting-style {
+      opacity: 0;
+    }
   }
 }
 

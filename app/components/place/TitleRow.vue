@@ -25,10 +25,12 @@
           title.title
         }}</NuxtLinkLocale>
       </h3>
-      <p class="row__meta mono">
-        {{ title.endYear ? `${title.year}–${title.endYear}` : title.year }} ·
-        {{ t(`kind.${title.kind}`) }}
-        <template v-if="title.altTitle"> · {{ title.altTitle }}</template>
+      <p class="row__meta facts">
+        <span>{{
+          title.endYear ? `${title.year}–${title.endYear}` : title.year
+        }}</span>
+        <span>{{ t(`kind.${title.kind}`) }}</span>
+        <span v-if="title.altTitle">{{ title.altTitle }}</span>
       </p>
       <div class="row__here">
         <p class="row__label eyebrow">{{ t("places.here") }}</p>

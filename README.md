@@ -1,102 +1,55 @@
-# WW2 Film Map
+<p align="center">
+  <img src="docs/images/icon.svg" width="128" height="128" alt="WW2 Film Map icon">
+</p>
+<h1 align="center">WW2 Film Map</h1>
+<p align="center">The world wars through film, on an interactive 3D globe.</p>
+<p align="center"><strong>English</strong> &nbsp; <a href="README.es.md">Español</a></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/films_and_series-342-2563eb" alt="342 films and series">
+  <a href="https://github.com/StevenACZ/ww2-movie-map"><img src="https://img.shields.io/github/stars/StevenACZ/ww2-movie-map?label=stars&color=f59e0b" alt="GitHub stars"></a>
+</p>
+<p align="center">
+  <a href="https://ww2.stevenacz.com/"><img src="https://img.shields.io/badge/Open_the_site-2563eb?style=for-the-badge" alt="Open the site"></a>
+</p>
 
-**Explore the world wars through the lens of cinema.**
-
-WW2 Film Map is a bilingual (English and Spanish) static site that places 222 films and series about the First World War, the interwar years, and the Second World War on an interactive 3D globe, next to the places, fronts, and historical events they depict.
-
-![Project Preview](public/og-image-20260518.png)
-
-## Production
-
-- URL: `https://ww2.stevenacz.com` (English) and `https://ww2.stevenacz.com/es/` (Spanish)
-- Repository: `https://github.com/StevenACZ/ww2-movie-map`
+<p align="center">
+  <img src="docs/images/preview.webp" width="760" alt="The globe in November 1942, with film posters where each story happens, the 3D events and the timeline">
+</p>
 
 ## Features
 
-- Own three.js globe with historical borders for 1914, 1920, 1930, 1938, and 1945; no map tiles or map API keys.
-- Timeline from 1914 to 1945 that recolors countries by side or by war status and animates tanks, ships, planes, and front lines.
-- Historical events on the globe and on a dedicated timeline page.
-- Seven special events reconstructed in 3D (Messines to Nagasaki), opened from pins on the globe or from the timeline dock.
-- A nations-at-war panel with the belligerents of each date, grouped by side, with the flags they flew.
-- Every title has a journey of story locations that can be followed on the globe.
-- Collection of films and series with era pages for WW1, the interwar years, and WW2, plus a curated set of must-watch classics.
-- Title pages with synopsis, historical context, trailer, and where-to-watch providers.
-- Place pages that connect locations to every title set there.
-- Page-level SEO: canonical and hreflang links, Open Graph, JSON-LD, sitemap, manifests, and `llms.txt`.
-- Accessible and responsive: keyboard support, visible focus, reduced-motion support, and content available without JavaScript.
+- **342 films and series** about the First World War, the years between the wars and the Second World War.
+- **A 3D globe of its own:** historical borders for 1914, 1920, 1930, 1938 and 1945, with no map provider or API keys.
+- **A timeline from 1914 to 1945:** move the date and countries change sides while front lines, tanks, ships and planes move.
+- **Key events in 3D, with sound:** Pearl Harbor, D-Day, Hiroshima and others play on the globe, and each one has its own page with the facts minute by minute.
+- **Curiosities:** short videos about the machines and strange stories of both wars, linked to their events, places and films.
+- **Follow each story:** every title has its places on the globe, its historical context and where to watch it, with a trailer when there is one.
+- **English and Spanish,** with keyboard support, reduced motion and content that works without JavaScript.
 
-## Tech Stack
+## Run it locally
 
-- Nuxt 4 (static generation), Vue 3, TypeScript, SCSS
-- three.js and topojson-client
-- `@nuxtjs/i18n` and `@nuxtjs/sitemap`
-- Lenis and Fontsource variable fonts
-- Bun
+You need [Bun](https://bun.sh/) 1.4.1 or later and Node.js 22.19 or later.
 
-## Getting Started
-
-### Prerequisites
-
-- [Bun](https://bun.sh/) 1.4.1 or newer
-
-### Local Development
-
-```bash
+```sh
+git clone https://github.com/StevenACZ/ww2-movie-map.git
+cd ww2-movie-map
 bun install
 bun run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the site.
+Then open `http://localhost:3000`. It is a static site made with Nuxt 4, Vue 3, TypeScript and three.js. Commands, structure and data updates are in the [development guide](docs/development.md).
 
-### Static Build
+## Data and credits
 
-```bash
-bun run generate
-```
-
-The static site is written to `dist/public`.
-
-## Commands
-
-```bash
-bun run format
-bun run format:check
-bun run typecheck
-bun run generate
-bun run verify
-bun scripts/data/validate.ts
-bun scripts/geo/build-borders.ts --check
-bun scripts/tmdb/sync.ts
-```
-
-`bun scripts/tmdb/sync.ts` refreshes posters, ratings, cast, trailers, and watch providers. It needs a TMDB API key in `TMDB_API_KEY` (or a read token in `TMDB_READ_TOKEN`).
-
-## Project Structure
-
-- `app/globe/`: three.js globe engine.
-- `app/pages/`: globe, collection, era, title, place, timeline, and about pages.
-- `app/components/`: page areas and shared UI.
-- `server/`: build-time dataset and prerendered JSON payloads.
-- `data/`: titles, events, operations, places, countries, and TMDB metadata.
-- `public/geo/`: historical border files and their license.
-- `scripts/`: data validation, Wikipedia lookup, border builder, TMDB sync, and event image and poster downloads.
-- `i18n/locales/`: English and Spanish strings.
-
-## Deployment
-
-Pushes to `main` and a daily schedule run a GitHub Actions workflow that installs dependencies, refreshes TMDB data when a key is configured, runs the checks, generates the static site, and publishes it to the production host.
-
-## Data Sources and Credits
-
-- **TMDB**: ratings and metadata. This product uses the TMDB API but is not endorsed or certified by TMDB.
-- **JustWatch**: where-to-watch provider data, supplied through TMDB.
-- **historical-basemaps** (`aourednik/historical-basemaps`): historical borders, licensed under GPL-3.0. See `public/geo/LICENSE-historical-basemaps.txt`.
-- **Wikipedia and Wikidata**: historical context and identifiers, licensed under CC BY-SA.
-- **Posters**: film and series posters from their Wikipedia articles, shown at small size to identify each title.
-- **Freesound**: sound effects, CC0 and CC BY 4.0 recordings by juskiddink, duckduckpony and others. Authors, sources, and licenses for each file are listed in `public/audio/CREDITS.md`.
-- **Wikimedia Commons**: historical national flags, public domain and CC BY-SA files. Authors, sources, and licenses for each flag are listed in `public/flags/CREDITS.md`; rebuild them with `bun run flags`.
-- **Wikimedia Commons**: timeline event images (public domain, CC0, CC BY, CC BY-SA). Author, license, and source for each image are listed in `data/event-images.json` and shown on its card.
+- **[TMDB](https://www.themoviedb.org/):** ratings and metadata. This product uses the TMDB API but is not endorsed or certified by TMDB.
+- **[JustWatch](https://www.justwatch.com/):** where to watch each title, supplied through TMDB.
+- **[historical-basemaps](https://github.com/aourednik/historical-basemaps):** historical borders, under GPL-3.0. See [its license](public/geo/LICENSE-historical-basemaps.txt).
+- **Wikipedia and Wikidata:** historical context and identifiers, under CC BY-SA.
+- **Posters:** they come from the Wikipedia article of each title and are shown at small size to identify it.
+- **Wikimedia Commons, flags:** historical national flags, in the public domain or under CC BY-SA. Author, source and license of each one in [its credits](public/flags/CREDITS.md).
+- **Wikimedia Commons, event images:** in the public domain or under CC0, CC BY and CC BY-SA. Author, source and license of each one in [the image list](data/event-images.json) and next to the image on the site.
+- **Freesound:** sound effects under CC0 and CC BY 4.0, with recordings by juskiddink, craigsmith, duckduckpony and others. Author, source and license of each file in [the sound credits](public/audio/CREDITS.md).
 
 ## License
 
-No license file is published for the application code. Third-party data keeps its own license as listed above.
+The application code has no published license. Third-party data keeps its own license, as listed above.

@@ -1,11 +1,14 @@
 // Usage: bun scripts/data/validate.ts            (all data files)
 //        bun scripts/data/validate.ts data/titles/ww1.json data/operations/europe.json
 // Exits 1 on any error; warnings are printed but do not fail.
-import { readdirSync, readFileSync, existsSync } from "node:fs";
+import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join } from "node:path";
 import type {
   EventsFile,
   FrontsFile,
+  Locale,
+  Localized,
   OperationsFile,
   PlacesFile,
   Title,
@@ -325,6 +328,11 @@ function checkEvents(path: string) {
       "https://es.wikipedia.org/wiki/",
       false
     );
+    e.sources?.forEach((source, i) => {
+      checkUrl(`${w}.sources[${i}]`, source, "https://", true);
+      if (source.includes("wikipedia.org"))
+        err(w, "sources are for references other than Wikipedia");
+    });
   });
   console.log(`${path}: ${data.events.length} events`);
 }
@@ -379,6 +387,91 @@ function checkFronts(path: string) {
     });
   });
   console.log(`${path}: ${data.frontlines.length} frontlines`);
+}
+
+interface Short {
+  id: string;
+  youtubeId: string;
+  lang: Locale;
+  dubs?: Locale[];
+  title: Localized;
+  hook: Localized;
+  cover: string;
+  topics: string[];
+  publishedAt: string;
+}
+
+const SHORT_COVER = { width: 405, height: 720, maxBytes: 90_000 };
+const UI_BANNED = /[#—·«»]|\s\/\s|\p{Extended_Pictographic}/u;
+
+function webpSize(path: string): [number, number] | undefined {
+  const b = readFileSync(path);
+  if (b.toString("latin1", 8, 16) !== "WEBPVP8 ") return undefined;
+  return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+}
+
+function checkShorts(path: string) {
+  const data = readJson<Short[]>(path);
+  if (!data) return;
+  if (!Array.isArray(data)) return err(path, "root must be an array");
+  const titles = jsonFiles("data/titles").flatMap(
+    (file) => readJson<TitlesFile>(file)?.titles ?? []
+  );
+  const events = readJson<EventsFile>(join(ROOT, "data/events.json"))?.events;
+  const regions = readJson<PlacesFile>(join(ROOT, "data/places.json"))?.places;
+  const visits = new Map<string, number>();
+  for (const t of titles)
+    for (const place of new Set(t.journey.map((stop) => stop.place)))
+      visits.set(place, (visits.get(place) ?? 0) + 1);
+  const topics = new Set([
+    ...ERA,
+    ...titles.map((t) => t.id),
+    ...(events ?? []).map((e) => e.id),
+    ...[...visits].filter(([, count]) => count >= 2).map(([id]) => id),
+    ...Object.entries(regions ?? {})
+      .filter(([, place]) => place.includes)
+      .map(([id]) => id),
+  ]);
+  const seen = new Set<string>();
+  data.forEach((s) => {
+    const w = `${path} ${s.id ?? "?"}`;
+    if (!KEBAB.test(s.id ?? "")) err(w, "id must be kebab-case");
+    if (!/^[\w-]{11}$/.test(s.youtubeId ?? "")) err(w, "invalid youtubeId");
+    for (const key of [s.id, s.youtubeId]) {
+      if (seen.has(key)) err(w, `duplicate ${key}`);
+      seen.add(key);
+    }
+    if (!["en", "es"].includes(s.lang)) err(w, "lang must be en|es");
+    s.dubs?.forEach(
+      (l) =>
+        (["en", "es"].includes(l) && l !== s.lang) || err(w, `invalid dub ${l}`)
+    );
+    checkLocalized(`${w}.title`, s.title, 10, 100);
+    checkLocalized(`${w}.hook`, s.hook, 40, 160);
+    for (const text of [s.title, s.hook].flatMap((x) => [x?.en, x?.es]))
+      if (UI_BANNED.test(text ?? "")) err(w, `banned character in "${text}"`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(s.publishedAt ?? ""))
+      err(w, "publishedAt must be YYYY-MM-DD");
+    if (!s.topics?.some((topic) => ERA.includes(topic)))
+      err(w, "topics need an era");
+    if (new Set(s.topics).size !== s.topics?.length) err(w, "repeated topic");
+    s.topics?.forEach(
+      (topic) => topics.has(topic) || err(w, `unknown topic ${topic}`)
+    );
+    const file = join(ROOT, "public", s.cover ?? "");
+    if (!s.cover?.startsWith("/img/shorts/") || !existsSync(file)) {
+      err(w, "cover file not found");
+      return;
+    }
+    const hash = createHash("sha256").update(readFileSync(file)).digest("hex");
+    if (s.cover !== `/img/shorts/${s.id}-${hash.slice(0, 8)}.webp`)
+      err(w, `cover must be ${s.id}-${hash.slice(0, 8)}.webp`);
+    const size = webpSize(file);
+    if (size?.[0] !== SHORT_COVER.width || size[1] !== SHORT_COVER.height)
+      err(w, `cover must be a 405x720 lossy WebP, got ${size ?? "other"}`);
+    if (statSync(file).size > SHORT_COVER.maxBytes) warn(w, "heavy cover");
+  });
+  console.log(`${path}: ${data.length} shorts`);
 }
 
 const COMMON_NOUN = {
@@ -437,6 +530,7 @@ const all = [
   ...jsonFiles("data/operations"),
   join(ROOT, "data/fronts.json"),
   join(ROOT, "data/places.json"),
+  join(ROOT, "data/shorts.json"),
 ];
 const targets = args.length ? args.map((a) => join(ROOT, a)) : all;
 
@@ -463,6 +557,7 @@ for (const path of targets) {
   else if (path.includes("/operations/")) checkOperations(path);
   else if (path.endsWith("fronts.json")) checkFronts(path);
   else if (path.endsWith("places.json")) checkPlaces(path);
+  else if (path.endsWith("shorts.json")) checkShorts(path);
 }
 
 warnings.forEach((w) => console.log(`warn  ${w}`));

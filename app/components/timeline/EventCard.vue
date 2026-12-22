@@ -1,8 +1,13 @@
 <template>
   <li
     :id="event.id"
+    ref="item"
     class="ev"
-    :class="[`ev--${side}`, { 'ev--major': event.major }]"
+    :class="[
+      `ev--${side}`,
+      { 'ev--major': event.major, 'ev--first': first, 'is-open': open },
+    ]"
+    tabindex="-1"
     :data-year="event.date.slice(0, 4)"
     :data-era="event.era"
   >
@@ -251,87 +256,99 @@
           </span>
         </div>
         <figcaption v-if="image" class="ev__credit mono">
-          <span class="ev__author" :title="image.author">{{
-            image.author
-          }}</span>
-          ·
+          <span class="ev__author" :title="image.author">{{ author }}</span>
           <a
             v-if="image.licenseUrl"
             :href="image.licenseUrl"
             target="_blank"
             rel="noopener license"
-            >{{ image.license }}</a
-          ><template v-else>{{ image.license }}</template>
-          ·
+            >{{ license }}</a
+          ><span v-else>{{ license }}</span>
           <a :href="image.source" target="_blank" rel="noopener">{{
             t("timelinePage.commons")
           }}</a>
         </figcaption>
       </figure>
-      <div class="ev__meta">
-        <time class="ev__date mono" :datetime="event.date">
-          {{ date(event.date)
-          }}<template v-if="event.endDate">
-            – {{ date(event.endDate) }}</template
-          >
-        </time>
-        <span class="ev__cat">
-          <Icon :name="CATEGORY_ICON[event.category]" />{{
-            t(`timeline.category.${event.category}`)
-          }}
-        </span>
-      </div>
-      <p v-if="event.major" class="ev__flag mono">
-        {{ t("timelinePage.turningPoint") }}
-      </p>
-      <h3 class="ev__title">{{ event.title }}</h3>
-      <p class="ev__summary">{{ event.summary }}</p>
-      <p v-if="event.place" class="ev__place">
-        <Icon name="pin" />{{ event.place }}
-      </p>
-      <div v-if="event.places" class="ev__places">
-        <p class="ev__films-label eyebrow">{{ t("places.nearby") }}</p>
-        <ul class="ev__places-list">
-          <li v-for="place in event.places" :key="place.id">
-            <NuxtLinkLocale :to="`/places/${place.id}`" class="chip">
-              {{ place.name }}
-            </NuxtLinkLocale>
-          </li>
-        </ul>
-      </div>
-      <a
-        class="ev__link"
-        :href="event.wikipedia"
-        target="_blank"
-        rel="noopener"
-      >
-        {{ t("timeline.readMore") }}<Icon name="external" />
-        <span class="visually-hidden">{{ t("common.external") }}</span>
-      </a>
-      <div v-if="films.length" class="ev__films">
-        <p class="ev__films-label eyebrow">
-          {{ t("timeline.filmsOfThisTime") }}
+      <div class="ev__head">
+        <div class="ev__meta">
+          <time class="ev__date mono" :datetime="event.date">
+            {{ formatRange(event.date, event.endDate, locale) }}
+          </time>
+          <span class="ev__cat">
+            <Icon :name="CATEGORY_ICON[event.category]" />{{
+              t(`timeline.category.${event.category}`)
+            }}
+          </span>
+        </div>
+        <p v-if="event.major" class="ev__flag mono">
+          {{ t("timelinePage.turningPoint") }}
         </p>
-        <ul class="ev__posters">
-          <li v-for="film in films" :key="film.id">
-            <NuxtLinkLocale
-              :to="`/films/${film.id}`"
-              class="ev__poster"
-              :title="film.title"
-            >
-              <TitlePoster
-                :path="film.poster"
+        <h4 class="ev__title">{{ event.title }}</h4>
+        <p class="ev__summary">{{ event.summary }}</p>
+      </div>
+      <button
+        type="button"
+        class="ev__toggle"
+        :aria-expanded="open"
+        :aria-controls="`${event.id}-more`"
+        @click="toggle"
+      >
+        <span class="visually-hidden">{{
+          t("timelinePage.details", { title: event.title })
+        }}</span>
+        <Icon name="chevron-down" />
+      </button>
+      <div :id="`${event.id}-more`" class="ev__more">
+        <SceneLinks :event="event.id" />
+        <p v-if="event.place" class="ev__place">
+          <Icon name="pin" />{{ event.place }}
+        </p>
+        <div v-if="event.places" class="ev__places">
+          <p class="ev__films-label eyebrow" aria-hidden="true">
+            {{ t("places.nearby") }}
+          </p>
+          <ul class="ev__places-list" :aria-label="t('places.nearby')">
+            <li v-for="place in event.places" :key="place.id">
+              <NuxtLinkLocale :to="`/places/${place.id}`" class="chip">
+                {{ place.name }}
+              </NuxtLinkLocale>
+            </li>
+          </ul>
+        </div>
+        <a
+          class="ev__link"
+          :href="event.wikipedia"
+          target="_blank"
+          rel="noopener"
+        >
+          {{ t("timeline.readMore") }}<Icon name="external" />
+          <span class="visually-hidden">{{ t("common.external") }}</span>
+        </a>
+        <div v-if="films.length" class="ev__films">
+          <p class="ev__films-label eyebrow">
+            {{ t("timeline.filmsOfThisTime") }}
+          </p>
+          <ul class="ev__posters">
+            <li v-for="film in films" :key="film.id">
+              <NuxtLinkLocale
+                :to="`/films/${film.id}`"
+                class="ev__poster"
                 :title="film.title"
-                :year="film.year"
-                :era="film.era"
-                :kind="film.kind"
-                :gold="film.gold"
-                :alt="film.title"
-                sizes="80px"
-              />
-            </NuxtLinkLocale>
-          </li>
-        </ul>
+              >
+                <TitlePoster
+                  :path="film.poster"
+                  :title="film.title"
+                  :year="film.year"
+                  :era="film.era"
+                  :kind="film.kind"
+                  :gold="film.gold"
+                  :alt="film.title"
+                  sizes="80px"
+                />
+              </NuxtLinkLocale>
+            </li>
+          </ul>
+        </div>
       </div>
     </article>
   </li>
@@ -358,6 +375,8 @@ const props = defineProps<{
   films: TitleCard[];
   side: "left" | "right";
   rank: number;
+  first: boolean;
+  opened: boolean;
 }>();
 
 const IMAGES: Record<string, EventImage> = images;
@@ -382,25 +401,101 @@ const CATEGORY_ICON = {
 } as const satisfies Record<EventCategory, string>;
 
 const { t, locale } = useI18n();
-const date = (value: string) => formatDate(value, locale.value);
 const image = computed(() => IMAGES[props.event.id]);
+const { author, license } = usePhotoCredit(() => image.value);
 const uid = useId();
+const item = ref<HTMLElement>();
+const open = ref(false);
+
+function following(limit: number) {
+  const list: Element[] = [];
+  let node = item.value as Element | undefined | null;
+  while (node && !node.classList.contains("tl-track")) {
+    let next = node.nextElementSibling;
+    while (next && list.length < limit) {
+      list.push(next);
+      next = next.nextElementSibling;
+    }
+    node = node.parentElement;
+  }
+  return list;
+}
+
+async function toggle() {
+  const before = item.value?.getBoundingClientRect().bottom ?? 0;
+  open.value = !open.value;
+  await nextTick();
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const shift = before - (item.value?.getBoundingClientRect().bottom ?? 0);
+  for (const element of following(8))
+    element.animate(
+      [{ transform: `translateY(${shift}px)` }, { transform: "none" }],
+      { duration: 340, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+    );
+}
+
+watch(
+  () => props.opened,
+  (opened) => {
+    if (opened) open.value = true;
+  }
+);
 </script>
 
 <style lang="scss" scoped>
+@mixin tablet {
+  @media (min-width: $bp-sm) {
+    @content;
+  }
+}
+
+@mixin compact {
+  @media (max-width: ($bp-lg - 1px)) and (scripting: enabled) {
+    .ev:not(.is-open) {
+      @content;
+    }
+  }
+}
+
 .ev {
   --accent: var(--era-c);
+  --dot: 26px;
+  --dot-r: 6px;
+  --card-t: 10px;
   position: relative;
+  outline: none;
+  scroll-margin-top: calc(var(--header-h) + var(--nav-h, 58px) + 8px);
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 620px;
+  overflow-clip-margin: 28px;
   display: grid;
   grid-template-columns: 36px minmax(0, 1fr);
   align-items: start;
 
-  @include up($bp-md) {
-    grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr);
-  }
-
   &--major {
     --accent: var(--red-2);
+    --dot: 30px;
+    --dot-r: 9px;
+  }
+
+  @include up($bp-lg) {
+    --card-t: 0px;
+    grid-row: var(--row) / span 2;
+    contain-intrinsic-block-size: auto 620px;
+
+    &--left {
+      grid-column: 1 / span 2;
+      grid-template-columns: minmax(0, 1fr) 64px;
+    }
+
+    &--right {
+      grid-column: 2 / span 2;
+      grid-template-columns: 64px minmax(0, 1fr);
+    }
+
+    &--first {
+      --dot: 62px;
+    }
   }
 }
 
@@ -412,20 +507,21 @@ const uid = useId();
   z-index: 1;
   width: 13px;
   height: 13px;
-  margin-top: 26px;
+  margin-top: var(--dot);
   border-radius: 50%;
   background: var(--bg);
   border: 2px solid var(--accent);
   box-shadow: 0 0 0 5px var(--bg);
 
-  @include up($bp-md) {
-    grid-column: 2;
+  @include up($bp-lg) {
+    .ev--left & {
+      grid-column: 2;
+    }
   }
 
   .ev--major & {
     width: 19px;
     height: 19px;
-    margin-top: 30px;
     background: var(--red);
     border-color: var(--red-2);
 
@@ -453,7 +549,7 @@ const uid = useId();
   position: relative;
   --pad-t: 20px;
   --pad-x: 20px;
-  margin-block: 10px 34px;
+  margin-block: var(--card-t) 34px;
   padding: var(--pad-t) var(--pad-x) 22px;
   border-radius: var(--radius);
   border: 1px solid var(--line);
@@ -465,7 +561,7 @@ const uid = useId();
   &::before {
     content: "";
     position: absolute;
-    top: 30px;
+    top: calc(var(--dot) + var(--dot-r) - var(--card-t) - 1px);
     width: 14px;
     height: 1px;
     background: var(--accent);
@@ -476,10 +572,11 @@ const uid = useId();
     border-color: var(--line-strong);
   }
 
-  @include up($bp-md) {
+  @include up($bp-lg) {
     --pad-t: 24px;
     --pad-x: 26px;
-    padding: var(--pad-t) var(--pad-x) 26px;
+    margin-bottom: 20px;
+    padding: var(--pad-t) var(--pad-x) 18px;
     max-width: min(520px, 100%);
 
     .ev--left & {
@@ -494,7 +591,7 @@ const uid = useId();
     }
 
     .ev--right & {
-      grid-column: 3;
+      grid-column: 2;
       justify-self: start;
 
       &::before {
@@ -515,15 +612,11 @@ const uid = useId();
       linear-gradient(180deg, var(--surface-2), var(--bg-2));
     box-shadow: var(--shadow);
 
-    &::before {
-      top: 38px;
-    }
-
-    @include up($bp-md) {
-      --pad-t: 30px;
-      --pad-x: 32px;
+    @include up($bp-lg) {
+      --pad-t: 28px;
+      --pad-x: 30px;
       max-width: min(600px, 100%);
-      padding: var(--pad-t) var(--pad-x) 32px;
+      padding: var(--pad-t) var(--pad-x) 22px;
     }
   }
 
@@ -535,7 +628,7 @@ const uid = useId();
       animation-timeline: view();
       animation-range: entry 0% entry 80%;
 
-      @include up($bp-md) {
+      @include up($bp-lg) {
         .ev--left & {
           animation-name: card-in-left;
         }
@@ -546,12 +639,25 @@ const uid = useId();
 
 .ev__figure {
   margin: calc(var(--pad-t) * -1) calc(var(--pad-x) * -1) 18px;
+
+  @include up($bp-lg) {
+    margin-bottom: 14px;
+  }
 }
 
 .ev__frame {
   position: relative;
   aspect-ratio: 16 / 9;
   overflow: hidden;
+
+  @include up($bp-sm) {
+    aspect-ratio: 21 / 9;
+  }
+
+  @include up($bp-lg) {
+    aspect-ratio: 5 / 2;
+  }
+
   border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
   background: var(--surface-2);
   isolation: isolate;
@@ -630,7 +736,7 @@ const uid = useId();
   display: flex;
   gap: 6px;
   padding: 7px var(--pad-x) 0;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   line-height: 1.5;
   color: var(--faint);
   white-space: nowrap;
@@ -839,8 +945,12 @@ const uid = useId();
   @include display(clamp(1.45rem, 3.4vw, 1.9rem));
   color: var(--paper);
 
+  @include up($bp-lg) {
+    margin-top: 8px;
+  }
+
   .ev--major & {
-    font-size: clamp(1.8rem, 4.6vw, 2.6rem);
+    font-size: clamp(1.8rem, 4.6vw, 2.3rem);
   }
 }
 
@@ -848,6 +958,11 @@ const uid = useId();
   margin-top: 10px;
   color: var(--muted);
   font-size: 0.95rem;
+
+  @include up($bp-lg) {
+    margin-top: 8px;
+    line-height: 1.5;
+  }
 }
 
 .ev__place {
@@ -940,6 +1055,278 @@ const uid = useId();
 
   @include up($bp-sm) {
     width: 64px;
+  }
+}
+
+.ev__toggle {
+  display: none;
+
+  @media (max-width: ($bp-lg - 1px)) and (scripting: enabled) {
+    position: absolute;
+    z-index: 2;
+    top: 8px;
+    right: 8px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgb(11 12 9 / 0.78);
+    color: var(--paper);
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s $ease-out;
+  }
+
+  .is-open & svg {
+    transform: rotate(180deg);
+  }
+}
+
+.ev__more {
+  @include up($bp-lg) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin-top: 12px;
+
+    > * {
+      margin-top: 0;
+    }
+
+    > .links,
+    > .ev__films {
+      flex: 1 0 100%;
+    }
+
+    .ev__places .ev__films-label {
+      display: none;
+    }
+
+    .ev__places-list {
+      margin-top: 0;
+    }
+
+    .ev__films {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-top: 12px;
+
+      .ev__films-label {
+        flex: 1;
+        line-height: 1.5;
+      }
+    }
+
+    .ev__posters {
+      flex: none;
+      margin-top: 0;
+    }
+
+    .ev__poster {
+      width: 48px;
+    }
+  }
+}
+
+.is-open .ev__more {
+  @include motion {
+    animation-name: more-in;
+    animation-duration: 0.36s;
+    animation-timing-function: $ease-out;
+  }
+}
+
+@include compact {
+  & {
+    contain-intrinsic-block-size: auto 110px;
+  }
+
+  &.ev--major {
+    contain-intrinsic-block-size: auto 268px;
+  }
+
+  .ev__node {
+    margin-top: 40px;
+  }
+
+  .ev__card {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr) 20px;
+    column-gap: 12px;
+    align-items: center;
+    margin-block: 0 10px;
+    padding: 8px 12px 8px 8px;
+
+    &::before {
+      top: 46px;
+    }
+  }
+
+  .ev__figure {
+    margin: 0;
+  }
+
+  @include tablet {
+    contain-intrinsic-block-size: auto 142px;
+
+    .ev__node {
+      margin-top: 56px;
+    }
+
+    .ev__card {
+      grid-template-columns: 116px minmax(0, 1fr) 20px;
+      column-gap: 20px;
+      margin-bottom: 12px;
+      padding: 8px 18px 8px 8px;
+
+      &::before {
+        top: 62px;
+      }
+    }
+  }
+
+  .ev__frame {
+    aspect-ratio: 1;
+    border-radius: 9px;
+  }
+
+  .ev__img {
+    animation-range: entry 0% entry 100%;
+  }
+
+  .ev__credit,
+  .ev__cat,
+  .ev__flag,
+  .ev__more {
+    display: none;
+  }
+
+  .ev__head {
+    min-width: 0;
+  }
+
+  .ev__date {
+    font-size: 0.74rem;
+    letter-spacing: 0;
+
+    @include tablet {
+      font-size: 0.8rem;
+    }
+  }
+
+  .ev__title {
+    margin-top: 5px;
+    font-size: 1.28rem;
+  }
+
+  .ev__summary {
+    margin-top: 5px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    font-size: 0.86rem;
+    line-height: 1.4;
+  }
+
+  .ev__toggle {
+    inset: 0;
+    width: auto;
+    height: auto;
+    justify-items: end;
+    padding-right: 10px;
+    border-radius: inherit;
+    background: none;
+    color: var(--muted);
+  }
+
+  &.ev--major {
+    .ev__card {
+      grid-template-columns: minmax(0, 1fr) 20px;
+      padding: 0 12px 12px;
+      box-shadow: none;
+    }
+
+    .ev__figure {
+      grid-column: 1 / -1;
+      margin: 0 -12px 12px;
+    }
+
+    .ev__frame {
+      aspect-ratio: 21 / 9;
+      border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+    }
+
+    .ev__title {
+      font-size: 1.75rem;
+    }
+
+    .ev__toggle {
+      align-items: end;
+      padding-bottom: 34px;
+    }
+
+    @include tablet {
+      contain-intrinsic-block-size: auto 226px;
+
+      .ev__node {
+        margin-top: 94px;
+      }
+
+      .ev__card {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr) 20px;
+        padding: 0 18px 0 0;
+
+        &::before {
+          top: 103px;
+        }
+      }
+
+      .ev__figure {
+        grid-column: 1;
+        margin: 0;
+      }
+
+      .ev__frame {
+        aspect-ratio: 16 / 9;
+        border-radius: calc(var(--radius) - 1px) 0 0 calc(var(--radius) - 1px);
+      }
+
+      .ev__title {
+        font-size: 2.3rem;
+      }
+
+      .ev__summary {
+        margin-top: 10px;
+        font-size: 0.95rem;
+        -webkit-line-clamp: 3;
+        line-clamp: 3;
+      }
+
+      .ev__toggle {
+        align-items: center;
+        padding-right: 18px;
+        padding-bottom: 0;
+      }
+    }
+  }
+}
+
+@keyframes more-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
   }
 }
 

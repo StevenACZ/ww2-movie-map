@@ -21,7 +21,6 @@ import {
 } from "three";
 
 export const EARTH_KM = 6371;
-export const KM = 1 / EARTH_KM;
 
 const NOISE_GLSL = /* glsl */ `
 float hash21(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
@@ -205,7 +204,7 @@ export class Puffs {
         fragmentShader: puffFragment,
         uniforms: {
           uMap: { value: map },
-          uScale: { value: KM },
+          uScale: { value: 1 },
           uAdditive: { value: additive ? 1 : 0 },
         },
         transparent: true,
@@ -315,7 +314,7 @@ export class Fireballs {
       new ShaderMaterial({
         vertexShader: fireballVertex,
         fragmentShader: fireballFragment,
-        uniforms: { uScale: { value: KM }, uTime: { value: 0 } },
+        uniforms: { uScale: { value: 1 }, uTime: { value: 0 } },
         transparent: true,
         depthWrite: false,
         blending: AdditiveBlending,

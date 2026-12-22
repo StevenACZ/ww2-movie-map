@@ -1,272 +1,320 @@
 <template>
-  <div
-    class="map"
-    :class="{
-      'has-panel': !!selectedCard,
-      'sheet-open': sheetOpen,
-      'is-cinematic': cinematic,
-      'is-touring': touring,
-      'side-closed': !sideOpen,
-    }"
-  >
-    <MapGlobe
-      ref="globe"
-      class="map__globe"
-      :titles="cinematic || touring ? [] : visibleTitles"
-      :events="events"
-      :t="time"
-      :mode="cinematic ? 'terrain' : mode"
-      :layers="
-        cinematic || touring
-          ? {
-              ...layers,
-              units: false,
-              fronts: false,
-              events: false,
-              labels: touring,
-            }
-          : layers
-      "
-      :selected="selectedId"
-      :journey="journey"
-      :active-stop="activeStop"
-      :initial="initialView"
-      :tags="tags"
-      setpieces
-      @select="(id: string) => select(id)"
-      @setpiece="(id: string) => setPieces?.watch(id as SetPieceId)"
-      @cluster="onCluster"
-      @hover="onHover"
-      @ready="onReady"
-      @pointerdown="interacted = true"
-      @wheel.capture.passive="interacted = true"
-    />
-
-    <MapSidebar
-      class="map__side"
-      :titles="visibleTitles"
-      :selected="selectedId"
-      :filtered="filtered"
-      :place-label="placeLabel"
-      v-model:query="query"
-      v-model:kind="kind"
-      v-model:gold-only="goldOnly"
-      @select="(id: string) => select(id)"
-      @reset="resetFilters"
-      @clear-place="placeFilter = null"
-    />
-
-    <button
-      type="button"
-      class="map__side-toggle"
-      :aria-expanded="sideOpen"
-      :aria-label="sideOpen ? t('map.hideList') : t('map.showList')"
-      :title="sideOpen ? t('map.hideList') : t('map.showList')"
-      @click="sideOpen = !sideOpen"
-    >
-      <Icon :name="sideOpen ? 'chevron-left' : 'list'" />
-      <span v-if="!sideOpen">{{
-        t("map.results", { n: visibleTitles.length })
-      }}</span>
-    </button>
-
-    <button
-      type="button"
-      class="map__sheet-toggle"
-      :aria-expanded="sheetOpen"
-      @click="sheetOpen = !sheetOpen"
-    >
-      <Icon name="list" />
-      {{ t("map.results", { n: visibleTitles.length }) }}
-      <Icon :name="sheetOpen ? 'chevron-down' : 'chevron-up'" />
-    </button>
-
-    <MapTitlePanel
-      v-if="selectedCard"
-      :key="selectedCard.id"
-      class="map__panel"
-      :card="selectedCard"
-      :detail="detail"
-      :active-stop="activeStop"
-      :touring="touring"
-      @close="closePanel"
-      @stop="goToStop"
-      @tour="startTour"
-    />
-
-    <Transition name="tour">
-      <MapJourneyCard
-        v-if="touring && selectedCard && activeStop !== null"
-        class="map__tour"
-        :card="selectedCard"
-        :stops="tourStops"
-        :index="activeStop"
-        :paused="tourPaused"
-        :ended="tourEnded"
-        :duration="tourDuration"
-        @go="showTourStop"
-        @toggle="toggleTourPause"
-        @exit="exitTour"
-      />
-    </Transition>
-
-    <div class="map__corner">
-      <MapLegend
-        v-model:mode="mode"
-        v-model:layers="layers"
-        :open="corner === 'legend'"
-        @update:open="(value: boolean) => (corner = value ? 'legend' : null)"
-      />
-      <MapNations
-        :world="world"
-        :time="time"
-        :open="corner === 'nations'"
-        @update:open="(value: boolean) => (corner = value ? 'nations' : null)"
-        @focus="focusCountry"
-      />
-    </div>
-
-    <div class="map__zoom" role="group" :aria-label="t('map.resetView')">
-      <button
-        type="button"
-        class="btn btn--icon"
-        :aria-label="t('map.zoomIn')"
-        @click="globe?.zoomBy(0.72)"
-      >
-        <Icon name="plus" />
-      </button>
-      <button
-        type="button"
-        class="btn btn--icon"
-        :aria-label="t('map.zoomOut')"
-        @click="globe?.zoomBy(1.38)"
-      >
-        <Icon name="minus" />
-      </button>
-      <button
-        type="button"
-        class="btn btn--icon"
-        :aria-label="t('map.resetView')"
-        @click="globe?.resetView()"
-      >
-        <Icon name="compass" />
-      </button>
-    </div>
-
-    <Transition name="dispatch">
-      <aside v-if="sitrep" class="map__dispatch">
-        <p class="map__sitrep-month">{{ formatMonth(time, locale) }}</p>
-        <div aria-live="polite">
-          <Transition name="dispatch" mode="out-in">
-            <p v-if="dispatch" :key="dispatch.id" class="map__sitrep-event">
-              <span class="map__dispatch-icon"
-                ><Icon :name="CATEGORY_ICONS[dispatch.category] ?? 'flag'"
-              /></span>
-              <span>
-                <span class="map__dispatch-date mono">{{
-                  formatDate(dispatch.date, locale)
-                }}</span>
-                <strong>{{ dispatch.title }}</strong>
-              </span>
-            </p>
-          </Transition>
-        </div>
-        <div v-if="activeOps.length" class="map__sitrep-ops">
-          <span class="map__dispatch-date mono">{{ t("map.inProgress") }}</span>
-          <ul>
-            <li v-for="op in activeOps" :key="op.id">
-              <button
-                type="button"
-                :title="op.name"
-                :style="{ '--c': op.color }"
-                @click="globe?.flyTo(op.lonLat, 1.8)"
-              >
-                {{ op.label }}
-              </button>
-            </li>
-          </ul>
-        </div>
-      </aside>
-    </Transition>
-
-    <MapTimeline
-      class="map__timeline"
-      :model-value="time"
-      :playing="playing"
-      :speed="SPEEDS[speedIndex]!"
-      :era="era"
-      :date-filter="dateFilter"
-      :events="events"
-      :titles="titles"
-      @scrub="onScrub"
-      @jump="onJump"
-      @toggle-play="togglePlay"
-      @speed="speedIndex = (speedIndex + 1) % SPEEDS.length"
-      @era="setEra"
-      @clear-date="dateFilter = false"
-    >
-      <template #aside>
-        <MapSetPieceMenu
-          :time="time"
-          @watch="(id: SetPieceId) => setPieces?.watch(id)"
-        />
-      </template>
-    </MapTimeline>
-
+  <div class="home">
     <div
-      v-if="hover"
-      class="map__tooltip"
-      :style="{
-        transform: `translate3d(${hover.x + 14}px, ${hover.y + 14}px, 0)`,
+      ref="mapRoot"
+      class="map"
+      data-lenis-prevent
+      :class="{
+        'has-panel': !!selectedCard,
+        'sheet-open': snap > 0,
+        'is-cinematic': cinematic,
+        'is-touring': touring,
+        'side-closed': !sideOpen,
+        'has-intro': introOn,
       }"
-      aria-hidden="true"
     >
-      <strong
-        ><img
-          v-if="hover.flag"
-          :src="hover.flag.file"
-          alt=""
-          :width="Math.round(hover.flag.ratio * 14)"
-          height="14"
-        />{{ hover.name }}</strong
+      <MapGlobe
+        ref="globe"
+        class="map__globe"
+        :titles="cinematic || touring ? [] : visibleTitles"
+        :events="events"
+        :t="time"
+        :mode="cinematic ? 'terrain' : mode"
+        :layers="
+          cinematic || touring
+            ? {
+                ...layers,
+                units: false,
+                fronts: false,
+                events: false,
+                labels: touring,
+              }
+            : layers
+        "
+        :selected="selectedId"
+        :journey="journey"
+        :active-stop="activeStop"
+        :initial="initialView"
+        :hold="waiting"
+        :tags="tags"
+        setpieces
+        poster
+        @status="onGlobeStatus"
+        @select="(id: string) => select(id)"
+        @setpiece="play"
+        @cluster="onCluster"
+        @hover="onHover"
+        @ready="onReady"
+        @pointerdown="interacted = true"
+        @wheel.capture.passive="interacted = true"
+      />
+
+      <header class="map__intro" :class="{ 'is-hidden': !introOn }">
+        <h1 class="map__h1 stencil">{{ t("home.h1") }}</h1>
+        <p class="map__lead">
+          {{ t("home.lead", { n: titleTotal }) }} {{ t("home.leadScenes") }}
+        </p>
+      </header>
+
+      <button
+        type="button"
+        class="map__side-toggle"
+        :aria-expanded="sideOpen"
+        :aria-label="sideOpen ? t('map.hideList') : t('map.showList')"
+        :title="sideOpen ? t('map.hideList') : t('map.showList')"
+        @click="sideOpen = !sideOpen"
       >
-      <span :class="`status status--${hover.status}`">{{
-        t(`status.${hover.status}`)
-      }}</span>
+        <Icon :name="sideOpen ? 'chevron-left' : 'list'" />
+        <span v-if="!sideOpen">{{ t("map.results", { n: titleTotal }) }}</span>
+      </button>
+
+      <MapTitlePanel
+        v-if="selectedCard"
+        :key="selectedCard.id"
+        class="map__panel"
+        :card="selectedCard"
+        :detail="detail"
+        :active-stop="activeStop"
+        :touring="touring"
+        @close="closePanel"
+        @stop="goToStop"
+        @tour="startTour"
+        @watch="play"
+      />
+
+      <Transition name="tour">
+        <MapJourneyCard
+          v-if="touring && selectedCard && activeStop !== null"
+          class="map__tour"
+          :card="selectedCard"
+          :stops="tourStops"
+          :index="activeStop"
+          :paused="tourPaused"
+          :ended="tourEnded"
+          :duration="tourDuration"
+          @go="showTourStop"
+          @toggle="toggleTourPause"
+          @exit="exitTour"
+        />
+      </Transition>
+
+      <div class="map__zoom" role="group" :aria-label="t('map.resetView')">
+        <button
+          type="button"
+          class="btn btn--icon"
+          :aria-label="t('map.zoomIn')"
+          @click="globe?.zoomBy(0.72)"
+        >
+          <Icon name="plus" />
+        </button>
+        <button
+          type="button"
+          class="btn btn--icon"
+          :aria-label="t('map.zoomOut')"
+          @click="globe?.zoomBy(1.38)"
+        >
+          <Icon name="minus" />
+        </button>
+        <button
+          type="button"
+          class="btn btn--icon"
+          :aria-label="t('map.resetView')"
+          @click="globe?.resetView()"
+        >
+          <Icon name="compass" />
+        </button>
+      </div>
+
+      <Transition name="dispatch">
+        <aside v-if="sitrep" class="map__dispatch">
+          <p class="map__sitrep-month">{{ formatMonth(time, locale) }}</p>
+          <div aria-live="polite">
+            <Transition name="dispatch" mode="out-in">
+              <p v-if="dispatch" :key="dispatch.id" class="map__sitrep-event">
+                <span class="map__dispatch-icon"
+                  ><Icon :name="CATEGORY_ICONS[dispatch.category] ?? 'flag'"
+                /></span>
+                <span>
+                  <span class="map__dispatch-date mono">{{
+                    formatDate(dispatch.date, locale)
+                  }}</span>
+                  <strong>{{ dispatch.title }}</strong>
+                </span>
+              </p>
+            </Transition>
+          </div>
+          <div v-if="activeOps.length" class="map__sitrep-ops">
+            <span class="map__dispatch-date mono">{{
+              t("map.inProgress")
+            }}</span>
+            <ul>
+              <li v-for="op in activeOps" :key="op.id">
+                <button
+                  type="button"
+                  :title="op.name"
+                  :style="{ '--c': op.color }"
+                  @click="globe?.flyTo(op.lonLat, 1.8)"
+                >
+                  {{ op.label }}
+                </button>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </Transition>
+
+      <div
+        ref="sheet"
+        class="map__sheet"
+        :class="[`pane-${pane}`, { 'is-dragging': dragging }]"
+      >
+        <div ref="peek" class="map__peek">
+          <button
+            type="button"
+            class="map__grip"
+            :aria-expanded="snap > 0"
+            :aria-label="t('sheet.handle')"
+            v-on="handle"
+            @click.capture="onClickCapture"
+            @click="to(snap === 0 ? 1 : 0)"
+          />
+          <MapTimeline
+            class="map__timeline"
+            :model-value="time"
+            :playing="playing"
+            :speed="SPEEDS[speedIndex]!"
+            :era="era"
+            :date-filter="dateFilter"
+            :events="events"
+            :titles="titles"
+            @scrub="onScrub"
+            @jump="onJump"
+            @toggle-play="togglePlay"
+            @speed="speedIndex = (speedIndex + 1) % SPEEDS.length"
+            @era="setEra"
+            @clear-date="dateFilter = false"
+            :scenes="playable"
+            @watch="play"
+          />
+          <div
+            class="map__tabs"
+            role="group"
+            :aria-label="t('map.list')"
+            v-on="handle"
+            @click.capture="onClickCapture"
+          >
+            <button
+              v-for="key in PANES"
+              :key="key"
+              type="button"
+              class="map__tab"
+              :aria-pressed="pane === key"
+              @click="openPane(key)"
+            >
+              {{ t(`sheet.${key}`) }}
+              <span v-if="key !== 'legend'" class="mono">{{
+                key === "scenes" ? playable.length : titleTotal
+              }}</span>
+            </button>
+            <a href="#more" class="map__tab map__tab--more" @click="to(0)">
+              {{ t("sheet.more") }}<Icon name="arrow-down" />
+            </a>
+          </div>
+        </div>
+
+        <MapScenes class="map__scenes" :time="time" @watch="play" />
+        <MapSidebar
+          class="map__side"
+          :titles="visibleTitles"
+          :loading="!index && !settled"
+          :selected="selectedId"
+          :filtered="filtered"
+          :place-label="placeLabel"
+          v-model:query="query"
+          v-model:kind="kind"
+          v-model:gold-only="goldOnly"
+          @select="(id: string) => select(id)"
+          @reset="resetFilters"
+          @clear-place="placeFilter = null"
+        />
+        <div class="map__corner">
+          <MapLegend
+            v-model:mode="mode"
+            v-model:layers="layers"
+            :open="corner === 'legend'"
+            @update:open="
+              (value: boolean) => (corner = value ? 'legend' : null)
+            "
+          />
+          <MapNations
+            :world="world"
+            :time="time"
+            :open="corner === 'nations'"
+            @update:open="
+              (value: boolean) => (corner = value ? 'nations' : null)
+            "
+            @focus="focusCountry"
+          />
+        </div>
+      </div>
+
+      <div
+        v-if="hover"
+        class="map__tooltip"
+        :style="{
+          transform: `translate3d(${hover.x + 14}px, ${hover.y + 14}px, 0)`,
+        }"
+        aria-hidden="true"
+      >
+        <strong
+          ><img
+            v-if="hover.flag"
+            :src="hover.flag.file"
+            alt=""
+            :width="Math.round(hover.flag.ratio * 14)"
+            height="14"
+          />{{ hover.name }}</strong
+        >
+        <span :class="`status status--${hover.status}`">{{
+          t(`status.${hover.status}`)
+        }}</span>
+      </div>
+
+      <div
+        v-if="cluster"
+        class="map__cluster"
+        :style="{ left: `${cluster.x}px`, top: `${cluster.y}px` }"
+        role="dialog"
+        :aria-label="t('map.clusterTitle', { n: cluster.ids.length })"
+      >
+        <p class="eyebrow">
+          {{ t("map.clusterTitle", { n: cluster.ids.length }) }}
+        </p>
+        <ul data-lenis-prevent>
+          <li v-for="id in cluster.ids" :key="id">
+            <button type="button" @click="select(id)">
+              <span>{{ titleById.get(id)?.title }}</span>
+              <small class="mono">{{ titleById.get(id)?.year }}</small>
+              <Icon v-if="titleById.get(id)?.gold" name="medal" />
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <a href="#more" class="map__more" :aria-label="t('home.moreLabel')"
+        ><Icon name="arrow-down" />{{ t("home.more") }}</a
+      >
+
+      <MapSetPieces
+        ref="setPieces"
+        :context="() => globe?.context() ?? null"
+        @time="onSetPieceTime"
+        @start="onSetPieceStart"
+        @closing="leaveEvent"
+        @end="onSetPieceEnd"
+      />
     </div>
-
-    <div
-      v-if="cluster"
-      class="map__cluster"
-      :style="{ left: `${cluster.x}px`, top: `${cluster.y}px` }"
-      role="dialog"
-      :aria-label="t('map.clusterTitle', { n: cluster.ids.length })"
-    >
-      <p class="eyebrow">
-        {{ t("map.clusterTitle", { n: cluster.ids.length }) }}
-      </p>
-      <ul data-lenis-prevent>
-        <li v-for="id in cluster.ids" :key="id">
-          <button type="button" @click="select(id)">
-            <span>{{ titleById.get(id)?.title }}</span>
-            <small class="mono">{{ titleById.get(id)?.year }}</small>
-            <Icon v-if="titleById.get(id)?.gold" name="medal" />
-          </button>
-        </li>
-      </ul>
-    </div>
-
-    <p class="map__hint" :class="{ 'is-hidden': interacted }">
-      {{ t("map.hint") }}
-    </p>
-
-    <MapSetPieces
-      ref="setPieces"
-      :context="() => globe?.context() ?? null"
-      @time="onSetPieceTime"
-      @start="onSetPieceStart"
-      @end="cinematic = false"
-    />
+    <HomeMore v-if="home" id="more" :home="home" />
   </div>
 </template>
 
@@ -278,6 +326,8 @@ import type {
   TitleDetail,
   WorldData,
 } from "~~/types/view";
+import type { HomePayload } from "~~/types/scenes";
+import type { GlobeStatus } from "~/globe/boot";
 import type { GlobeContext, GlobeHover, GlobeLayers } from "~/globe/engine";
 import type { LonLat } from "~/globe/geo";
 import type { SetPieceId } from "~/globe/setpieces/catalog";
@@ -302,6 +352,7 @@ const ERA_FOCUS: Record<Era, string> = {
 };
 const DEFAULT_DATE = "1942-11-19";
 const TOUR_DISTANCE = 1.22;
+const INTRO_MS = 6000;
 const SIDE_KEY = "ww2:side";
 const CATEGORY_ICONS: Record<string, IconName> = {
   war: "swords",
@@ -320,7 +371,25 @@ const route = useRoute();
 const router = useRouter();
 const config = useRuntimeConfig();
 const sound = useSound();
-const { data } = await useIndexData();
+const { index, settled } = useMapIndex();
+const { data: home } = await useFetch<HomePayload>(
+  () => `/api/home/${locale.value}`,
+  { key: `home-${locale.value}` }
+);
+
+useHead({
+  link: [
+    ["390", "(max-width: 899px)"],
+    ["1440", "(min-width: 900px)"],
+  ].map(([size, media]) => ({
+    rel: "preload",
+    as: "image",
+    href: `/img/globe/boot-${size}.webp`,
+    media,
+    fetchpriority: "high" as const,
+    tagPriority: "high" as const,
+  })),
+});
 
 usePageSeo(() => ({
   path: "/",
@@ -328,14 +397,14 @@ usePageSeo(() => ({
   description: t("site.description", { count: config.public.titleCount }),
 }));
 
-const titles = computed<TitleCard[]>(() => data.value?.titles ?? []);
-const events = computed<EventCard[]>(() => data.value?.events ?? []);
+const titles = computed<TitleCard[]>(() => index.value?.titles ?? []);
+const events = computed<EventCard[]>(() => index.value?.events ?? []);
 const titleById = computed(
   () => new Map(titles.value.map((title) => [title.id, title]))
 );
 
 function normalize(value: string) {
-  return value.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  return value.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
 const haystacks = computed(
@@ -354,19 +423,25 @@ const haystacks = computed(
     )
 );
 
-const queryTitle =
-  typeof route.query.title === "string" ? route.query.title : null;
-const queryEra = ["ww1", "interwar", "ww2"].includes(String(route.query.era))
-  ? (route.query.era as Era)
-  : null;
-const queryPlace =
-  typeof route.query.place === "string" ? route.query.place : null;
+function readEntry(from: Record<string, unknown>) {
+  const text = (value: unknown) => (typeof value === "string" ? value : null);
+  return {
+    title: text(from.title),
+    event: text(from.event),
+    era: ["ww1", "interwar", "ww2"].includes(String(from.era))
+      ? (from.era as Era)
+      : null,
+    place: text(from.place),
+  };
+}
+
+const entry = ref(readEntry(route.query));
 
 const query = ref("");
 const kind = ref<"all" | "film" | "series">("all");
 const goldOnly = ref(false);
-const era = ref<"all" | Era>(queryEra ?? "all");
-const placeFilter = ref<string | null>(queryPlace);
+const era = ref<"all" | Era>(entry.value.era ?? "all");
+const placeFilter = ref<string | null>(entry.value.place);
 const dateFilter = ref(false);
 const mode = ref<ColorMode>("side");
 const layers = ref<GlobeLayers>({
@@ -385,8 +460,45 @@ const tourDuration = ref(9000);
 const sideOpen = ref(false);
 const playing = ref(false);
 const speedIndex = ref(0);
-const sheetOpen = ref(false);
+const { playable } = useScenes();
+const mapRoot = ref<HTMLElement>();
+const PANES = ["scenes", "titles", "legend"] as const;
+const pane = ref<(typeof PANES)[number]>("scenes");
+const sheet = ref<HTMLElement>();
+const peek = ref<HTMLElement>();
+const { snap, dragging, to, handle, onClickCapture } = useSheet({
+  sheet,
+  peek,
+});
+
+function openPane(key: (typeof PANES)[number]) {
+  if (snap.value > 0 && pane.value === key) return to(0);
+  pane.value = key;
+  if (key === "legend") corner.value ??= "legend";
+  if (snap.value === 0) to(1);
+}
+
+const failed = ref(false);
+
+function onGlobeStatus(status: GlobeStatus) {
+  failed.value = status === "error" || status === "no-webgl";
+  if (status !== "no-webgl") return;
+  sideOpen.value = true;
+  openPane("titles");
+}
 const interacted = ref(false);
+const settledIn = ref(false);
+const introOn = computed(
+  () =>
+    !interacted.value &&
+    !settledIn.value &&
+    !failed.value &&
+    !sideOpen.value &&
+    !selectedId.value &&
+    !cinematic.value &&
+    !touring.value
+);
+let introTimer: ReturnType<typeof setTimeout> | undefined;
 const hover = ref<{
   name: string;
   flag: Flag | null;
@@ -406,15 +518,44 @@ const globe = ref<{
   context: () => GlobeContext | null;
 }>();
 const cinematic = ref(false);
-const setPieces = ref<{ watch: (id: SetPieceId) => void }>();
+const setPieces = ref<{
+  watch: (id: SetPieceId) => void;
+  close: () => void;
+}>();
+let leaving = false;
+
+// Before the globe is ready the scene waits in the entry, and onReady opens it.
+function play(id: string) {
+  entry.value = { ...entry.value, event: id };
+  if (world.value) openEntry();
+}
 
 function onSetPieceStart() {
   cinematic.value = true;
   interacted.value = true;
   cluster.value = null;
-  sheetOpen.value = false;
+  to(0);
   stopTour();
   stopPlaying();
+  if (window.scrollY > 0) mapRoot.value?.scrollIntoView();
+}
+
+function onSetPieceEnd() {
+  cinematic.value = false;
+  entry.value = { ...entry.value, event: null };
+  leaveEvent();
+}
+
+// Clears ?event= as soon as a scene closes, so the same link opens it again.
+function leaveEvent() {
+  if (!route.query.event || leaving) return;
+  leaving = true;
+  if (window.history.state?.back === route.path) router.back();
+  else setQuery({});
+}
+
+function setQuery(query: Record<string, string>) {
+  void router.replace({ path: route.path, query });
 }
 
 function onSetPieceTime(value: number) {
@@ -433,28 +574,53 @@ function placeStops(id: string) {
   );
 }
 
-const initialTitle = queryTitle ? titleById.value.get(queryTitle) : undefined;
-const initialDate = initialTitle
-  ? (primaryStop(initialTitle)?.date ?? initialTitle.period.start)
-  : queryEra
-    ? ERA_FOCUS[queryEra]
-    : DEFAULT_DATE;
-const time = ref(toMonths(initialDate));
+const initialScene = computed(() =>
+  playable.value.find((scene) => scene.id === entry.value.event)
+);
+const waiting = computed(
+  () =>
+    !settled.value &&
+    !initialScene.value &&
+    !!(entry.value.title || entry.value.place)
+);
+
+function dateOfTitle(id: string | null) {
+  const title = id ? titleById.value.get(id) : undefined;
+  return title && (primaryStop(title)?.date ?? title.period.start);
+}
+
+function entryTime() {
+  const { title, era } = entry.value;
+  return toMonths(
+    initialScene.value?.date ??
+      dateOfTitle(title) ??
+      (era ? ERA_FOCUS[era] : DEFAULT_DATE)
+  );
+}
+
+const time = ref(entryTime());
+watch(index, () => {
+  const date = initialScene.value ? undefined : dateOfTitle(entry.value.title);
+  if (date && !interacted.value) time.value = toMonths(date);
+});
 const filterMonth = ref(Math.floor(time.value));
 const opClock = ref(Math.floor(time.value * 4) / 4);
 const world = shallowRef<WorldData | null>(null);
 
-const initialView = (() => {
-  if (initialTitle) {
-    const stop = primaryStop(initialTitle);
-    if (stop) return { lonLat: stop.coordinates, distance: 2.1 };
-  }
-  if (queryPlace) {
-    const stop = placeStops(queryPlace)[0];
+const initialView = computed(() => {
+  if (initialScene.value)
+    return { lonLat: initialScene.value.at, distance: 2.2 };
+  const title = entry.value.title
+    ? titleById.value.get(entry.value.title)
+    : undefined;
+  const stop = title && primaryStop(title);
+  if (stop) return { lonLat: stop.coordinates, distance: 2.1 };
+  if (entry.value.place) {
+    const stop = placeStops(entry.value.place)[0];
     if (stop) return { lonLat: stop.coordinates, distance: 1.7 };
   }
   return undefined;
-})();
+});
 
 const placeLabel = computed(() => {
   if (!placeFilter.value) return undefined;
@@ -577,6 +743,10 @@ const visibleTitles = computed(() => {
     return true;
   });
 });
+
+const titleTotal = computed(() =>
+  index.value ? visibleTitles.value.length : config.public.titleCount
+);
 
 const selectedCard = computed(() =>
   selectedId.value ? titleById.value.get(selectedId.value) : undefined
@@ -752,7 +922,7 @@ function startTour() {
   if (!tourStops.value.length) return;
   interacted.value = true;
   cluster.value = null;
-  sheetOpen.value = false;
+  to(0);
   stopPlaying();
   touring.value = true;
   tourPaused.value = false;
@@ -789,14 +959,14 @@ async function select(
   if (!card) return;
   interacted.value = true;
   cluster.value = null;
-  sheetOpen.value = false;
+  to(0);
   stopTour();
   stopPlaying();
   selectedId.value = id;
   activeStop.value = null;
   detail.value = null;
   if (!options.silent) sound.play(card.era);
-  if (route.query.title !== id) void router.replace({ query: { title: id } });
+  if (route.query.title !== id) setQuery({ title: id });
   const stop = primaryStop(card);
   if (options.travel !== false && stop) travelTo(toMonths(stop.date), 1100);
   if (options.fly !== false)
@@ -816,7 +986,7 @@ function closePanel() {
   selectedId.value = null;
   detail.value = null;
   activeStop.value = null;
-  void router.replace({ query: {} });
+  if (route.query.title) setQuery({});
 }
 
 function goToStop(index: number) {
@@ -869,8 +1039,17 @@ function focusCountry(id: string) {
 
 function onReady(data: WorldData) {
   world.value = data;
-  if (queryTitle && titleById.value.has(queryTitle)) {
-    void select(queryTitle, { fly: true, travel: false, silent: true });
+  introTimer = setTimeout(() => {
+    settledIn.value = true;
+  }, INTRO_MS);
+  openEntry();
+}
+
+function openEntry() {
+  const { title, event } = entry.value;
+  if (initialScene.value) setPieces.value?.watch(initialScene.value.id);
+  else if (!event && title && titleById.value.has(title)) {
+    void select(title, { fly: true, travel: false, silent: true });
   }
 }
 
@@ -895,6 +1074,29 @@ function onDocumentClick(event: MouseEvent) {
   )
     cluster.value = null;
 }
+
+// Nuxt hydrates a prerendered page with an empty query and restores it afterwards.
+watch(
+  () => route.query,
+  (value) => {
+    if (interacted.value || !Object.keys(value).length) return;
+    entry.value = readEntry(value);
+    era.value = entry.value.era ?? "all";
+    placeFilter.value = entry.value.place;
+    time.value = entryTime();
+    if (world.value && !entry.value.event) openEntry();
+  }
+);
+
+watch(
+  () => readEntry(route.query).event,
+  (event) => {
+    leaving = false;
+    if (event) return play(event);
+    entry.value = { ...entry.value, event };
+    setPieces.value?.close();
+  }
+);
 
 watch(
   () => route.query.title,
@@ -925,27 +1127,88 @@ onBeforeUnmount(() => {
   cancelAnimationFrame(playFrame);
   cancelAnimationFrame(travelFrame);
   clearTimeout(tourTimer);
+  clearTimeout(introTimer);
 });
 </script>
 
+<style lang="scss">
+@property --veil {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+</style>
+
 <style lang="scss" scoped>
+.home {
+  position: relative;
+}
+
 .map {
   --side-w: 360px;
   --panel-w: 400px;
+  --strip-w: clamp(168px, 16vw, 232px);
   --edge: 16px;
   --timeline-h: 136px;
   --side-room: calc(var(--side-w) + var(--edge) * 2);
-  position: absolute;
-  inset: 0;
+  position: relative;
+  height: 100dvh;
   overflow: hidden;
+  overflow: clip;
 
   :deep(.globe-overlay) {
-    mask-image: linear-gradient(
-      to bottom,
-      transparent calc(var(--header-h) - 6px),
-      #000 calc(var(--header-h) + 18px)
-    );
+    --veil: 0;
+    --intro-x: calc(var(--edge) + var(--strip-w) + 32px + 380px);
+    --intro-y: calc(100% - var(--timeline-h) - var(--edge) - 300px);
+    mask-image:
+      linear-gradient(
+        to bottom,
+        transparent calc(var(--header-h) - 6px),
+        #000 calc(var(--header-h) + 18px)
+      ),
+      linear-gradient(
+        to right,
+        rgb(0 0 0 / calc(1 - var(--veil))) var(--intro-x),
+        #000 calc(var(--intro-x) + 40px)
+      ),
+      linear-gradient(
+        to bottom,
+        #000 var(--intro-y),
+        rgb(0 0 0 / calc(1 - var(--veil))) calc(var(--intro-y) + 40px)
+      );
+    mask-composite: intersect, add, add;
+    transition: --veil 0.6s linear;
+
+    @include down($bp-md) {
+      --intro-y: calc(var(--header-h) + 136px);
+      mask-image:
+        linear-gradient(
+          to bottom,
+          transparent calc(var(--header-h) - 6px),
+          #000 calc(var(--header-h) + 18px)
+        ),
+        linear-gradient(
+          to bottom,
+          rgb(0 0 0 / calc(1 - var(--veil))) var(--intro-y),
+          #000 calc(var(--intro-y) + 32px)
+        );
+      mask-composite: intersect;
+    }
   }
+
+  &.has-intro :deep(.globe-overlay) {
+    --veil: 1;
+  }
+}
+
+.map__sheet,
+.map__peek {
+  display: contents;
+}
+
+.map__grip,
+.map__tabs {
+  display: none;
 }
 
 .map__side {
@@ -955,59 +1218,177 @@ onBeforeUnmount(() => {
   top: calc(var(--header-h) + 4px);
   bottom: var(--edge);
   width: var(--side-w);
+}
 
-  @include down($bp-md) {
-    left: 8px;
-    right: 8px;
-    top: auto;
-    bottom: calc(var(--timeline-h) + 8px);
-    width: auto;
-    height: min(62dvh, 520px);
-    transform: translateY(calc(100% + var(--timeline-h) + 20px));
-    transition: transform 0.45s $ease-out;
+.map__scenes {
+  position: absolute;
+  z-index: 18;
+  left: var(--edge);
+  top: calc(var(--header-h) + 56px);
+  bottom: calc(var(--timeline-h) + var(--edge) + 14px);
+  width: var(--strip-w);
 
-    .sheet-open & {
-      transform: none;
-    }
+  .map:not(.side-closed) & {
+    opacity: 0;
+    visibility: hidden;
   }
 }
 
-.map__sheet-toggle {
-  display: none;
+@include down($bp-md) {
+  .map .map__globe {
+    bottom: 176px;
+  }
 
-  @include down($bp-md) {
+  .map.has-panel .map__globe {
+    bottom: calc(min(72dvh, 640px) - var(--header-h) + 8px);
+  }
+
+  .map.is-cinematic .map__globe,
+  .map.is-touring .map__globe {
+    bottom: 0;
+  }
+
+  .map__sheet {
     position: absolute;
-    z-index: 21;
-    left: 50%;
-    bottom: calc(var(--timeline-h) + 16px);
-    translate: -50% 0;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    height: 40px;
-    padding: 0 16px;
-    border-radius: 999px;
-    @include panel(0.94);
-    font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    box-shadow: var(--shadow);
-    transition: bottom 0.45s $ease-out;
+    z-index: 25;
+    inset: auto 0 0;
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - var(--header-h) - 4px);
+    border-radius: 20px 20px 0 0;
+    @include panel(1);
+    border-width: 1px 0 0;
+    box-shadow: 0 -18px 50px -20px rgb(0 0 0 / 0.8);
+    transform: translate3d(0, calc(100% - 178px), 0);
+    transition: transform 0.5s $ease-out;
+    will-change: transform;
 
-    svg {
-      width: 16px;
-      height: 16px;
+    &.is-dragging {
+      transition: none;
+    }
+  }
+
+  .map__peek {
+    display: block;
+    flex: none;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .map__grip {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 24px;
+    touch-action: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 10px;
+      width: 44px;
+      height: 4px;
+      translate: -50% 0;
+      border-radius: 4px;
+      background: var(--line-strong);
+    }
+  }
+
+  .map__tabs {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 2px;
+    padding: 0 8px;
+    touch-action: none;
+  }
+
+  .map__tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 48px;
+    border-radius: 12px;
+    font-family: var(--font-display);
+    font-size: 1.04rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--muted);
+
+    .mono {
+      font-size: 0.72rem;
       color: var(--gold);
     }
 
-    .sheet-open & {
-      bottom: calc(var(--timeline-h) + min(62dvh, 520px) + 16px);
+    &[aria-pressed="true"] {
+      color: var(--text);
+
+      .sheet-open & {
+        background: rgb(236 230 214 / 0.08);
+      }
+    }
+  }
+
+  .map__tab--more svg {
+    width: 15px;
+    height: 15px;
+    color: var(--gold);
+  }
+
+  .map .map__scenes,
+  .map .map__side,
+  .map .map__corner {
+    position: static;
+    display: none;
+    flex: 1;
+    width: auto;
+    min-height: 0;
+    padding: 8px 14px calc(var(--sheet-rest, 0px) + 20px);
+    opacity: 1;
+    visibility: visible;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .map__side {
+    padding: 0 0 var(--sheet-rest, 0px);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: hidden;
+  }
+
+  .map .map__side {
+    background: none;
+  }
+
+  .map .pane-scenes .map__scenes,
+  .map .pane-titles .map__side,
+  .map .pane-legend .map__corner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .map__corner {
+    :deep(.legend),
+    :deep(.nations) {
+      flex: none;
+      width: 100%;
+      box-shadow: none;
     }
 
-    .has-panel & {
-      display: none;
+    :deep(.legend__body),
+    :deep(.nations__body) {
+      max-height: none;
     }
+  }
+
+  .map.has-panel .map__sheet,
+  .map.is-touring .map__sheet,
+  .map.is-cinematic .map__sheet {
+    visibility: hidden;
+    opacity: 0;
   }
 }
 
@@ -1077,22 +1458,14 @@ onBeforeUnmount(() => {
     }
   }
 
-  @media (max-width: 1405px) {
+  @media (min-width: 900px) and (max-width: 1405px) {
     .has-panel & {
       @include corner-row;
     }
   }
 
-  @media (max-width: 989px) {
+  @media (min-width: 900px) and (max-width: 989px) {
     @include corner-row;
-  }
-
-  @include down($bp-md) {
-    right: 8px;
-
-    .has-panel & {
-      display: none;
-    }
   }
 }
 
@@ -1107,8 +1480,8 @@ onBeforeUnmount(() => {
 
   .btn {
     @include panel(0.88);
-    width: 40px;
-    min-height: 40px;
+    width: 44px;
+    min-height: 44px;
 
     svg {
       width: 16px;
@@ -1132,23 +1505,19 @@ onBeforeUnmount(() => {
   right: var(--edge);
   bottom: var(--edge);
 
+  @include down($bp-md) {
+    position: static;
+    padding: 0 14px 4px;
+    border: 0;
+    box-shadow: none;
+  }
+
   .has-panel & {
     right: calc(var(--panel-w) + var(--edge) * 2);
   }
 
   @include down($bp-lg) {
     left: var(--edge);
-  }
-
-  @include down($bp-md) {
-    left: 8px;
-    right: 8px;
-    bottom: 8px;
-    padding: 10px 12px 10px;
-
-    .has-panel & {
-      display: none;
-    }
   }
 }
 
@@ -1260,12 +1629,12 @@ onBeforeUnmount(() => {
 
 .map.is-touring {
   .map__side,
+  .map__scenes,
   .map__side-toggle,
   .map__panel,
   .map__corner,
   .map__dispatch,
-  .map__sheet-toggle,
-  .map__hint,
+  .map__more,
   .map__timeline {
     opacity: 0;
     pointer-events: none;
@@ -1282,12 +1651,12 @@ onBeforeUnmount(() => {
 
 .map.is-cinematic {
   .map__side,
+  .map__scenes,
   .map__panel,
   .map__corner,
   .map__zoom,
   .map__dispatch,
-  .map__sheet-toggle,
-  .map__hint,
+  .map__more,
   .map__timeline {
     opacity: 0;
     pointer-events: none;
@@ -1295,10 +1664,10 @@ onBeforeUnmount(() => {
 }
 
 .map__side,
+.map__scenes,
 .map__panel,
 .map__corner,
 .map__zoom,
-.map__sheet-toggle,
 .map__timeline {
   transition:
     opacity 0.4s $ease-out,
@@ -1407,6 +1776,7 @@ onBeforeUnmount(() => {
     align-items: center;
     gap: 7px;
     min-height: 28px;
+    @include tap;
     padding: 3px 10px;
     border: 1px solid var(--line-strong);
     border-radius: 999px;
@@ -1572,26 +1942,105 @@ onBeforeUnmount(() => {
   }
 }
 
-.map__hint {
+.map__intro {
   position: absolute;
-  z-index: 10;
-  left: calc(50% + (var(--side-room) - var(--edge)) / 2);
-  bottom: calc(var(--timeline-h) + var(--edge) + 18px);
-  translate: -50% 0;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgb(11 12 9 / 0.6);
-  font-size: 0.78rem;
-  color: var(--muted);
-  white-space: nowrap;
+  z-index: 12;
+  left: calc(var(--edge) + var(--strip-w) + 32px);
+  bottom: calc(var(--timeline-h) + var(--edge) + 28px);
+  max-width: 460px;
   pointer-events: none;
-  transition: opacity 0.6s $ease-out;
+  text-shadow: 0 2px 24px rgb(8 9 7 / 0.9);
+  transition:
+    opacity 0.5s $ease-out,
+    transform 0.6s $ease-out;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -90px -120px -70px;
+    z-index: -1;
+    background: radial-gradient(
+      closest-side,
+      rgb(8 9 7 / 0.82) 30%,
+      transparent
+    );
+  }
 
   &.is-hidden {
     opacity: 0;
+    transform: translateY(12px);
   }
 
-  @include down($bp-lg) {
+  @media (max-width: 1279px) {
+    bottom: calc(var(--timeline-h) + var(--edge) + 74px);
+  }
+
+  @include down($bp-md) {
+    left: var(--gutter);
+    right: var(--gutter);
+    top: calc(var(--header-h) + 4px);
+    bottom: auto;
+    max-width: 320px;
+  }
+}
+
+.map__h1 {
+  font-size: clamp(1.8rem, 3.6vw, 3.3rem);
+  line-height: var(--lh-display);
+  text-transform: uppercase;
+  color: var(--paper);
+}
+
+.map__lead {
+  margin-top: 10px;
+  max-width: 34ch;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--text);
+
+  @include down($bp-md) {
+    max-width: 46ch;
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+}
+
+.map__more {
+  position: absolute;
+  z-index: 19;
+  left: 50%;
+  bottom: calc(var(--timeline-h) + var(--edge) + 10px);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px 0 14px;
+  translate: -50% 0;
+  border-radius: 999px;
+  @include panel(0.88);
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--paper);
+  transition:
+    opacity 0.4s $ease-out,
+    background-color 0.2s $ease-out;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    color: var(--gold);
+  }
+
+  &:hover {
+    background: rgb(38 42 29 / 0.96);
+  }
+
+  .has-panel & {
+    display: none;
+  }
+
+  @include down($bp-md) {
     display: none;
   }
 }

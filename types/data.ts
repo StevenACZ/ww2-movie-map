@@ -140,6 +140,7 @@ export interface HistoricalEvent {
   place?: Localized;
   wikipediaEn: string;
   wikipediaEs?: string;
+  sources?: string[];
   /** Milestones that anchor the timeline and the globe scrubber. */
   major?: boolean;
 }

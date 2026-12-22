@@ -274,7 +274,7 @@ export function eraPlaces(era: Era, locale: Locale): PlaceSummary[] {
     }))
     .filter((p) => p.count > 0)
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
-    .slice(0, 12);
+    .slice(0, 18);
 }
 
 export function placeDetail(

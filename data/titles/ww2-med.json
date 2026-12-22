@@ -1759,7 +1759,6 @@
       "title": "Catch-22",
       "titleEs": "Catch-22",
       "year": 2019,
-      "endYear": 2019,
       "seasons": 1,
       "era": "ww2",
       "period": {
@@ -2833,6 +2832,143 @@
           "history": {
             "en": "Four battles were needed between January and May 1944 before Polish troops raised their flag over the ruins of Monte Cassino on 18 May.",
             "es": "Hicieron falta cuatro batallas entre enero y mayo de 1944 hasta que las tropas polacas izaron su bandera sobre las ruinas de Montecassino el 18 de mayo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-night-of-the-shooting-stars-1982",
+      "kind": "film",
+      "title": "The Night of the Shooting Stars",
+      "titleEs": "La noche de San Lorenzo",
+      "originalTitle": "La notte di San Lorenzo",
+      "year": 1982,
+      "era": "ww2",
+      "period": {
+        "start": "1944-07",
+        "end": "1944-08"
+      },
+      "theaters": ["mediterranean"],
+      "tags": ["home-front", "resistance"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the Special Grand Prix of the Jury at Cannes in 1982.",
+        "es": "Ganó el Gran Premio Especial del Jurado en Cannes en 1982."
+      },
+      "directors": ["Paolo Taviani", "Vittorio Taviani"],
+      "countries": ["IT"],
+      "languages": ["it"],
+      "ids": {
+        "tmdb": 42130,
+        "tmdbType": "movie",
+        "imdb": "tt0084422",
+        "wikidata": "Q928941"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/The_Night_of_the_Shooting_Stars",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/La_Notte_di_San_Lorenzo"
+      },
+      "synopsis": {
+        "en": "The Germans order the people of a Tuscan town to gather in the cathedral. Half obey. The other half leave at night, dressed in black, to look for the Americans, and a girl of six remembers it as an adventure.",
+        "es": "Los alemanes ordenan a la gente de un pueblo toscano que se reúna en la catedral. La mitad obedece. La otra mitad se marcha de noche, vestida de negro, a buscar a los estadounidenses, y una niña de seis años lo recuerda como una aventura."
+      },
+      "history": {
+        "en": [
+          "Paolo and Vittorio Taviani were born in San Miniato, where 55 people died in the cathedral on 22 July 1944. A plaque accused the Germans for sixty years, until later research concluded that the shell had been American.",
+          "After the armistice of September 1943 Italy had two governments and a civil war. In the summer of 1944 the front crossed Tuscany, and Germans and fascists killed thousands of civilians as they withdrew."
+        ],
+        "es": [
+          "Paolo y Vittorio Taviani nacieron en San Miniato, donde murieron 55 personas en la catedral el 22 de julio de 1944. Una placa acusó a los alemanes durante sesenta años, hasta que investigaciones posteriores concluyeron que el proyectil había sido estadounidense.",
+          "Tras el armisticio de septiembre de 1943, Italia tuvo dos gobiernos y una guerra civil. En el verano de 1944 el frente cruzó la Toscana, y alemanes y fascistas mataron a miles de civiles en su retirada."
+        ]
+      },
+      "journey": [
+        {
+          "place": "san-miniato",
+          "name": {
+            "en": "San Miniato, Tuscany",
+            "es": "San Miniato, Toscana"
+          },
+          "coordinates": [10.85, 43.68],
+          "date": "1944-07-22",
+          "kind": "home",
+          "primary": true,
+          "story": {
+            "en": "Those who left stop on a hill at three o'clock to hear their houses blow up, and hear something else.",
+            "es": "Los que se fueron se detienen en una colina a las tres para oír cómo vuelan sus casas, y oyen otra cosa."
+          }
+        },
+        {
+          "place": "tuscan-wheat-field",
+          "name": {
+            "en": "Wheat fields in the lower Arno valley",
+            "es": "Trigales del valle bajo del Arno"
+          },
+          "coordinates": [10.98, 43.62],
+          "date": "1944-08",
+          "kind": "battle",
+          "story": {
+            "en": "Partisans and Blackshirts who know each other by name fight on their knees among the ears of wheat.",
+            "es": "Partisanos y camisas negras que se conocen por el nombre pelean de rodillas entre las espigas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinema-aspirins-and-vultures-2005",
+      "kind": "film",
+      "title": "Cinema, Aspirins and Vultures",
+      "titleEs": "Cine, aspirinas y buitres",
+      "originalTitle": "Cinema, Aspirinas e Urubus",
+      "year": 2005,
+      "era": "ww2",
+      "period": {
+        "start": "1942",
+        "end": "1942-08"
+      },
+      "theaters": ["americas"],
+      "tags": ["home-front"],
+      "gold": false,
+      "directors": ["Marcelo Gomes"],
+      "countries": ["BR"],
+      "languages": ["pt"],
+      "ids": {
+        "tmdb": 43420,
+        "tmdbType": "movie",
+        "imdb": "tt0373760",
+        "wikidata": "Q3284549"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Cinema,_Aspirins_and_Vultures"
+      },
+      "synopsis": {
+        "en": "Johann drives a truck through the dry backlands of Brazil, showing films to people who have never seen one and selling them aspirin. Ranulpho wants to reach Rio. In August the radio says that the German is now an enemy.",
+        "es": "Johann recorre en camión las tierras secas de Brasil, proyecta películas a gente que nunca ha visto una y le vende aspirinas. Ranulpho quiere llegar a Río. En agosto la radio dice que el alemán ahora es un enemigo."
+      },
+      "history": {
+        "en": [
+          "Director Marcelo Gomes began with the stories of a great-uncle who had travelled with a German aspirin seller. The film was shown at Cannes in 2005, and Brazil sent it to the Academy Awards.",
+          "In a few days of August 1942 the submarine U-507 sank six vessels off Brazil and killed about 600 people. Crowds attacked German shops, and on 22 August the country entered the war. Thousands of men from the dry northeast were sent to the Amazon to tap rubber for the Allies."
+        ],
+        "es": [
+          "El director Marcelo Gomes partió de los relatos de un tío abuelo que había viajado con un vendedor alemán de aspirinas. La película se presentó en Cannes en 2005, y Brasil la envió a los Óscar.",
+          "En pocos días de agosto de 1942, el submarino U-507 hundió seis embarcaciones frente a Brasil y mató a unas 600 personas. La multitud atacó comercios alemanes, y el 22 de agosto el país entró en la guerra. A miles de hombres del noreste seco los enviaron a la Amazonia a extraer caucho para los Aliados."
+        ]
+      },
+      "journey": [
+        {
+          "place": "paraiba-sertao",
+          "name": {
+            "en": "Backlands of northeastern Brazil",
+            "es": "Sertón del noreste de Brasil"
+          },
+          "coordinates": [-37.3, -7.0],
+          "date": "1942",
+          "kind": "journey",
+          "primary": true,
+          "story": {
+            "en": "A sheet between two poles, a generator, and a village sees snow and the sea for the first time.",
+            "es": "Una sábana entre dos palos, un generador, y un pueblo ve por primera vez la nieve y el mar."
           }
         }
       ]

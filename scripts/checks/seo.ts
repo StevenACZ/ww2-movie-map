@@ -1,11 +1,21 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { Locale, PlacesFile, TitlesFile } from "../../types/data";
+import { isPlayable, PAUSED_SCENES } from "../../shared/utils/scenes";
+import type {
+  EventsFile,
+  Locale,
+  Localized,
+  PlacesFile,
+  TitlesFile,
+} from "../../types/data";
 
 const ROOT = join(import.meta.dir, "..", "..");
 const DIST = join(ROOT, "dist/public");
 const SITE = "https://ww2.stevenacz.com";
 const TITLE_MAX = 60;
+const DESCRIPTION_MAX = 160;
+const PLURAL_FOR_ONE =
+  /(?<![\w.,])1 (places|titles|films|events|seasons|lugares|títulos|películas|eventos|temporadas)\b/;
 const MIN_TIMELINE_PLACES = 30;
 const MIN_ERA_PLACES = 8;
 const LINKED_PLACES = ["dunkirk", "stalingrad", "moscow", "new-york"];
@@ -18,6 +28,32 @@ const { places } = readJson<PlacesFile>("data/places.json");
 const titles = readdirSync(join(ROOT, "data/titles"))
   .filter((file) => file.endsWith(".json") && !file.startsWith("._"))
   .flatMap((file) => readJson<TitlesFile>(`data/titles/${file}`).titles);
+
+const sceneIds = [
+  ...readFileSync(
+    join(ROOT, "app/globe/setpieces/catalog.ts"),
+    "utf8"
+  ).matchAll(/\n    id: "([a-z0-9-]+)",/g),
+].map((match) => match[1]!);
+
+const answers =
+  readJson<{ id: string; q: Localized; a: Localized; links: string[] }[]>(
+    "data/answers.json"
+  );
+const inScene = new Set(
+  answers.find(({ id }) => id === "which-events")?.links ?? []
+);
+for (const id of sceneIds) {
+  if (inScene.has(`/events/${id}/`) !== isPlayable(id))
+    errors.push(
+      `data/answers.json: which-events ${isPlayable(id) ? "does not name" : "offers the paused"} ${id}`
+    );
+  const retired = existsSync(join(ROOT, `app/globe/setpieces/scenes/${id}.ts`));
+  if (retired === isPlayable(id))
+    errors.push(
+      `shared/utils/scenes.ts: ${id} ${retired ? "runs on the retired engine, so it goes in" : "has its new scene, so it leaves"} PAUSED_SCENES`
+    );
+}
 
 const prefix = (locale: Locale) => (locale === "es" ? "/es" : "");
 const decode = (text: string) =>
@@ -43,6 +79,15 @@ const headingsOf = (html: string) =>
     level: match[1]!,
     text: decode(match[2]!),
   }));
+const journeyPlaces = (html: string) =>
+  new Set(
+    [...html.matchAll(/<h3 class="stop__name"[^>]*>([\s\S]*?)<\/h3>/g)].map(
+      (match) =>
+        decode(
+          match[1]!.replace(/<span class="visually-hidden"[\s\S]*?<\/span>/, "")
+        )
+    )
+  ).size;
 const placeLinks = (html: string, locale: Locale) =>
   new Set(
     [...html.matchAll(/<a\b[^>]*\bhref="([^"?#]+)"/g)]
@@ -57,6 +102,7 @@ if (!existsSync(join(DIST, "index.html"))) {
   process.exit(1);
 }
 
+const llms = readFileSync(join(DIST, "llms.txt"), "utf8");
 const lines: string[] = [];
 for (const locale of LOCALES) {
   const base = prefix(locale);
@@ -68,6 +114,9 @@ for (const locale of LOCALES) {
     .sort();
   const pages = [
     "/",
+    "/events/",
+    ...sceneIds.map((id) => `/events/${id}/`),
+    "/curiosities/",
     "/films/",
     "/timeline/",
     "/about/",
@@ -93,6 +142,23 @@ for (const locale of LOCALES) {
     if (!title) errors.push(`${path}: missing title`);
     if (title.length > TITLE_MAX && title !== bareNames.get(path))
       errors.push(`${path}: title has ${title.length} characters: ${title}`);
+    const description = descriptionOf(html);
+    if (!description || description.length > DESCRIPTION_MAX)
+      errors.push(`${path}: description has ${description.length} characters`);
+    const h1 = headingsOf(html).filter(({ level }) => level === "1").length;
+    if (h1 !== 1) errors.push(`${path}: ${h1} h1 headings`);
+    const plural = PLURAL_FOR_ONE.exec(html)?.[0];
+    if (plural) errors.push(`${path}: says "${plural}"`);
+    if (
+      locale === "es" &&
+      />\s*(Foto: )?(Public domain|Unknown author)/.test(html)
+    )
+      errors.push(`${path}: photo credit in English`);
+    if (/"@type":"(Event|VideoObject)"/.test(html))
+      errors.push(`${path}: structured data the page cannot back`);
+    for (const id of PAUSED_SCENES)
+      if (html.includes(`?event=${id}"`))
+        errors.push(`${path}: plays the paused scene ${id}`);
     if (seen.has(title))
       errors.push(`${path}: same title as ${seen.get(title)}: ${title}`);
     seen.set(title, path);
@@ -101,6 +167,72 @@ for (const locale of LOCALES) {
     if (!html.includes(`<link rel="canonical" href="${SITE}${path}"`))
       errors.push(`${path}: canonical does not match the page`);
   }
+
+  const [, onePlace, manyPlaces] = readJson<{
+    title: { journeyIntro: string };
+  }>(`i18n/locales/${locale}.json`).title.journeyIntro.split(" | ");
+  for (const { id } of titles) {
+    const path = `${base}/films/${id}/`;
+    const html = read(path);
+    const count = journeyPlaces(html);
+    const intro = (count === 1 ? onePlace : manyPlaces)!.replace(
+      "{n}",
+      String(count)
+    );
+    if (!count || !decode(html).includes(intro))
+      errors.push(`${path}: lists ${count} places and does not say "${intro}"`);
+  }
+
+  const answersPage = decode(read(`${base}/events/`));
+  for (const { id, q, a } of answers)
+    if (
+      !answersPage.includes(decode(q[locale])) ||
+      !answersPage.includes(decode(a[locale]))
+    )
+      errors.push(`${base}/events/: the answer ${id} is not on the page`);
+  const { see } = readJson<{ scenes: { see: Record<string, string> } }>(
+    `i18n/locales/${locale}.events.json`
+  ).scenes;
+  for (const id of sceneIds) {
+    const path = `${base}/events/${id}/`;
+    const html = read(path);
+    if (isPlayable(id)) {
+      if (!see[id] || !decode(html).includes(decode(see[id])))
+        errors.push(`${path}: does not say what the scene shows`);
+      if (!html.includes('"@type":"LearningResource"'))
+        errors.push(`${path}: no LearningResource`);
+    } else if (
+      html.includes('"@type":"LearningResource"') ||
+      / (in|en) 3D\b/.test(titleOf(html) + descriptionOf(html))
+    )
+      errors.push(`${path}: offers a paused scene`);
+    for (const other of sceneIds)
+      if (other !== id && !html.includes(`href="${base}/events/${other}/"`))
+        errors.push(`${path}: no link to the ${other} event`);
+    const image = html.match(
+      /<meta property="og:image" content="([^"]+)"/
+    )?.[1];
+    if (
+      !image?.startsWith(`${SITE}/img/social/${id}-`) ||
+      !image.endsWith(".jpg") ||
+      !existsSync(join(DIST, image.slice(SITE.length)))
+    )
+      errors.push(
+        `${path}: no social image of its own (bun scripts/images/social.ts)`
+      );
+    if (!llms.includes(`(${SITE}${path})`))
+      errors.push(`llms.txt: no link to ${path}`);
+  }
+
+  const home = read(`${base}/`);
+  for (const id of sceneIds) {
+    const target = `href="${base}/events/${id}/"`;
+    for (const source of ["/", "/events/"])
+      if (!read(`${base}${source}`).includes(target))
+        errors.push(`${base}${source}: no link to the ${id} event`);
+  }
+  if (headingsOf(home).filter(({ level }) => level === "2").length < 5)
+    errors.push(`${base}/: fewer than 5 sections under the map`);
 
   for (const id of placeIds) {
     const path = `${base}/places/${id}/`;
@@ -145,8 +277,6 @@ for (const locale of LOCALES) {
   const eras = ["ww1", "interwar", "ww2"].map((era) => {
     const html = read(`${base}/era/${era}/`);
     const links = placeLinks(html, locale);
-    if (/>\s*1 (titles|títulos)\b/.test(html))
-      errors.push(`${base}/era/${era}/: plural count for one title`);
     if (links.size < MIN_ERA_PLACES)
       errors.push(`${base}/era/${era}/: only ${links.size} place links`);
     return links;
@@ -196,6 +326,8 @@ for (const locale of LOCALES) {
       errors.push(`${locale} sitemap: missing ${path}`);
       continue;
     }
+    if (!/<lastmod>\d{4}-\d{2}-\d{2}/.test(entry))
+      errors.push(`${locale} sitemap: ${path} has no lastmod`);
     const neutral = path.slice(base.length);
     for (const url of [`${SITE}${neutral}`, `${SITE}/es${neutral}`])
       if (!entry.includes(`href="${url}"`))
@@ -218,6 +350,39 @@ for (const [what, pattern] of [
   ["Spanish home link", /<a\b[^>]*href="\/es\/"/],
 ] as const)
   if (!pattern.test(notFound)) errors.push(`404.html: missing ${what}`);
+
+const { events } = readJson<EventsFile>("data/events.json");
+const films = titles.filter(({ kind }) => kind === "film").length;
+const inEra = (era: string) => titles.filter((t) => t.era === era).length;
+for (const [file, phrases] of Object.entries({
+  "dist/public/llms.txt": [
+    `${titles.length} titles: ${films} films and ${titles.length - films} series`,
+    `Timeline of ${events.length} historical events`,
+    ...answers.map(({ a }) => a.en),
+  ],
+  "data/answers.json": [
+    `There are ${titles.length} films and series`,
+    `Hay ${titles.length} películas y series`,
+    `${inEra("ww1")} films and series set in the First World War, ${inEra("interwar")} in the interwar years and ${inEra("ww2")} in the Second`,
+    `${inEra("ww1")} películas y series de la Primera Guerra Mundial, ${inEra("interwar")} de entreguerras y ${inEra("ww2")} de la Segunda`,
+  ],
+  "README.md": [
+    `**${titles.length} films and series**`,
+    `films_and_series-${titles.length}-`,
+  ],
+  "README.es.md": [
+    `**${titles.length} películas y series**`,
+    `pel%C3%ADculas_y_series-${titles.length}-`,
+  ],
+  "AGENTS.md": [`${titles.length} films and series`],
+})) {
+  const text = readFileSync(join(ROOT, file), "utf8")
+    .replace(/^> /gm, "")
+    .replace(/\s+/g, " ");
+  for (const phrase of phrases)
+    if (!text.includes(phrase.replace(/\s+/g, " ")))
+      errors.push(`${file}: the data now says "${phrase}"`);
+}
 
 if (process.argv.includes("--places")) console.log(lines.join("\n"));
 if (errors.length) {

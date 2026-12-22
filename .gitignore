@@ -63,5 +63,11 @@ ehthumbs.db
 .pnpm-store/
 
 # Local documentation
-docs/
 Docs/
+!docs/
+docs/*
+!docs/development.md
+!docs/images/
+docs/images/*
+!docs/images/preview.webp
+!docs/images/icon.svg

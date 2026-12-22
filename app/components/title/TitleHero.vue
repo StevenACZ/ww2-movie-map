@@ -40,7 +40,7 @@
         </ol>
       </nav>
 
-      <div class="hero__poster">
+      <div class="hero__poster" data-morph="poster">
         <TitlePoster
           :path="film.poster"
           :title="film.title"
@@ -59,10 +59,11 @@
           <span v-if="film.gold" class="gold-badge"
             ><Icon name="medal" />{{ t("gold.label") }}</span
           >
-          <span class="eyebrow"
-            >{{ t(`era.${film.era}`) }} · {{ t(`kind.${film.kind}`) }} ·
-            {{ years }}</span
-          >
+          <span class="hero__kind facts">
+            <span>{{ t(`era.${film.era}`) }}</span>
+            <span>{{ t(`kind.${film.kind}`) }}</span>
+            <span>{{ years }}</span>
+          </span>
         </p>
         <h1 class="hero__title">{{ film.title }}</h1>
         <p v-if="secondary" class="hero__alt">{{ secondary }}</p>
@@ -175,7 +176,7 @@ const secondary = computed(() => {
   const names = [props.film.altTitle, props.film.originalTitle].filter(
     (name): name is string => !!name && name !== props.film.title
   );
-  return [...new Set(names)].join(" · ");
+  return [...new Set(names)].join(", ");
 });
 
 const backdropSrcset = computed(() =>
@@ -254,7 +255,7 @@ function playTrailer() {
   max-width: 120%;
   font-size: clamp(7rem, 24vw, 22rem);
   font-weight: 800;
-  line-height: 0.8;
+  line-height: var(--lh-display);
   text-align: right;
   text-transform: uppercase;
   color: var(--paper);
@@ -337,6 +338,7 @@ function playTrailer() {
 }
 
 .hero__poster {
+  view-transition-name: poster;
   width: 170px;
   box-shadow:
     0 0 0 1px var(--line-strong),
@@ -415,19 +417,21 @@ function playTrailer() {
 
   li {
     display: inline-flex;
-    align-items: center;
-    flex-wrap: wrap;
+    align-items: baseline;
     gap: 6px;
   }
 
   svg {
+    flex: none;
     width: 15px;
     height: 15px;
+    translate: 0 2px;
     color: var(--muted);
   }
 }
 
 .hero__meta-label {
+  flex: none;
   @include eyebrow;
   font-size: 0.66rem;
   color: var(--faint);
@@ -496,6 +500,45 @@ function playTrailer() {
   padding-top: 6px;
 }
 
+@include down($bp-md) {
+  .hero__inner {
+    grid-template: auto auto auto 1fr / 124px minmax(0, 1fr);
+    gap: 14px 18px;
+  }
+
+  .hero__poster {
+    grid-area: 2 / 1 / span 3;
+    width: 124px;
+    align-self: start;
+  }
+
+  .hero__copy {
+    display: contents;
+
+    > .hero__eyebrow,
+    > .hero__title,
+    > .hero__alt,
+    > * {
+      grid-column: 1 / -1;
+      margin-top: 0;
+    }
+
+    > .hero__eyebrow,
+    > .hero__title,
+    > .hero__alt {
+      grid-column: 2;
+    }
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 9.4vw, 3.4rem);
+  }
+
+  .hero__alt {
+    align-self: start;
+  }
+}
+
 @keyframes hero-zoom {
   from {
     transform: scale(1.08);
@@ -529,5 +572,10 @@ function playTrailer() {
     opacity: 1;
     transform: none;
   }
+}
+
+.hero__kind {
+  font-size: 0.95rem;
+  color: var(--gold-2);
 }
 </style>
