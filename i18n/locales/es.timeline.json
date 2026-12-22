@@ -1,8 +1,12 @@
 {
   "timelinePage": {
     "eyebrow": "Crónica de un mundo en guerra",
-    "stats": "{events} hechos · {films} películas y series",
+    "stats": "{events} hechos y {films} películas y series",
     "turningPoint": "Punto de inflexión",
-    "commons": "Wikimedia Commons"
+    "commons": "Wikimedia Commons",
+    "years": "Ir a un año",
+    "details": "Más sobre {title}",
+    "unknownAuthor": "Autor desconocido",
+    "publicDomain": "Dominio público"
   }
 }

@@ -1,8 +1,7 @@
 <template>
   <section class="side" :aria-label="t('map.list')">
     <header class="side__head">
-      <p class="eyebrow">{{ t("site.tagline") }}</p>
-      <h1 class="side__title">{{ t("map.title") }}</h1>
+      <h2 class="side__title">{{ t("site.tagline") }}</h2>
       <p class="side__intro">{{ t("map.intro") }}</p>
     </header>
 
@@ -72,8 +71,12 @@
     </div>
 
     <div class="side__meta">
-      <p class="mono" aria-live="polite">
-        {{ t("map.results", { n: titles.length }) }}
+      <p aria-live="polite">
+        {{
+          loading
+            ? t("home.listLoading")
+            : t("map.results", { n: titles.length })
+        }}
       </p>
       <button
         v-if="filtered"
@@ -109,15 +112,12 @@
           />
           <span class="item__body">
             <span class="item__title">{{ title.title }}</span>
-            <span class="item__meta mono">
-              {{
+            <span class="item__meta">
+              <span>{{
                 title.endYear ? `${title.year}–${title.endYear}` : title.year
-              }}
-              ·
-              {{ t(`era.short.${title.era}`) }}
-              <template v-if="title.kind === 'series'">
-                · {{ t("kind.series") }}</template
-              >
+              }}</span>
+              <span>{{ t(`era.short.${title.era}`) }}</span>
+              <span v-if="title.kind === 'series'">{{ t("kind.series") }}</span>
             </span>
             <span class="item__place">{{ placeOf(title) }}</span>
           </span>
@@ -130,7 +130,10 @@
         class="side__more"
         aria-hidden="true"
       />
-      <li v-if="!titles.length" class="side__empty">
+      <template v-if="loading">
+        <li v-for="n in 7" :key="n" class="side__ghost" aria-hidden="true" />
+      </template>
+      <li v-else-if="!titles.length" class="side__empty">
         <p>{{ t("map.noResults") }}</p>
         <button type="button" class="btn btn--ghost" @click="$emit('reset')">
           {{ t("map.clear") }}
@@ -152,6 +155,7 @@ const props = defineProps<{
   goldOnly: boolean;
   selected: string | null;
   filtered: boolean;
+  loading?: boolean;
   placeLabel?: string;
 }>();
 
@@ -292,6 +296,7 @@ function placeOf(title: TitleCard) {
   place-items: center;
   width: 28px;
   height: 28px;
+  @include tap;
   border-radius: 50%;
   color: var(--muted);
 
@@ -312,6 +317,7 @@ function placeOf(title: TitleCard) {
 
   .chip {
     min-height: 30px;
+    @include tap;
     font-size: 0.8rem;
   }
 }
@@ -339,6 +345,7 @@ function placeOf(title: TitleCard) {
     place-items: center;
     width: 26px;
     height: 26px;
+    @include tap;
     margin-left: auto;
     border-radius: 50%;
 
@@ -439,9 +446,12 @@ function placeOf(title: TitleCard) {
 }
 
 .item__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
   margin-top: 2px;
-  font-size: 0.68rem;
-  color: var(--faint);
+  font-size: 0.78rem;
+  color: var(--muted);
 }
 
 .item__place {
@@ -461,6 +471,23 @@ function placeOf(title: TitleCard) {
 
 .side__more {
   height: 1px;
+}
+
+.side__ghost {
+  height: 74px;
+  margin: 6px 0;
+  border-radius: 10px;
+  background: rgb(236 230 214 / 0.05);
+
+  @include motion {
+    animation: ghost 1.4s $ease-in-out infinite alternate;
+  }
+}
+
+@keyframes ghost {
+  to {
+    opacity: 0.4;
+  }
 }
 
 .side__empty {

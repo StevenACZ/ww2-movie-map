@@ -236,6 +236,7 @@ const hatch = (key: NationGroup) => swatch(status(key), "side")[1];
   gap: 7px;
   width: 100%;
   min-height: 28px;
+  @include tap;
   padding: 3px 4px;
   border-radius: 6px;
   font-size: 0.76rem;

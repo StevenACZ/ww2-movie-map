@@ -170,12 +170,12 @@ const credits = computed(() => [
     license: "GPL-3.0",
   },
   {
-    name: "Wikipedia · Wikidata",
+    name: "Wikipedia, Wikidata",
     role: t("aboutPage.credits.wiki"),
     license: "CC BY-SA",
   },
   {
-    name: "Big Shoulders · Inter · JetBrains Mono",
+    name: "Big Shoulders, Inter, JetBrains Mono",
     role: t("aboutPage.credits.fonts"),
     license: "OFL",
   },
@@ -189,14 +189,14 @@ const credits = computed(() => [
     role: t("aboutPage.credits.sounds"),
     url: "https://freesound.org",
     note: t("aboutPage.credits.soundsNote"),
-    license: "CC0 · CC BY 4.0",
+    license: "CC0, CC BY 4.0",
   },
   {
     name: "Wikimedia Commons",
     role: t("aboutPage.credits.flags"),
     url: "https://commons.wikimedia.org",
     note: t("aboutPage.credits.flagsNote"),
-    license: "Public domain · CC BY-SA",
+    license: `${t("timelinePage.publicDomain")}, CC BY-SA`,
   },
 ]);
 
@@ -205,7 +205,7 @@ usePageSeo(() => {
   return {
     path: "/about",
     title: t("about.title"),
-    description: t("about.intro"),
+    description: t("about.description"),
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -213,7 +213,7 @@ usePageSeo(() => {
         "@id": `${absoluteUrl("/about", current)}#page`,
         url: absoluteUrl("/about", current),
         name: t("about.title"),
-        description: t("about.intro"),
+        description: t("about.description"),
         inLanguage: current,
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: { "@id": `${SITE_URL}/#website` },
@@ -230,7 +230,7 @@ usePageSeo(() => {
 
 <style lang="scss" scoped>
 .about {
-  padding-top: clamp(24px, 6vw, 72px);
+  padding-block: clamp(24px, 6vw, 72px) clamp(40px, 6vw, 80px);
 }
 
 .hero {
@@ -251,7 +251,7 @@ usePageSeo(() => {
   margin: 14px 0 22px;
   font-size: clamp(4.2rem, 16vw, 11rem);
   font-weight: 800;
-  line-height: 0.82;
+  line-height: var(--lh-display);
   text-transform: uppercase;
   color: var(--paper);
 }
@@ -400,7 +400,7 @@ section + section {
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 4.4vw, 2.4rem);
   font-weight: 800;
-  line-height: 1.05;
+  line-height: var(--lh-display);
   text-transform: uppercase;
   overflow-wrap: anywhere;
 

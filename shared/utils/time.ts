@@ -59,6 +59,31 @@ export function formatDate(date: string, locale: string): string {
     : `${month} ${Number(d)}, ${y}`;
 }
 
+export function formatRange(
+  start: string,
+  end: string | undefined,
+  locale: string
+): string {
+  if (!end) return formatDate(start, locale);
+  const [y1, m1, d1] = start.split("-");
+  const [y2, m2, d2] = end.split("-");
+  if (y1 !== y2 || !m1 || !m2)
+    return `${formatDate(start, locale)} – ${formatDate(end, locale)}`;
+  const names = MONTHS[locale] ?? MONTHS.en!;
+  const day = (m: string, d?: string) => {
+    const month = names[Number(m) - 1];
+    if (!d) return month;
+    return locale === "es" ? `${Number(d)} ${month}` : `${month} ${Number(d)}`;
+  };
+  const first =
+    m1 === m2 && d1 && locale === "es" ? String(Number(d1)) : day(m1, d1);
+  const last =
+    m1 === m2 && d2 && locale !== "es" ? String(Number(d2)) : day(m2, d2);
+  const year = locale === "es" || !d2 ? ` ${y2}` : `, ${y2}`;
+  const dash = m1 === m2 && d1 && d2 ? "–" : " – ";
+  return `${first}${dash}${last}${year}`;
+}
+
 export const ERA_RANGES = {
   ww1: [toMonths("1914-06-28"), toMonths("1918-11-11")],
   interwar: [toMonths("1918-11-11"), toMonths("1939-09-01")],

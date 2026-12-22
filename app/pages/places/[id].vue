@@ -57,6 +57,8 @@
       </div>
     </section>
 
+    <SceneSection :scenes="scenes" label="here" />
+
     <section class="place__section container" aria-labelledby="place-titles">
       <h2 id="place-titles" class="place__h2">
         {{ t("places.setHere", inPlace) }}
@@ -101,6 +103,8 @@
       </ol>
     </section>
 
+    <ShortRail :shorts="shorts" />
+
     <section
       v-if="place.nearby.length"
       class="place__section container"
@@ -139,6 +143,15 @@ if (!place.value) {
     fatal: true,
   });
 }
+
+const { scenesNear } = useScenes();
+const { shortsAbout } = useShorts();
+const scenes = computed(() =>
+  place.value ? scenesNear(place.value.coordinates) : []
+);
+const shorts = computed(() =>
+  shortsAbout([id, ...(place.value?.events.map((event) => event.id) ?? [])])
+);
 
 const inPlace = computed(() => ({
   preposition: place.value?.preposition ?? "in",
@@ -301,7 +314,7 @@ usePageSeo(() => {
   max-width: 100%;
   font-size: clamp(3.4rem, 1.6rem + 9vw, 9.5rem);
   font-weight: 800;
-  line-height: 0.86;
+  line-height: var(--lh-display);
   text-transform: uppercase;
   color: var(--paper);
   overflow-wrap: anywhere;

@@ -46,7 +46,7 @@
         <p>{{ t("watch.none", { region: regionName(region) }) }}</p>
         <a
           class="btn"
-          :href="`https://www.justwatch.com/${region.toLowerCase()}/search?q=${encodeURIComponent(title)}`"
+          :href="justWatchSearch(region, title)"
           target="_blank"
           rel="noopener"
         >

@@ -17,7 +17,8 @@ useHead(() => ({
     jsonLdScript(
       siteGraph(
         locale.value as Locale,
-        t("site.description", { count: config.public.titleCount })
+        t("site.description", { count: config.public.titleCount }),
+        [t("home.leadScenes"), t("home.scenesIntro"), t("map.intro")]
       )
     ),
   ],

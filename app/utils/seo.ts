@@ -1,10 +1,11 @@
 import type { Locale } from "~~/types/data";
+import type { Scene } from "~/composables/useScenes";
 
 export const SITE_URL = "https://ww2.stevenacz.com";
 export const SITE_NAME = "WW2 Film Map";
 export const SEO_TITLE_MAX = 60;
 export const AUTHOR = "Steven Coaila Zaa";
-export const OG_IMAGE = `${SITE_URL}/og-image-20260926.png`;
+export const OG_IMAGE = `${SITE_URL}/og-image-20261222.jpg`;
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 export const INDEXABLE_ROBOTS =
@@ -45,7 +46,11 @@ export function jsonLdScript(graph: unknown) {
   } as const;
 }
 
-export function siteGraph(locale: Locale, description: string) {
+export function siteGraph(
+  locale: Locale,
+  description: string,
+  features: string[]
+) {
   const home = absoluteUrl("/", locale);
   return {
     "@context": "https://schema.org",
@@ -81,10 +86,40 @@ export function siteGraph(locale: Locale, description: string) {
         operatingSystem: "Any",
         browserRequirements: "Requires WebGL for the 3D globe",
         inLanguage: locale,
+        isAccessibleForFree: true,
+        featureList: features,
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         isPartOf: { "@id": `${SITE_URL}/#website` },
       },
     ],
+  };
+}
+
+export function socialImage(scene: Scene) {
+  return scene.social
+    ? {
+        image: `${SITE_URL}${scene.social}`,
+        imageAlt: scene.title,
+        imageWidth: OG_IMAGE_WIDTH,
+        imageHeight: OG_IMAGE_HEIGHT,
+      }
+    : {};
+}
+
+export function sceneResource(scene: Scene, locale: Locale, kind: string) {
+  return {
+    "@type": "LearningResource",
+    "@id": `${absoluteUrl(`/events/${scene.id}`, locale)}#scene`,
+    name: scene.title,
+    description: [scene.teaser, scene.see].filter(Boolean).join(" "),
+    url: absoluteUrl(`/events/${scene.id}`, locale),
+    learningResourceType: kind,
+    interactivityType: "mixed",
+    isAccessibleForFree: true,
+    inLanguage: locale,
+    timeRequired: `PT${scene.duration}S`,
+    temporalCoverage: scene.date,
+    ...(scene.social ? { image: `${SITE_URL}${scene.social}` } : {}),
   };
 }
 

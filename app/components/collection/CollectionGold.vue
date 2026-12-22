@@ -36,11 +36,10 @@
       </div>
     </div>
     <ul :id="trackId" ref="track" class="gold__track" @scroll.passive="measure">
-      <li v-for="(title, index) in titles" :key="title.id" class="gold__item">
+      <li v-for="title in titles" :key="title.id" class="gold__item">
         <TitleTile
           :title="title"
           sizes="(min-width: 900px) 280px, (min-width: 640px) 38vw, 62vw"
-          :eager="eager && index < 2"
         />
       </li>
     </ul>
@@ -50,7 +49,7 @@
 <script setup lang="ts">
 import type { TitleCard } from "~~/types/view";
 
-defineProps<{ titles: TitleCard[]; heading?: string; eager?: boolean }>();
+defineProps<{ titles: TitleCard[]; heading?: string }>();
 
 const { t } = useI18n();
 const uid = useId();
@@ -158,6 +157,7 @@ onMounted(measure);
 }
 
 .gold__heading {
+  text-wrap: wrap;
   margin-top: 10px;
   @include display(clamp(2.2rem, 6vw, 3.8rem));
   background: linear-gradient(100deg, var(--gold-2), var(--gold) 45%, #b8893a);

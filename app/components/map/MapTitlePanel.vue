@@ -1,10 +1,18 @@
 <template>
   <article
+    ref="panel"
     class="panel"
-    :class="[`panel--${card.era}`, { 'panel--gold': card.gold }]"
+    :class="[
+      `panel--${card.era}`,
+      {
+        'panel--gold': card.gold,
+        'is-tall': tall,
+        'is-dragging': dragging,
+      },
+    ]"
     :aria-label="card.title"
   >
-    <div class="panel__media">
+    <div class="panel__media" v-on="handle">
       <img
         v-if="card.backdrop"
         class="panel__backdrop"
@@ -39,13 +47,16 @@
           eager
         />
         <div class="panel__heading">
-          <p class="eyebrow">
-            {{ t(`era.${card.era}`) }} · {{ t(`kind.${card.kind}`) }}
+          <p class="panel__kind facts">
+            <span>{{ t(`era.${card.era}`) }}</span>
+            <span>{{ t(`kind.${card.kind}`) }}</span>
           </p>
           <h2 class="panel__title">{{ card.title }}</h2>
-          <p class="panel__sub mono">
-            {{ card.endYear ? `${card.year}–${card.endYear}` : card.year }}
-            <template v-if="card.altTitle"> · {{ card.altTitle }}</template>
+          <p class="panel__sub facts">
+            <span>{{
+              card.endYear ? `${card.year}–${card.endYear}` : card.year
+            }}</span>
+            <span v-if="card.altTitle">{{ card.altTitle }}</span>
           </p>
           <span v-if="card.gold" class="gold-badge"
             ><Icon name="medal" />{{ t("gold.label") }}</span
@@ -108,9 +119,9 @@
               <span class="stop__num mono">{{ index + 1 }}</span>
               <span class="stop__text">
                 <span class="stop__name">{{ stop.name }}</span>
-                <span class="stop__meta mono">
-                  {{ formatDate(stop.date, locale) }} ·
-                  {{ t(`stopKind.${stop.kind}`) }}
+                <span class="stop__meta facts">
+                  <span>{{ formatDate(stop.date, locale) }}</span>
+                  <span>{{ t(`stopKind.${stop.kind}`) }}</span>
                 </span>
               </span>
             </button>
@@ -126,6 +137,32 @@
             </div>
           </li>
         </ol>
+      </section>
+
+      <section v-if="scenes.length || shorts.length" class="panel__section">
+        <h3>{{ heading }}</h3>
+        <ul v-if="scenes.length" class="panel__scenes">
+          <li v-for="scene in scenes" :key="scene.id">
+            <button
+              v-if="scene.playable"
+              type="button"
+              class="panel__scene"
+              @click="$emit('watch', scene.id)"
+            >
+              <SceneArt :scene="scene" sizes="340px" />
+              <span><Icon name="play" />{{ scene.title }}</span>
+            </button>
+            <NuxtLinkLocale
+              v-else
+              :to="`/events/${scene.id}`"
+              class="panel__scene"
+            >
+              <SceneArt :scene="scene" sizes="340px" />
+              <span><Icon name="arrow-right" />{{ scene.title }}</span>
+            </NuxtLinkLocale>
+          </li>
+        </ul>
+        <SceneLinks v-if="shorts.length" :event="card.id" :limit="2" />
       </section>
 
       <section v-if="detail?.history?.length" class="panel__section">
@@ -159,6 +196,7 @@
 import type { StopCard, TitleCard, TitleDetail } from "~~/types/view";
 import { formatDate } from "~~/shared/utils/time";
 import { TMDB_IMAGE } from "~/utils/seo";
+import type { SetPieceId } from "~/globe/setpieces/catalog";
 
 const props = defineProps<{
   card: TitleCard;
@@ -167,15 +205,28 @@ const props = defineProps<{
   touring: boolean;
 }>();
 
-defineEmits<{
+const emit = defineEmits<{
   close: [];
   stop: [index: number];
   tour: [];
+  watch: [id: SetPieceId];
 }>();
 
 const { t, locale } = useI18n();
 const sound = useSound();
 const trailer = ref<{ show: () => void }>();
+
+const panel = ref<HTMLElement>();
+const { tall, dragging, handle } = useSwipePanel(panel, () => emit("close"));
+const { scenesOfStops } = useScenes();
+const { shortsAbout } = useShorts();
+const scenes = computed(() => scenesOfStops(props.card.stops));
+const shorts = computed(() => shortsAbout([props.card.id], 2));
+const heading = computed(() => {
+  if (!scenes.value.length) return t("shorts.about");
+  const all = scenes.value.every((scene) => scene.playable);
+  return t(all ? "scenes.here" : "scenes.hereStory");
+});
 
 const stops = computed<StopCard[]>(
   () => props.detail?.journey ?? props.card.stops
@@ -272,6 +323,7 @@ function openTrailer() {
   z-index: 2;
   width: 38px;
   min-height: 38px;
+  @include tap;
   background: rgb(11 12 9 / 0.7);
 }
 
@@ -317,7 +369,7 @@ function openTrailer() {
 }
 
 .panel__sub {
-  font-size: 0.72rem;
+  font-size: 0.86rem;
   color: var(--muted);
 }
 
@@ -360,6 +412,7 @@ function openTrailer() {
 
   .btn {
     min-height: 40px;
+    @include tap;
     font-size: 0.92rem;
   }
 }
@@ -454,8 +507,8 @@ function openTrailer() {
 }
 
 .stop__meta {
-  font-size: 0.68rem;
-  color: var(--faint);
+  font-size: 0.8rem;
+  color: var(--muted);
 }
 
 .stop__story {
@@ -510,6 +563,83 @@ function openTrailer() {
   svg {
     width: 14px;
     height: 14px;
+  }
+}
+
+.panel__kind {
+  font-size: 0.86rem;
+  color: var(--gold-2);
+}
+
+.panel__scenes {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+}
+
+.panel__scene {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  text-align: left;
+
+  > span {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 34px 14px 12px;
+    background: linear-gradient(transparent, rgb(8 9 7 / 0.9));
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--paper);
+  }
+
+  svg {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    padding: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: #17130a;
+  }
+}
+
+@include down($bp-md) {
+  .panel {
+    transition:
+      transform 0.4s $ease-out,
+      height 0.4s $ease-out;
+
+    &.is-tall {
+      height: calc(100dvh - var(--header-h) - 12px);
+    }
+
+    &.is-dragging {
+      transition: none;
+    }
+  }
+
+  .panel__media {
+    touch-action: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 9px;
+      width: 44px;
+      height: 4px;
+      translate: -50% 0;
+      border-radius: 4px;
+      background: rgb(236 230 214 / 0.6);
+    }
   }
 }
 </style>

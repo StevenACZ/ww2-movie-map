@@ -1,19 +1,12 @@
 import type { SetPieceId } from "../catalog";
-import type { SceneDef } from "../kit";
-import dday from "./d-day";
-import dunkirk from "./dunkirk";
-import hiroshima from "./hiroshima";
-import messines from "./messines";
-import midway from "./midway";
-import nagasaki from "./nagasaki";
-import pearlHarbor from "./pearl-harbor";
+import type { CineDef } from "../cine/scene";
 
-export const SCENES: Record<SetPieceId, SceneDef> = {
-  messines,
-  dunkirk,
-  "pearl-harbor": pearlHarbor,
-  midway,
-  "d-day": dday,
-  hiroshima,
-  nagasaki,
+export const SCENES: Record<SetPieceId, () => Promise<{ default: CineDef }>> = {
+  messines: () => import("./messines"),
+  dunkirk: () => import("./dunkirk"),
+  "pearl-harbor": () => import("../cine/pearl-harbor"),
+  midway: () => import("../cine/midway"),
+  "d-day": () => import("../cine/d-day"),
+  hiroshima: () => import("../cine/hiroshima"),
+  nagasaki: () => import("../cine/nagasaki"),
 };

@@ -1,6 +1,6 @@
 {
   "setpieces": {
-    "eyebrow": "Special events · {n} in 3D",
+    "eyebrow": "Special events, {n} in 3D",
     "tagline": "Turning points in 3D",
     "short": "3D events",
     "all": "All special events",
@@ -88,27 +88,27 @@
         "beats": [
           {
             "time": "Dawn",
-            "text": "Six Japanese aircraft carriers north of Oahu launch their aircraft."
+            "text": "Some 230 miles north of Oahu, six Japanese aircraft carriers launch their aircraft."
           },
           {
             "time": "Early morning",
-            "text": "About 350 aircraft, in two waves, fly south toward Oahu."
+            "text": "A first wave of about 180 aircraft flies south toward Oahu. A second wave will follow."
           },
           {
-            "time": "07:48",
-            "text": "The attack begins. Torpedo bombers skim in low against Battleship Row."
+            "time": "07:55",
+            "text": "The attack on the naval base begins. Torpedo bombers skim in low against Battleship Row."
           },
           {
             "time": "Minutes later",
-            "text": "Bombs strike the fleet; the forward magazine of USS Arizona explodes."
+            "text": "An armour-piercing bomb strikes USS Arizona and the forward magazine explodes."
           },
           {
             "time": "Morning",
-            "text": "All eight battleships in the harbour are damaged, and four are sunk."
+            "text": "All eight battleships in the harbour are damaged and four are sunk. The next day the United States declares war on Japan."
           },
           {
-            "time": "7 December",
-            "text": "About 2,400 Americans are killed. The next day the United States declares war on Japan."
+            "time": "Remembering",
+            "text": "About 2,400 Americans are killed, 1,177 of them aboard Arizona. Since 1962 a white memorial has spanned the sunken hull."
           }
         ]
       },
@@ -123,7 +123,7 @@
           },
           {
             "time": "Morning",
-            "text": "US torpedo bombers attack first, low over the water, and suffer heavy losses."
+            "text": "US torpedo bombers attack first, low over the water. None of the 15 from Hornet return."
           },
           {
             "time": "About 10:20",
@@ -135,11 +135,11 @@
           },
           {
             "time": "Afternoon",
-            "text": "Aircraft from Hiryu cripple Yorktown; later that afternoon Hiryu is hit too."
+            "text": "Aircraft from Hiryu cripple Yorktown. Later that afternoon Hiryu is hit too."
           },
           {
             "time": "Aftermath",
-            "text": "All four Japanese fleet carriers are lost. Midway is widely seen as a turning point of the Pacific War."
+            "text": "Japan loses four fleet carriers and about 3,000 men; the United States loses Yorktown and about 300. Midway is widely seen as a turning point of the Pacific War."
           }
         ]
       },
@@ -149,11 +149,11 @@
         "teaser": "The largest seaborne invasion in history lands on five beaches.",
         "beats": [
           {
-            "time": "00:16 · Pegasus Bridge",
+            "time": "00:16, Pegasus Bridge",
             "text": "British gliders land beside the Caen canal bridge. Minutes later the 6th Airborne jumps east of the Orne."
           },
           {
-            "time": "01:30 · Behind Utah",
+            "time": "01:30, Behind Utah",
             "text": "About 13,000 men of the US 82nd and 101st Airborne jump over the Cotentin. Flak scatters them across fields and flooded marsh."
           },
           {
@@ -161,24 +161,28 @@
             "text": "Some 6,900 vessels reach the five beaches. Transports anchor 18 km out and lower their landing craft."
           },
           {
-            "time": "05:50 · Naval bombardment",
-            "text": "Battleships, cruisers and destroyers open fire on the Atlantic Wall bunkers."
+            "time": "05:50, Naval bombardment",
+            "text": "Battleships, cruisers and destroyers open fire on the Atlantic Wall bunkers. Off Utah lies USS Nevada, hit at Pearl Harbor in 1941."
           },
           {
-            "time": "06:00 · Bombers over Omaha",
+            "time": "06:00, Bombers over Omaha",
             "text": "Hundreds of B-24s bomb through cloud. Afraid of hitting their own boats, they release late, and most bombs fall kilometres inland."
           },
           {
-            "time": "06:30 · Omaha and Utah",
+            "time": "06:30, Omaha and Utah",
             "text": "At Omaha the defences are intact: most amphibious tanks sink and the first wave is pinned on the sand. At Utah the landing meets little resistance."
           },
           {
-            "time": "07:25 · Gold, Juno and Sword",
+            "time": "07:25, Gold, Juno and Sword",
             "text": "The British land at Gold and Sword, with Free French commandos at Sword, and the Canadians at Juno. Tanks come ashore with the first waves."
           },
           {
             "time": "By nightfall",
             "text": "About 156,000 Allied troops are ashore. At Omaha they hold only a thin strip, and the 21st Panzer counterattacks from Caen. Poles, Norwegians, Australians, New Zealanders, Dutch and others also took part."
+          },
+          {
+            "time": "Remembrance",
+            "text": "At Colleville-sur-Mer, above Omaha, 9,389 Americans are buried. More than 4,400 Allied troops died on 6 June alone."
           }
         ]
       },
@@ -201,7 +205,7 @@
           },
           {
             "time": "08:15",
-            "text": "The bomb explodes in the air, about 600 metres above the city. A blinding flash precedes the blast."
+            "text": "The bomb explodes in the air, about 600 metres above the city. Light arrives at once; sound takes about 12 seconds to cover the 4.5 km to this spot."
           },
           {
             "time": "Minutes later",
@@ -213,7 +217,7 @@
           },
           {
             "time": "Remembering Hiroshima",
-            "text": "Tens of thousands of people die, and many more suffer lasting injuries and illness. The surviving Dome becomes a memorial for peace."
+            "text": "Tens of thousands of people die; many more suffer lasting injuries and illness. Every August 6, lanterns carrying messages of peace float down the Motoyasu River beside the dome."
           }
         ]
       },
@@ -236,7 +240,7 @@
           },
           {
             "time": "11:02",
-            "text": "The bomb explodes about 500 metres above the valley. A brilliant flash is followed by the blast."
+            "text": "The bomb explodes about 500 metres above the valley. From the harbour, almost 4 km away, the roar arrives about 10 seconds after the flash."
           },
           {
             "time": "Minutes later",
@@ -244,11 +248,11 @@
           },
           {
             "time": "The valley below",
-            "text": "Homes, factories and the cathedral are devastated. The surrounding hills shape the destruction and partly shelter other districts."
+            "text": "Homes, factories and the cathedral are devastated. About 800 metres away, the torii of Sannō Shrine still stands on a single pillar. The hills partly shield other districts."
           },
           {
             "time": "Remembering Nagasaki",
-            "text": "Tens of thousands of people die. Survivors carry the consequences for the rest of their lives, and the city becomes a voice for peace."
+            "text": "Tens of thousands of people die. On Christmas Eve 1945, survivors dig a cathedral bell out of the rubble and ring it among the ruins."
           }
         ]
       }

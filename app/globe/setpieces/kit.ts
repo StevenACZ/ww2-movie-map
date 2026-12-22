@@ -18,12 +18,11 @@ import {
   type DataTexture,
   type ShaderMaterial,
 } from "three";
-import { toVec3, type LonLat } from "../geo";
+import type { LonLat } from "../geo";
 import {
   Decals,
   EARTH_KM,
   Fireballs,
-  KM,
   Puffs,
   Tracers,
   puffTexture,
@@ -286,11 +285,9 @@ export class Kit {
   readonly tracers: Tracers;
   readonly units: Units;
   readonly anchor: LonLat;
-  readonly up = new Vector3();
   flash = 0;
   shake = 0;
   private readonly texture: DataTexture;
-  private readonly lat0: number;
   private readonly timed: ShaderMaterial[] = [];
   private readonly hills: number[] = [];
 
@@ -300,20 +297,6 @@ export class Kit {
     capacity: Capacity
   ) {
     this.anchor = anchor;
-    this.lat0 = anchor[1];
-    const center = toVec3(anchor[0], anchor[1], 1);
-    const up = center.clone().normalize();
-    const east = new Vector3(0, 1, 0).cross(up).normalize();
-    if (east.lengthSq() < 1e-6) east.set(1, 0, 0);
-    const south = east.clone().cross(up).normalize();
-    this.root.matrixAutoUpdate = false;
-    this.root.matrix
-      .makeBasis(east, up, south)
-      .scale(new Vector3(KM, KM, KM))
-      .setPosition(center);
-    this.root.matrixWorldNeedsUpdate = true;
-    this.up.copy(up);
-
     this.texture = puffTexture();
     this.smoke = new Puffs(capacity.smoke ?? 1200, this.texture, false, 6);
     this.fire = new Puffs(capacity.fire ?? 300, this.texture, true, 7);
@@ -334,14 +317,22 @@ export class Kit {
     );
   }
 
-  geo(lon: number, lat: number): [number, number] {
+  static locate(
+    anchor: LonLat,
+    scale: number,
+    lon: number,
+    lat: number
+  ): [number, number] {
     const x =
-      (lon - this.anchor[0]) *
+      (lon - anchor[0]) *
       111.32 *
-      Math.cos((this.lat0 * Math.PI) / 180) *
-      this.scale;
-    const z = -(lat - this.anchor[1]) * 110.57 * this.scale;
-    return [x, z];
+      Math.cos((anchor[1] * Math.PI) / 180) *
+      scale;
+    return [x, -(lat - anchor[1]) * 110.57 * scale];
+  }
+
+  geo(lon: number, lat: number): [number, number] {
+    return Kit.locate(this.anchor, this.scale, lon, lat);
   }
 
   add(object: Object3D) {
@@ -609,9 +600,7 @@ export class Kit {
       cameraTarget.y + Math.sin(pitch) * dist + shakeY * jitter,
       z + Math.cos(yaw) * cp * dist
     );
-    cameraTarget.applyMatrix4(this.root.matrix);
-    cameraEye.applyMatrix4(this.root.matrix);
-    cameraUp.copy(this.up);
+    cameraUp.set(0, 1, 0);
     lookMatrix.lookAt(cameraEye, cameraTarget, cameraUp);
     out.position.copy(cameraEye);
     out.quaternion.setFromRotationMatrix(lookMatrix);

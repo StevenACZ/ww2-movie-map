@@ -1,17 +1,19 @@
 <template>
-  <div ref="host" class="globe" :class="{ 'is-ready': ready }">
-    <div v-if="!ready && !failed" class="globe__loading" role="status">
-      <span class="globe__spinner" aria-hidden="true" />
-      <span>{{ t("map.loading") }}</span>
-    </div>
-    <p v-if="failed" class="globe__fallback" role="status">
-      {{ t("map.webglFallback") }}
-    </p>
+  <div ref="host" class="globe" :class="{ 'is-ready': status === 'ready' }">
+    <Transition name="boot">
+      <MapBoot
+        v-if="status !== 'ready'"
+        :status="status"
+        :poster="poster"
+        @retry="init"
+      />
+    </Transition>
   </div>
 </template>
 
 <script setup lang="ts">
 import type { EventCard, TitleCard, WorldData } from "~~/types/view";
+import { bootGlobe, type GlobeStatus } from "~/globe/boot";
 import type { GlobeEngine, GlobeHover, GlobeLayers } from "~/globe/engine";
 import type { LonLat } from "~/globe/geo";
 import type { TagInput } from "~/globe/overlay";
@@ -35,6 +37,10 @@ const props = withDefaults(
     fit?: LonLat[];
     tags?: TagInput[];
     setpieces?: boolean;
+    /** Wait for the page data before starting the engine. */
+    hold?: boolean;
+    /** Show a still globe until the first frame is drawn. */
+    poster?: boolean;
   }>(),
   { zoom: true }
 );
@@ -45,12 +51,14 @@ const emit = defineEmits<{
   hover: [hover: GlobeHover | null];
   ready: [world: WorldData];
   setpiece: [id: string];
+  status: [status: GlobeStatus];
 }>();
 
 const { t, locale } = useI18n();
 const host = ref<HTMLElement>();
-const ready = ref(false);
-const failed = ref(false);
+const status = ref<GlobeStatus>("loading");
+let booting = false;
+let disposed = false;
 let engine: GlobeEngine | undefined;
 let world: WorldData | undefined;
 
@@ -115,7 +123,9 @@ function pushEvents() {
       props.setpieces
         ? located.flatMap((event) => {
             const id = SET_PIECE_BY_EVENT.get(event.id);
-            return id ? [[event.id, { id, cta }] as const] : [];
+            return id && isPlayable(id)
+              ? [[event.id, { id, cta }] as const]
+              : [];
           })
         : []
     )
@@ -127,7 +137,7 @@ function pushPieces() {
   const cta = t("setpieces.in3d");
   engine.setPieces(
     props.setpieces
-      ? SET_PIECES.map((piece) => ({
+      ? SET_PIECES.filter(({ id }) => isPlayable(id)).map((piece) => ({
           id: piece.id,
           lonLat: piece.at,
           t: toMonths(piece.date),
@@ -141,90 +151,105 @@ function pushPieces() {
 }
 
 async function init() {
-  try {
-    const [{ GlobeEngine, webglAvailable }, data] = await Promise.all([
-      import("~/globe/engine"),
-      $fetch<WorldData>("/data/world.json"),
-    ]);
-    if (!host.value) return;
-    if (!webglAvailable()) {
-      failed.value = true;
-      return;
-    }
-    world = data;
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-    engine = new GlobeEngine({
-      container: host.value,
-      world: data,
-      mobile: window.innerWidth < 900,
-      reducedMotion,
-      posterBase: `${TMDB_IMAGE}/w92`,
-      ...(props.initial ? { initial: props.initial } : {}),
-      zoom: props.zoom !== false,
-      onSelect: (id) => emit("select", id),
-      onCluster: (ids, x, y) => emit("cluster", ids, x, y),
-      onHover: (hover) => emit("hover", hover),
-      onSetPiece: (id) => emit("setpiece", id),
-      onError: () => {
-        failed.value = true;
-      },
-    });
-    engine.setLayers(props.layers);
-    engine.setMode(props.mode);
-    engine.setTime(props.t, false);
-    pushMarkers();
-    pushLabels();
-    pushEvents();
-    pushPieces();
-    engine.select(props.selected);
-    engine.showJourney(props.journey);
-    engine.setTags(props.tags ?? []);
-    ready.value = true;
-    emit("ready", data);
-    const idle =
-      window.requestIdleCallback ??
-      ((fn: () => void) => window.setTimeout(fn, 1200));
-    if (props.fit?.length) engine.fitStops(props.fit);
-    if (!props.lazy) {
-      const queue = ["1938", "1945", "1930", "1914", "1920"];
-      const next = () => {
-        const key = queue.shift();
-        if (!key || !engine) return;
-        engine.preload([key]);
-        window.setTimeout(() => idle(next), 1500);
-      };
-      window.setTimeout(() => idle(next), 2500);
-    }
-  } catch {
-    failed.value = true;
+  if (booting || engine) return;
+  booting = true;
+  const booted = await bootGlobe({
+    container: () => (disposed ? null : host.value),
+    mobile: window.innerWidth < 900,
+    reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)")
+      .matches,
+    posterBase: `${TMDB_IMAGE}/w92`,
+    ...(props.initial ? { initial: props.initial } : {}),
+    zoom: props.zoom !== false,
+    onSelect: (id) => emit("select", id),
+    onCluster: (ids, x, y) => emit("cluster", ids, x, y),
+    onHover: (hover) => emit("hover", hover),
+    onSetPiece: (id) => emit("setpiece", id),
+    onStatus: (value) => {
+      status.value = value;
+      emit("status", value);
+    },
+  });
+  booting = false;
+  if (!booted) return;
+  if (disposed) {
+    booted.engine.dispose();
+    return;
   }
+  engine = booted.engine;
+  world = booted.world;
+  engine.setLayers(props.layers);
+  engine.setMode(props.mode);
+  engine.setTime(props.t, false);
+  pushMarkers();
+  pushLabels();
+  pushEvents();
+  pushPieces();
+  engine.select(props.selected);
+  engine.showJourney(props.journey);
+  engine.setTags(props.tags ?? []);
+  engine.setVisible(onScreen);
+  emit("ready", world);
+  if (props.fit?.length) engine.fitStops(props.fit);
+  if (props.lazy) return;
+  const queue = ["1938", "1945", "1930", "1914", "1920"];
+  const next = () => {
+    const key = queue.shift();
+    if (!key || !engine) return;
+    engine.preload([key]);
+    window.setTimeout(() => idle(next), 1500);
+  };
+  window.setTimeout(() => idle(next), 2500);
+}
+
+function idle(task: () => void) {
+  if ("requestIdleCallback" in window)
+    window.requestIdleCallback(task, { timeout: 2500 });
+  else setTimeout(task, 400);
+}
+
+function afterPaint(task: () => void) {
+  if (document.readyState === "complete") idle(task);
+  else window.addEventListener("load", () => idle(task), { once: true });
 }
 
 let observer: IntersectionObserver | undefined;
 
+let onScreen = true;
+
+function start() {
+  if (props.hold || disposed) return;
+  if (props.lazy) void init();
+  else
+    afterPaint(() => {
+      if (!props.hold) void init();
+    });
+}
+
 onMounted(() => {
-  if (!props.lazy) {
-    void init();
-    return;
-  }
   let started = false;
+  if (!props.lazy) {
+    started = true;
+    start();
+  }
   observer = new IntersectionObserver(
     (entries) => {
-      const visible = entries.some((entry) => entry.isIntersecting);
-      if (visible && !started) {
+      onScreen = entries[entries.length - 1]?.isIntersecting ?? true;
+      if (onScreen && !started) {
         started = true;
-        void init();
+        start();
       }
-      engine?.setVisible(visible);
+      engine?.setVisible(onScreen);
     },
-    { rootMargin: "200px" }
+    { rootMargin: props.lazy ? "200px" : "0px" }
   );
   if (host.value) observer.observe(host.value);
 });
 
+watch(() => props.hold, start);
+
 onBeforeUnmount(() => {
+  disposed = true;
   observer?.disconnect();
   engine?.dispose();
   engine = undefined;
@@ -333,40 +358,15 @@ defineExpose({
   transform: none;
 }
 
-.globe__loading,
-.globe__fallback {
-  position: absolute;
-  left: 50%;
-  top: 46%;
-  translate: -50% -50%;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  max-width: min(90vw, 420px);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  text-align: center;
-  color: var(--muted);
+.boot-leave-active {
+  transition:
+    opacity 0.9s $ease-out 0.15s,
+    transform 1.2s $ease-out;
 }
 
-.globe__spinner {
-  width: 18px;
-  height: 18px;
-  border: 2px solid var(--line-strong);
-  border-top-color: var(--gold);
-  border-radius: 50%;
-
-  @include motion {
-    animation: spin 0.9s linear infinite;
-  }
-}
-
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
-  }
+.boot-leave-to {
+  opacity: 0;
+  transform: scale(1.05);
 }
 </style>
 
@@ -884,6 +884,13 @@ defineExpose({
   translate: -50% -50%;
   border-radius: 50%;
   border: 1.5px solid var(--gold);
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+  }
+
   background: radial-gradient(circle at 50% 35%, #2b2412, #120f07 75%);
   box-shadow:
     0 0 0 3px rgb(11 12 9 / 0.7),

@@ -1,0 +1,155 @@
+[
+  {
+    "id": "where-to-watch-3d",
+    "q": {
+      "en": "Where can I watch World War II events in 3D?",
+      "es": "¿Dónde puedo ver los eventos de la Segunda Guerra Mundial en 3D?"
+    },
+    "a": {
+      "en": "You can watch them on WW2 Film Map, a free website that plays key events of the Second World War as 3D scenes with sound, right in the browser. Each scene lasts about a minute and sits on a globe at the place where it happened. Every scene also has its own page with the facts minute by minute, photos and the films that tell it.",
+      "es": "Puedes verlos en WW2 Film Map, una web gratuita que reproduce momentos clave de la Segunda Guerra Mundial como escenas 3D con sonido, directo en el navegador. Cada escena dura cerca de un minuto y está sobre un globo, en el lugar donde ocurrió. Cada escena tiene además su página con los hechos minuto a minuto, fotos y las películas que la cuentan."
+    },
+    "links": ["/events/", "/"]
+  },
+  {
+    "id": "which-events",
+    "q": {
+      "en": "Which World War II battles can I see in 3D?",
+      "es": "¿Qué batallas de la Segunda Guerra Mundial se pueden ver en 3D?"
+    },
+    "a": {
+      "en": "WW2 Film Map has 3D scenes of the attack on Pearl Harbor, the Battle of Midway, the D-Day landings in Normandy, and the atomic bombings of Hiroshima and Nagasaki. Each one plays with sound, and its page tells the same facts minute by minute. More than 150 other events, without a scene, are on the timeline from 1914 to 1945.",
+      "es": "WW2 Film Map tiene escenas 3D del ataque a Pearl Harbor, la batalla de Midway, el desembarco de Normandía en el Día D y los bombardeos atómicos de Hiroshima y Nagasaki. Cada una se reproduce con sonido, y su página cuenta los mismos hechos minuto a minuto. Más de 150 eventos más, sin escena, están en la línea de tiempo de 1914 a 1945."
+    },
+    "links": [
+      "/events/pearl-harbor/",
+      "/events/midway/",
+      "/events/d-day/",
+      "/events/hiroshima/",
+      "/events/nagasaki/",
+      "/timeline/"
+    ]
+  },
+  {
+    "id": "free-no-install",
+    "q": {
+      "en": "Is it free? Do I need to download an app or sign up?",
+      "es": "¿Es gratis? ¿Hay que descargar una app o registrarse?"
+    },
+    "a": {
+      "en": "WW2 Film Map is free, and there is nothing to download and no account to create. It is a website: open it, choose a scene and press play. It is available in English and Spanish, and its source code is public on GitHub. The films themselves are not hosted here; each film page shows the trailer when there is one and where to watch it.",
+      "es": "WW2 Film Map es gratis, no hay que descargar nada ni crear una cuenta. Es una página web: la abres, eliges una escena y la reproduces. Está en español y en inglés, y su código fuente es público en GitHub. Las películas no se alojan aquí; la ficha de cada una muestra el tráiler, si lo hay, y dónde verla."
+    },
+    "links": ["/", "/about/"]
+  },
+  {
+    "id": "phone",
+    "q": {
+      "en": "Does the 3D map work on a phone?",
+      "es": "¿El mapa 3D funciona en el celular?"
+    },
+    "a": {
+      "en": "Yes, WW2 Film Map works in the phone's browser, with no app, as long as the browser supports WebGL 2, as recent versions of Chrome, Safari and Firefox do. If the scene runs slowly, it lowers its quality on its own. And if the phone cannot show 3D, every event page still has the images, the facts and the films.",
+      "es": "Sí, WW2 Film Map funciona en el navegador del celular, sin app, siempre que admita WebGL 2, como las versiones recientes de Chrome, Safari y Firefox. Si la escena va lenta, baja su calidad por sí sola. Y si el teléfono no puede mostrar 3D, la página de cada evento conserva las imágenes, los hechos y las películas."
+    },
+    "links": ["/events/"]
+  },
+  {
+    "id": "accuracy",
+    "q": {
+      "en": "How accurate are the 3D scenes?",
+      "es": "¿Qué tan fieles son las escenas 3D?"
+    },
+    "a": {
+      "en": "The scenes on WW2 Film Map follow the real order of events, with their dates, places and types of ships and aircraft, but they are reconstructions, not footage. Scale and time are compressed so that hours or days fit in about a minute, and the number of ships, planes and soldiers on screen is smaller than the real one. The real figures are in the text.",
+      "es": "Las escenas de WW2 Film Map siguen el orden real de los hechos, con sus fechas, lugares y tipos de barcos y aviones, pero son reconstrucciones, no imágenes de archivo. La escala y el tiempo están comprimidos para que horas o días quepan en cerca de un minuto, y en pantalla hay menos barcos, aviones y soldados que en la realidad. Las cifras reales están en el texto."
+    },
+    "links": ["/events/", "/about/"]
+  },
+  {
+    "id": "sources",
+    "q": {
+      "en": "Where does the information come from?",
+      "es": "¿De dónde sale la información?"
+    },
+    "a": {
+      "en": "The history on WW2 Film Map was researched in Wikipedia and Wikidata, and some events also link to museums and archives such as the Imperial War Museums and the Australian War Memorial. Film data, trailers and streaming availability come from TMDB and JustWatch. Historical borders come from the historical-basemaps project. Event photos show their author and license.",
+      "es": "La historia de WW2 Film Map se investigó en Wikipedia y Wikidata, y algunos eventos enlazan también museos y archivos, como los Imperial War Museums y el Australian War Memorial. Los datos de las películas, los tráileres y las plataformas vienen de TMDB y JustWatch. Las fronteras históricas son del proyecto historical-basemaps. Las fotos de los eventos llevan su autor y su licencia."
+    },
+    "links": ["/about/"]
+  },
+  {
+    "id": "film-for-each-event",
+    "q": {
+      "en": "Which movie should I watch about each World War II event?",
+      "es": "¿Qué película ver sobre cada evento de la Segunda Guerra Mundial?"
+    },
+    "a": {
+      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017) for the evacuation, Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019) for Midway, The Longest Day (1962) or Saving Private Ryan (1998) for D-Day, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series, each with its real story.",
+      "es": "WW2 Film Map reúne las películas ambientadas en cada evento. Para empezar: Dunkerque (2017) para la evacuación, Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019) para Midway, El día más largo (1962) o Rescatando al soldado Ryan (1998) para el Día D, y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series, cada una con su historia real."
+    },
+    "links": [
+      "/films/dunkirk-2017/",
+      "/films/tora-tora-tora-1970/",
+      "/films/midway-2019/",
+      "/films/the-longest-day-1962/",
+      "/films/saving-private-ryan-1998/",
+      "/films/in-this-corner-of-the-world-2016/",
+      "/films/"
+    ]
+  },
+  {
+    "id": "where-it-happened",
+    "q": {
+      "en": "Where did the main battles of World War II take place?",
+      "es": "¿Dónde ocurrieron las principales batallas de la Segunda Guerra Mundial?"
+    },
+    "a": {
+      "en": "WW2 Film Map marks them on a 3D globe with the borders of the time: Dunkirk and Normandy on the coast of France, Pearl Harbor in Hawaii, Midway in the middle of the Pacific, Stalingrad on the Volga, and Hiroshima and Nagasaki in Japan. Move the timeline from 1914 to 1945 to see the fronts change. Many places have their own page.",
+      "es": "WW2 Film Map las marca en un globo 3D con las fronteras de la época: Dunkerque y Normandía en la costa de Francia, Pearl Harbor en Hawái, Midway en medio del Pacífico, Stalingrado a orillas del Volga, e Hiroshima y Nagasaki en Japón. Mueve la línea de tiempo de 1914 a 1945 para ver cómo cambian los frentes. Muchos lugares tienen su propia página."
+    },
+    "links": [
+      "/",
+      "/places/",
+      "/places/normandy/",
+      "/places/pearl-harbor/",
+      "/places/stalingrad/"
+    ]
+  },
+  {
+    "id": "d-day-minute-by-minute",
+    "q": {
+      "en": "What happened on D-Day, minute by minute?",
+      "es": "¿Qué pasó en el Día D, minuto a minuto?"
+    },
+    "a": {
+      "en": "WW2 Film Map tells D-Day hour by hour in a 3D scene: at 00:16 British gliders land beside Pegasus Bridge, at 01:30 American paratroopers jump behind Utah, at 05:50 the naval bombardment begins, at 06:30 the landings start at Omaha and Utah, and at 07:25 at Gold and Sword. By nightfall about 156,000 Allied soldiers were ashore.",
+      "es": "WW2 Film Map cuenta el Día D hora por hora en una escena 3D: a las 00:16 aterrizan planeadores británicos junto al puente Pegasus, a la 01:30 saltan paracaidistas estadounidenses tras Utah, a las 05:50 empieza el bombardeo naval, a las 06:30 desembarcan en Omaha y Utah, y a las 07:25 en Gold y Sword. Al anochecer había unos 156 000 soldados aliados en tierra."
+    },
+    "links": ["/events/d-day/", "/places/normandy/"]
+  },
+  {
+    "id": "classroom",
+    "q": {
+      "en": "Can I use it to teach World War II in class?",
+      "es": "¿Sirve para enseñar la Segunda Guerra Mundial en clase?"
+    },
+    "a": {
+      "en": "Yes, WW2 Film Map can be projected in class without accounts or installation. One way to use it: play the scene of an event, read its minute by minute together, find it on the timeline, and compare it with a film, since each film page explains what really happened. The scenes show no blood, but they do deal with war and the atomic bombings.",
+      "es": "Sí, WW2 Film Map se puede proyectar en clase sin cuentas ni instalación. Una forma de usarlo: reproducir la escena de un evento, leer juntos su minuto a minuto, ubicarlo en la línea de tiempo y compararlo con una película, porque cada ficha explica qué pasó de verdad. Las escenas no muestran sangre, pero sí tratan la guerra y los bombardeos atómicos."
+    },
+    "links": ["/events/", "/timeline/", "/films/"]
+  },
+  {
+    "id": "first-world-war",
+    "q": {
+      "en": "Does it also cover World War I?",
+      "es": "¿También incluye la Primera Guerra Mundial?"
+    },
+    "a": {
+      "en": "Yes, WW2 Film Map covers 1914 to 1945: the First World War, the interwar years and the Second World War. It has 47 films and series set in the First World War, 45 in the interwar years and 250 in the Second. The mines of Messines, which exploded under the German lines in Belgium in 1917, have their own page, minute by minute.",
+      "es": "Sí, WW2 Film Map abarca de 1914 a 1945: la Primera Guerra Mundial, el periodo de entreguerras y la Segunda Guerra Mundial. Tiene 47 películas y series de la Primera Guerra Mundial, 45 de entreguerras y 250 de la Segunda. Las minas de Messines, que estallaron bajo las líneas alemanas en Bélgica en 1917, tienen su propia página, minuto a minuto."
+    },
+    "links": ["/era/ww1/", "/era/interwar/", "/era/ww2/", "/events/messines/"]
+  }
+]

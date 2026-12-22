@@ -30,9 +30,9 @@
           <p class="sp__label">
             <span
               >{{ t(`setpieces.scenes.${active}.title`) }}
-              <span class="sp__date"
-                >· {{ formatDate(meta.date, locale) }}</span
-              ></span
+              <span class="sp__date">{{
+                formatDate(meta.date, locale)
+              }}</span></span
             >
             <span class="sp__count mono"
               >{{ beat + 1 }}/{{ meta.beats.length }}</span
@@ -90,7 +90,7 @@
             type="button"
             class="btn btn--icon"
             :aria-label="t('setpieces.close')"
-            @click="player?.close()"
+            @click="close"
           >
             <Icon name="x" />
           </button>
@@ -116,6 +116,7 @@ const props = defineProps<{
 const emit = defineEmits<{
   time: [value: number];
   start: [id: SetPieceId];
+  closing: [];
   end: [];
 }>();
 
@@ -123,13 +124,14 @@ const { t, tm, rt, locale } = useI18n();
 const sound = useSound();
 
 const active = ref<SetPieceId | null>(null);
-const loading = ref<SetPieceId | null>(null);
 const playing = ref(false);
 const still = ref(false);
 const beat = ref(0);
 const bar = ref<HTMLElement | null>(null);
 const player = shallowRef<SetPiecePlayer | null>(null);
 let lastScale = -1;
+let wanted: SetPieceId | null = null;
+let loading = false;
 
 watchSound(sound.enabled, (enabled) => player.value?.setSound(enabled));
 
@@ -170,24 +172,38 @@ const hooks = {
 
 async function watch(id: SetPieceId) {
   const context = props.context();
-  const piece = SET_PIECES.find((entry) => entry.id === id);
-  if (!context || !piece || loading.value) return;
-  loading.value = id;
-  try {
-    if (!player.value) {
+  if (!context || !isPlayable(id)) return;
+  wanted = id;
+  if (loading) return;
+  if (!player.value) {
+    loading = true;
+    try {
       const { SetPiecePlayer } = await import("~/globe/setpieces/player");
-      player.value = new SetPiecePlayer(context, hooks);
+      if (wanted) player.value = new SetPiecePlayer(context, hooks);
+    } catch (error) {
+      console.error(error);
+      wanted = null;
+      emit("end");
+    } finally {
+      loading = false;
     }
-  } finally {
-    loading.value = null;
   }
+  const piece = SET_PIECES.find((entry) => entry.id === wanted);
+  wanted = null;
+  if (!piece || !player.value) return;
   still.value = context.reducedMotion;
   beat.value = 0;
   lastScale = -1;
-  active.value = id;
+  active.value = piece.id;
   emit("time", toMonths(piece.date));
-  emit("start", id);
-  player.value.start(id, sound.enabled.value);
+  emit("start", piece.id);
+  player.value.start(piece.id, sound.enabled.value);
+}
+
+function close() {
+  wanted = null;
+  player.value?.close();
+  if (active.value) emit("closing");
 }
 
 function onKey(event: KeyboardEvent) {
@@ -199,7 +215,7 @@ function onKey(event: KeyboardEvent) {
     event.preventDefault();
     player.value?.toggle();
   } else if (event.key === "Escape") {
-    player.value?.close();
+    close();
   } else if (still.value && event.key === "ArrowRight") {
     player.value?.next();
   } else if (still.value && event.key === "ArrowLeft") {
@@ -209,10 +225,11 @@ function onKey(event: KeyboardEvent) {
 
 onMounted(() => window.addEventListener("keydown", onKey));
 
-defineExpose({ watch });
+defineExpose({ watch, close });
 
 onBeforeUnmount(() => {
   window.removeEventListener("keydown", onKey);
+  wanted = null;
   player.value?.dispose();
   player.value = null;
 });
@@ -324,6 +341,7 @@ onBeforeUnmount(() => {
 }
 
 .sp__date {
+  margin-left: 0.6em;
   white-space: nowrap;
 
   @include down($bp-sm) {
@@ -355,6 +373,7 @@ onBeforeUnmount(() => {
   .btn {
     width: 38px;
     min-height: 38px;
+    @include tap;
 
     svg {
       width: 15px;

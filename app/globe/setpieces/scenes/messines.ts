@@ -1,3 +1,4 @@
+import { staged } from "../cine/staged";
 import { eruption } from "../fx";
 import {
   clamp01,
@@ -243,4 +244,17 @@ const scene: SceneDef = {
   },
 };
 
-export default scene;
+export default staged(scene, {
+  heavy: 12,
+  mood: {
+    azimuth: 60,
+    elevation: 6,
+    sun: 0xffe6c4,
+    sunPower: 3.1,
+    zenith: 0x3c68a6,
+    horizon: 0xb4c6d2,
+    ground: 0x565340,
+    haze: 0.004,
+    hazeHeight: 6,
+  },
+});

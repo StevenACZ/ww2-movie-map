@@ -1,12 +1,12 @@
 {
   "placesPage": {
-    "eyebrow": "El atlas · {n} lugares",
+    "eyebrow": "El atlas de {n} lugares",
     "atlas": "Todos los lugares, de más a menos filmado",
     "search": "Buscar lugares",
     "searchPlaceholder": "Ciudad, playa, campo o mar…",
     "clear": "Borrar búsqueda",
     "results": "{n} de {total} lugares",
-    "noResults": "Ningún lugar coincide con «{q}».",
+    "noResults": "Ningún lugar coincide con “{q}”.",
     "back": "Todos los lugares",
     "seoDescription": "{n} películas y series bélicas ambientadas en {place}, como {titles}. Mira en el mapa dónde ocurre cada historia.",
     "seoDescriptionShort": "{n} películas y series bélicas ambientadas en {place}. Mira en el mapa dónde ocurre cada historia.",
@@ -34,7 +34,7 @@
       },
       "zoomIn": "Acercar",
       "zoomOut": "Alejar",
-      "hint": "Arrastra para mover · rueda o pellizca para hacer zoom",
+      "hint": "Arrastra para mover, rueda o pellizca para hacer zoom",
       "loading": "Desplegando el atlas…",
       "open": "Abrir lugar",
       "atSea": "En el mar"

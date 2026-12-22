@@ -79,9 +79,22 @@
           :style="{ '--i': index }"
           :aria-current="isActive(item.to) ? 'page' : undefined"
         >
-          <span class="drawer__num mono">0{{ index + 1 }}</span>
           {{ t(item.label) }}
         </NuxtLinkLocale>
+        <div class="drawer__lang" role="group" :aria-label="t('nav.language')">
+          <NuxtLink
+            v-for="code in LOCALE_CODES"
+            :key="code"
+            :to="switchLocalePath(code)"
+            :hreflang="code"
+            :lang="code"
+            class="chip"
+            :class="{ 'is-active': locale === code }"
+            :aria-current="locale === code ? 'true' : undefined"
+          >
+            {{ code === "es" ? "Español" : "English" }}
+          </NuxtLink>
+        </div>
       </nav>
     </Transition>
   </header>
@@ -90,9 +103,11 @@
 <script setup lang="ts">
 const NAV = [
   { to: "/", label: "nav.map" },
+  { to: "/events", label: "nav.events" },
   { to: "/films", label: "nav.films" },
   { to: "/timeline", label: "nav.timeline" },
   { to: "/places", label: "nav.places" },
+  { to: "/curiosities", label: "shorts.nav" },
   { to: "/about", label: "nav.about" },
 ] as const;
 const LOCALE_CODES = ["en", "es"] as const;
@@ -154,6 +169,8 @@ onBeforeUnmount(() => {
 </script>
 
 <style lang="scss" scoped>
+$bp-nav: 1120px;
+
 .header {
   position: sticky;
   top: 0;
@@ -168,6 +185,10 @@ onBeforeUnmount(() => {
   &--open:not(.header--overlay) {
     @include glass(0.78);
     border-width: 0 0 1px;
+  }
+
+  @media (scripting: none) {
+    background: var(--bg);
   }
 
   &--overlay {
@@ -210,6 +231,7 @@ onBeforeUnmount(() => {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   line-height: 1;
+  white-space: nowrap;
 
   span {
     color: var(--gold);
@@ -221,7 +243,7 @@ onBeforeUnmount(() => {
   gap: 4px;
   margin-inline: auto;
 
-  @include up($bp-md) {
+  @include up($bp-nav) {
     display: flex;
   }
 }
@@ -276,13 +298,18 @@ onBeforeUnmount(() => {
   gap: 6px;
   margin-left: auto;
 
-  @include up($bp-md) {
+  @include up($bp-nav) {
     margin-left: 0;
   }
 }
 
 .lang {
-  display: flex;
+  display: none;
+
+  @include up($bp-sm) {
+    display: flex;
+  }
+
   padding: 3px;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
@@ -291,8 +318,9 @@ onBeforeUnmount(() => {
 .lang__item {
   display: grid;
   place-items: center;
-  min-width: 36px;
-  height: 30px;
+  min-width: 44px;
+  height: 38px;
+  @include tap;
   padding: 0 8px;
   border-radius: 999px;
   font-family: var(--font-mono);
@@ -325,7 +353,7 @@ onBeforeUnmount(() => {
 .header__menu {
   border-color: transparent;
 
-  @include up($bp-md) {
+  @include up($bp-nav) {
     display: none;
   }
 }
@@ -348,7 +376,7 @@ onBeforeUnmount(() => {
   gap: 16px;
   padding: 14px 0;
   border-bottom: 1px solid var(--line);
-  @include display(clamp(2.4rem, 11vw, 3.4rem));
+  @include display(clamp(2rem, 9.4vw, 3rem));
   font-family: var(--font-stencil);
   color: var(--text);
 
@@ -362,10 +390,15 @@ onBeforeUnmount(() => {
   }
 }
 
-.drawer__num {
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  color: var(--faint);
+.drawer__lang {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+
+  .chip {
+    min-height: 44px;
+    padding-inline: 1.3em;
+  }
 }
 
 @keyframes drawer-in {

@@ -42,9 +42,6 @@
           </button>
         </p>
       </Transition>
-      <div v-if="$slots.aside" class="tl__aside">
-        <slot name="aside" />
-      </div>
     </div>
 
     <div
@@ -96,18 +93,64 @@
           {{ year }}
         </span>
       </div>
-      <div class="tl__events">
+      <div class="tl__events" :inert="touch">
         <button
           v-for="event in majorEvents"
           :key="event.id"
           type="button"
           class="tl__event"
           :style="{ left: pct(toMonths(event.date)) }"
-          :aria-label="`${formatDate(event.date, locale)} · ${event.title}`"
-          :title="`${formatDate(event.date, locale)} · ${event.title}`"
+          :aria-label="`${formatDate(event.date, locale)}. ${event.title}`"
+          :title="`${formatDate(event.date, locale)}. ${event.title}`"
           @pointerdown.stop
           @click="$emit('jump', toMonths(event.date))"
         />
+      </div>
+      <div class="tl__scenes">
+        <template v-for="mark in marks" :key="mark.scenes[0]!.id">
+          <button
+            v-if="mark.scenes.length === 1"
+            type="button"
+            class="tl__scene"
+            :style="{ left: `${mark.left}%` }"
+            :aria-label="
+              t('scenes.playTitle', { title: mark.scenes[0]!.title })
+            "
+            :title="`${mark.scenes[0]!.title}, ${formatDate(mark.scenes[0]!.date, locale)}`"
+            @pointerdown.stop
+            @click="$emit('watch', mark.scenes[0]!.id)"
+          >
+            <Icon name="play" />
+          </button>
+          <div
+            v-else
+            class="tl__group"
+            :class="{ 'is-open': openGroup === mark.scenes[0]!.id }"
+            :style="{ left: `${mark.left}%` }"
+            @pointerdown.stop
+            @keydown.esc.stop="closeGroup"
+            @focusout="leaveGroup"
+          >
+            <button
+              type="button"
+              class="tl__scene tl__scene--group mono"
+              :aria-expanded="openGroup === mark.scenes[0]!.id"
+              :aria-label="t('scenes.group', { n: mark.scenes.length })"
+              :title="mark.scenes.map((scene) => scene.title).join(', ')"
+              @click="toggleGroup(mark.scenes[0]!.id)"
+            >
+              {{ mark.scenes.length }}
+            </button>
+            <ul v-if="openGroup === mark.scenes[0]!.id" class="tl__menu">
+              <li v-for="scene in mark.scenes" :key="scene.id">
+                <button type="button" @click="watchFromGroup(scene.id)">
+                  <strong>{{ scene.title }}</strong>
+                  <span>{{ formatDate(scene.date, locale) }}</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </template>
       </div>
       <div
         class="tl__fill"
@@ -135,6 +178,7 @@
 <script setup lang="ts">
 import type { Era } from "~~/types/data";
 import type { EventCard, TitleCard } from "~~/types/view";
+import type { Scene, SetPieceId } from "~/composables/useScenes";
 import {
   ERA_RANGES,
   TIME_MAX,
@@ -173,6 +217,7 @@ const props = defineProps<{
   dateFilter: boolean;
   events: EventCard[];
   titles: TitleCard[];
+  scenes: Scene[];
 }>();
 
 const emit = defineEmits<{
@@ -183,13 +228,71 @@ const emit = defineEmits<{
   speed: [];
   era: [value: "all" | Era];
   "clear-date": [];
+  watch: [id: SetPieceId];
 }>();
 
 const { t, locale } = useI18n();
 const track = ref<HTMLElement>();
+const touch = ref(false);
 let scrubbing = false;
 
+onMounted(() => {
+  touch.value = window.matchMedia(
+    "(max-width: 899px) and (pointer: coarse)"
+  ).matches;
+});
+
 const majorEvents = computed(() => props.events.filter((event) => event.major));
+
+const MARK_GAP = 2.2;
+
+const marks = computed(() => {
+  const groups: { left: number; scenes: Scene[] }[] = [];
+  for (const scene of [...props.scenes].sort((a, b) =>
+    a.date.localeCompare(b.date)
+  )) {
+    const real = (toMonths(scene.date) / TIME_MAX) * 100;
+    const last = groups[groups.length - 1];
+    const left = Math.max(real, last ? last.left + MARK_GAP : 0);
+    if (last && left - real > MARK_GAP) last.scenes.push(scene);
+    else groups.push({ left, scenes: [scene] });
+  }
+  return groups;
+});
+
+const openGroup = ref<SetPieceId | null>(null);
+
+function toggleGroup(id: SetPieceId) {
+  openGroup.value = openGroup.value === id ? null : id;
+}
+
+function closeGroup(event: KeyboardEvent) {
+  openGroup.value = null;
+  (event.currentTarget as HTMLElement).querySelector("button")?.focus();
+}
+
+function leaveGroup(event: FocusEvent) {
+  const group = event.currentTarget as HTMLElement;
+  if (!group.contains(event.relatedTarget as Node | null))
+    openGroup.value = null;
+}
+
+function watchFromGroup(id: SetPieceId) {
+  openGroup.value = null;
+  emit("watch", id);
+}
+
+function closeOutside(event: PointerEvent) {
+  if (!(event.target as HTMLElement).closest(".tl__group"))
+    openGroup.value = null;
+}
+
+onMounted(() =>
+  document.addEventListener("pointerdown", closeOutside, { capture: true })
+);
+onBeforeUnmount(() =>
+  document.removeEventListener("pointerdown", closeOutside, { capture: true })
+);
 
 const density = computed(() => {
   const counts = YEARS.map((year) => {
@@ -276,8 +379,8 @@ function onKey(event: KeyboardEvent) {
 }
 
 .tl__play {
-  width: 40px;
-  min-height: 40px;
+  width: 44px;
+  min-height: 44px;
   border-color: var(--gold);
   color: var(--gold);
 
@@ -293,8 +396,8 @@ function onKey(event: KeyboardEvent) {
 }
 
 .tl__speed {
-  min-width: 38px;
-  height: 30px;
+  min-width: 44px;
+  height: 44px;
   border-radius: 8px;
   border: 1px solid var(--line-strong);
   font-size: 0.74rem;
@@ -314,8 +417,8 @@ function onKey(event: KeyboardEvent) {
 }
 
 .tl__era {
-  min-height: 30px;
-  padding: 0 0.8em;
+  min-height: 44px;
+  padding: 0 0.95em;
   font-size: 0.78rem;
 }
 
@@ -355,16 +458,6 @@ function onKey(event: KeyboardEvent) {
 
   .tl__era {
     padding: 0 0.62em;
-  }
-}
-
-.tl__aside {
-  flex: none;
-  min-width: 0;
-  margin-left: auto;
-
-  .tl__filter + & {
-    margin-left: 12px;
   }
 }
 
@@ -459,18 +552,124 @@ function onKey(event: KeyboardEvent) {
 .tl__event {
   position: absolute;
   top: 50%;
-  width: 9px;
-  height: 9px;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
   translate: -50% -50%;
-  rotate: 45deg;
-  background: var(--red-2);
-  border: 1.5px solid var(--bg);
-  transition: scale 0.2s $ease-spring;
+
+  &::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    rotate: 45deg;
+    background: var(--red-2);
+    border: 1.5px solid var(--bg);
+    transition: scale 0.2s $ease-spring;
+  }
+
+  @include down($bp-md) {
+    pointer-events: none;
+  }
+
+  &:hover::before,
+  &:focus-visible::before {
+    scale: 1.6;
+    background: var(--gold-2);
+  }
+}
+
+.tl__scenes {
+  display: none;
+
+  @include up($bp-md) {
+    position: absolute;
+    inset: -4px 0 auto;
+    display: block;
+  }
+}
+
+.tl__scene {
+  position: absolute;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  translate: -50% 0;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold);
+  background: #1a1509;
+  color: var(--gold-2);
+  transition:
+    transform 0.25s $ease-spring,
+    background-color 0.2s $ease-out;
+
+  svg {
+    width: 9px;
+    height: 9px;
+  }
 
   &:hover,
   &:focus-visible {
-    scale: 1.6;
-    background: var(--gold-2);
+    z-index: 1;
+    transform: scale(1.2);
+    background: var(--gold);
+    color: #17130a;
+  }
+}
+
+.tl__group {
+  position: absolute;
+  top: 0;
+
+  &.is-open {
+    z-index: 3;
+  }
+}
+
+.tl__scene--group {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.tl__menu {
+  position: absolute;
+  right: -20px;
+  bottom: calc(100% + 10px);
+  width: max-content;
+  max-width: 300px;
+  padding: 6px;
+  border-radius: 12px;
+  @include panel(0.98);
+  box-shadow: var(--shadow);
+  list-style: none;
+
+  button {
+    display: grid;
+    gap: 1px;
+    width: 100%;
+    min-height: 44px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    text-align: left;
+
+    &:hover,
+    &:focus-visible {
+      background: rgb(236 230 214 / 0.1);
+    }
+  }
+
+  strong {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    line-height: 1.2;
+    color: var(--text);
+  }
+
+  span {
+    font-size: 0.78rem;
+    color: var(--gold-2);
   }
 }
 
@@ -516,6 +715,7 @@ function onKey(event: KeyboardEvent) {
   font-weight: 700;
   white-space: nowrap;
   text-transform: uppercase;
+  pointer-events: none;
 }
 
 .fade-enter-active,

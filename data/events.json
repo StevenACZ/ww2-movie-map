@@ -67,6 +67,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Tannenberg_(1914)"
     },
     {
+      "id": "siege-of-tsingtao",
+      "date": "1914-08-27",
+      "endDate": "1914-11-07",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Siege of Tsingtao",
+        "es": "Asedio de Tsingtao"
+      },
+      "summary": {
+        "en": "Japan and Britain besieged the German-held port of Tsingtao on the Chinese coast. Aircraft from the Japanese ship Wakamiya attacked targets at sea and on land, a world first, and the garrison surrendered in November.",
+        "es": "Japón y el Reino Unido sitiaron el puerto de Tsingtao, en manos alemanas, en la costa china. Los aviones del buque japonés Wakamiya atacaron blancos en el mar y en tierra, algo inédito en el mundo, y la guarnición se rindió en noviembre."
+      },
+      "coordinates": [120.3833, 36.0667],
+      "place": {
+        "en": "Tsingtao (now Qingdao), China",
+        "es": "Tsingtao (hoy Qingdao), China"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Tsingtao",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Tsingtao"
+    },
+    {
       "id": "first-battle-of-the-marne",
       "date": "1914-09-05",
       "endDate": "1914-09-12",
@@ -90,6 +112,52 @@
       "major": true
     },
     {
+      "id": "battle-of-the-falkland-islands",
+      "date": "1914-12-08",
+      "era": "ww1",
+      "category": "naval",
+      "title": {
+        "en": "Battle of the Falkland Islands",
+        "es": "Batalla de las Malvinas"
+      },
+      "summary": {
+        "en": "Five weeks after its victory at Coronel off Chile, Admiral von Spee's German cruiser squadron ran into two British battlecruisers near the Falklands. Spee and his two sons died as most of his ships were sunk.",
+        "es": "Cinco semanas después de su victoria en Coronel, frente a Chile, la escuadra alemana de cruceros del almirante von Spee se topó con dos cruceros de batalla británicos cerca de las Malvinas. Spee y sus dos hijos murieron y casi todos sus barcos fueron hundidos."
+      },
+      "coordinates": [-56.1664, -52.4994],
+      "place": {
+        "en": "South Atlantic, off the Falkland Islands",
+        "es": "Atlántico Sur, frente a las islas Malvinas"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_las_Malvinas"
+    },
+    {
+      "id": "christmas-truce",
+      "date": "1914-12-24",
+      "endDate": "1914-12-25",
+      "era": "ww1",
+      "category": "war",
+      "title": {
+        "en": "Christmas Truce",
+        "es": "Tregua de Navidad"
+      },
+      "summary": {
+        "en": "Along parts of the Western Front, soldiers left their trenches without orders to sing carols, swap gifts and bury the dead. About 100,000 British and German troops took part, and commanders made sure it never happened again on that scale.",
+        "es": "En varios sectores del frente occidental, los soldados salieron de las trincheras sin órdenes para cantar villancicos, intercambiar regalos y enterrar a los muertos. Participaron unos 100 000 británicos y alemanes, y los mandos se aseguraron de que no se repitiera a esa escala."
+      },
+      "coordinates": [2.88, 50.74],
+      "place": {
+        "en": "Ploegsteert, Belgium",
+        "es": "Ploegsteert, Bélgica"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Christmas_truce",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Tregua_de_Navidad",
+      "sources": [
+        "https://www.iwm.org.uk/history/first-world-war/christmas-truce"
+      ]
+    },
+    {
       "id": "second-battle-of-ypres",
       "date": "1915-04-22",
       "endDate": "1915-05-25",
@@ -110,6 +178,30 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Second_Battle_of_Ypres",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Segunda_batalla_de_Ypres"
+    },
+    {
+      "id": "armenian-genocide",
+      "date": "1915-04-24",
+      "era": "ww1",
+      "category": "politics",
+      "title": {
+        "en": "Armenian genocide",
+        "es": "Genocidio armenio"
+      },
+      "summary": {
+        "en": "The arrest of Armenian leaders in Constantinople marks the start of the genocide. Ottoman authorities killed around one million Armenians in massacres and death marches from Anatolia to the Syrian desert.",
+        "es": "La detención de dirigentes armenios en Constantinopla marca el inicio del genocidio. Las autoridades otomanas mataron a cerca de un millón de armenios en masacres y marchas de la muerte desde Anatolia hasta el desierto de Siria."
+      },
+      "coordinates": [28.9784, 41.0082],
+      "place": {
+        "en": "Constantinople, Ottoman Empire",
+        "es": "Constantinopla, Imperio otomano"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Armenian_genocide",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Genocidio_armenio",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"
+      ]
     },
     {
       "id": "gallipoli-campaign",
@@ -155,6 +247,26 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Hundimiento_del_RMS_Lusitania"
     },
     {
+      "id": "italy-enters-ww1",
+      "date": "1915-05-23",
+      "era": "ww1",
+      "category": "diplomacy",
+      "title": {
+        "en": "Italy enters the war",
+        "es": "Italia entra en la guerra"
+      },
+      "summary": {
+        "en": "After signing the secret Treaty of London, Italy left its old alliance and declared war on Austria-Hungary. A new front opened in the Alps and along the Isonzo River.",
+        "es": "Tras firmar el Tratado de Londres en secreto, Italia abandonó su antigua alianza y declaró la guerra a Austria-Hungría. Se abrió un nuevo frente en los Alpes y a lo largo del río Isonzo."
+      },
+      "coordinates": [12.4964, 41.9028],
+      "place": {
+        "en": "Rome, Italy",
+        "es": "Roma, Italia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Italian_entry_into_World_War_I"
+    },
+    {
       "id": "battle-of-verdun",
       "date": "1916-02-21",
       "endDate": "1916-12-18",
@@ -177,6 +289,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Verd%C3%BAn"
     },
     {
+      "id": "easter-rising",
+      "date": "1916-04-24",
+      "endDate": "1916-04-29",
+      "era": "ww1",
+      "category": "politics",
+      "title": {
+        "en": "Easter Rising",
+        "es": "Alzamiento de Pascua"
+      },
+      "summary": {
+        "en": "Irish republicans seized key buildings in Dublin and proclaimed a republic while Britain was fighting on the continent. The rising was crushed in six days, but the execution of sixteen leaders turned opinion toward independence.",
+        "es": "Republicanos irlandeses tomaron edificios clave de Dublín y proclamaron la república mientras el Reino Unido combatía en el continente. El alzamiento fue aplastado en seis días, pero la ejecución de dieciséis líderes inclinó a la opinión pública hacia la independencia."
+      },
+      "coordinates": [-6.2606, 53.3494],
+      "place": {
+        "en": "Dublin, Ireland",
+        "es": "Dublín, Irlanda"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Easter_Rising",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Alzamiento_de_Pascua"
+    },
+    {
       "id": "battle-of-jutland",
       "date": "1916-05-31",
       "endDate": "1916-06-01",
@@ -196,7 +330,52 @@
         "es": "Mar del Norte, frente a Jutlandia"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Jutlandia"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Jutlandia",
+      "sources": ["https://www.iwm.org.uk/history/first-world-war/jutland"]
+    },
+    {
+      "id": "brusilov-offensive",
+      "date": "1916-06-04",
+      "endDate": "1916-09-20",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Brusilov offensive",
+        "es": "Ofensiva Brusílov"
+      },
+      "summary": {
+        "en": "General Brusilov's Russian armies broke the Austro-Hungarian front in Galicia and Volhynia with short barrages and assault troops. It was the greatest Russian success of the war, won at a terrible cost in lives.",
+        "es": "Los ejércitos rusos del general Brusílov rompieron el frente austrohúngaro en Galitzia y Volinia con bombardeos breves y tropas de asalto. Fue el mayor éxito ruso de la guerra, con un costo terrible en vidas."
+      },
+      "coordinates": [25.3254, 50.7472],
+      "place": {
+        "en": "Lutsk, Volhynia",
+        "es": "Lutsk, Volinia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Brusilov_offensive",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Ofensiva_Brus%C3%ADlov"
+    },
+    {
+      "id": "arab-revolt",
+      "date": "1916-06-10",
+      "endDate": "1918-10-25",
+      "era": "ww1",
+      "category": "war",
+      "title": {
+        "en": "Arab Revolt",
+        "es": "Rebelión árabe"
+      },
+      "summary": {
+        "en": "Hussein bin Ali rose against Ottoman rule in Mecca, counting on British promises of an independent Arab state. His forces cut railways, took Aqaba and entered Damascus, but the postwar map was drawn in London and Paris.",
+        "es": "Husayn ibn Alí se alzó en La Meca contra el dominio otomano, confiado en las promesas británicas de un Estado árabe independiente. Sus fuerzas cortaron ferrocarriles, tomaron Áqaba y entraron en Damasco, pero el mapa de posguerra se dibujó en Londres y París."
+      },
+      "coordinates": [39.8262, 21.4225],
+      "place": {
+        "en": "Mecca, Hejaz",
+        "es": "La Meca, Hiyaz"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Arab_Revolt",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_%C3%A1rabe"
     },
     {
       "id": "battle-of-the-somme",
@@ -218,7 +397,8 @@
         "es": "Somme, Francia"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_Somme"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_Somme",
+      "sources": ["https://www.iwm.org.uk/history/first-world-war/somme"]
     },
     {
       "id": "first-tanks-flers-courcelette",
@@ -264,6 +444,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Telegrama_Zimmermann"
     },
     {
+      "id": "february-revolution",
+      "date": "1917-03-08",
+      "endDate": "1917-03-16",
+      "era": "ww1",
+      "category": "politics",
+      "title": {
+        "en": "February Revolution",
+        "es": "Revolución de Febrero"
+      },
+      "summary": {
+        "en": "Protests over bread rationing in Petrograd grew into a revolution when the garrison changed sides. Tsar Nicholas II abdicated, and a provisional government kept Russia in the war.",
+        "es": "Las protestas por el racionamiento del pan en Petrogrado se volvieron revolución cuando la guarnición cambió de bando. El zar Nicolás II abdicó y un gobierno provisional mantuvo a Rusia en la guerra."
+      },
+      "coordinates": [30.3351, 59.9343],
+      "place": {
+        "en": "Petrograd, Russia",
+        "es": "Petrogrado, Rusia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/February_Revolution",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Febrero"
+    },
+    {
       "id": "us-enters-ww1",
       "date": "1917-04-06",
       "era": "ww1",
@@ -283,6 +485,57 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/American_entry_into_World_War_I",
       "major": true
+    },
+    {
+      "id": "battle-of-vimy-ridge",
+      "date": "1917-04-09",
+      "endDate": "1917-04-12",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Vimy Ridge",
+        "es": "Batalla de la cresta de Vimy"
+      },
+      "summary": {
+        "en": "The four Canadian divisions fought together for the first time and took the ridge behind a creeping barrage. The victory cost 10,602 casualties and became a national symbol for Canada.",
+        "es": "Las cuatro divisiones canadienses combatieron juntas por primera vez y tomaron la cresta detrás de una barrera móvil de artillería. La victoria costó 10 602 bajas y se volvió un símbolo nacional para Canadá."
+      },
+      "coordinates": [2.7739, 50.3794],
+      "place": {
+        "en": "Vimy, France",
+        "es": "Vimy, Francia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Vimy_Ridge",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_la_cresta_de_Vimy",
+      "sources": [
+        "https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/vimy-ridge/"
+      ]
+    },
+    {
+      "id": "battle-of-messines",
+      "date": "1917-06-07",
+      "endDate": "1917-06-14",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Messines",
+        "es": "Batalla de Messines"
+      },
+      "summary": {
+        "en": "At 3:10 in the morning 19 British mines dug under the German lines exploded almost together along the Messines ridge. Infantry from Britain, Ireland, Australia and New Zealand took the high ground south of Ypres the same day.",
+        "es": "A las 3:10 de la madrugada estallaron casi a la vez 19 minas británicas excavadas bajo las líneas alemanas de la cresta de Messines. La infantería de Gran Bretaña, Irlanda, Australia y Nueva Zelanda tomó ese mismo día las alturas al sur de Ypres."
+      },
+      "coordinates": [2.8953, 50.7625],
+      "place": {
+        "en": "Messines, Belgium",
+        "es": "Messines, Bélgica"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Messines_(1917)",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Messines",
+      "sources": [
+        "https://www.iwm.org.uk/history/first-world-war/messines",
+        "https://www.awm.gov.au/articles/blog/battle-of-messines"
+      ]
     },
     {
       "id": "battle-of-passchendaele",
@@ -305,6 +558,28 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Passchendaele",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Tercera_batalla_de_Ypres"
+    },
+    {
+      "id": "battle-of-caporetto",
+      "date": "1917-10-24",
+      "endDate": "1917-11-19",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Caporetto",
+        "es": "Batalla de Caporetto"
+      },
+      "summary": {
+        "en": "German and Austro-Hungarian assault troops used gas and infiltration tactics to shatter the Italian front on the Isonzo. Italy fell back 150 kilometres to the Piave and lost more than 265,000 men as prisoners.",
+        "es": "Tropas de asalto alemanas y austrohúngaras usaron gas y tácticas de infiltración para destrozar el frente italiano del Isonzo. Italia retrocedió 150 kilómetros hasta el Piave y perdió más de 265 000 hombres como prisioneros."
+      },
+      "coordinates": [13.6425, 46.2144],
+      "place": {
+        "en": "Kobarid, present-day Slovenia",
+        "es": "Kobarid, actual Eslovenia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Caporetto"
     },
     {
       "id": "october-revolution",
@@ -349,6 +624,52 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Russian_Civil_War",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Guerra_civil_rusa"
+    },
+    {
+      "id": "fourteen-points",
+      "date": "1918-01-08",
+      "era": "ww1",
+      "category": "diplomacy",
+      "title": {
+        "en": "Wilson's Fourteen Points",
+        "es": "Los Catorce Puntos de Wilson"
+      },
+      "summary": {
+        "en": "President Woodrow Wilson told Congress what a fair peace should look like: open treaties, free seas, self-determination and an association of nations. Germany asked for an armistice on that basis in October.",
+        "es": "El presidente Woodrow Wilson expuso ante el Congreso cómo debía ser una paz justa: tratados públicos, mares libres, autodeterminación y una asociación de naciones. En octubre, Alemania pidió el armisticio sobre esa base."
+      },
+      "coordinates": [-77.009, 38.8899],
+      "place": {
+        "en": "Washington, D.C., United States",
+        "es": "Washington D. C., Estados Unidos"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Fourteen_Points",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Catorce_Puntos",
+      "sources": [
+        "https://www.archives.gov/milestone-documents/president-woodrow-wilsons-14-points"
+      ]
+    },
+    {
+      "id": "flu-pandemic-1918",
+      "date": "1918-03",
+      "endDate": "1920-04",
+      "era": "ww1",
+      "category": "home-front",
+      "title": {
+        "en": "1918 flu pandemic",
+        "es": "Pandemia de gripe de 1918"
+      },
+      "summary": {
+        "en": "The earliest probable cases appeared in Kansas in March 1918, and troop movements helped carry the virus around the world. About 500 million people were infected, and it killed at least 17 million.",
+        "es": "Los primeros casos probables aparecieron en Kansas en marzo de 1918, y el traslado de tropas ayudó a llevar el virus por el mundo. Se infectaron unos 500 millones de personas y murieron al menos 17 millones."
+      },
+      "coordinates": [-100.87, 37.56],
+      "place": {
+        "en": "Kansas, United States",
+        "es": "Kansas, Estados Unidos"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Spanish_flu",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Pandemia_de_gripe_de_1918"
     },
     {
       "id": "treaty-of-brest-litovsk",
@@ -416,6 +737,50 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Ofensiva_de_los_Cien_D%C3%ADas"
     },
     {
+      "id": "battle-of-megiddo",
+      "date": "1918-09-19",
+      "endDate": "1918-09-25",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Megiddo",
+        "es": "Batalla de Megido"
+      },
+      "summary": {
+        "en": "General Allenby's forces broke the Ottoman line in Palestine, and cavalry and aircraft trapped the retreating armies. The victory opened the road to Damascus.",
+        "es": "Las fuerzas del general Allenby rompieron la línea otomana en Palestina, y la caballería y la aviación atraparon a los ejércitos en retirada. La victoria abrió el camino a Damasco."
+      },
+      "coordinates": [34.883, 32.4],
+      "place": {
+        "en": "Plain of Sharon, Palestine",
+        "es": "Llanura de Sarón, Palestina"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Megido_(1918)"
+    },
+    {
+      "id": "battle-of-vittorio-veneto",
+      "date": "1918-10-24",
+      "endDate": "1918-11-04",
+      "era": "ww1",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Vittorio Veneto",
+        "es": "Batalla de Vittorio Veneto"
+      },
+      "summary": {
+        "en": "One year after Caporetto, Italy attacked across the Piave and broke the Austro-Hungarian army. The empire dissolved, and fighting on the Italian front ended on 4 November.",
+        "es": "Un año después de Caporetto, Italia atacó al otro lado del Piave y quebró al ejército austrohúngaro. El imperio se disolvió, y los combates en el frente italiano terminaron el 4 de noviembre."
+      },
+      "coordinates": [12.3, 45.99],
+      "place": {
+        "en": "Vittorio Veneto, Italy",
+        "es": "Vittorio Veneto, Italia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Vittorio_Veneto",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Vittorio_Veneto"
+    },
+    {
       "id": "armistice-1918",
       "date": "1918-11-11",
       "era": "ww1",
@@ -481,6 +846,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Sociedad_de_las_Naciones"
     },
     {
+      "id": "battle-of-warsaw-1920",
+      "date": "1920-08-12",
+      "endDate": "1920-08-25",
+      "era": "interwar",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Warsaw",
+        "es": "Batalla de Varsovia"
+      },
+      "summary": {
+        "en": "With the Red Army at the gates of Warsaw, Józef Piłsudski struck from the south on 16 August and routed the Soviet armies. Poles remember it as the Miracle on the Vistula.",
+        "es": "Con el Ejército Rojo a las puertas de Varsovia, Józef Piłsudski atacó desde el sur el 16 de agosto y desbarató a los ejércitos soviéticos. Los polacos lo recuerdan como el Milagro del Vístula."
+      },
+      "coordinates": [20.8167, 52.3],
+      "place": {
+        "en": "Warsaw, Poland",
+        "es": "Varsovia, Polonia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Warsaw_(1920)",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Varsovia_(1920)"
+    },
+    {
       "id": "march-on-rome",
       "date": "1922-10-28",
       "endDate": "1922-10-31",
@@ -501,6 +888,74 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/March_on_Rome",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Marcha_sobre_Roma"
+    },
+    {
+      "id": "occupation-of-the-ruhr",
+      "date": "1923-01-11",
+      "endDate": "1925-08-25",
+      "era": "interwar",
+      "category": "politics",
+      "title": {
+        "en": "Occupation of the Ruhr",
+        "es": "Ocupación del Ruhr"
+      },
+      "summary": {
+        "en": "French and Belgian troops occupied Germany's industrial heartland after it fell behind on reparations. Strikes and passive resistance paralysed the region, and the German crisis deepened into hyperinflation.",
+        "es": "Tropas francesas y belgas ocuparon el corazón industrial de Alemania por sus atrasos en las reparaciones. Las huelgas y la resistencia pasiva paralizaron la región, y la crisis alemana se agravó hasta la hiperinflación."
+      },
+      "coordinates": [7.0116, 51.4556],
+      "place": {
+        "en": "Essen, Germany",
+        "es": "Essen, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_del_Ruhr"
+    },
+    {
+      "id": "republic-of-turkey",
+      "date": "1923-10-29",
+      "era": "interwar",
+      "category": "politics",
+      "title": {
+        "en": "Republic of Turkey proclaimed",
+        "es": "Proclamación de la República de Turquía"
+      },
+      "summary": {
+        "en": "The Grand National Assembly in Ankara made Turkey a republic with Mustafa Kemal as its first president. The new state replaced the Ottoman Empire, defeated in the First World War.",
+        "es": "La Gran Asamblea Nacional, en Ankara, convirtió a Turquía en una república con Mustafa Kemal como primer presidente. El nuevo Estado reemplazó al Imperio otomano, derrotado en la Primera Guerra Mundial."
+      },
+      "coordinates": [32.8597, 39.9334],
+      "place": {
+        "en": "Ankara, Turkey",
+        "es": "Ankara, Turquía"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Proclamation_of_the_Republic_of_Turkey",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Proclamaci%C3%B3n_de_la_Rep%C3%BAblica_de_Turqu%C3%ADa"
+    },
+    {
+      "id": "beer-hall-putsch",
+      "date": "1923-11-08",
+      "endDate": "1923-11-09",
+      "era": "interwar",
+      "category": "politics",
+      "title": {
+        "en": "Beer Hall Putsch",
+        "es": "Putsch de Múnich"
+      },
+      "summary": {
+        "en": "Hitler stormed a Munich beer hall with about 600 armed men and announced a national revolution. Police stopped the march the next day, and he used his trial and prison term to build his fame.",
+        "es": "Hitler irrumpió en una cervecería de Múnich con unos 600 hombres armados y anunció una revolución nacional. La policía detuvo la marcha al día siguiente, y él usó el juicio y la cárcel para hacerse famoso."
+      },
+      "coordinates": [11.592, 48.13],
+      "place": {
+        "en": "Munich, Germany",
+        "es": "Múnich, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Beer_Hall_Putsch",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Putsch_de_M%C3%BAnich",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/beer-hall-putsch-munich-putsch"
+      ]
     },
     {
       "id": "wall-street-crash",
@@ -546,6 +1001,28 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_japonesa_de_Manchuria"
+    },
+    {
+      "id": "holodomor",
+      "date": "1932",
+      "endDate": "1933",
+      "era": "interwar",
+      "category": "politics",
+      "title": {
+        "en": "Holodomor",
+        "es": "Holodomor"
+      },
+      "summary": {
+        "en": "Forced collectivization and grain seizures under Stalin caused a man-made famine in Soviet Ukraine that killed millions. The Soviet government denied the famine and refused foreign aid.",
+        "es": "La colectivización forzosa y las requisas de grano de Stalin provocaron en la Ucrania soviética una hambruna que mató a millones de personas. El gobierno soviético negó la hambruna y rechazó la ayuda extranjera."
+      },
+      "coordinates": [36.2304, 49.9935],
+      "place": {
+        "en": "Kharkiv, Soviet Ukraine",
+        "es": "Járkov, Ucrania soviética"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Holodomor",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Holodomor"
     },
     {
       "id": "hitler-becomes-chancellor",
@@ -634,6 +1111,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Noche_de_los_cuchillos_largos"
     },
     {
+      "id": "long-march",
+      "date": "1934-10",
+      "endDate": "1935-10",
+      "era": "interwar",
+      "category": "war",
+      "title": {
+        "en": "Long March",
+        "es": "Larga Marcha"
+      },
+      "summary": {
+        "en": "Surrounded by Nationalist armies, the Chinese Red Army abandoned its base in Jiangxi and walked about 10,000 kilometres to Shaanxi. Only some 8,000 of 100,000 people completed the march.",
+        "es": "Cercado por los ejércitos nacionalistas, el Ejército Rojo chino abandonó su base en Jiangxi y caminó unos 10 000 kilómetros hasta Shaanxi. De 100 000 personas, solo unas 8 000 completaron la marcha."
+      },
+      "coordinates": [116.027, 25.8855],
+      "place": {
+        "en": "Ruijin, Jiangxi, China",
+        "es": "Ruijin (Jiangxi), China"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Long_March",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Larga_Marcha"
+    },
+    {
       "id": "nuremberg-laws",
       "date": "1935-09-15",
       "era": "interwar",
@@ -675,6 +1174,28 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Segunda_guerra_italo-et%C3%ADope"
+    },
+    {
+      "id": "february-26-incident",
+      "date": "1936-02-26",
+      "endDate": "1936-02-29",
+      "era": "interwar",
+      "category": "politics",
+      "title": {
+        "en": "February 26 incident",
+        "es": "Incidente del 26 de febrero"
+      },
+      "summary": {
+        "en": "Young army officers seized central Tokyo and murdered several leading officials, including two former prime ministers. The coup collapsed, but the military tightened its grip on Japanese politics.",
+        "es": "Jóvenes oficiales del ejército tomaron el centro de Tokio y asesinaron a varios altos cargos, entre ellos dos ex primeros ministros. El golpe fracasó, pero los militares ganaron aún más peso en la política japonesa."
+      },
+      "coordinates": [139.6969, 35.6642],
+      "place": {
+        "en": "Tokyo, Japan",
+        "es": "Tokio, Japón"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/February_26_incident",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Incidente_del_26_de_febrero"
     },
     {
       "id": "rhineland-remilitarization",
@@ -719,6 +1240,31 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Spanish_Civil_War",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Guerra_civil_espa%C3%B1ola",
       "major": true
+    },
+    {
+      "id": "berlin-olympics",
+      "date": "1936-08-01",
+      "endDate": "1936-08-16",
+      "era": "interwar",
+      "category": "politics",
+      "title": {
+        "en": "Berlin Olympics",
+        "es": "Juegos Olímpicos de Berlín"
+      },
+      "summary": {
+        "en": "The Nazi regime hid its antisemitic signs and used the Games to show a peaceful Germany. American sprinter Jesse Owens won four gold medals in front of the regime's leaders.",
+        "es": "El régimen nazi escondió sus carteles antisemitas y usó los Juegos para mostrar una Alemania pacífica. El velocista estadounidense Jesse Owens ganó cuatro medallas de oro ante la cúpula del régimen."
+      },
+      "coordinates": [13.2394, 52.5147],
+      "place": {
+        "en": "Berlin, Germany",
+        "es": "Berlín, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/1936_Summer_Olympics",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Berl%C3%ADn_1936",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/the-nazi-olympics-berlin-1936"
+      ]
     },
     {
       "id": "great-purge",
@@ -786,6 +1332,28 @@
       "major": true
     },
     {
+      "id": "battle-of-shanghai",
+      "date": "1937-08-13",
+      "endDate": "1937-11-26",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Shanghai",
+        "es": "Batalla de Shanghái"
+      },
+      "summary": {
+        "en": "Chinese troops held Shanghai for more than three months against Japanese landings, ships and aircraft. The city fell after some of the largest battles of the war, and Japan marched on Nanjing.",
+        "es": "Las tropas chinas resistieron en Shanghái más de tres meses frente a los desembarcos, los barcos y los aviones japoneses. La ciudad cayó tras algunos de los mayores combates de la guerra, y Japón avanzó sobre Nankín."
+      },
+      "coordinates": [121.469, 31.2323],
+      "place": {
+        "en": "Shanghai, China",
+        "es": "Shanghái, China"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Shanghai",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Shangh%C3%A1i"
+    },
+    {
       "id": "nanjing-massacre",
       "date": "1937-12-13",
       "era": "ww2",
@@ -828,6 +1396,75 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Anschluss"
     },
     {
+      "id": "battle-of-taierzhuang",
+      "date": "1938-03-22",
+      "endDate": "1938-04-07",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Taierzhuang",
+        "es": "Batalla de Taierzhuang"
+      },
+      "summary": {
+        "en": "Chinese soldiers beat a Japanese force in house-to-house fighting in this walled town on the Grand Canal. It was China's first major victory of the war.",
+        "es": "Los soldados chinos vencieron a una fuerza japonesa casa por casa en esta ciudad amurallada junto al Gran Canal. Fue la primera gran victoria de China en la guerra."
+      },
+      "coordinates": [117.7308, 34.5572],
+      "place": {
+        "en": "Taierzhuang, China",
+        "es": "Taierzhuang, China"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Taierzhuang",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Tai'erzhuang"
+    },
+    {
+      "id": "evian-conference",
+      "date": "1938-07-06",
+      "endDate": "1938-07-15",
+      "era": "interwar",
+      "category": "diplomacy",
+      "title": {
+        "en": "Évian Conference",
+        "es": "Conferencia de Evian"
+      },
+      "summary": {
+        "en": "Delegates from 32 countries met to discuss Jewish refugees fleeing Germany and Austria. Almost all expressed sympathy, and almost none agreed to take in more people.",
+        "es": "Delegados de 32 países se reunieron para hablar de los refugiados judíos que huían de Alemania y Austria. Casi todos expresaron simpatía y casi ninguno aceptó recibir a más personas."
+      },
+      "coordinates": [6.5892, 46.401],
+      "place": {
+        "en": "Évian-les-Bains, France",
+        "es": "Évian-les-Bains, Francia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/%C3%89vian_Conference",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Conferencia_de_Evian",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/the-evian-conference"
+      ]
+    },
+    {
+      "id": "battle-of-the-ebro",
+      "date": "1938-07-25",
+      "endDate": "1938-11-16",
+      "era": "interwar",
+      "category": "battle",
+      "title": {
+        "en": "Battle of the Ebro",
+        "es": "Batalla del Ebro"
+      },
+      "summary": {
+        "en": "The Spanish Republic crossed the Ebro in its last great offensive, the longest and largest battle of the civil war. Its army was worn down, and Catalonia fell within months.",
+        "es": "La República española cruzó el Ebro en su última gran ofensiva, la batalla más larga y más grande de la guerra civil. Su ejército quedó desgastado y Cataluña cayó pocos meses después."
+      },
+      "coordinates": [0.475, 41.1639],
+      "place": {
+        "en": "Terra Alta, Spain",
+        "es": "Terra Alta, España"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Ebro",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_Ebro"
+    },
+    {
       "id": "munich-agreement",
       "date": "1938-09-30",
       "era": "interwar",
@@ -838,7 +1475,7 @@
       },
       "summary": {
         "en": "Britain, France, Italy and Germany agreed, without Czechoslovakia at the table, to hand the Sudetenland to Hitler. Chamberlain promised 'peace for our time', but the appeasement only convinced Hitler that he could keep expanding.",
-        "es": "El Reino Unido, Francia, Italia y Alemania acordaron, sin Checoslovaquia en la mesa, entregar los Sudetes a Hitler. Chamberlain prometió «paz para nuestro tiempo», pero la política de apaciguamiento solo convenció a Hitler de que podía seguir expandiéndose."
+        "es": "El Reino Unido, Francia, Italia y Alemania acordaron, sin Checoslovaquia en la mesa, entregar los Sudetes a Hitler. Chamberlain prometió “paz para nuestro tiempo”, pero la política de apaciguamiento solo convenció a Hitler de que podía seguir expandiéndose."
       },
       "coordinates": [11.5678, 48.1461],
       "place": {
@@ -1046,6 +1683,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Bombe"
     },
     {
+      "id": "katyn-massacre",
+      "date": "1940-04-03",
+      "endDate": "1940-05",
+      "era": "ww2",
+      "category": "politics",
+      "title": {
+        "en": "Katyn massacre",
+        "es": "Masacre de Katyn"
+      },
+      "summary": {
+        "en": "On Stalin's orders, the Soviet NKVD executed nearly 22,000 Polish officers, police and professionals. Germany revealed the graves in 1943, and Moscow blamed the Nazis until 1990.",
+        "es": "Por orden de Stalin, el NKVD soviético ejecutó a cerca de 22 000 oficiales, policías y profesionales polacos. Alemania reveló las fosas en 1943 y Moscú culpó a los nazis hasta 1990."
+      },
+      "coordinates": [31.79, 54.7722],
+      "place": {
+        "en": "Katyn, Soviet Union",
+        "es": "Katyn, Unión Soviética"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Katyn_massacre",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Masacre_de_Katin"
+    },
+    {
       "id": "norwegian-campaign",
       "date": "1940-04-09",
       "endDate": "1940-06-10",
@@ -1154,6 +1813,10 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Britain",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Inglaterra",
+      "sources": [
+        "https://www.iwm.org.uk/history/second-world-war/battle-of-britain/things-you-need-to-know",
+        "https://www.rafmuseum.org.uk/blog/citizen-airman-2-ray-holmes/"
+      ],
       "major": true
     },
     {
@@ -1199,6 +1862,50 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Tizard_Mission"
     },
     {
+      "id": "greco-italian-war",
+      "date": "1940-10-28",
+      "endDate": "1941-04-23",
+      "era": "ww2",
+      "category": "war",
+      "title": {
+        "en": "Italy invades Greece",
+        "es": "Italia invade Grecia"
+      },
+      "summary": {
+        "en": "Greek prime minister Metaxas rejected Mussolini's ultimatum, and Italian troops crossed from Albania. The Greeks pushed them back into the mountains, until Germany intervened in April 1941.",
+        "es": "El primer ministro griego Metaxás rechazó el ultimátum de Mussolini, y las tropas italianas cruzaron desde Albania. Los griegos las hicieron retroceder a las montañas, hasta que Alemania intervino en abril de 1941."
+      },
+      "coordinates": [20.65, 39.88],
+      "place": {
+        "en": "Epirus, Greece",
+        "es": "Epiro, Grecia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Guerra_greco-italiana"
+    },
+    {
+      "id": "battle-of-taranto",
+      "date": "1940-11-11",
+      "endDate": "1940-11-12",
+      "era": "ww2",
+      "category": "air",
+      "title": {
+        "en": "Raid on Taranto",
+        "es": "Ataque a Tarento"
+      },
+      "summary": {
+        "en": "Twenty-one British Swordfish biplanes from HMS Illustrious torpedoed the Italian battle fleet at anchor. It was the first naval attack in history made only by carrier aircraft.",
+        "es": "Veintiún biplanos británicos Swordfish del portaaviones HMS Illustrious torpedearon a la flota italiana anclada en el puerto. Fue el primer ataque naval de la historia hecho solo con aviones embarcados."
+      },
+      "coordinates": [17.2075, 40.4511],
+      "place": {
+        "en": "Taranto, Italy",
+        "es": "Tarento, Italia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Taranto",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Tarento"
+    },
+    {
       "id": "lend-lease",
       "date": "1941-03-11",
       "era": "ww2",
@@ -1209,7 +1916,7 @@
       },
       "summary": {
         "en": "The still-neutral United States authorized supplying weapons, food and fuel to Britain and later to the Soviet Union and China, with payment deferred. America became the 'arsenal of democracy' months before entering the war.",
-        "es": "Estados Unidos, todavía neutral, autorizó el envío de armas, alimentos y combustible al Reino Unido y luego a la Unión Soviética y China, con pago diferido. El país se volvió el «arsenal de la democracia» meses antes de entrar en la guerra."
+        "es": "Estados Unidos, todavía neutral, autorizó el envío de armas, alimentos y combustible al Reino Unido y luego a la Unión Soviética y China, con pago diferido. El país se volvió el “arsenal de la democracia” meses antes de entrar en la guerra."
       },
       "coordinates": [-77.0367, 38.895],
       "place": {
@@ -1218,6 +1925,72 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Lend-Lease",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Ley_de_Pr%C3%A9stamo_y_Arriendo"
+    },
+    {
+      "id": "invasion-of-yugoslavia",
+      "date": "1941-04-06",
+      "endDate": "1941-04-18",
+      "era": "ww2",
+      "category": "war",
+      "title": {
+        "en": "Invasion of Yugoslavia",
+        "es": "Invasión de Yugoslavia"
+      },
+      "summary": {
+        "en": "Days after a coup overthrew its pro-Axis government, Yugoslavia was attacked from several sides and Belgrade was bombed. The army surrendered in under two weeks, and a long partisan war began.",
+        "es": "Días después de que un golpe derribara a su gobierno favorable al Eje, Yugoslavia fue atacada por varios lados y Belgrado, bombardeada. El ejército se rindió en menos de dos semanas y empezó una larga guerra de partisanos."
+      },
+      "coordinates": [20.4573, 44.8176],
+      "place": {
+        "en": "Belgrade, Yugoslavia",
+        "es": "Belgrado, Yugoslavia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Invasion_of_Yugoslavia",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_de_Yugoslavia"
+    },
+    {
+      "id": "battle-of-crete",
+      "date": "1941-05-20",
+      "endDate": "1941-06-01",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Crete",
+        "es": "Batalla de Creta"
+      },
+      "summary": {
+        "en": "German paratroopers landed on Crete and suffered heavy losses against Allied troops and Cretan civilians. The capture of Maleme airfield decided the battle, and more than half of the Allied force was evacuated.",
+        "es": "Los paracaidistas alemanes cayeron sobre Creta y sufrieron grandes pérdidas ante las tropas aliadas y la población cretense. La toma del aeródromo de Máleme decidió la batalla, y más de la mitad de la fuerza aliada fue evacuada."
+      },
+      "coordinates": [24.0611, 35.5],
+      "place": {
+        "en": "Crete, Greece",
+        "es": "Creta, Grecia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Creta"
+    },
+    {
+      "id": "sinking-of-the-bismarck",
+      "date": "1941-05-26",
+      "endDate": "1941-05-27",
+      "era": "ww2",
+      "category": "naval",
+      "title": {
+        "en": "Sinking of the Bismarck",
+        "es": "Hundimiento del Bismarck"
+      },
+      "summary": {
+        "en": "After sinking HMS Hood, the German battleship was hunted across the Atlantic. A torpedo from a Swordfish biplane jammed its rudders, and British battleships destroyed it the next morning.",
+        "es": "Tras hundir al HMS Hood, el acorazado alemán fue perseguido por el Atlántico. El torpedo de un biplano Swordfish le trabó los timones, y los acorazados británicos lo destruyeron a la mañana siguiente."
+      },
+      "coordinates": [-16.2, 48.1667],
+      "place": {
+        "en": "North Atlantic, west of Brest",
+        "es": "Atlántico Norte, al oeste de Brest"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Last_battle_of_Bismarck",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_Bismarck"
     },
     {
       "id": "operation-barbarossa",
@@ -1241,6 +2014,28 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Barbarroja",
       "major": true
+    },
+    {
+      "id": "battle-of-raseiniai",
+      "date": "1941-06-23",
+      "endDate": "1941-06-27",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Raseiniai",
+        "es": "Batalla de Raseiniai"
+      },
+      "summary": {
+        "en": "German panzers met Soviet KV heavy tanks for the first time in this clash in Lithuania. One lone KV blocked a supply road for a day, but the Red Army lost most of its armour in the region.",
+        "es": "Los panzer alemanes se toparon por primera vez con los tanques pesados soviéticos KV en este choque en Lituania. Un solo KV cortó una ruta de suministros durante un día, pero el Ejército Rojo perdió casi todos sus blindados en la región."
+      },
+      "coordinates": [23.2833, 55.35],
+      "place": {
+        "en": "Raseiniai, Lithuania",
+        "es": "Raseiniai, Lituania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Raseiniai",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Raseiniai"
     },
     {
       "id": "atlantic-charter",
@@ -1352,6 +2147,28 @@
       "major": true
     },
     {
+      "id": "battle-of-hong-kong",
+      "date": "1941-12-08",
+      "endDate": "1941-12-25",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Hong Kong",
+        "es": "Batalla de Hong Kong"
+      },
+      "summary": {
+        "en": "Japan attacked the British colony on the same morning as Pearl Harbor. British, Indian, Canadian and local troops held out for less than three weeks and surrendered on Christmas Day.",
+        "es": "Japón atacó la colonia británica la misma mañana que Pearl Harbor. Tropas británicas, indias, canadienses y locales resistieron menos de tres semanas y se rindieron el día de Navidad."
+      },
+      "coordinates": [114.1611, 22.2825],
+      "place": {
+        "en": "Hong Kong",
+        "es": "Hong Kong"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Hong_Kong",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Hong_Kong"
+    },
+    {
       "id": "wannsee-conference",
       "date": "1942-01-20",
       "era": "ww2",
@@ -1362,7 +2179,7 @@
       },
       "summary": {
         "en": "Senior Nazi officials met in a villa near Berlin, chaired by Reinhard Heydrich, to coordinate the 'Final Solution to the Jewish question'. The meeting organized the deportation of Europe's Jews to be murdered in the east.",
-        "es": "Altos funcionarios nazis se reunieron en una villa cerca de Berlín, presididos por Reinhard Heydrich, para coordinar la «solución final de la cuestión judía». La reunión organizó la deportación de los judíos de Europa para asesinarlos en el este."
+        "es": "Altos funcionarios nazis se reunieron en una villa cerca de Berlín, presididos por Reinhard Heydrich, para coordinar la “solución final de la cuestión judía”. La reunión organizó la deportación de los judíos de Europa para asesinarlos en el este."
       },
       "coordinates": [13.1656, 52.4331],
       "place": {
@@ -1416,6 +2233,70 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Orden_Ejecutiva_9066"
     },
     {
+      "id": "battle-of-the-java-sea",
+      "date": "1942-02-27",
+      "era": "ww2",
+      "category": "naval",
+      "title": {
+        "en": "Battle of the Java Sea",
+        "es": "Batalla del mar de Java"
+      },
+      "summary": {
+        "en": "A fleet of American, British, Dutch and Australian ships under Dutch admiral Karel Doorman tried to stop the invasion of Java. Doorman died with his flagship, and Java surrendered in March.",
+        "es": "Una flota de barcos estadounidenses, británicos, neerlandeses y australianos al mando del almirante neerlandés Karel Doorman intentó frenar la invasión de Java. Doorman murió con su buque insignia y Java se rindió en marzo."
+      },
+      "coordinates": [111.0, -5.0],
+      "place": {
+        "en": "Java Sea, Dutch East Indies",
+        "es": "Mar de Java, Indias Orientales Neerlandesas"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Java_Sea",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_mar_de_Java"
+    },
+    {
+      "id": "bataan-death-march",
+      "date": "1942-04-09",
+      "endDate": "1942-04-17",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Fall of Bataan and Death March",
+        "es": "Caída de Bataán y marcha de la muerte"
+      },
+      "summary": {
+        "en": "After three months of siege, about 76,000 Filipino and American soldiers surrendered on Bataan. Japan forced them to march north with little food or water, and thousands died on the way.",
+        "es": "Tras tres meses de asedio, unos 76 000 soldados filipinos y estadounidenses se rindieron en Bataán. Japón los obligó a marchar hacia el norte casi sin comida ni agua, y miles murieron en el camino."
+      },
+      "coordinates": [120.4853, 14.4336],
+      "place": {
+        "en": "Mariveles, Philippines",
+        "es": "Mariveles, Filipinas"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bataan_Death_March",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Marcha_de_la_Muerte_de_Bata%C3%A1n"
+    },
+    {
+      "id": "doolittle-raid",
+      "date": "1942-04-18",
+      "era": "ww2",
+      "category": "air",
+      "title": {
+        "en": "Doolittle Raid",
+        "es": "Incursión Doolittle"
+      },
+      "summary": {
+        "en": "Sixteen B-25 bombers took off from the carrier USS Hornet and struck Tokyo and other cities. The damage was small, but the raid lifted American morale and showed that Japan could be reached.",
+        "es": "Dieciséis bombarderos B-25 despegaron del portaaviones USS Hornet y atacaron Tokio y otras ciudades. El daño fue pequeño, pero la incursión levantó la moral estadounidense y demostró que Japón estaba al alcance."
+      },
+      "coordinates": [139.6917, 35.6895],
+      "place": {
+        "en": "Tokyo, Japan",
+        "es": "Tokio, Japón"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Incursi%C3%B3n_Doolittle"
+    },
+    {
       "id": "battle-of-the-coral-sea",
       "date": "1942-05-04",
       "endDate": "1942-05-08",
@@ -1458,6 +2339,27 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Mexico_in_World_War_II"
     },
     {
+      "id": "operation-anthropoid",
+      "date": "1942-05-27",
+      "endDate": "1942-06-04",
+      "era": "ww2",
+      "category": "politics",
+      "title": {
+        "en": "Assassination of Heydrich",
+        "es": "Atentado contra Heydrich"
+      },
+      "summary": {
+        "en": "Jozef Gabčík and Jan Kubiš, Czechoslovak soldiers trained in Britain, ambushed Reinhard Heydrich, a chief architect of the Holocaust. He died eight days later, and the Nazis destroyed the villages of Lidice and Ležáky in revenge.",
+        "es": "Jozef Gabčík y Jan Kubiš, soldados checoslovacos entrenados en el Reino Unido, emboscaron a Reinhard Heydrich, uno de los principales arquitectos del Holocausto. Murió ocho días después, y los nazis destruyeron en venganza los pueblos de Lidice y Ležáky."
+      },
+      "coordinates": [14.4642, 50.1178],
+      "place": {
+        "en": "Prague, occupied Czechoslovakia",
+        "es": "Praga, Checoslovaquia ocupada"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Assassination_of_Reinhard_Heydrich"
+    },
+    {
       "id": "battle-of-midway",
       "date": "1942-06-04",
       "endDate": "1942-06-07",
@@ -1481,6 +2383,31 @@
       "major": true
     },
     {
+      "id": "vel-d-hiv-roundup",
+      "date": "1942-07-16",
+      "endDate": "1942-07-17",
+      "era": "ww2",
+      "category": "holocaust",
+      "title": {
+        "en": "Vel' d'Hiv roundup",
+        "es": "Redada del Velódromo de Invierno"
+      },
+      "summary": {
+        "en": "French police arrested 13,152 Jews in Paris, including more than 4,000 children, at the request of the German occupiers. Families were held in a cycling stadium before deportation to Auschwitz.",
+        "es": "La policía francesa detuvo a 13 152 judíos en París, entre ellos más de 4 000 niños, a pedido de los ocupantes alemanes. Las familias fueron encerradas en un velódromo antes de ser deportadas a Auschwitz."
+      },
+      "coordinates": [2.2888, 48.8539],
+      "place": {
+        "en": "Paris, France",
+        "es": "París, Francia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Vel'_d'Hiv_Roundup",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Redada_del_Vel%C3%B3dromo_de_Invierno",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/the-velodrome-dhiver-vel-dhiv-roundup"
+      ]
+    },
+    {
       "id": "battle-of-stalingrad",
       "date": "1942-07-17",
       "endDate": "1943-02-02",
@@ -1501,6 +2428,10 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Stalingrado",
+      "sources": [
+        "https://www.iwm.org.uk/history/second-world-war/eastern-front/what-you-need-to-know-about-the-battle-of-stalingrad",
+        "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html"
+      ],
       "major": true
     },
     {
@@ -1546,6 +2477,27 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Campa%C3%B1a_de_Guadalcanal"
+    },
+    {
+      "id": "dieppe-raid",
+      "date": "1942-08-19",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Dieppe Raid",
+        "es": "Incursión en Dieppe"
+      },
+      "summary": {
+        "en": "A mostly Canadian force of about 6,000 men landed at this French port and was pinned down on the beach. More than half were killed, wounded or captured within ten hours.",
+        "es": "Una fuerza de unos 6 000 hombres, en su mayoría canadienses, desembarcó en este puerto francés y quedó atrapada en la playa. En diez horas, más de la mitad había muerto, estaba herida o había sido capturada."
+      },
+      "coordinates": [1.0833, 49.9333],
+      "place": {
+        "en": "Dieppe, France",
+        "es": "Dieppe, Francia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Dieppe_Raid",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Dieppe"
     },
     {
       "id": "brazil-enters-war",
@@ -1613,6 +2565,31 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Torch"
     },
     {
+      "id": "operation-uranus",
+      "date": "1942-11-19",
+      "endDate": "1942-11-23",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Operation Uranus: Stalingrad encircled",
+        "es": "Operación Urano: el cerco de Stalingrado"
+      },
+      "summary": {
+        "en": "Soviet tanks broke through the Romanian armies on both flanks of Stalingrad and met near Kalach four days later. The German Sixth Army and its allies were trapped inside the ring.",
+        "es": "Los tanques soviéticos rompieron las líneas de los ejércitos rumanos a ambos lados de Stalingrado y se encontraron cerca de Kalach cuatro días después. El Sexto Ejército alemán y sus aliados quedaron atrapados dentro del cerco."
+      },
+      "coordinates": [43.5267, 48.6856],
+      "place": {
+        "en": "Kalach-on-Don, Soviet Union",
+        "es": "Kalach del Don, Unión Soviética"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Uranus",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Urano",
+      "sources": [
+        "https://www.iwm.org.uk/history/second-world-war/eastern-front/what-you-need-to-know-about-the-battle-of-stalingrad"
+      ]
+    },
+    {
       "id": "chicago-pile-1",
       "date": "1942-12-02",
       "era": "ww2",
@@ -1632,6 +2609,50 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Chicago_Pile-1",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Chicago_Pile-1"
+    },
+    {
+      "id": "bengal-famine",
+      "date": "1943",
+      "endDate": "1944",
+      "era": "ww2",
+      "category": "home-front",
+      "title": {
+        "en": "Bengal famine",
+        "es": "Hambruna de Bengala"
+      },
+      "summary": {
+        "en": "War inflation, the loss of rice from Burma and failed British policies led to mass starvation in Bengal. Estimates of the dead range from 800,000 to 3.8 million.",
+        "es": "La inflación de guerra, la pérdida del arroz de Birmania y las malas políticas británicas llevaron a una hambruna masiva en Bengala. Los cálculos van de 800 000 a 3,8 millones de muertos."
+      },
+      "coordinates": [88.3639, 22.5726],
+      "place": {
+        "en": "Calcutta, British India",
+        "es": "Calcuta, India británica"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Hambruna_en_Bengala_de_1943"
+    },
+    {
+      "id": "heavy-water-sabotage",
+      "date": "1943-02-27",
+      "endDate": "1943-02-28",
+      "era": "ww2",
+      "category": "technology",
+      "title": {
+        "en": "Heavy water sabotage at Vemork",
+        "es": "Sabotaje del agua pesada en Vemork"
+      },
+      "summary": {
+        "en": "Norwegian commandos skied across the Hardangervidda, slipped into the Vemork plant at night, blew up its heavy water cells and escaped. The raid set back the German nuclear programme.",
+        "es": "Comandos noruegos cruzaron en esquís la meseta de Hardangervidda, entraron de noche en la planta de Vemork, volaron sus celdas de agua pesada y escaparon. El golpe retrasó el programa nuclear alemán."
+      },
+      "coordinates": [8.4911, 59.8708],
+      "place": {
+        "en": "Vemork, Norway",
+        "es": "Vemork, Noruega"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Norwegian_heavy_water_sabotage",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_agua_pesada"
     },
     {
       "id": "warsaw-ghetto-uprising",
@@ -1656,6 +2677,31 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Levantamiento_del_gueto_de_Varsovia"
     },
     {
+      "id": "operation-chastise",
+      "date": "1943-05-16",
+      "endDate": "1943-05-17",
+      "era": "ww2",
+      "category": "air",
+      "title": {
+        "en": "Dambusters raid",
+        "es": "Ataque a las presas del Ruhr"
+      },
+      "summary": {
+        "en": "Nineteen Lancasters of 617 Squadron skipped bouncing bombs across the water and breached the Möhne and Edersee dams. The floods killed about 1,600 civilians, and 53 airmen did not return.",
+        "es": "Diecinueve Lancaster del Escuadrón 617 hicieron rebotar bombas sobre el agua y rompieron las presas de Möhne y Edersee. Las inundaciones mataron a unos 1 600 civiles, y murieron 53 aviadores."
+      },
+      "coordinates": [8.0592, 51.4892],
+      "place": {
+        "en": "Möhne Dam, Germany",
+        "es": "Presa de Möhne, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Chastise",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Chastise",
+      "sources": [
+        "https://www.iwm.org.uk/history/second-world-war/bombing/dambusters"
+      ]
+    },
+    {
       "id": "battle-of-kursk",
       "date": "1943-07-05",
       "endDate": "1943-08-23",
@@ -1676,6 +2722,10 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Kursk",
+      "sources": [
+        "https://www.ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-7.html",
+        "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-bei-kursk-1943"
+      ],
       "major": true
     },
     {
@@ -1721,6 +2771,54 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Armistice_of_Cassibile",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Armisticio_entre_Italia_y_las_fuerzas_armadas_aliadas"
+    },
+    {
+      "id": "bombing-of-berlin",
+      "date": "1943-11-18",
+      "endDate": "1944-03-25",
+      "era": "ww2",
+      "category": "air",
+      "title": {
+        "en": "Bombing of Berlin",
+        "es": "Bombardeo de Berlín"
+      },
+      "summary": {
+        "en": "Between November 1943 and March 1944 the RAF launched 16 major raids on Berlin. On the night of 22 November, 764 aircraft attacked through solid cloud: about 2,000 people were killed and 175,000 lost their homes. The Kaiser Wilhelm Memorial Church burned, and its broken tower still stands as a memorial. The campaign failed to force Germany to surrender.",
+        "es": "Entre noviembre de 1943 y marzo de 1944 la RAF lanzó 16 grandes ataques contra Berlín. La noche del 22 de noviembre, 764 aviones bombardearon a través de una capa cerrada de nubes: murieron unas 2000 personas y 175 000 perdieron su casa. La Iglesia Memorial Kaiser Wilhelm ardió, y su torre rota sigue en pie como memorial. La campaña no logró que Alemania se rindiera."
+      },
+      "coordinates": [13.335, 52.505],
+      "place": {
+        "en": "Berlin, Germany",
+        "es": "Berlín, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Berlin_in_World_War_II",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Bombardeos_de_Berl%C3%ADn_en_la_Segunda_Guerra_Mundial",
+      "sources": [
+        "https://internationalbcc.co.uk/history/the-history-of-bomber-command/",
+        "https://www.awm.gov.au/wartime/25/article"
+      ]
+    },
+    {
+      "id": "battle-of-tarawa",
+      "date": "1943-11-20",
+      "endDate": "1943-11-23",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Tarawa",
+        "es": "Batalla de Tarawa"
+      },
+      "summary": {
+        "en": "US Marines waded across a reef under fire to take the tiny island of Betio. Nearly 6,400 people died in 76 hours, and a documentary shot during the battle shocked the American public.",
+        "es": "Los marines estadounidenses cruzaron a pie un arrecife bajo el fuego para tomar la diminuta isla de Betio. Casi 6 400 personas murieron en 76 horas, y un documental filmado durante la batalla conmocionó al público estadounidense."
+      },
+      "coordinates": [172.9306, 1.3544],
+      "place": {
+        "en": "Betio, Tarawa Atoll",
+        "es": "Betio, atolón de Tarawa"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Tarawa",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Tarawa"
     },
     {
       "id": "tehran-conference",
@@ -1789,6 +2887,28 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Imfal"
     },
     {
+      "id": "operation-ichi-go",
+      "date": "1944-04-19",
+      "endDate": "1944-12-31",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Operation Ichi-Go",
+        "es": "Operación Ichi-Go"
+      },
+      "summary": {
+        "en": "Japan launched its largest land campaign of the war across Henan, Hunan and Guangxi to link its territories and capture American air bases. China lost the bases and huge numbers of troops, but Japan could not end the war there.",
+        "es": "Japón lanzó en Henan, Hunan y Guangxi su mayor campaña terrestre de la guerra para unir sus territorios y tomar bases aéreas estadounidenses. China perdió las bases y muchísimos soldados, pero Japón no logró terminar la guerra allí."
+      },
+      "coordinates": [112.9388, 28.2282],
+      "place": {
+        "en": "Changsha, China",
+        "es": "Changsha, China"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Ichi-Go",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Ichi-Go"
+    },
+    {
       "id": "d-day",
       "date": "1944-06-06",
       "era": "ww2",
@@ -1809,6 +2929,28 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Normandy_landings",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Desembarco_de_Normandia",
       "major": true
+    },
+    {
+      "id": "battle-of-the-philippine-sea",
+      "date": "1944-06-19",
+      "endDate": "1944-06-20",
+      "era": "ww2",
+      "category": "naval",
+      "title": {
+        "en": "Battle of the Philippine Sea",
+        "es": "Batalla del mar de Filipinas"
+      },
+      "summary": {
+        "en": "The last great carrier battle of the Pacific was fought while US troops landed on Saipan. Japan lost so many aircraft and trained crews that its carriers never recovered.",
+        "es": "La última gran batalla de portaaviones del Pacífico se libró mientras las tropas estadounidenses desembarcaban en Saipán. Japón perdió tantos aviones y tripulaciones que sus portaaviones nunca se recuperaron."
+      },
+      "coordinates": [130.0, 20.0],
+      "place": {
+        "en": "Philippine Sea",
+        "es": "Mar de Filipinas"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_mar_de_Filipinas"
     },
     {
       "id": "operation-bagration",
@@ -1833,6 +2975,49 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Bagrati%C3%B3n"
     },
     {
+      "id": "battle-of-tali-ihantala",
+      "date": "1944-06-25",
+      "endDate": "1944-07-09",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Tali-Ihantala",
+        "es": "Batalla de Tali-Ihantala"
+      },
+      "summary": {
+        "en": "Finnish troops with German anti-tank weapons halted the Soviet offensive in the largest battle ever fought in the Nordic countries. Finland kept its independence and signed an armistice in September.",
+        "es": "Las tropas finlandesas, con armas antitanque alemanas, frenaron la ofensiva soviética en la mayor batalla librada en los países nórdicos. Finlandia conservó su independencia y firmó un armisticio en septiembre."
+      },
+      "coordinates": [28.8833, 60.7667],
+      "place": {
+        "en": "Karelian Isthmus",
+        "es": "Istmo de Carelia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Tali%E2%80%93Ihantala",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Tali-Ihantala"
+    },
+    {
+      "id": "july-20-plot",
+      "date": "1944-07-20",
+      "era": "ww2",
+      "category": "politics",
+      "title": {
+        "en": "20 July plot",
+        "es": "Atentado del 20 de julio"
+      },
+      "summary": {
+        "en": "Colonel Claus von Stauffenberg left a bomb under Hitler's conference table and flew to Berlin to lead a coup. Hitler survived with minor injuries, and the plotters were hunted down and executed.",
+        "es": "El coronel Claus von Stauffenberg dejó una bomba bajo la mesa de reuniones de Hitler y voló a Berlín para dirigir un golpe. Hitler sobrevivió con heridas leves, y los conspiradores fueron perseguidos y ejecutados."
+      },
+      "coordinates": [21.4964, 54.0806],
+      "place": {
+        "en": "Wolf's Lair, East Prussia",
+        "es": "Guarida del Lobo, Prusia Oriental"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/20_July_plot",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Atentado_del_20_de_julio_de_1944"
+    },
+    {
       "id": "warsaw-uprising",
       "date": "1944-08-01",
       "endDate": "1944-10-02",
@@ -1853,6 +3038,28 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Alzamiento_de_Varsovia"
+    },
+    {
+      "id": "operation-dragoon",
+      "date": "1944-08-15",
+      "endDate": "1944-09-14",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Operation Dragoon",
+        "es": "Operación Dragoon"
+      },
+      "summary": {
+        "en": "Allied troops landed in the south of France, with a large French army recruited in North and West Africa close behind. They freed Toulon and Marseille and gained the ports the Allies needed.",
+        "es": "Los Aliados desembarcaron en el sur de Francia, seguidos de cerca por un gran ejército francés reclutado en el norte y el oeste de África. Liberaron Tolón y Marsella y ganaron los puertos que necesitaban."
+      },
+      "coordinates": [6.6625, 43.2275],
+      "place": {
+        "en": "Provence, France",
+        "es": "Provenza, Francia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Dragoon",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Dragoon"
     },
     {
       "id": "liberation-of-paris",
@@ -1909,7 +3116,7 @@
       },
       "summary": {
         "en": "Allied airborne divisions dropped into the Netherlands to seize bridges ahead of a ground advance into Germany. The final bridge at Arnhem proved 'a bridge too far', and hopes of ending the war by Christmas faded.",
-        "es": "Divisiones aerotransportadas aliadas se lanzaron sobre los Países Bajos para tomar puentes ante un avance terrestre hacia Alemania. El último puente, en Arnhem, resultó «un puente demasiado lejos» y se esfumó la esperanza de terminar la guerra antes de Navidad."
+        "es": "Divisiones aerotransportadas aliadas se lanzaron sobre los Países Bajos para tomar puentes ante un avance terrestre hacia Alemania. El último puente, en Arnhem, resultó “un puente demasiado lejos” y se esfumó la esperanza de terminar la guerra antes de Navidad."
       },
       "coordinates": [5.9167, 51.9833],
       "place": {
@@ -1918,6 +3125,28 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Market_Garden",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Market-Garden"
+    },
+    {
+      "id": "battle-of-the-scheldt",
+      "date": "1944-10-02",
+      "endDate": "1944-11-08",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of the Scheldt",
+        "es": "Batalla del estuario del Escalda"
+      },
+      "summary": {
+        "en": "The Canadian First Army fought across flooded land to clear the river route to Antwerp. The first supply convoy unloaded there on 28 November, after more than 20,000 Allied casualties.",
+        "es": "El Primer Ejército Canadiense combatió en tierras inundadas para despejar la ruta fluvial hacia Amberes. El primer convoy de suministros descargó allí el 28 de noviembre, tras más de 20 000 bajas aliadas."
+      },
+      "coordinates": [4.1667, 51.4167],
+      "place": {
+        "en": "Scheldt estuary, Netherlands",
+        "es": "Estuario del Escalda, Países Bajos"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Scheldt",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_estuario_del_Escalda"
     },
     {
       "id": "battle-of-leyte-gulf",
@@ -1940,6 +3169,50 @@
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_del_golfo_de_Leyte"
+    },
+    {
+      "id": "dutch-hunger-winter",
+      "date": "1944-11",
+      "endDate": "1945-05",
+      "era": "ww2",
+      "category": "home-front",
+      "title": {
+        "en": "Dutch Hunger Winter",
+        "es": "Invierno del hambre neerlandés"
+      },
+      "summary": {
+        "en": "A German embargo and a railway strike cut food and fuel to the western Netherlands in the last winter of the occupation. About 20,000 people died, and city dwellers walked to farms to trade for food.",
+        "es": "Un embargo alemán y una huelga ferroviaria dejaron sin comida ni combustible al oeste de los Países Bajos en el último invierno de la ocupación. Murieron unas 20 000 personas, y la gente de las ciudades caminaba hasta las granjas para cambiar cosas por comida."
+      },
+      "coordinates": [4.9041, 52.3676],
+      "place": {
+        "en": "Amsterdam, Netherlands",
+        "es": "Ámsterdam, Países Bajos"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Dutch_famine_of_1944%E2%80%931945",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Hambruna_holandesa_de_1944"
+    },
+    {
+      "id": "battle-of-monte-castello",
+      "date": "1944-11-25",
+      "endDate": "1945-02-21",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Monte Castello",
+        "es": "Batalla de Monte Castello"
+      },
+      "summary": {
+        "en": "The Brazilian Expeditionary Force attacked this Apennine ridge four times in the snow and was thrown back. On 21 February 1945 its soldiers finally took it, in a joint offensive with the US 10th Mountain Division.",
+        "es": "La Fuerza Expedicionaria Brasileña atacó cuatro veces esta cima de los Apeninos en pleno invierno y fue rechazada. El 21 de febrero de 1945 sus soldados por fin la tomaron, en una ofensiva conjunta con la 10.ª División de Montaña de EE. UU."
+      },
+      "coordinates": [10.9542, 44.2218],
+      "place": {
+        "en": "Northern Apennines, Italy",
+        "es": "Apeninos septentrionales, Italia"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Monte_Castello",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Monte_Castello"
     },
     {
       "id": "battle-of-the-bulge",
@@ -1984,6 +3257,28 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Campo_de_concentraci%C3%B3n_de_Auschwitz",
       "major": true
+    },
+    {
+      "id": "battle-of-manila",
+      "date": "1945-02-03",
+      "endDate": "1945-03-03",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Battle of Manila",
+        "es": "Batalla de Manila"
+      },
+      "summary": {
+        "en": "American and Filipino troops fought for a month to free Manila, street by street. At least 100,000 civilians died, many of them murdered by Japanese forces, and the old city was destroyed.",
+        "es": "Tropas estadounidenses y filipinas lucharon un mes, calle por calle, para liberar Manila. Murieron al menos 100 000 civiles, muchos asesinados por las fuerzas japonesas, y la ciudad antigua quedó destruida."
+      },
+      "coordinates": [120.9667, 14.5833],
+      "place": {
+        "en": "Manila, Philippines",
+        "es": "Manila, Filipinas"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1945)",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Manila_(1945)"
     },
     {
       "id": "yalta-conference",
@@ -2049,7 +3344,55 @@
         "es": "Iwo Jima, Japón"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Iwo_Jima"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Iwo_Jima",
+      "sources": [
+        "https://www.archives.gov/news/topics/iwo-jima-75",
+        "https://www.gutenberg.org/cache/epub/49080/pg49080-images.html"
+      ]
+    },
+    {
+      "id": "battle-of-remagen",
+      "date": "1945-03-07",
+      "endDate": "1945-03-25",
+      "era": "ww2",
+      "category": "battle",
+      "title": {
+        "en": "Bridge at Remagen",
+        "es": "Puente de Remagen"
+      },
+      "summary": {
+        "en": "American soldiers found the Ludendorff Bridge still standing and crossed the Rhine before it could be blown up. The Germans even fired V-2 rockets at it, and it collapsed ten days later.",
+        "es": "Soldados estadounidenses encontraron en pie el puente Ludendorff y cruzaron el Rin antes de que lo volaran. Los alemanes hasta le lanzaron cohetes V-2, y se derrumbó diez días después."
+      },
+      "coordinates": [7.2442, 50.5792],
+      "place": {
+        "en": "Remagen, Germany",
+        "es": "Remagen, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Remagen",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Remagen"
+    },
+    {
+      "id": "bombing-of-tokyo",
+      "date": "1945-03-09",
+      "endDate": "1945-03-10",
+      "era": "ww2",
+      "category": "air",
+      "title": {
+        "en": "Firebombing of Tokyo",
+        "es": "Bombardeo incendiario de Tokio"
+      },
+      "summary": {
+        "en": "In one night, 279 B-29 bombers burned the wooden districts of eastern Tokyo. More than 90,000 people died and a million lost their homes in the most destructive air raid of the war.",
+        "es": "En una sola noche, 279 bombarderos B-29 incendiaron los barrios de madera del este de Tokio. Murieron más de 90 000 personas y un millón perdió su casa en la incursión aérea más destructiva de la guerra."
+      },
+      "coordinates": [139.7964, 35.6994],
+      "place": {
+        "en": "Tokyo, Japan",
+        "es": "Tokio, Japón"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Gran_bombardeo_a%C3%A9reo_de_Tokio_de_1945"
     },
     {
       "id": "battle-of-okinawa",
@@ -2074,6 +3417,30 @@
       "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Okinawa"
     },
     {
+      "id": "liberation-of-bergen-belsen",
+      "date": "1945-04-15",
+      "era": "ww2",
+      "category": "holocaust",
+      "title": {
+        "en": "Liberation of Bergen-Belsen",
+        "es": "Liberación de Bergen-Belsen"
+      },
+      "summary": {
+        "en": "British troops found about 60,000 prisoners, most of them starving and ill, and some 13,000 unburied bodies. Anne Frank and her sister Margot had died there weeks earlier.",
+        "es": "Las tropas británicas hallaron a unos 60 000 prisioneros, casi todos hambrientos y enfermos, y unos 13 000 cuerpos sin enterrar. Ana Frank y su hermana Margot habían muerto allí semanas antes."
+      },
+      "coordinates": [9.9078, 52.7578],
+      "place": {
+        "en": "Bergen-Belsen, Germany",
+        "es": "Bergen-Belsen, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bergen-Belsen_concentration_camp",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Bergen-Belsen",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/bergen-belsen"
+      ]
+    },
+    {
       "id": "battle-of-berlin",
       "date": "1945-04-16",
       "endDate": "1945-05-02",
@@ -2093,7 +3460,32 @@
         "es": "Berlín, Alemania"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Berl%C3%ADn"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Berl%C3%ADn",
+      "sources": [
+        "https://www.iwm.org.uk/history/second-world-war/eastern-front/the-battle-of-berlin-germanys-downfall-on-the-eastern-front",
+        "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-um-berlin-1945"
+      ]
+    },
+    {
+      "id": "elbe-day",
+      "date": "1945-04-25",
+      "era": "ww2",
+      "category": "war",
+      "title": {
+        "en": "Elbe Day",
+        "es": "Encuentro en el Elba"
+      },
+      "summary": {
+        "en": "American and Soviet soldiers met on the River Elbe and cut Germany in two. The handshake on the broken bridge at Torgau became one of the great images of the end of the war.",
+        "es": "Soldados estadounidenses y soviéticos se encontraron en el río Elba y partieron Alemania en dos. El apretón de manos en el puente roto de Torgau se volvió una de las grandes imágenes del final de la guerra."
+      },
+      "coordinates": [13.0, 51.56],
+      "place": {
+        "en": "Torgau, Germany",
+        "es": "Torgau, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Elbe_Day",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/D%C3%ADa_del_Elba"
     },
     {
       "id": "death-of-hitler",
@@ -2178,7 +3570,11 @@
         "es": "Sitio Trinity, Nuevo México"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Prueba_Trinity"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Prueba_Trinity",
+      "sources": [
+        "https://www.nps.gov/whsa/learn/historyculture/trinity-site.htm",
+        "https://ahf.nuclearmuseum.org/ahf/history/trinity-test-1945/"
+      ]
     },
     {
       "id": "potsdam-conference",
@@ -2192,7 +3588,7 @@
       },
       "summary": {
         "en": "Truman, Stalin and Churchill, replaced midway by Clement Attlee, decided the occupation of Germany and its new borders. Their Potsdam Declaration called on Japan to surrender unconditionally or face 'prompt and utter destruction'.",
-        "es": "Truman, Stalin y Churchill, reemplazado a mitad de camino por Clement Attlee, decidieron la ocupación de Alemania y sus nuevas fronteras. Su Declaración de Potsdam exigió a Japón la rendición incondicional o afrontar una «destrucción rápida y total»."
+        "es": "Truman, Stalin y Churchill, reemplazado a mitad de camino por Clement Attlee, decidieron la ocupación de Alemania y sus nuevas fronteras. Su Declaración de Potsdam exigió a Japón la rendición incondicional o afrontar una “destrucción rápida y total”."
       },
       "coordinates": [13.0708, 52.4192],
       "place": {
@@ -2288,6 +3684,31 @@
       "wikipediaEn": "https://en.wikipedia.org/wiki/Surrender_of_Japan",
       "wikipediaEs": "https://es.wikipedia.org/wiki/Rendici%C3%B3n_de_Jap%C3%B3n",
       "major": true
+    },
+    {
+      "id": "nuremberg-trials",
+      "date": "1945-11-20",
+      "endDate": "1946-10-01",
+      "era": "ww2",
+      "category": "politics",
+      "title": {
+        "en": "Nuremberg trials",
+        "es": "Juicios de Núremberg"
+      },
+      "summary": {
+        "en": "The four main Allies tried the surviving Nazi leaders before an international court. Twelve were sentenced to death, and the trial laid the ground for modern international criminal law.",
+        "es": "Los cuatro principales Aliados juzgaron a los líderes nazis sobrevivientes ante un tribunal internacional. Doce fueron condenados a muerte, y el juicio sentó las bases del derecho penal internacional moderno."
+      },
+      "coordinates": [11.0483, 49.4544],
+      "place": {
+        "en": "Nuremberg, Germany",
+        "es": "Núremberg, Alemania"
+      },
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Nuremberg_trials",
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Juicios_de_N%C3%BAremberg",
+      "sources": [
+        "https://encyclopedia.ushmm.org/content/en/article/international-military-tribunal-at-nuremberg"
+      ]
     }
   ]
 }

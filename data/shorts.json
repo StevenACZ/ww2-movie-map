@@ -1,0 +1,370 @@
+[
+  {
+    "id": "stug-iii-fixed-gun",
+    "youtubeId": "gmSw599LjzA",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "Its cannon doesn't rotate: the whole tank turns",
+      "es": "Su cañón no gira: gira el tanque entero"
+    },
+    "hook": {
+      "en": "The StuG III had no turret. Its gun moved about ten degrees to each side, so the driver aimed with the tracks.",
+      "es": "El StuG III no tenía torreta. Su cañón giraba unos diez grados por lado, así que el conductor apuntaba con las orugas."
+    },
+    "cover": "/img/shorts/stug-iii-fixed-gun-d46ca8b4.webp",
+    "topics": ["ww2", "battle-of-kursk", "tali-ihantala-1944-2007"],
+    "publishedAt": "2026-12-21"
+  },
+  {
+    "id": "uss-william-d-porter",
+    "youtubeId": "XfGKhDyREUU",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "He torpedoed his own president",
+      "es": "Torpedeó a su propio presidente"
+    },
+    "hook": {
+      "en": "In 1943 a new US destroyer fired a live torpedo at the battleship carrying Roosevelt to the Tehran Conference.",
+      "es": "En 1943 un destructor nuevo de EE. UU. lanzó un torpedo real contra el acorazado que llevaba a Roosevelt a la conferencia de Teherán."
+    },
+    "cover": "/img/shorts/uss-william-d-porter-d803c3a3.webp",
+    "topics": [
+      "ww2",
+      "tehran-conference",
+      "battle-of-the-atlantic",
+      "battle-of-okinawa",
+      "north-atlantic",
+      "greyhound-2020"
+    ],
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "stuka-rear-gunner",
+    "youtubeId": "LGc4_EuhMIo",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "The worst seat in the entire war",
+      "es": "El peor asiento de toda la guerra"
+    },
+    "hook": {
+      "en": "The Stuka's rear gunner dived backwards, facing the sky, with one machine gun and no way to steer.",
+      "es": "El artillero del Stuka caía de espaldas, mirando al cielo, con una ametralladora y sin nada con qué pilotar."
+    },
+    "cover": "/img/shorts/stuka-rear-gunner-4d928ab7.webp",
+    "topics": [
+      "ww2",
+      "battle-of-france",
+      "battle-of-britain",
+      "dunkirk-2017",
+      "battle-of-britain-1969"
+    ],
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "stuka-siren",
+    "youtubeId": "YHsu1vy6o1s",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "Why did the Stuka howl as it fell?",
+      "es": "¿Por qué este avión aullaba al caer?"
+    },
+    "hook": {
+      "en": "A small propeller on the landing gear screamed louder as the dive got faster. It also slowed the plane down.",
+      "es": "Una pequeña hélice en el tren de aterrizaje chillaba más cuanto más rápido caía. También frenaba al avión."
+    },
+    "cover": "/img/shorts/stuka-siren-a486f550.webp",
+    "topics": [
+      "ww2",
+      "invasion-of-poland",
+      "battle-of-france",
+      "dunkirk-evacuation",
+      "dunkirk",
+      "dunkirk-2017"
+    ],
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "stuka-automatic-pull-out",
+    "youtubeId": "GdBSLyyqScE",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "You black out, this plane pulls up alone",
+      "es": "Te desmayas y este avión se levanta solo"
+    },
+    "hook": {
+      "en": "Pulling out of a dive at 6 g could knock the pilot out, so the Stuka was built to recover by itself.",
+      "es": "Salir de la picada a 6 g podía desmayar al piloto, así que el Stuka se enderezaba solo."
+    },
+    "cover": "/img/shorts/stuka-automatic-pull-out-6e479d0b.webp",
+    "topics": ["ww2", "invasion-of-poland", "battle-of-france", "dunkirk-2017"],
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "b-17-all-american",
+    "youtubeId": "eR8rOfS2lIE",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "A fighter sliced it in half mid-flight",
+      "es": "Un caza lo partió en dos en pleno vuelo"
+    },
+    "hook": {
+      "en": "Over North Africa in 1943, a Bf 109 nearly cut the tail off this B-17. It still flew its ten men home.",
+      "es": "En 1943, sobre el norte de África, un Bf 109 casi le arrancó la cola a este B-17. Aun así llevó a sus diez hombres a la base."
+    },
+    "cover": "/img/shorts/b-17-all-american-c660b6be.webp",
+    "topics": [
+      "ww2",
+      "operation-torch",
+      "memphis-belle-1990",
+      "masters-of-the-air-2024",
+      "twelve-oclock-high-1949"
+    ],
+    "publishedAt": "2026-12-08"
+  },
+  {
+    "id": "bf-109-landing-gear",
+    "youtubeId": "AqTrdJatWv4",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "The mistake that broke thousands of fighters without a bullet",
+      "es": "El error que rompió miles de cazas"
+    },
+    "hook": {
+      "en": "The Bf 109 stood on narrow, splayed wheels. Many were wrecked on the runway without a shot being fired.",
+      "es": "El Bf 109 se apoyaba en ruedas muy juntas y abiertas. Muchos se destrozaron en la pista sin recibir un disparo."
+    },
+    "cover": "/img/shorts/bf-109-landing-gear-df0e0b07.webp",
+    "topics": ["ww2", "battle-of-britain", "battle-of-britain-1969"],
+    "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "hnlms-abraham-crijnssen",
+    "youtubeId": "FXamlIsxMso",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "The warship that pretended to be an island",
+      "es": "El barco de guerra que fingió ser una isla"
+    },
+    "hook": {
+      "en": "Trapped off Java in 1942, a Dutch minesweeper covered itself in trees and sailed to Australia only by night.",
+      "es": "Atrapado en Java en 1942, un dragaminas neerlandés se cubrió de árboles y navegó hasta Australia solo de noche."
+    },
+    "cover": "/img/shorts/hnlms-abraham-crijnssen-7a4a2f1f.webp",
+    "topics": ["ww2", "fall-of-singapore", "merry-christmas-mr-lawrence-1983"],
+    "publishedAt": "2026-12-07"
+  },
+  {
+    "id": "bf-109-inverted-engine",
+    "youtubeId": "nUnzsPUtlqc",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "Why this fighter had its engine upside down",
+      "es": "Por qué este caza llevaba el motor al revés"
+    },
+    "hook": {
+      "en": "The Bf 109 could dive without choking its engine. The Spitfire chasing it could not, until a brass washer fixed it.",
+      "es": "El Bf 109 podía caer en picada sin ahogar el motor. El Spitfire que lo seguía no, hasta que lo arregló una arandela de latón."
+    },
+    "cover": "/img/shorts/bf-109-inverted-engine-3c38430f.webp",
+    "topics": [
+      "ww2",
+      "battle-of-france",
+      "battle-of-britain",
+      "english-channel",
+      "battle-of-britain-1969",
+      "dunkirk-2017"
+    ],
+    "publishedAt": "2026-12-06"
+  },
+  {
+    "id": "u-1206-toilet",
+    "youtubeId": "3vi7cWO0HYU",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "A toilet sank this WW2 submarine",
+      "es": "Un baño hundió este submarino de guerra"
+    },
+    "hook": {
+      "en": "In April 1945 a wrong valve in the toilet flooded U-1206 and forced it to surface off Scotland.",
+      "es": "En abril de 1945 una válvula equivocada del baño inundó el U-1206 y lo obligó a salir a flote frente a Escocia."
+    },
+    "cover": "/img/shorts/u-1206-toilet-8b4a7eeb.webp",
+    "topics": [
+      "ww2",
+      "battle-of-the-atlantic",
+      "north-atlantic",
+      "das-boot-1981",
+      "das-boot-2018"
+    ],
+    "publishedAt": "2026-12-01"
+  },
+  {
+    "id": "raseiniai-lone-tank",
+    "youtubeId": "5h1FJCwcCQs",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "One tank, 6 men, and 24 impossible hours",
+      "es": "Un tanque solitario frenó a toda una división 24 horas"
+    },
+    "hook": {
+      "en": "In June 1941 a single Soviet heavy tank blocked the supply road of a German panzer division in Lithuania.",
+      "es": "En junio de 1941 un solo tanque pesado soviético cortó la ruta de suministros de una división panzer en Lituania."
+    },
+    "cover": "/img/shorts/raseiniai-lone-tank-3a1bf072.webp",
+    "topics": [
+      "ww2",
+      "operation-barbarossa",
+      "brest-fortress-2010",
+      "t-34-2019"
+    ],
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "browning-m2",
+    "youtubeId": "C4WIHtA5dkg",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "A weapon from 1918 is still in service? There are about 50,000 left",
+      "es": "¿Un arma de 1918 sigue en servicio? Quedan unas 50.000"
+    },
+    "hook": {
+      "en": "Requested in the First World War, the Browning M2 armed fighters and B-17 bombers in the Second.",
+      "es": "Pedida en la Primera Guerra Mundial, la Browning M2 armó cazas y bombarderos B-17 en la Segunda."
+    },
+    "cover": "/img/shorts/browning-m2-6e74d664.webp",
+    "topics": [
+      "ww1",
+      "ww2",
+      "memphis-belle-1990",
+      "masters-of-the-air-2024",
+      "twelve-oclock-high-1949"
+    ],
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "id": "swimming-sherman",
+    "youtubeId": "xxiegOsFfIE",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "Can a tank swim? The Sherman crossed the sea",
+      "es": "¿Un tanque de guerra puede nadar? El Sherman cruzó el mar"
+    },
+    "hook": {
+      "en": "On D-Day, Shermans with canvas screens and two propellers swam for the Normandy beaches.",
+      "es": "El Día D, los Sherman con una lona plegable y dos hélices nadaron hacia las playas de Normandía."
+    },
+    "cover": "/img/shorts/swimming-sherman-9fb785e0.webp",
+    "topics": [
+      "ww2",
+      "d-day",
+      "battle-of-the-bulge",
+      "omaha-beach",
+      "normandy",
+      "bastogne",
+      "saving-private-ryan-1998",
+      "the-longest-day-1962",
+      "fury-2014"
+    ],
+    "publishedAt": "2026-11-05"
+  },
+  {
+    "id": "v-2-rocket",
+    "youtubeId": "7BTSK9PPaiQ",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "Was the V-2 the perfect weapon? Not at all",
+      "es": "¿El V-2 era el arma perfecta? Para nada"
+    },
+    "hook": {
+      "en": "It reached space and fell faster than sound, but it could barely aim, and prisoners built it underground.",
+      "es": "Llegó al espacio y caía más rápido que el sonido, pero casi no podía apuntar, y lo armaban prisioneros bajo tierra."
+    },
+    "cover": "/img/shorts/v-2-rocket-fec644e9.webp",
+    "topics": [
+      "ww2",
+      "first-v2-attacks",
+      "london",
+      "the-bridge-at-remagen-1969"
+    ],
+    "publishedAt": "2026-11-03"
+  },
+  {
+    "id": "mondragon-rifle",
+    "youtubeId": "fGJFAGIbZpE",
+    "lang": "es",
+    "dubs": ["en"],
+    "title": {
+      "en": "Did a Mexican invention fly in World War I? Yes, in German planes",
+      "es": "¿Un invento mexicano voló en la Primera Guerra Mundial? Sí, en aviones alemanes"
+    },
+    "hook": {
+      "en": "Manuel Mondragón's self-loading rifle failed in the mud of the trenches and ended up with German air observers.",
+      "es": "El fusil automático de Manuel Mondragón falló en el barro de las trincheras y terminó con los observadores aéreos alemanes."
+    },
+    "cover": "/img/shorts/mondragon-rifle-2e0c9c09.webp",
+    "topics": ["ww1", "ww1-outbreak", "the-red-baron-2008", "wings-1927"],
+    "publishedAt": "2026-11-01"
+  },
+  {
+    "id": "mosin-nagant",
+    "youtubeId": "Rrt9a0sbntA",
+    "lang": "es",
+    "title": {
+      "en": "37 million rifles and still not retired",
+      "es": "37 millones de fusiles… y todavía no se retira"
+    },
+    "hook": {
+      "en": "Adopted by the tsar's army in 1891, the Mosin-Nagant fought in the Winter War and at Stalingrad.",
+      "es": "Adoptado por el ejército del zar en 1891, el Mosin-Nagant combatió en la Guerra de Invierno y en Stalingrado."
+    },
+    "cover": "/img/shorts/mosin-nagant-f39f5976.webp",
+    "topics": [
+      "ww1",
+      "ww2",
+      "winter-war",
+      "battle-of-stalingrad",
+      "stalingrad",
+      "the-winter-war-1989",
+      "enemy-at-the-gates-2001"
+    ],
+    "publishedAt": "2026-10-23"
+  },
+  {
+    "id": "maxim-machine-gun",
+    "youtubeId": "PyfyM4ka420",
+    "lang": "es",
+    "title": {
+      "en": "Born in 1884 and still at war",
+      "es": "Nació en 1884… y todavía sigue en guerra"
+    },
+    "hook": {
+      "en": "Hiram Maxim's gun used its own recoil to reload. In the First World War, both sides fired its descendants.",
+      "es": "La ametralladora de Hiram Maxim se recargaba con su propio retroceso. En la Primera Guerra Mundial, ambos bandos usaron sus versiones."
+    },
+    "cover": "/img/shorts/maxim-machine-gun-22349979.webp",
+    "topics": [
+      "ww1",
+      "ww2",
+      "battle-of-the-somme",
+      "winter-war",
+      "the-somme",
+      "all-quiet-on-the-western-front-2022",
+      "the-winter-war-1989"
+    ],
+    "publishedAt": "2026-10-21"
+  }
+]

@@ -171,7 +171,7 @@ onBeforeUnmount(() => clearTimeout(timer));
   font-family: var(--font-display);
   font-size: 1.4rem;
   font-weight: 800;
-  line-height: 1.05;
+  line-height: var(--lh-display);
   text-transform: uppercase;
 }
 

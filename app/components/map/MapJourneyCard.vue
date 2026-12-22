@@ -34,9 +34,9 @@
     <div class="tour__body" data-lenis-prevent aria-live="polite">
       <Transition name="tour-stop" mode="out-in">
         <article :key="index" class="tour__stop">
-          <p class="eyebrow">
-            {{ formatDate(stop.date, locale) }} ·
-            {{ t(`stopKind.${stop.kind}`) }}
+          <p class="tour__when facts">
+            <span>{{ formatDate(stop.date, locale) }}</span>
+            <span>{{ t(`stopKind.${stop.kind}`) }}</span>
           </p>
           <h2 class="tour__name">{{ stop.name }}</h2>
           <p v-if="stop.story" class="tour__story">{{ stop.story }}</p>
@@ -184,6 +184,7 @@ const stop = computed(() => props.stops[props.index]!);
   margin-left: auto;
   width: 34px;
   min-height: 34px;
+  @include tap;
 
   svg {
     width: 15px;
@@ -211,7 +212,7 @@ const stop = computed(() => props.stops[props.index]!);
 .tour__name {
   font-family: var(--font-display);
   font-size: clamp(1.4rem, 2.4vw, 1.9rem);
-  line-height: 1.02;
+  line-height: var(--lh-display);
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
@@ -311,6 +312,7 @@ const stop = computed(() => props.stops[props.index]!);
   .btn--icon {
     width: 40px;
     min-height: 40px;
+    @include tap;
 
     &:disabled {
       opacity: 0.35;
@@ -348,5 +350,10 @@ const stop = computed(() => props.stops[props.index]!);
   to {
     transform: scaleX(1);
   }
+}
+
+.tour__when {
+  font-size: 0.86rem;
+  color: var(--gold-2);
 }
 </style>

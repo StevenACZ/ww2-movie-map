@@ -1,6 +1,6 @@
 {
   "setpieces": {
-    "eyebrow": "Eventos especiales · {n} en 3D",
+    "eyebrow": "Eventos especiales, {n} en 3D",
     "tagline": "Momentos clave en 3D",
     "short": "Eventos 3D",
     "all": "Todos los eventos especiales",
@@ -77,7 +77,7 @@
           },
           {
             "time": "4 de junio de 1940",
-            "text": "Dinamo termina con 338 226 soldados evacuados. La retaguardia francesa ganó un tiempo vital; muchos hombres quedaron atrás."
+            "text": "Dinamo termina con 338 226 soldados evacuados. La retaguardia francesa ganó un tiempo vital; muchos hombres quedaron atrás."
           }
         ]
       },
@@ -88,34 +88,34 @@
         "beats": [
           {
             "time": "Amanecer",
-            "text": "Seis portaaviones japoneses al norte de Oahu lanzan sus aviones."
+            "text": "A unos 370 km al norte de Oahu, seis portaaviones japoneses lanzan sus aviones."
           },
           {
             "time": "Primera hora",
-            "text": "Unos 350 aviones, en dos oleadas, vuelan hacia el sur, rumbo a Oahu."
+            "text": "Una primera oleada de unos 180 aviones vuela hacia el sur, rumbo a Oahu. Después llegará otra."
           },
           {
-            "time": "07:48",
-            "text": "Empieza el ataque. Los torpederos entran a ras del agua contra la Fila de Acorazados."
+            "time": "07:55",
+            "text": "Empieza el ataque a la base naval. Los torpederos entran a ras del agua contra la Fila de Acorazados."
           },
           {
             "time": "Minutos después",
-            "text": "Las bombas alcanzan la flota; estalla el pañol de proa del USS Arizona."
+            "text": "Una bomba perforante alcanza al USS Arizona y estalla el pañol de proa."
           },
           {
             "time": "Mañana",
-            "text": "Los ocho acorazados del puerto quedan dañados y cuatro se hunden."
+            "text": "Los ocho acorazados del puerto quedan dañados y cuatro se hunden. Al día siguiente, Estados Unidos declara la guerra a Japón."
           },
           {
-            "time": "7 de diciembre",
-            "text": "Mueren unos 2400 estadounidenses. Al día siguiente, Estados Unidos declara la guerra a Japón."
+            "time": "Memoria",
+            "text": "Mueren unos 2400 estadounidenses, 1177 de ellos a bordo del Arizona. Desde 1962, un monumento blanco cruza sobre el casco hundido."
           }
         ]
       },
       "midway": {
         "title": "Batalla de Midway",
         "place": "Atolón de Midway, Pacífico",
-        "teaser": "En minutos, los bombarderos en picado de EE. UU. cambian la guerra en el Pacífico.",
+        "teaser": "En minutos, los bombarderos en picado de EE. UU. cambian la guerra en el Pacífico.",
         "beats": [
           {
             "time": "4 de junio",
@@ -123,7 +123,7 @@
           },
           {
             "time": "Mañana",
-            "text": "Los torpederos estadounidenses atacan primero, a ras del agua, y sufren grandes pérdidas."
+            "text": "Los torpederos estadounidenses atacan primero, a ras del agua. No vuelve ninguno de los 15 del Hornet."
           },
           {
             "time": "Hacia las 10:20",
@@ -135,11 +135,11 @@
           },
           {
             "time": "Tarde",
-            "text": "Aviones del Hiryu dejan fuera de combate al Yorktown; esa misma tarde, el Hiryu también es alcanzado."
+            "text": "Aviones del Hiryu dejan fuera de combate al Yorktown. Esa misma tarde, el Hiryu también es alcanzado."
           },
           {
             "time": "Desenlace",
-            "text": "Se pierden los cuatro portaaviones de flota japoneses. Midway se considera un punto de inflexión de la guerra del Pacífico."
+            "text": "Japón pierde cuatro portaaviones de flota y unos 3000 hombres; Estados Unidos, el Yorktown y unos 300. Midway se considera un punto de inflexión de la guerra del Pacífico."
           }
         ]
       },
@@ -149,36 +149,40 @@
         "teaser": "La mayor invasión por mar de la historia llega a cinco playas.",
         "beats": [
           {
-            "time": "00:16 · Puente Pegasus",
+            "time": "00:16, Puente Pegasus",
             "text": "Planeadores británicos aterrizan junto al puente del canal de Caen. Minutos después salta la 6.ª División Aerotransportada al este del Orne."
           },
           {
-            "time": "01:30 · Tras Utah",
-            "text": "Unos 13 000 paracaidistas de la 82.ª y la 101.ª estadounidenses saltan sobre el Cotentin. El fuego antiaéreo los dispersa por campos y pantanos inundados."
+            "time": "01:30, Tras Utah",
+            "text": "Unos 13 000 paracaidistas de la 82.ª y la 101.ª estadounidenses saltan sobre el Cotentin. El fuego antiaéreo los dispersa por campos y pantanos inundados."
           },
           {
             "time": "Antes del alba",
             "text": "Unos 6900 buques llegan a las cinco playas. Los transportes fondean a 18 km y bajan sus lanchas de desembarco."
           },
           {
-            "time": "05:50 · Bombardeo naval",
-            "text": "Acorazados, cruceros y destructores abren fuego contra los búnkeres del Muro Atlántico."
+            "time": "05:50, Bombardeo naval",
+            "text": "Acorazados, cruceros y destructores abren fuego contra los búnkeres del Muro Atlántico. Frente a Utah está el USS Nevada, alcanzado en Pearl Harbor en 1941."
           },
           {
-            "time": "06:00 · Bombarderos sobre Omaha",
+            "time": "06:00, Bombarderos sobre Omaha",
             "text": "Cientos de B-24 bombardean entre las nubes. Por miedo a alcanzar sus propias lanchas sueltan tarde, y la mayoría de las bombas cae kilómetros tierra adentro."
           },
           {
-            "time": "06:30 · Omaha y Utah",
+            "time": "06:30, Omaha y Utah",
             "text": "En Omaha las defensas siguen intactas: casi todos los tanques anfibios se hunden y la primera oleada queda clavada en la arena. En Utah apenas hay resistencia."
           },
           {
-            "time": "07:25 · Gold, Juno y Sword",
+            "time": "07:25, Gold, Juno y Sword",
             "text": "Los británicos desembarcan en Gold y Sword, con comandos de la Francia Libre en Sword, y los canadienses en Juno. Los tanques llegan con las primeras oleadas."
           },
           {
             "time": "Al caer la noche",
-            "text": "Unos 156 000 soldados aliados ya están en tierra. En Omaha apenas tienen una franja y la 21.ª Panzer contraataca desde Caen. También participaron polacos, noruegos, australianos, neozelandeses, neerlandeses y otros."
+            "text": "Unos 156 000 soldados aliados ya están en tierra. En Omaha apenas tienen una franja y la 21.ª Panzer contraataca desde Caen. También participaron polacos, noruegos, australianos, neozelandeses, neerlandeses y otros."
+          },
+          {
+            "time": "Memoria",
+            "text": "En Colleville-sur-Mer, sobre Omaha, están enterrados 9389 estadounidenses. Solo el 6 de junio murieron más de 4400 soldados aliados."
           }
         ]
       },
@@ -201,7 +205,7 @@
           },
           {
             "time": "08:15",
-            "text": "La bomba explota en el aire, a unos 600 metros sobre la ciudad. Un destello cegador precede a la onda expansiva."
+            "text": "La bomba explota en el aire, a unos 600 metros sobre la ciudad. La luz llega al instante; el sonido tarda unos 12 segundos en recorrer los 4,5 km hasta aquí."
           },
           {
             "time": "Minutos después",
@@ -213,7 +217,7 @@
           },
           {
             "time": "Recordar Hiroshima",
-            "text": "Mueren decenas de miles de personas; muchas más sufren heridas y enfermedades duraderas. La cúpula que sobrevive se convierte en un memorial por la paz."
+            "text": "Mueren decenas de miles de personas; muchas más sufren heridas y enfermedades duraderas. Cada 6 de agosto, faroles con mensajes de paz flotan por el río Motoyasu, junto a la cúpula."
           }
         ]
       },
@@ -236,7 +240,7 @@
           },
           {
             "time": "11:02",
-            "text": "La bomba explota a unos 500 metros sobre el valle. A un intenso destello le sigue la onda expansiva."
+            "text": "La bomba explota a unos 500 metros sobre el valle. Desde el puerto, a casi 4 km, el estruendo llega unos 10 segundos después del destello."
           },
           {
             "time": "Minutos después",
@@ -244,11 +248,11 @@
           },
           {
             "time": "El valle abajo",
-            "text": "Casas, fábricas y la catedral quedan devastadas. Las colinas condicionan la destrucción y protegen parcialmente otros barrios."
+            "text": "Casas, fábricas y la catedral quedan devastadas. A unos 800 metros, el torii del santuario Sannō sigue en pie sobre una sola columna. Las colinas protegen parcialmente otros barrios."
           },
           {
             "time": "Recordar Nagasaki",
-            "text": "Mueren decenas de miles de personas. Los sobrevivientes cargan con las consecuencias de por vida, y la ciudad se convierte en una voz por la paz."
+            "text": "Mueren decenas de miles de personas. En la Nochebuena de 1945, los sobrevivientes desentierran una campana de la catedral y la hacen sonar entre las ruinas."
           }
         ]
       }

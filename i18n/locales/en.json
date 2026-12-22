@@ -2,10 +2,11 @@
   "site": {
     "name": "WW2 Film Map",
     "tagline": "Every war film, on the ground where it happened",
-    "description": "Explore {count} World War II, World War I and interwar films and series on an interactive 3D globe: see where each story happened, follow its journey across the map, learn the real history and find where to watch it."
+    "description": "Watch D-Day, Pearl Harbor and Hiroshima in 3D with sound, free in your browser, and find {count} war films and series where they happened."
   },
   "nav": {
     "map": "Map",
+    "events": "3D events",
     "films": "Films",
     "timeline": "Timeline",
     "places": "Places",
@@ -102,17 +103,14 @@
     "why": "Why it's essential"
   },
   "map": {
-    "title": "World War II films on a 3D globe",
-    "h1": "WW2 Film Map",
+    "title": "World War II films and battles on a 3D globe",
     "intro": "Spin the globe, scrub through time from 1914 to 1945 and open any film to follow its story across the places where it really happened.",
     "search": "Search films, series or places",
-    "results": "{n} titles",
+    "results": "{n} titles | {n} title | {n} titles",
     "noResults": "No titles match these filters.",
     "clear": "Clear filters",
     "filters": "Filters",
     "list": "Titles",
-    "loading": "Loading the globe…",
-    "webglFallback": "Your browser can't show the 3D globe, but every film is listed below.",
     "legend": "Legend",
     "colorBy": "Color countries by",
     "bySide": "Sides",
@@ -132,7 +130,6 @@
     "cluster": "{n} titles here",
     "openTitle": "Open {title}",
     "timeline": "Date",
-    "hint": "Drag to rotate · scroll or pinch to zoom · drag the date to travel in time",
     "warBorder": "Border between warring sides",
     "layer": {
       "units": "Tanks, ships and planes",
@@ -157,7 +154,7 @@
   },
   "title": {
     "journey": "Where it happened",
-    "journeyIntro": "Follow the story across {n} places.",
+    "journeyIntro": "Follow the story across {n} places. | The story takes place in a single location. | Follow the story across {n} places.",
     "playJourney": "Play the journey",
     "stop": "Stop {n}",
     "onScreen": "In the story",
@@ -216,7 +213,7 @@
     "sortRating": "Rating",
     "sortTitle": "Title",
     "all": "All titles",
-    "count": "{n} titles"
+    "count": "{n} titles | {n} title | {n} titles"
   },
   "era_page": {
     "ww1": {
@@ -289,7 +286,8 @@
       "places": "Places",
       "events": "Historical events",
       "operations": "Animated operations"
-    }
+    },
+    "description": "How WW2 Film Map works: a 3D atlas of war cinema, the sources behind its films, borders and events, and the credits."
   },
   "common": {
     "loading": "Loading…",
@@ -307,7 +305,14 @@
   },
   "footer": {
     "made": "Made by Steven Coaila Zaa",
-    "tmdb": "Data and images: TMDB. Streaming: JustWatch."
+    "tmdb": "Data and images: TMDB. Streaming: JustWatch.",
+    "marks": {
+      "sarajevo": "Sarajevo",
+      "versailles": "Versailles",
+      "dunkirk": "Dunkirk",
+      "stalingrad": "Stalingrad",
+      "normandy": "Normandy"
+    }
   },
   "nations": {
     "title": "Nations",

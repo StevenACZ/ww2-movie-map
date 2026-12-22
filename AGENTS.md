@@ -7,8 +7,8 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 ## Security and Privacy
 
 - Never commit secrets, tokens, private keys, internal IPs, environment dumps, local machine paths, or private deployment notes.
-- Keep `AGENTS.md`, `README.md`, and `CHANGELOG.md` public-safe.
-- Keep local/private notes in ignored `docs/`.
+- Keep `AGENTS.md`, `README.md`, `README.es.md`, `docs/development.md`, and `CHANGELOG.md` public-safe; the two READMEs say the same in each language.
+- Keep local/private notes in ignored `docs/`; only `docs/development.md` and the README images in `docs/images/` are tracked.
 - Do not add external scripts, embeds, fonts, map or tile providers, or analytics without updating the CSP and documenting the reason.
 - Use only public HTTPS URLs for film, trailer, image, and metadata references.
 
@@ -31,9 +31,9 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 ## Structure
 
 - `app/globe/`: own three.js globe engine (countries, historical borders, front lines, units, overlay, palette). No map tiles, no map API keys.
-- `app/pages/`: `/` (globe with 1914–1945 timeline), `/films`, `/films/[id]`, `/era/{ww1,interwar,ww2}`, `/places`, `/places/[id]`, `/timeline`, `/about`.
-- `app/components/{map,title,collection,place,timeline,about}/`: page areas; shared `Icon.vue`, `TitlePoster.vue`, `TitleTile.vue`, `AppHeader`, `AppFooter`, `AppLogo`.
-- `app/composables/`: `usePageSeo`, `useIndexData`, `useSound`, `useLenis`.
+- `app/pages/`: `/` (globe with 1914–1945 timeline, sections below it), `/events`, `/events/[id]`, `/curiosities`, `/films`, `/films/[id]`, `/era/{ww1,interwar,ww2}`, `/places`, `/places/[id]`, `/timeline`, `/about`.
+- `app/components/{map,home,scene,short,title,collection,place,timeline,about}/`: page areas; shared `Icon.vue`, `TitlePoster.vue`, `TitleTile.vue`, `AppHeader`, `AppFooter`, `AppLogo`.
+- `app/composables/`: `usePageSeo`, `useIndexData`, `useMapIndex` (home: full index after the first paint), `useScenes`, `useShorts`, `useSheet`, `useSwipePanel`, `useSound`, `useLenis`.
 - `app/utils/seo.ts`: site URL, localized paths, TMDB image URLs, JSON-LD helpers.
 - `app/assets/scss/`: `main.scss` (CSS variables, global classes) and `_tokens.scss` (auto-injected breakpoints, easings, mixins).
 - `server/utils/dataset.ts`, `server/api/**`, `server/routes/data/**`: build-time dataset and prerendered JSON payloads.
@@ -43,7 +43,14 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 
 ## Data
 
-- `data/titles/*.json`: 222 films and series (WW1, interwar, WW2), bilingual text, journeys with stops.
+- `app/globe/setpieces/catalog.ts` is the only list of 3D events: the gallery, pages, strip, timeline marks, sitemap, and `check:seo` follow it. Each one needs text in `*.setpieces.json` and frames in `app/assets/scenes.json` (`public/img/scenes`).
+- `data/answers.json`: questions and answers of `/events` (visible block, `FAQPage`, and `llms.txt`). `check:seo` compares its counts, both READMEs, and this file with the data; when a scene is added, `which-events` must name it.
+- A new scene also needs `scenes.names.<id>` and `scenes.see.<id>` (one true sentence on what is seen) in `*.events.json`, and `bun scripts/images/social.ts` after its frames change.
+- `PAUSED_SCENES` (`shared/utils/scenes.ts`) lists scenes that keep their page and offer no way to play: no strip, pin, dock mark, duration, or `LearningResource`. `check:seo` ties it to the scenes that remain in `app/globe/setpieces/scenes/` and to `which-events`.
+- `data/shorts.json`: channel videos; `topics` holds event, place, title, or era ids and drives every link to a video.
+- `shared/lastmod.json`: written only by `bun run lastmod` (git blame of the data); run it after a data change and commit it.
+
+- `data/titles/*.json`: 342 films and series (WW1, interwar, WW2), bilingual text, journeys with stops.
 - `data/events.json`: historical events. `data/places.json`: place descriptions.
 - `data/operations/{europe,world}.json`: animated units and front-line snapshots.
 - `data/geo/countries.json` and `public/geo/borders-{1914,1920,1930,1938,1945}.json`: country metadata and historical borders.
@@ -55,7 +62,7 @@ Invariants:
 - Title `id` is kebab-case `slug-year` and the year matches the release year.
 - Every title journey has exactly one `primary` stop.
 - `bun scripts/data/validate.ts` must pass (errors fail; warnings are reviewed).
-- Borders derive from historical-basemaps (GPL-3.0). Keep `public/geo/LICENSE-historical-basemaps.txt` and the About credit; rebuild only with `scripts/geo/build-borders.ts`.
+- Borders derive from historical-basemaps (GPL-3.0). Keep `public/geo/LICENSE-historical-basemaps.txt` and the About credit; rebuild only with `scripts/geo/build-borders.ts`. After a rebuild run `scripts/geo/build-locator.ts`, which draws `public/img/globe/coast-1938.svg` for `PlaceLocator`.
 - Any page showing TMDB data keeps the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." and credits JustWatch for watch providers.
 - A place page exists only for places referenced by two or more titles; links to other places break static generation.
 - A region page (`/places/normandy`) is an entry of `data/places.json` with `includes`: the listed places count as stops of the region in the dataset, the atlas, and the globe filter.
@@ -86,9 +93,13 @@ bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 - `brandedTitle()` adds the site name only when the title stays within 60 characters.
 - Every page calls `usePageSeo()` with the locale-agnostic path; it owns title, description, canonical, hreflang, Open Graph, robots, and JSON-LD.
 - `nuxt.config.ts` owns CSP, i18n, sitemap, prerender routes, and head defaults.
+- `server/plugins/script-priority.ts` lowers the priority of scripts so the main image and the fonts load first; keep the first image of a page `eager` with `fetchpriority="high"`.
+- Nuxt hydrates prerendered pages with an empty `route.query` and restores it later: read it in a `watch`, never only in `setup` or `onMounted`.
+- Event pages use `WebPage` with a `LearningResource`; never `Event`, which is for things people can attend.
 - Keep structured data truthful. No fake ratings, reviews, awards, availability, or claims absent from the data.
 - Keep `public/manifest.json` and `public/site.webmanifest` aligned, and `robots.txt` declaring the production sitemap.
-- Update `public/llms.txt` when routes or coverage change.
+- `/llms.txt` is generated by `server/routes/llms.txt.get.ts` from the data; edit that file when routes change.
+- `scripts/build/hard-spaces.ts` joins "EE. UU." and thousands with a hard space in every JSON text at build time; write normal spaces in the data.
 
 ## External Content Rules
 
@@ -100,6 +111,8 @@ bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 
 - Icons are inline SVG through `Icon.vue`. Do not use emoji anywhere in the UI.
 - Content must be visible and usable without JS and under `prefers-reduced-motion: reduce`; wrap motion in the `motion` mixin.
+- Display text takes its line height from `--lh-display` (looser in Spanish), so commas and accents never touch the next line.
+- Timeline events are compact rows under 1200 px (`EventCard.vue`, `is-open`; all open without scripting). From 1200 px every item of the chapter grid spans two rows, the year headings too: one single-row item freezes its row and breaks the overlap. `content-visibility` estimates heights, so jumps go through `jump()` in `timeline.vue`.
 - Scroll-driven animations live inside `@supports (animation-timeline: view())` with longhand properties.
 - Mobile first: no horizontal overflow at 390px; designed at 1440px.
 - Reserve image space with `aspect-ratio`; lazy-load everything except the LCP image.

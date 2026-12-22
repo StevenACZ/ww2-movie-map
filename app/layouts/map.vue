@@ -5,24 +5,23 @@
     <main id="main" class="map-shell__main" tabindex="-1">
       <slot />
     </main>
+    <AppFooter />
     <NuxtRouteAnnouncer />
   </div>
 </template>
 
 <script setup lang="ts">
 const { t } = useI18n();
+useLenis();
 </script>
 
 <style lang="scss" scoped>
 .map-shell {
   position: relative;
-  height: 100dvh;
-  overflow: hidden;
+  min-height: 100dvh;
 }
 
 .map-shell__main {
-  position: absolute;
-  inset: 0;
   outline: none;
 }
 </style>

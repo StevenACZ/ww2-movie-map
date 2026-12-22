@@ -28,6 +28,7 @@ import {
   type PieceInput,
   type TagInput,
 } from "./overlay";
+import { retry, type GlobeStatus } from "./boot";
 import type { PaletteMode } from "./palette";
 import { UnitLayer } from "./units";
 
@@ -58,6 +59,7 @@ export interface GlobeOptions {
   onHover: (hover: GlobeHover | null) => void;
   onSetPiece?: (id: string) => void;
   onError?: (error: unknown) => void;
+  onStatus?: (status: GlobeStatus) => void;
 }
 
 export interface GlobeContext {
@@ -69,7 +71,13 @@ export interface GlobeContext {
   reducedMotion: boolean;
   flyTo(lonLat: LonLat, distance?: number, duration?: number): void;
   addTicker(tick: (now: number, dt: number) => boolean): () => void;
-  cinematic(on: boolean, bare?: boolean): void;
+  cinematic(on: boolean): void;
+  present(view: Presentation | null): void;
+}
+
+export interface Presentation {
+  opaque(): boolean;
+  draw(): void;
 }
 
 const MIN_DISTANCE = 1.08;
@@ -155,7 +163,6 @@ export class GlobeEngine {
   };
   private countryLayers = new Map<string, Promise<CountryLayer>>();
   private activeLayer: CountryLayer | null = null;
-  private bareHidden: Object3D[] = [];
   private readonly lands = new Group();
   private fading: {
     layer: CountryLayer;
@@ -182,6 +189,7 @@ export class GlobeEngine {
   private zoomAnchor: Vector3 | null = null;
   private tickers = new Set<(now: number, dt: number) => boolean>();
   private isCinematic = false;
+  private presentation: Presentation | null = null;
   private interacting = false;
   private lastFrame = 0;
   private lastRender = 0;
@@ -200,6 +208,7 @@ export class GlobeEngine {
   private hoverFrame = 0;
   private lastHover = "";
   private lastSet = "";
+  private status: GlobeStatus = "loading";
 
   constructor(private readonly options: GlobeOptions) {
     const { container, world, mobile } = options;
@@ -315,6 +324,12 @@ export class GlobeEngine {
     return this.t;
   }
 
+  private report(status: GlobeStatus) {
+    if (status === this.status) return;
+    this.status = status;
+    this.options.onStatus?.(status);
+  }
+
   private statusAt(id: string, t: number): string {
     const timeline = this.statusCache.get(id);
     if (!timeline) return "neutral";
@@ -338,22 +353,17 @@ export class GlobeEngine {
   private loadLayer(key: string): Promise<CountryLayer> {
     let pending = this.countryLayers.get(key);
     if (!pending) {
-      pending = fetch(`/geo/borders-${key}.json`)
-        .then((response) => {
-          if (!response.ok)
-            throw new Error(`borders ${key}: ${response.status}`);
-          return response.json() as Promise<BordersTopology>;
-        })
-        .then((topology) => {
-          const layer = new CountryLayer(key, topology);
-          layer.setOpacity(0);
-          this.lands.add(layer.group);
-          return layer;
-        });
-      pending.catch((error) => {
-        this.countryLayers.delete(key);
-        this.options.onError?.(error);
+      pending = retry(async () => {
+        const response = await fetch(`/geo/borders-${key}.json`);
+        if (!response.ok) throw new Error(`borders ${key}: ${response.status}`);
+        return (await response.json()) as BordersTopology;
+      }).then((topology) => {
+        const layer = new CountryLayer(key, topology);
+        layer.setOpacity(0);
+        this.lands.add(layer.group);
+        return layer;
       });
+      pending.catch(() => this.countryLayers.delete(key));
       this.countryLayers.set(key, pending);
     }
     return pending;
@@ -366,7 +376,7 @@ export class GlobeEngine {
     const key = this.setFor(t);
     if (key !== this.lastSet) {
       this.lastSet = key;
-      void this.loadLayer(key).then((layer) => {
+      const shown = this.loadLayer(key).then((layer) => {
         if (this.disposed || this.lastSet !== key) return;
         const previous = this.activeLayer;
         this.activeLayer = layer;
@@ -389,6 +399,13 @@ export class GlobeEngine {
         this.overlay.setLabelFilter(new Set(layer.ids));
         this.dirty = true;
       });
+      shown.catch((error) => {
+        if (this.disposed || this.lastSet !== key) return;
+        this.lastSet = "";
+        if (this.activeLayer) return;
+        this.report("error");
+        this.options.onError?.(error);
+      });
       return;
     }
     if (
@@ -403,7 +420,7 @@ export class GlobeEngine {
   }
 
   preload(keys: string[]) {
-    for (const key of keys) void this.loadLayer(key);
+    for (const key of keys) this.loadLayer(key).catch(() => {});
   }
 
   setMode(mode: PaletteMode) {
@@ -559,26 +576,17 @@ export class GlobeEngine {
           this.dirty = true;
         };
       },
-      cinematic: (on, bare) => this.cinematic(on, bare),
+      cinematic: (on) => this.cinematic(on),
+      present: (view) => {
+        this.presentation = view;
+        this.dirty = true;
+      },
     };
   }
 
-  private cinematic(on: boolean, bare = false) {
+  private cinematic(on: boolean) {
     this.isCinematic = on;
     if (on) this.clearHover();
-    if (on && bare && !this.bareHidden.length) {
-      this.bareHidden = [
-        this.units.group,
-        this.fronts.group,
-        this.pulses.group,
-        this.journey.group,
-        this.lands,
-      ].filter((group) => group.visible);
-      for (const group of this.bareHidden) group.visible = false;
-    } else if (!(on && bare)) {
-      for (const group of this.bareHidden) group.visible = true;
-      this.bareHidden = [];
-    }
     this.controls.enabled = !on;
     this.controls.minDistance = on ? CINEMATIC_MIN_DISTANCE : MIN_DISTANCE;
     this.zoomTarget = null;
@@ -809,7 +817,9 @@ export class GlobeEngine {
     const moving = this.dirty || ticking || this.interacting;
     if (!moving && !(ambient && now - this.lastRender >= AMBIENT_FRAME_MS))
       return;
-    if (moving && now - this.lastRender < 40) this.adaptQuality(dt * 1000);
+    const view = this.presentation;
+    if (moving && !view && now - this.lastRender < 40)
+      this.adaptQuality(dt * 1000);
     this.lastRender = now;
     this.dirty = false;
 
@@ -843,7 +853,9 @@ export class GlobeEngine {
       pending.material.uniforms.uHatch!.value = hatch;
     }
 
-    this.renderer.render(this.scene, this.camera);
+    if (!view?.opaque()) this.renderer.render(this.scene, this.camera);
+    view?.draw();
+    if (this.activeLayer) this.report("ready");
     this.overlay.setEvents(
       this.layers.events
         ? this.pulses.current.map((e) => ({
@@ -906,11 +918,4 @@ export class GlobeEngine {
   }
 }
 
-export function webglAvailable(): boolean {
-  try {
-    const canvas = document.createElement("canvas");
-    return !!canvas.getContext("webgl2");
-  } catch {
-    return false;
-  }
-}
+export { webglAvailable } from "./boot";

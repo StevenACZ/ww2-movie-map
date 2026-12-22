@@ -2825,7 +2825,7 @@
           "Clearing skies on 23 December allowed airdrops and air strikes, and Patton's 4th Armored Division broke through to the town on 26 December. Screenwriter Robert Pirosh, a veteran of the Battle of the Bulge, won an Academy Award for the script, and the film was one of the first postwar Hollywood hits about the war told from the infantryman's point of view."
         ],
         "es": [
-          "Cuando la ofensiva alemana de las Ardenas rompió el frente en diciembre de 1944, la 101.ª División Aerotransportada fue llevada a toda prisa en camiones desde Francia hasta Bastoña, un nudo de carreteras que los alemanes necesitaban. El 20 de diciembre la ciudad estaba cercada; sus defensores resistieron en medio de una niebla helada y con pocos suministros, y el 22 de diciembre el general Anthony McAuliffe respondió a una exigencia alemana de rendición con una sola palabra: «Nuts!» («¡Chiflados!»).",
+          "Cuando la ofensiva alemana de las Ardenas rompió el frente en diciembre de 1944, la 101.ª División Aerotransportada fue llevada a toda prisa en camiones desde Francia hasta Bastoña, un nudo de carreteras que los alemanes necesitaban. El 20 de diciembre la ciudad estaba cercada; sus defensores resistieron en medio de una niebla helada y con pocos suministros, y el 22 de diciembre el general Anthony McAuliffe respondió a una exigencia alemana de rendición con una sola palabra: “Nuts!” (“¡Chiflados!”).",
           "El cielo despejado del 23 de diciembre permitió lanzamientos aéreos y ataques de la aviación, y la 4.ª División Blindada de Patton llegó a la ciudad el 26 de diciembre. El guionista Robert Pirosh, veterano de la batalla de las Ardenas, ganó un Óscar por el guion, y la película fue uno de los primeros éxitos de Hollywood de la posguerra que contaba la guerra desde el punto de vista del soldado de infantería."
         ]
       },
@@ -3653,6 +3653,1832 @@
           "history": {
             "en": "Husum, in Schleswig-Holstein, lay in the British occupation zone after the war.",
             "es": "Husum, en Schleswig-Holstein, quedó en la zona de ocupación británica después de la guerra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jojo-rabbit-2019",
+      "kind": "film",
+      "title": "Jojo Rabbit",
+      "titleEs": "Jojo Rabbit",
+      "year": 2019,
+      "era": "ww2",
+      "period": {
+        "start": "1944",
+        "end": "1945"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["comedy", "home-front", "holocaust"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the Academy Award for Best Adapted Screenplay.",
+        "es": "Ganó el Óscar al mejor guion adaptado."
+      },
+      "directors": ["Taika Waititi"],
+      "countries": ["NZ", "CZ", "US"],
+      "languages": ["en"],
+      "ids": {
+        "tmdb": 515001,
+        "tmdbType": "movie",
+        "imdb": "tt2584384",
+        "wikidata": "Q54862508"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Jojo_Rabbit",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Jojo_Rabbit"
+      },
+      "synopsis": {
+        "en": "Jojo is ten, wants to be a good Nazi and has an imaginary friend called Adolf. One day he hears a noise behind the wall of his sister's room, and finds that his mother is hiding a Jewish girl.",
+        "es": "Jojo tiene diez años, quiere ser un buen nazi y tiene un amigo imaginario que se llama Adolf. Un día oye un ruido detrás de la pared del cuarto de su hermana y descubre que su madre esconde a una chica judía."
+      },
+      "history": {
+        "en": [
+          "Taika Waititi, whose mother is of Jewish descent, wrote the script from the novel Caging Skies by Christine Leunens and played the foolish Hitler himself. The town of Falkenheim does not exist: the film was shot in Czech towns.",
+          "From 1939 membership of the Hitler Youth was compulsory for German children over ten. In the last months of the war the militia called Volkssturm and boys of the Hitler Youth were sent against tanks with one-shot rocket launchers."
+        ],
+        "es": [
+          "Taika Waititi, de ascendencia judía por parte de madre, escribió el guion a partir de la novela El cielo enjaulado, de Christine Leunens, y él mismo interpretó al Hitler ridículo. La ciudad de Falkenheim no existe: la película se rodó en ciudades checas.",
+          "Desde 1939, pertenecer a las Juventudes Hitlerianas era obligatorio para los niños alemanes mayores de diez años. En los últimos meses de la guerra, la milicia llamada Volkssturm y chicos de las Juventudes fueron enviados contra los tanques con lanzacohetes de un solo tiro."
+        ]
+      },
+      "journey": [
+        {
+          "place": "falkenheim",
+          "name": {
+            "en": "Falkenheim, an invented German town",
+            "es": "Falkenheim, una ciudad alemana inventada"
+          },
+          "coordinates": [10.3, 50.95],
+          "date": "1945",
+          "kind": "home",
+          "primary": true,
+          "story": {
+            "en": "Jojo writes a book about Jews with the only one he has ever met, and she makes everything up.",
+            "es": "Jojo escribe un libro sobre los judíos con la única que ha conocido, y ella se lo inventa todo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-bridge-1959",
+      "kind": "film",
+      "title": "The Bridge",
+      "titleEs": "El puente",
+      "originalTitle": "Die Brücke",
+      "year": 1959,
+      "era": "ww2",
+      "period": {
+        "start": "1945-04",
+        "end": "1945-04"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["combat", "home-front"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the Golden Globe for foreign film and was one of the first German films to look at the war without excuses.",
+        "es": "Ganó el Globo de Oro a la película extranjera y fue uno de los primeros filmes alemanes que miró la guerra sin excusas."
+      },
+      "directors": ["Bernhard Wicki"],
+      "countries": ["DE"],
+      "languages": ["de"],
+      "ids": {
+        "tmdb": 1566,
+        "tmdbType": "movie",
+        "imdb": "tt0052654",
+        "wikidata": "Q509003"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Die_Br%C3%BCcke_(film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/El_puente_(pel%C3%ADcula_de_1959)"
+      },
+      "synopsis": {
+        "en": "Seven schoolfriends of sixteen are called up in the last days of the war. An officer who wants to save them leaves them to guard a bridge that has no value. They take the order seriously.",
+        "es": "A siete compañeros de clase de dieciséis años los llaman a filas en los últimos días de la guerra. Un oficial que quiere salvarlos los deja cuidando un puente sin ningún valor. Ellos se toman la orden en serio."
+      },
+      "history": {
+        "en": [
+          "The story comes from a novel by Manfred Gregor, who as a boy had been posted at a bridge in Bavaria. The Swiss director Bernhard Wicki filmed in Cham with wooden tanks, because the new West German army would not lend real ones.",
+          "Germany drafted boys born in 1928 and 1929 in the spring of 1945 and hanged men who went home. The film ends with a date, 27 April 1945, and a note that the fight was never mentioned in any report."
+        ],
+        "es": [
+          "La historia viene de una novela de Manfred Gregor, que de muchacho había sido apostado en un puente de Baviera. El director suizo Bernhard Wicki rodó en Cham con tanques de madera, porque el nuevo ejército de Alemania Occidental no quiso prestar los suyos.",
+          "En la primavera de 1945, Alemania reclutó a chicos nacidos en 1928 y 1929 y ahorcó a hombres que volvían a su casa. La película termina con una fecha, el 27 de abril de 1945, y la nota de que aquel combate no apareció en ningún parte."
+        ]
+      },
+      "journey": [
+        {
+          "place": "cham",
+          "name": {
+            "en": "Small Bavarian town (filmed in Cham)",
+            "es": "Pequeña ciudad bávara (rodada en Cham)"
+          },
+          "coordinates": [12.66, 49.22],
+          "date": "1945-04-27",
+          "kind": "battle",
+          "primary": true,
+          "story": {
+            "en": "The boys have just learned to laugh at the empty road when they hear tracks behind the bend.",
+            "es": "Los chicos acaban de aprender a reírse de la carretera vacía cuando oyen orugas detrás de la curva."
+          }
+        }
+      ]
+    },
+    {
+      "id": "le-silence-de-la-mer-1949",
+      "kind": "film",
+      "title": "Le Silence de la mer",
+      "titleEs": "El silencio del mar",
+      "originalTitle": "Le Silence de la mer",
+      "year": 1949,
+      "era": "ww2",
+      "period": {
+        "start": "1941",
+        "end": "1941"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["resistance", "home-front"],
+      "gold": false,
+      "directors": ["Jean-Pierre Melville"],
+      "countries": ["FR"],
+      "languages": ["fr"],
+      "ids": {
+        "tmdb": 40650,
+        "tmdbType": "movie",
+        "imdb": "tt0039822",
+        "wikidata": "Q3227188"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Le_Silence_de_la_mer_(1949_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/El_silencio_del_mar"
+      },
+      "synopsis": {
+        "en": "A German officer is lodged in the house of an old man and his niece. Every night he sits by the fire and speaks of music and of his love for France. Every night they answer him with silence.",
+        "es": "Un oficial alemán se aloja en la casa de un viejo y su sobrina. Cada noche se sienta junto al fuego y habla de música y de su amor por Francia. Cada noche ellos le responden con silencio."
+      },
+      "history": {
+        "en": [
+          "Jean Bruller, under the name of Vercors, printed the story in secret in Paris in 1942. It was the first book of Les Éditions de Minuit, the underground press he had helped to found, and it passed from hand to hand.",
+          "Jean-Pierre Melville, who had been in the Resistance, made his first feature without the rights and without a union licence. He filmed in the writer's own house and promised to burn the negative if a jury of former resisters did not approve it."
+        ],
+        "es": [
+          "Jean Bruller, con el nombre de Vercors, imprimió el relato en secreto en París en 1942. Fue el primer libro de Les Éditions de Minuit, la editorial clandestina que ayudó a fundar, y pasó de mano en mano.",
+          "Jean-Pierre Melville, que había estado en la Resistencia, hizo su primer largometraje sin los derechos y sin carné sindical. Rodó en la propia casa del escritor y prometió quemar el negativo si un jurado de antiguos resistentes no lo aprobaba."
+        ]
+      },
+      "journey": [
+        {
+          "place": "villiers-sur-morin",
+          "name": {
+            "en": "Village house in Villiers-sur-Morin",
+            "es": "Casa de pueblo en Villiers-sur-Morin"
+          },
+          "coordinates": [2.88, 48.86],
+          "date": "1941",
+          "kind": "home",
+          "primary": true,
+          "story": {
+            "en": "The niece does not raise her eyes from her sewing, but her hands stop.",
+            "es": "La sobrina no levanta los ojos de la costura, pero sus manos se detienen."
+          }
+        },
+        {
+          "place": "paris",
+          "name": {
+            "en": "Paris",
+            "es": "París"
+          },
+          "coordinates": [2.35, 48.86],
+          "date": "1941",
+          "kind": "city",
+          "story": {
+            "en": "On leave among his friends, the officer hears what they really plan to do with France.",
+            "es": "De permiso entre sus amigos, el oficial oye lo que de verdad planean hacer con Francia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "forbidden-games-1952",
+      "kind": "film",
+      "title": "Forbidden Games",
+      "titleEs": "Juegos prohibidos",
+      "originalTitle": "Jeux interdits",
+      "year": 1952,
+      "era": "ww2",
+      "period": {
+        "start": "1940-06",
+        "end": "1940-06"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["home-front"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the Golden Lion at Venice and an honorary Academy Award as best foreign film.",
+        "es": "Ganó el León de Oro en Venecia y un Óscar honorífico a la mejor película extranjera."
+      },
+      "directors": ["René Clément"],
+      "countries": ["FR"],
+      "languages": ["fr"],
+      "ids": {
+        "tmdb": 5000,
+        "tmdbType": "movie",
+        "imdb": "tt0043686",
+        "wikidata": "Q976558"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Forbidden_Games",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Juegos_prohibidos_(pel%C3%ADcula)"
+      },
+      "synopsis": {
+        "en": "Paulette, five years old, loses her parents and her dog on a road full of refugees. A peasant boy takes her home. To understand what has happened to her, the two children build a secret cemetery for animals.",
+        "es": "Paulette, de cinco años, pierde a sus padres y a su perro en una carretera llena de refugiados. Un niño campesino la lleva a su casa. Para entender lo que le ha pasado, los dos construyen un cementerio secreto para animales."
+      },
+      "history": {
+        "en": [
+          "In May and June 1940 between six and ten million people fled south before the German Army, in cars, on carts and on foot. The French call it the Exodus. Around 90,000 children were separated from their parents.",
+          "Brigitte Fossey was five when René Clément chose her. The guitar melody recorded by Narciso Yepes became famous all over the world, and generations of beginners have learned it."
+        ],
+        "es": [
+          "Entre mayo y junio de 1940, de seis a diez millones de personas huyeron hacia el sur ante el ejército alemán, en coches, en carretas y a pie. Los franceses lo llaman el Éxodo. Unos 90.000 niños quedaron separados de sus padres.",
+          "Brigitte Fossey tenía cinco años cuando René Clément la eligió. La melodía de guitarra que grabó Narciso Yepes se hizo famosa en todo el mundo, y generaciones de principiantes la han aprendido."
+        ]
+      },
+      "journey": [
+        {
+          "place": "refugee-road-france",
+          "name": {
+            "en": "Refugee road south of Paris",
+            "es": "Carretera de refugiados al sur de París"
+          },
+          "coordinates": [2.6, 47.6],
+          "date": "1940-06",
+          "kind": "journey",
+          "primary": true,
+          "story": {
+            "en": "On a small bridge, a girl runs after her dog and the planes come back.",
+            "es": "En un pequeño puente, una niña corre tras su perro y los aviones vuelven."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a-man-escaped-1956",
+      "kind": "film",
+      "title": "A Man Escaped",
+      "titleEs": "Un condenado a muerte se ha escapado",
+      "originalTitle": "Un condamné à mort s'est échappé",
+      "year": 1956,
+      "era": "ww2",
+      "period": {
+        "start": "1943",
+        "end": "1943"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["prisoners", "resistance", "true-story"],
+      "gold": true,
+      "goldReason": {
+        "en": "Robert Bresson was named best director at Cannes in 1957.",
+        "es": "Robert Bresson recibió el premio al mejor director en Cannes en 1957."
+      },
+      "directors": ["Robert Bresson"],
+      "countries": ["FR"],
+      "languages": ["fr"],
+      "ids": {
+        "tmdb": 15244,
+        "tmdbType": "movie",
+        "imdb": "tt0049902",
+        "wikidata": "Q2385009"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Un_condenado_a_muerte_se_ha_escapado"
+      },
+      "synopsis": {
+        "en": "Lieutenant Fontaine is locked up in a Gestapo prison in Lyon. With a spoon, a lamp frame and strips of blanket he prepares, day after day, a way out that may take too long.",
+        "es": "El teniente Fontaine está encerrado en una prisión de la Gestapo en Lyon. Con una cuchara, el marco de un farol y tiras de manta prepara, día tras día, una salida que quizá llegue demasiado tarde."
+      },
+      "history": {
+        "en": [
+          "André Devigny, a French officer, broke out of Montluc on 25 August 1943, days before he was to be shot. He advised the film, which used the real prison and even the ropes and hooks he had made.",
+          "Klaus Barbie, head of the Gestapo in Lyon, used Montluc for thousands of prisoners, among them Jean Moulin. Bresson, who had himself been a prisoner of war, worked with people who were not actors and let sounds tell what the cell does not show."
+        ],
+        "es": [
+          "André Devigny, un oficial francés, se fugó de Montluc el 25 de agosto de 1943, días antes de la fecha de su fusilamiento. Asesoró la película, que usó la prisión real y hasta las cuerdas y ganchos que él había hecho.",
+          "Klaus Barbie, jefe de la Gestapo en Lyon, encerró en Montluc a miles de presos, entre ellos Jean Moulin. Bresson, que también había sido prisionero de guerra, trabajó con personas que no eran actores y dejó que los sonidos contaran lo que la celda no muestra."
+        ]
+      },
+      "journey": [
+        {
+          "place": "lyon",
+          "name": {
+            "en": "Montluc prison, Lyon",
+            "es": "Prisión de Montluc, Lyon"
+          },
+          "coordinates": [4.86, 45.75],
+          "date": "1943",
+          "kind": "camp",
+          "primary": true,
+          "story": {
+            "en": "A boy in half a German uniform is put in his cell, and Fontaine must decide whether to trust him or kill him.",
+            "es": "Meten en su celda a un chico con medio uniforme alemán, y Fontaine debe decidir si confía en él o lo mata."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mr-klein-1976",
+      "kind": "film",
+      "title": "Mr. Klein",
+      "titleEs": "El otro señor Klein",
+      "originalTitle": "Monsieur Klein",
+      "year": 1976,
+      "era": "ww2",
+      "period": {
+        "start": "1942-01",
+        "end": "1942-07"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["holocaust", "home-front"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the César for best film in 1977.",
+        "es": "Ganó el César a la mejor película en 1977."
+      },
+      "directors": ["Joseph Losey"],
+      "countries": ["FR", "IT"],
+      "languages": ["fr"],
+      "ids": {
+        "tmdb": 58925,
+        "tmdbType": "movie",
+        "imdb": "tt0074916",
+        "wikidata": "Q648168"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Monsieur_Klein",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/El_otro_se%C3%B1or_Klein"
+      },
+      "synopsis": {
+        "en": "Robert Klein buys paintings cheaply from Jews who need to leave Paris. One morning a Jewish newspaper with his name on it lies at his door. Another Robert Klein exists, and the search for him leads to a train.",
+        "es": "Robert Klein compra cuadros baratos a judíos que necesitan irse de París. Una mañana, en su puerta hay un periódico judío a su nombre. Existe otro Robert Klein, y buscarlo conduce a un tren."
+      },
+      "history": {
+        "en": [
+          "Joseph Losey, an American who had left his country during the anti-communist blacklist, filmed the story as a nightmare of offices, files and polite policemen. Alain Delon produced it and played Klein.",
+          "The Vichy government passed its first law against Jews in October 1940, without waiting for a German order. On 16 and 17 July 1942 French police arrested about 13,000 people in and around Paris, including 4,000 children."
+        ],
+        "es": [
+          "Joseph Losey, un estadounidense que había dejado su país durante la lista negra anticomunista, filmó la historia como una pesadilla de oficinas, archivos y policías corteses. Alain Delon la produjo e interpretó a Klein.",
+          "El gobierno de Vichy aprobó su primera ley contra los judíos en octubre de 1940, sin esperar una orden alemana. El 16 y el 17 de julio de 1942, la policía francesa detuvo en París y sus alrededores a unas 13.000 personas, entre ellas 4.000 niños."
+        ]
+      },
+      "journey": [
+        {
+          "place": "paris",
+          "name": {
+            "en": "Paris",
+            "es": "París"
+          },
+          "coordinates": [2.35, 48.86],
+          "date": "1942-01",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "He shows a seller out after a cheap bargain and finds on the mat a newspaper he never ordered.",
+            "es": "Despide a un vendedor tras un negocio ventajoso y encuentra en el felpudo un periódico que nunca pidió."
+          }
+        },
+        {
+          "place": "vel-d-hiv",
+          "name": {
+            "en": "Vélodrome d'Hiver, Paris",
+            "es": "Velódromo de Invierno, París"
+          },
+          "coordinates": [2.29, 48.85],
+          "date": "1942-07",
+          "kind": "camp",
+          "story": {
+            "en": "In the crowd somebody calls his name over a loudspeaker, and he could still step back.",
+            "es": "En medio de la multitud alguien llama su nombre por un altavoz, y él todavía podría dar un paso atrás."
+          }
+        }
+      ]
+    },
+    {
+      "id": "night-and-fog-1956",
+      "kind": "film",
+      "title": "Night and Fog",
+      "titleEs": "Noche y niebla",
+      "originalTitle": "Nuit et Brouillard",
+      "year": 1956,
+      "era": "ww2",
+      "period": {
+        "start": "1933",
+        "end": "1945"
+      },
+      "theaters": ["eastern-europe", "western-europe"],
+      "tags": ["holocaust", "documentary"],
+      "gold": true,
+      "goldReason": {
+        "en": "In thirty-two minutes it set the way in which cinema would look at the camps.",
+        "es": "En treinta y dos minutos fijó la manera en que el cine miraría los campos."
+      },
+      "directors": ["Alain Resnais"],
+      "countries": ["FR"],
+      "languages": ["fr"],
+      "ids": {
+        "tmdb": 803,
+        "tmdbType": "movie",
+        "imdb": "tt0048434",
+        "wikidata": "Q706373"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Night_and_Fog_(1956_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Noche_y_niebla"
+      },
+      "synopsis": {
+        "en": "The camera moves in colour over the grass of an abandoned camp ten years after the war. Between those calm images come others, in black and white, that explain what the place was for.",
+        "es": "La cámara avanza en color sobre la hierba de un campo abandonado, diez años después de la guerra. Entre esas imágenes tranquilas aparecen otras, en blanco y negro, que explican para qué servía aquel lugar."
+      },
+      "history": {
+        "en": [
+          "The text was written by Jean Cayrol, a poet who had survived Mauthausen, and Hanns Eisler composed the music. The title comes from a German decree of December 1941 under which resisters disappeared without news to their families.",
+          "French censors demanded that the cap of a French gendarme guarding a transit camp be hidden in one photograph. The film was then withdrawn from the official selection at Cannes after a protest by the West German embassy."
+        ],
+        "es": [
+          "El texto lo escribió Jean Cayrol, un poeta que había sobrevivido a Mauthausen, y Hanns Eisler compuso la música. El título viene de un decreto alemán de diciembre de 1941 por el que los resistentes desaparecían sin noticias para sus familias.",
+          "La censura francesa exigió tapar en una fotografía el quepis de un gendarme francés que vigilaba un campo de tránsito. Después, la película fue retirada de la selección oficial de Cannes tras una protesta de la embajada de Alemania Occidental."
+        ]
+      },
+      "journey": [
+        {
+          "place": "majdanek",
+          "name": {
+            "en": "Majdanek",
+            "es": "Majdanek"
+          },
+          "coordinates": [22.6, 51.22],
+          "date": "1944-07",
+          "kind": "camp",
+          "story": {
+            "en": "The camera moves without a word over a hill of hair, shoes and spectacles.",
+            "es": "La cámara avanza sin una palabra sobre un monte de pelo, zapatos y gafas."
+          }
+        },
+        {
+          "place": "auschwitz",
+          "name": {
+            "en": "Auschwitz-Birkenau",
+            "es": "Auschwitz-Birkenau"
+          },
+          "coordinates": [19.18, 50.03],
+          "date": "1945",
+          "kind": "camp",
+          "primary": true,
+          "story": {
+            "en": "The voice asks who among us keeps watch from this strange tower to warn of the coming of new executioners.",
+            "es": "La voz pregunta quién de nosotros vigila desde esta extraña torre para avisar de la llegada de nuevos verdugos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shoah-1985",
+      "kind": "film",
+      "title": "Shoah",
+      "titleEs": "Shoah",
+      "originalTitle": "Shoah",
+      "year": 1985,
+      "era": "ww2",
+      "period": {
+        "start": "1941-12",
+        "end": "1945"
+      },
+      "theaters": ["eastern-europe"],
+      "tags": ["holocaust", "documentary"],
+      "gold": true,
+      "goldReason": {
+        "en": "Widely held to be one of the most important documentaries ever made.",
+        "es": "Considerado uno de los documentales más importantes de la historia."
+      },
+      "directors": ["Claude Lanzmann"],
+      "countries": ["FR"],
+      "languages": ["fr", "de", "en", "he", "pl", "yi"],
+      "ids": {
+        "tmdb": 42044,
+        "tmdbType": "movie",
+        "imdb": "tt0090015",
+        "wikidata": "Q1720765"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Shoah_(film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Shoah_(pel%C3%ADcula)"
+      },
+      "synopsis": {
+        "en": "Claude Lanzmann goes back with survivors to the places where the Jews of Europe were murdered, and questions neighbours, railwaymen and guards. Not one archive image appears in more than nine hours.",
+        "es": "Claude Lanzmann vuelve con supervivientes a los lugares donde asesinaron a los judíos de Europa e interroga a vecinos, ferroviarios y guardias. En más de nueve horas no aparece una sola imagen de archivo."
+      },
+      "history": {
+        "en": [
+          "Lanzmann worked on the film for eleven years and recorded some 350 hours in fourteen countries. He filmed former SS men with a camera hidden in a bag, and was once found out and beaten.",
+          "About six million Jews were murdered between 1941 and 1945. Some 1.7 million of them died in Belzec, Sobibor and Treblinka, camps with almost no barracks, because nearly everyone who arrived was killed within hours."
+        ],
+        "es": [
+          "Lanzmann trabajó en la película durante once años y grabó unas 350 horas en catorce países. Filmó a antiguos miembros de las SS con una cámara oculta en un bolso, y una vez lo descubrieron y lo golpearon.",
+          "Entre 1941 y 1945 fueron asesinados unos seis millones de judíos. Cerca de 1,7 millones murieron en Belzec, Sobibor y Treblinka, campos casi sin barracones, porque a casi todos los que llegaban los mataban en pocas horas."
+        ]
+      },
+      "journey": [
+        {
+          "place": "chelmno",
+          "name": {
+            "en": "Chełmno",
+            "es": "Chełmno"
+          },
+          "coordinates": [18.72, 52.15],
+          "date": "1941-12",
+          "kind": "camp",
+          "story": {
+            "en": "A man who sang for the guards as a boy goes up the river in a small boat and sings the same song.",
+            "es": "Un hombre que de niño cantaba para los guardias sube el río en una barca y canta la misma canción."
+          },
+          "history": {
+            "en": "Gassing in sealed trucks began here on 8 December 1941.",
+            "es": "Aquí empezaron el 8 de diciembre de 1941 los asesinatos con gas en camiones cerrados."
+          }
+        },
+        {
+          "place": "treblinka",
+          "name": {
+            "en": "Treblinka",
+            "es": "Treblinka"
+          },
+          "coordinates": [22.05, 52.63],
+          "date": "1942-07",
+          "kind": "camp",
+          "primary": true,
+          "story": {
+            "en": "A retired engine driver leans out of his locomotive at the old station and draws a finger across his throat.",
+            "es": "Un maquinista jubilado se asoma de su locomotora en la vieja estación y se pasa un dedo por la garganta."
+          },
+          "history": {
+            "en": "Between July 1942 and the autumn of 1943 at least 700,000 Jews were murdered in Treblinka, perhaps as many as 900,000.",
+            "es": "Entre julio de 1942 y el otoño de 1943 asesinaron en Treblinka al menos a 700.000 judíos, quizá hasta 900.000."
+          }
+        },
+        {
+          "place": "warsaw-ghetto",
+          "name": {
+            "en": "Warsaw Ghetto",
+            "es": "Gueto de Varsovia"
+          },
+          "coordinates": [20.99, 52.25],
+          "date": "1943-04",
+          "kind": "battle",
+          "story": {
+            "en": "Two fighters of the uprising remember the silence of the empty streets.",
+            "es": "Dos combatientes del levantamiento recuerdan el silencio de las calles vacías."
+          }
+        },
+        {
+          "place": "auschwitz",
+          "name": {
+            "en": "Auschwitz-Birkenau",
+            "es": "Auschwitz-Birkenau"
+          },
+          "coordinates": [19.18, 50.03],
+          "date": "1944",
+          "kind": "camp",
+          "story": {
+            "en": "A survivor of the crematorium squad begins to speak of people from his own town and cannot go on.",
+            "es": "Un superviviente de la cuadrilla del crematorio empieza a hablar de gente de su propio pueblo y no puede seguir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-assault-1986",
+      "kind": "film",
+      "title": "The Assault",
+      "titleEs": "El asalto",
+      "originalTitle": "De aanslag",
+      "year": 1986,
+      "era": "ww2",
+      "period": {
+        "start": "1945-01",
+        "end": "1945"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["resistance", "home-front"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the Academy Award and the Golden Globe for best foreign film.",
+        "es": "Ganó el Óscar y el Globo de Oro a la mejor película extranjera."
+      },
+      "directors": ["Fons Rademakers"],
+      "countries": ["NL"],
+      "languages": ["nl"],
+      "ids": {
+        "tmdb": 2753,
+        "tmdbType": "movie",
+        "imdb": "tt0090576",
+        "wikidata": "Q1192213"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/The_Assault_(1986_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/El_asalto_(pel%C3%ADcula_de_1986)"
+      },
+      "synopsis": {
+        "en": "One January night in 1945 a hated policeman is shot in a quiet street in Haarlem. The neighbours move the body to another door. Anton, who lives behind that door, spends forty years learning why.",
+        "es": "Una noche de enero de 1945, matan a tiros a un policía odiado en una calle tranquila de Haarlem. Los vecinos mueven el cuerpo hasta otra puerta. Anton, que vive detrás de esa puerta, tarda cuarenta años en saber por qué."
+      },
+      "history": {
+        "en": [
+          "Harry Mulisch, author of the novel, was born in Haarlem to a Jewish mother and to a father who worked with the occupiers. He had in mind a real case: in October 1944 the policeman Fake Krist was shot there, and ten hostages were executed in the street.",
+          "The west of the Netherlands went through the Hunger Winter that year. The Germans had cut off food and coal, people ate tulip bulbs, and about 20,000 died before the liberation in May."
+        ],
+        "es": [
+          "Harry Mulisch, autor de la novela, nació en Haarlem de madre judía y de un padre que colaboró con los ocupantes. Tenía en mente un caso real: en octubre de 1944 mataron allí al policía Fake Krist, y diez rehenes fueron fusilados en la calle.",
+          "Ese año, el oeste de los Países Bajos pasó el Invierno del Hambre. Los alemanes habían cortado los alimentos y el carbón, la gente comía bulbos de tulipán, y unas 20.000 personas murieron antes de la liberación, en mayo."
+        ]
+      },
+      "journey": [
+        {
+          "place": "haarlem",
+          "name": {
+            "en": "Haarlem",
+            "es": "Haarlem"
+          },
+          "coordinates": [4.6356, 52.3814],
+          "date": "1945-01",
+          "kind": "home",
+          "primary": true,
+          "story": {
+            "en": "The family is playing a board game by the light of a small lamp when six shots sound outside.",
+            "es": "La familia juega a un juego de mesa a la luz de una lamparita cuando afuera suenan seis disparos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "winter-in-wartime-2008",
+      "kind": "film",
+      "title": "Winter in Wartime",
+      "titleEs": "Un invierno en tiempos de guerra",
+      "originalTitle": "Oorlogswinter",
+      "year": 2008,
+      "era": "ww2",
+      "period": {
+        "start": "1945-01",
+        "end": "1945-04"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["resistance"],
+      "gold": false,
+      "directors": ["Martin Koolhoven"],
+      "countries": ["NL"],
+      "languages": ["nl", "en", "de"],
+      "ids": {
+        "tmdb": 16564,
+        "tmdbType": "movie",
+        "imdb": "tt0795441",
+        "wikidata": "Q794431"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Winter_in_Wartime_(film)"
+      },
+      "synopsis": {
+        "en": "Michiel, the mayor's son, is fourteen and ashamed of a father who is polite to the Germans. When he finds a wounded British airman hiding in the forest, he learns how hard it is to know whom to trust.",
+        "es": "Michiel, hijo del alcalde, tiene catorce años y se avergüenza de un padre que es cortés con los alemanes. Cuando encuentra a un aviador británico herido, escondido en el bosque, aprende lo difícil que es saber en quién confiar."
+      },
+      "history": {
+        "en": [
+          "The film adapts a novel of 1972 that Dutch children read at school. Its author, Jan Terlouw, spent the war as a boy in a village where his father was the minister, and later was a deputy prime minister.",
+          "After the Allied failure at Arnhem in September 1944, the country north of the great rivers stayed under occupation for another winter. The IJssel became a German defensive line, and Canadian troops crossed it in April 1945."
+        ],
+        "es": [
+          "La película adapta una novela de 1972 que los niños neerlandeses leen en la escuela. Su autor, Jan Terlouw, pasó la guerra de niño en un pueblo donde su padre era pastor, y más tarde fue viceprimer ministro.",
+          "Tras el fracaso aliado en Arnhem en septiembre de 1944, el país al norte de los grandes ríos quedó ocupado un invierno más. El IJssel se convirtió en una línea defensiva alemana, y las tropas canadienses lo cruzaron en abril de 1945."
+        ]
+      },
+      "journey": [
+        {
+          "place": "ijssel",
+          "name": {
+            "en": "Village on the IJssel, near Zwolle",
+            "es": "Pueblo junto al IJssel, cerca de Zwolle"
+          },
+          "coordinates": [6.08, 52.5],
+          "date": "1945-01",
+          "kind": "home",
+          "primary": true,
+          "story": {
+            "en": "A boy pushes a bicycle through deep snow with bread for a stranger.",
+            "es": "Un chico empuja su bicicleta por la nieve profunda con pan para un desconocido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "suskind-2012",
+      "kind": "film",
+      "title": "Süskind",
+      "titleEs": "Süskind",
+      "originalTitle": "Süskind",
+      "year": 2012,
+      "era": "ww2",
+      "period": {
+        "start": "1942",
+        "end": "1944"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["holocaust", "resistance", "true-story"],
+      "gold": false,
+      "directors": ["Rudolf van den Berg"],
+      "countries": ["NL"],
+      "languages": ["nl", "de"],
+      "ids": {
+        "tmdb": 84057,
+        "tmdbType": "movie",
+        "imdb": "tt1609159",
+        "wikidata": "Q1966634"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/S%C3%BCskind_(film)"
+      },
+      "synopsis": {
+        "en": "Walter Süskind accepts a post in the theatre where the Jews of Amsterdam are gathered before deportation, in order to save his own family. Then he sees that the list of names passes through his hands.",
+        "es": "Walter Süskind acepta un puesto en el teatro donde reúnen a los judíos de Ámsterdam antes de deportarlos, para salvar a su propia familia. Entonces ve que la lista de nombres pasa por sus manos."
+      },
+      "history": {
+        "en": [
+          "The youngest children were kept in a nursery across the street. Süskind, the director Henriëtte Pimentel and the head of the school next door, Johan van Hulst, took hundreds of them out in bags and baskets, often as a tram went by.",
+          "About three quarters of the Jews of the Netherlands were murdered, the highest share in western Europe. Süskind was deported with his wife and daughter in 1944, and none of the three survived."
+        ],
+        "es": [
+          "A los niños más pequeños los tenían en una guardería al otro lado de la calle. Süskind, la directora Henriëtte Pimentel y el director de la escuela vecina, Johan van Hulst, sacaron a cientos en bolsas y cestas, muchas veces cuando pasaba un tranvía.",
+          "Unas tres cuartas partes de los judíos de los Países Bajos fueron asesinadas, la proporción más alta de Europa occidental. A Süskind lo deportaron con su mujer y su hija en 1944, y ninguno de los tres sobrevivió."
+        ]
+      },
+      "journey": [
+        {
+          "place": "amsterdam",
+          "name": {
+            "en": "Hollandsche Schouwburg, Amsterdam",
+            "es": "Hollandsche Schouwburg, Ámsterdam"
+          },
+          "coordinates": [4.91, 52.37],
+          "date": "1942-07",
+          "kind": "camp",
+          "primary": true,
+          "story": {
+            "en": "A nurse walks out with a pram, and what is inside is no longer on any paper.",
+            "es": "Una enfermera sale con un cochecito, y lo que lleva dentro ya no está en ningún papel."
+          }
+        },
+        {
+          "place": "westerbork",
+          "name": {
+            "en": "Westerbork transit camp",
+            "es": "Campo de tránsito de Westerbork"
+          },
+          "coordinates": [6.61, 52.92],
+          "date": "1944",
+          "kind": "camp",
+          "story": {
+            "en": "Süskind drinks with the commandant and asks for a few names to be crossed out.",
+            "es": "Süskind bebe con el comandante y pide que tachen algunos nombres."
+          },
+          "history": {
+            "en": "Every week a train left here for the east. Almost 107,000 people were deported from the Netherlands, and about 5,000 came back.",
+            "es": "Cada semana salía de aquí un tren hacia el este. Desde los Países Bajos deportaron a casi 107.000 personas, y volvieron unas 5.000."
+          }
+        }
+      ]
+    },
+    {
+      "id": "flame-and-citron-2008",
+      "kind": "film",
+      "title": "Flame & Citron",
+      "titleEs": "Flame y Citron",
+      "originalTitle": "Flammen & Citronen",
+      "year": 2008,
+      "era": "ww2",
+      "period": {
+        "start": "1944",
+        "end": "1944-10"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["resistance", "true-story", "biography"],
+      "gold": false,
+      "directors": ["Ole Christian Madsen"],
+      "countries": ["DK", "CZ", "DE", "SE", "FR", "NO", "FI"],
+      "languages": ["da", "de", "sv"],
+      "ids": {
+        "tmdb": 8883,
+        "tmdbType": "movie",
+        "imdb": "tt0920458",
+        "wikidata": "Q682574"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Flame_%26_Citron",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Flame_y_Citr%C3%B3n"
+      },
+      "synopsis": {
+        "en": "Flame has red hair and does not hide it. Citron sweats and does not sleep. The two shoot Danish informers in occupied Copenhagen, until they begin to doubt who chooses the names.",
+        "es": "Flame es pelirrojo y no lo oculta. Citron suda y no duerme. Los dos matan a delatores daneses en la Copenhague ocupada, hasta que empiezan a dudar de quién elige los nombres."
+      },
+      "history": {
+        "en": [
+          "Bent Faurschou Hviid and Jørgen Haagen Schmith belonged to the group Holger Danske. Both died in October 1944, within days of each other: Citron in a gunfight with German troops and Flame by poison, so as not to be captured.",
+          "Denmark kept its own government until August 1943, when strikes and sabotage broke that arrangement. The Danish resistance then killed about 400 people as informers. Some were innocent, and for decades few wanted to discuss it."
+        ],
+        "es": [
+          "Bent Faurschou Hviid y Jørgen Haagen Schmith pertenecían al grupo Holger Danske. Los dos murieron en octubre de 1944, con días de diferencia: Citron en un tiroteo con tropas alemanas y Flame con veneno, para que no lo capturaran.",
+          "Dinamarca conservó su propio gobierno hasta agosto de 1943, cuando las huelgas y el sabotaje rompieron ese acuerdo. La resistencia danesa mató entonces a unas 400 personas por delatoras. Algunas eran inocentes, y durante décadas pocos quisieron hablar de ello."
+        ]
+      },
+      "journey": [
+        {
+          "place": "copenhagen",
+          "name": {
+            "en": "Copenhagen",
+            "es": "Copenhague"
+          },
+          "coordinates": [12.57, 55.68],
+          "date": "1944",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "Flame rings the bell of a man on the list, and the man invites him in to talk.",
+            "es": "Flame llama al timbre de un hombre de la lista, y el hombre lo invita a pasar para conversar."
+          }
+        },
+        {
+          "place": "stockholm",
+          "name": {
+            "en": "Stockholm",
+            "es": "Estocolmo"
+          },
+          "coordinates": [18.0686, 59.3294],
+          "date": "1944",
+          "kind": "city",
+          "story": {
+            "en": "In a neutral restaurant the leaders order dinner and explain that the matter is more complicated.",
+            "es": "En un restaurante neutral, los jefes piden la cena y explican que el asunto es más complicado."
+          }
+        }
+      ]
+    },
+    {
+      "id": "april-9th-2015",
+      "kind": "film",
+      "title": "April 9th",
+      "titleEs": "9 de abril",
+      "originalTitle": "9. april",
+      "year": 2015,
+      "era": "ww2",
+      "period": {
+        "start": "1940-04-09",
+        "end": "1940-04-09"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["combat", "true-story"],
+      "gold": false,
+      "directors": ["Roni Ezra"],
+      "countries": ["DK"],
+      "languages": ["da"],
+      "ids": {
+        "tmdb": 332179,
+        "tmdbType": "movie",
+        "imdb": "tt3542188",
+        "wikidata": "Q18586579"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/April_9th_(film)"
+      },
+      "synopsis": {
+        "en": "A Danish company of soldiers on bicycles is woken in the night. The German Army has crossed the border with armoured cars. Second Lieutenant Sand has orders to delay it until help comes.",
+        "es": "Una compañía danesa de soldados en bicicleta se despierta en plena noche. El ejército alemán ha cruzado la frontera con vehículos blindados. El subteniente Sand tiene la orden de retrasarlo hasta que llegue ayuda."
+      },
+      "history": {
+        "en": [
+          "The film draws on interviews with veterans, some of whom speak at the end. It follows the few hours of fighting in South Jutland, where men with rifles and a few 20 millimetre guns met a mechanised army.",
+          "Germany wanted the airfields of northern Jutland to invade Norway. With bombers over Copenhagen, the Danish government gave up after some six hours. It was the shortest campaign of the war for the German Army."
+        ],
+        "es": [
+          "La película se apoya en entrevistas con veteranos, algunos de los cuales hablan al final. Sigue las pocas horas de combate en Jutlandia Meridional, donde hombres con fusiles y unos cuantos cañones de 20 milímetros se toparon con un ejército mecanizado.",
+          "Alemania quería los aeródromos del norte de Jutlandia para invadir Noruega. Con bombarderos sobre Copenhague, el gobierno danés se rindió después de unas seis horas. Fue la campaña más corta del ejército alemán en la guerra."
+        ]
+      },
+      "journey": [
+        {
+          "place": "danish-border",
+          "name": {
+            "en": "Danish border near Tinglev",
+            "es": "Frontera danesa cerca de Tinglev"
+          },
+          "coordinates": [9.25, 54.93],
+          "date": "1940-04-09",
+          "kind": "front",
+          "story": {
+            "en": "Before dawn a bicycle platoon lies in a ditch and counts headlights.",
+            "es": "Antes del alba, un pelotón de ciclistas se tumba en una zanja y cuenta faros."
+          }
+        },
+        {
+          "place": "haderslev",
+          "name": {
+            "en": "Haderslev",
+            "es": "Haderslev"
+          },
+          "coordinates": [9.49, 55.25],
+          "date": "1940-04-09",
+          "kind": "battle",
+          "primary": true,
+          "story": {
+            "en": "The last shots are fired between houses while people go to work, and then comes a telephone call.",
+            "es": "Los últimos disparos suenan entre las casas mientras la gente va al trabajo, y entonces llega una llamada telefónica."
+          }
+        }
+      ]
+    },
+    {
+      "id": "number-24-2024",
+      "kind": "film",
+      "title": "Number 24",
+      "titleEs": "Número 24",
+      "originalTitle": "Nr. 24",
+      "year": 2024,
+      "era": "ww2",
+      "period": {
+        "start": "1940-04",
+        "end": "1945-05"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["resistance", "biography", "true-story"],
+      "gold": false,
+      "directors": ["John Andreas Andersen"],
+      "countries": ["NO"],
+      "languages": ["no"],
+      "ids": {
+        "tmdb": 1222248,
+        "tmdbType": "movie",
+        "imdb": "tt23782584",
+        "wikidata": "Q124336320"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Number_24_(film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Nr._24_(pel%C3%ADcula)"
+      },
+      "synopsis": {
+        "en": "An old man tells a class of students how a trainee accountant became the leader of the sabotage in occupied Oslo. One girl in the hall has a question about a member of her family.",
+        "es": "Un anciano le cuenta a un grupo de estudiantes cómo un aprendiz de contable llegó a dirigir el sabotaje en el Oslo ocupado. Una chica de la sala tiene una pregunta sobre alguien de su familia."
+      },
+      "history": {
+        "en": [
+          "Gunnar Sønsteby changed identity again and again, slept in dozens of flats and was never caught. He is the only person to have received the War Cross with three swords, Norway's highest decoration. He died in 2012, aged 94.",
+          "In May 1944 the occupiers wanted to call up tens of thousands of young Norwegians for labour service, and it was feared that they would end at the eastern front. The Oslo Gang blew up the machines and offices that sorted the names."
+        ],
+        "es": [
+          "Gunnar Sønsteby cambió de identidad una y otra vez, durmió en decenas de pisos y nunca lo atraparon. Es la única persona que ha recibido la Cruz de Guerra con tres espadas, la máxima condecoración de Noruega. Murió en 2012, a los 94 años.",
+          "En mayo de 1944 los ocupantes quisieron llamar a decenas de miles de jóvenes noruegos al servicio de trabajo, y se temía que acabaran en el frente oriental. La Banda de Oslo voló las máquinas y oficinas que clasificaban los nombres."
+        ]
+      },
+      "journey": [
+        {
+          "place": "rjukan",
+          "name": {
+            "en": "Rjukan, Telemark",
+            "es": "Rjukan, Telemark"
+          },
+          "coordinates": [8.5831, 59.8811],
+          "date": "1940",
+          "kind": "home",
+          "story": {
+            "en": "The boy from a mountain town looks up at the peaks and thinks that nobody could take this from him.",
+            "es": "El chico de un pueblo de montaña mira las cumbres y piensa que nadie podría quitarle esto."
+          }
+        },
+        {
+          "place": "oslo",
+          "name": {
+            "en": "Occupied Oslo",
+            "es": "Oslo ocupada"
+          },
+          "coordinates": [10.75, 59.91],
+          "date": "1944",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "He goes down the stairs with a case of explosives as the Germans come up, and wishes them good morning.",
+            "es": "Baja las escaleras con una maleta de explosivos mientras los alemanes suben, y les da los buenos días."
+          }
+        }
+      ]
+    },
+    {
+      "id": "betrayed-2020",
+      "kind": "film",
+      "title": "Betrayed",
+      "titleEs": "Traicionados",
+      "originalTitle": "Den største forbrytelsen",
+      "year": 2020,
+      "era": "ww2",
+      "period": {
+        "start": "1939",
+        "end": "1942-12"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["holocaust", "true-story"],
+      "gold": false,
+      "directors": ["Eirik Svensson"],
+      "countries": ["NO"],
+      "languages": ["no", "de"],
+      "ids": {
+        "tmdb": 598439,
+        "tmdbType": "movie",
+        "imdb": "tt11390442",
+        "wikidata": "Q102015061"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Betrayed_(2020_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Traicionados_(pel%C3%ADcula_de_2020)"
+      },
+      "synopsis": {
+        "en": "Charles Braude, a boxer, has just married. His parents came from Lithuania to a country where they thought nothing could happen to them. In the autumn of 1942 Norwegian policemen ring at the family's door.",
+        "es": "Charles Braude, boxeador, acaba de casarse. Sus padres llegaron de Lituania a un país donde creían que no les podía pasar nada. En el otoño de 1942, policías noruegos llaman a la puerta de la familia."
+      },
+      "history": {
+        "en": [
+          "On 26 November 1942 the ship Donau left Oslo with 529 Jews. Four days later most of them were killed at Auschwitz. In all 773 Jews were deported from Norway, and fewer than 40 lived to see the end of the war.",
+          "Norwegian police made the arrests and hired the taxis that took families to the harbour. About 1,100 Jews were helped across the border to Sweden. The prime minister made a public apology in January 2012."
+        ],
+        "es": [
+          "El 26 de noviembre de 1942 el barco Donau zarpó de Oslo con 529 judíos. Cuatro días después, casi todos fueron asesinados en Auschwitz. En total deportaron de Noruega a 773 judíos, y menos de 40 vivieron para ver el final de la guerra.",
+          "La policía noruega hizo las detenciones y contrató los taxis que llevaron a las familias al puerto. A unos 1.100 judíos los ayudaron a cruzar la frontera hacia Suecia. El primer ministro pidió perdón públicamente en enero de 2012."
+        ]
+      },
+      "journey": [
+        {
+          "place": "berg-camp",
+          "name": {
+            "en": "Berg camp, near Tønsberg",
+            "es": "Campo de Berg, cerca de Tønsberg"
+          },
+          "coordinates": [10.36, 59.29],
+          "date": "1942-10",
+          "kind": "camp",
+          "story": {
+            "en": "The brothers dig in frozen mud under guards who speak their own language.",
+            "es": "Los hermanos cavan en el barro helado bajo guardias que hablan su mismo idioma."
+          }
+        },
+        {
+          "place": "oslo",
+          "name": {
+            "en": "Oslo harbour",
+            "es": "Puerto de Oslo"
+          },
+          "coordinates": [10.74, 59.9],
+          "date": "1942-11-26",
+          "kind": "journey",
+          "primary": true,
+          "story": {
+            "en": "A hundred taxis wait in the dark with the names of families on a list.",
+            "es": "Cien taxis esperan en la oscuridad con los nombres de las familias en una lista."
+          }
+        },
+        {
+          "place": "auschwitz",
+          "name": {
+            "en": "Auschwitz",
+            "es": "Auschwitz"
+          },
+          "coordinates": [19.1783, 50.0358],
+          "date": "1942-12",
+          "kind": "camp",
+          "story": {
+            "en": "The mother, tired after days at sea and on a train, helps a neighbour's child with her coat.",
+            "es": "La madre, cansada tras días de barco y de tren, ayuda a la hija de una vecina con su abrigo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-six-triple-eight-2024",
+      "kind": "film",
+      "title": "The Six Triple Eight",
+      "titleEs": "Batallón 6888",
+      "year": 2024,
+      "era": "ww2",
+      "period": {
+        "start": "1944",
+        "end": "1945"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["home-front", "true-story"],
+      "gold": false,
+      "directors": ["Tyler Perry"],
+      "countries": ["US"],
+      "languages": ["en"],
+      "ids": {
+        "tmdb": 1061699,
+        "tmdbType": "movie",
+        "imdb": "tt24458622",
+        "wikidata": "Q116634301"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/The_Six_Triple_Eight",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Seis_Triple_Ocho"
+      },
+      "synopsis": {
+        "en": "Lena enlists after losing the boy she loved. With Major Charity Adams and 854 other Black women she is sent to a cold hangar in England, where seventeen million letters have been waiting for months.",
+        "es": "Lena se alista tras perder al chico que quería. Con la mayor Charity Adams y otras 854 mujeres negras la envían a un hangar helado en Inglaterra, donde diecisiete millones de cartas esperan desde hace meses."
+      },
+      "history": {
+        "en": [
+          "The 6888th Central Postal Directory Battalion was the only large unit of Black women of the American army sent to Europe in the war. It worked in three shifts, day and night, under the motto No mail, low morale.",
+          "The army gave them six months to clear the backlog, and they needed three. The army was still segregated, and they had their own beds, mess and canteen. Congress awarded the battalion its Gold Medal in 2022."
+        ],
+        "es": [
+          "El Batallón 6888 del Directorio Postal Central fue la única gran unidad de mujeres negras del ejército estadounidense enviada a Europa en la guerra. Trabajaba en tres turnos, día y noche, con el lema: sin correo, moral baja.",
+          "El ejército les dio seis meses para despachar el correo atrasado, y les bastaron tres. El ejército seguía segregado, y ellas tenían sus propios dormitorios, comedor y cantina. El Congreso concedió al batallón su Medalla de Oro en 2022."
+        ]
+      },
+      "journey": [
+        {
+          "place": "fort-oglethorpe",
+          "name": {
+            "en": "Fort Oglethorpe, Georgia",
+            "es": "Fuerte Oglethorpe, Georgia"
+          },
+          "coordinates": [-85.26, 34.95],
+          "date": "1944",
+          "kind": "base",
+          "story": {
+            "en": "The recruits learn to march for an officer who will accept nothing less than perfection.",
+            "es": "Las reclutas aprenden a marchar para una oficial que no acepta nada por debajo de la perfección."
+          }
+        },
+        {
+          "place": "birmingham",
+          "name": {
+            "en": "Birmingham",
+            "es": "Birmingham"
+          },
+          "coordinates": [-1.93, 52.45],
+          "date": "1945-02",
+          "kind": "base",
+          "primary": true,
+          "story": {
+            "en": "They open the doors of the hangar and find sacks to the ceiling, rats and Christmas parcels of the year before.",
+            "es": "Abren las puertas del hangar y encuentran sacos hasta el techo, ratas y paquetes de la Navidad anterior."
+          }
+        },
+        {
+          "place": "rouen",
+          "name": {
+            "en": "Rouen",
+            "es": "Ruan"
+          },
+          "coordinates": [1.1, 49.44],
+          "date": "1945-05",
+          "kind": "city",
+          "story": {
+            "en": "The battalion marches through a French city, and people come out to see it pass.",
+            "es": "El batallón desfila por una ciudad francesa, y la gente sale a verlo pasar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lee-2023",
+      "kind": "film",
+      "title": "Lee",
+      "titleEs": "Lee",
+      "year": 2023,
+      "era": "ww2",
+      "period": {
+        "start": "1938",
+        "end": "1945"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["biography", "true-story", "holocaust"],
+      "gold": false,
+      "directors": ["Ellen Kuras"],
+      "countries": ["GB"],
+      "languages": ["en", "fr"],
+      "ids": {
+        "tmdb": 832964,
+        "tmdbType": "movie",
+        "imdb": "tt5112584",
+        "wikidata": "Q111705663"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Lee_(2023_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Lee_(pel%C3%ADcula_de_2023)"
+      },
+      "synopsis": {
+        "en": "Lee Miller has been a model, a muse and an artist, and is tired of being looked at. She takes a camera to the war for the British edition of Vogue and comes back with pictures that few want to print.",
+        "es": "Lee Miller ha sido modelo, musa y artista, y está cansada de que la miren. Se lleva una cámara a la guerra para la edición británica de Vogue y vuelve con imágenes que pocos quieren publicar."
+      },
+      "history": {
+        "en": [
+          "Born in New York State in 1907, Miller had worked with Man Ray in Paris. As an accredited correspondent of the American army she photographed Saint-Malo under siege, field hospitals and the liberated camps of Buchenwald and Dachau.",
+          "After the war she hardly spoke of it. Her son Antony Penrose found some 60,000 negatives and prints in the attic of the family farm after her death in 1977, and wrote the book on which the film is based."
+        ],
+        "es": [
+          "Nacida en el estado de Nueva York en 1907, Miller había trabajado con Man Ray en París. Como corresponsal acreditada del ejército estadounidense fotografió Saint-Malo sitiada, hospitales de campaña y los campos liberados de Buchenwald y Dachau.",
+          "Después de la guerra apenas habló de ello. Su hijo, Antony Penrose, encontró unos 60.000 negativos y copias en el desván de la granja familiar tras su muerte, en 1977, y escribió el libro en que se basa la película."
+        ]
+      },
+      "journey": [
+        {
+          "place": "london",
+          "name": {
+            "en": "London",
+            "es": "Londres"
+          },
+          "coordinates": [-0.13, 51.51],
+          "date": "1940",
+          "kind": "city",
+          "story": {
+            "en": "Between bombings she photographs women with fire masks as if they were a fashion page.",
+            "es": "Entre bombardeos fotografía a mujeres con máscaras contra el fuego como si fueran una página de moda."
+          }
+        },
+        {
+          "place": "saint-malo",
+          "name": {
+            "en": "Saint-Malo",
+            "es": "Saint-Malo"
+          },
+          "coordinates": [-2.0261, 48.6494],
+          "date": "1944-08",
+          "kind": "battle",
+          "story": {
+            "en": "She was told that the town had fallen. It had not.",
+            "es": "Le habían dicho que la ciudad ya había caído. No era cierto."
+          }
+        },
+        {
+          "place": "dachau",
+          "name": {
+            "en": "Dachau concentration camp",
+            "es": "Campo de concentración de Dachau"
+          },
+          "coordinates": [11.4683, 48.2699],
+          "date": "1945-04-30",
+          "kind": "camp",
+          "story": {
+            "en": "She climbs into the railway wagon to photograph what the soldiers cannot look at.",
+            "es": "Se sube al vagón para fotografiar lo que los soldados no pueden mirar."
+          }
+        },
+        {
+          "place": "munich",
+          "name": {
+            "en": "Hitler's flat, Munich",
+            "es": "Piso de Hitler, Múnich"
+          },
+          "coordinates": [11.6, 48.14],
+          "date": "1945-04-30",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "She leaves her boots, dirty with the mud of the camp, on Hitler's bath mat and gets into the tub.",
+            "es": "Deja sus botas, sucias del barro del campo, sobre la alfombrilla del baño de Hitler y se mete en la bañera."
+          },
+          "history": {
+            "en": "The picture was taken by David Scherman on 30 April 1945, the day Hitler killed himself in Berlin.",
+            "es": "La foto la tomó David Scherman el 30 de abril de 1945, el día en que Hitler se suicidó en Berlín."
+          }
+        }
+      ]
+    },
+    {
+      "id": "judgment-at-nuremberg-1961",
+      "kind": "film",
+      "title": "Judgment at Nuremberg",
+      "titleEs": "El juicio de Núremberg",
+      "year": 1961,
+      "era": "ww2",
+      "period": {
+        "start": "1935",
+        "end": "1948"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["politics", "holocaust"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won Academy Awards for Maximilian Schell and for Abby Mann's screenplay.",
+        "es": "Ganó los Óscar para Maximilian Schell y para el guion de Abby Mann."
+      },
+      "directors": ["Stanley Kramer"],
+      "countries": ["US"],
+      "languages": ["en", "de"],
+      "ids": {
+        "tmdb": 821,
+        "tmdbType": "movie",
+        "imdb": "tt0055031",
+        "wikidata": "Q309545"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Judgment_at_Nuremberg",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Judgment_at_Nuremberg"
+      },
+      "synopsis": {
+        "en": "Dan Haywood, a judge from a small American town, arrives in Nuremberg in 1948 to try four German judges. The great trial is over, people want to forget, and the most respected of the accused refuses to speak.",
+        "es": "Dan Haywood, juez de un pequeño pueblo estadounidense, llega a Núremberg en 1948 para juzgar a cuatro jueces alemanes. El gran proceso ya terminó, la gente quiere olvidar, y el más respetado de los acusados se niega a hablar."
+      },
+      "history": {
+        "en": [
+          "The model was the Justice Case of 1947, one of twelve American trials held after that of Göring and the other leaders. Sixteen jurists were accused, and four received life sentences. All were free again within ten years.",
+          "The German courts sterilised by force some 400,000 people under a law of 1933, and punished as race defilement the love between Jews and other Germans. The film shows real footage of the camps, which many viewers saw then for the first time."
+        ],
+        "es": [
+          "El modelo fue el Juicio de los Juristas de 1947, uno de los doce procesos estadounidenses que siguieron al de Göring y los demás jerarcas. Acusaron a dieciséis juristas, y cuatro recibieron cadena perpetua. En menos de diez años todos estaban libres.",
+          "Por una ley de 1933, los tribunales alemanes ordenaron la esterilización forzada de unas 400.000 personas, y castigaban como deshonra racial el amor entre judíos y otros alemanes. La película muestra imágenes reales de los campos, que muchos espectadores vieron entonces por primera vez."
+        ]
+      },
+      "journey": [
+        {
+          "place": "nuremberg",
+          "name": {
+            "en": "Nuremberg",
+            "es": "Núremberg"
+          },
+          "coordinates": [11.08, 49.45],
+          "date": "1948",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "The accused judge asks to speak, against the advice of his own lawyer.",
+            "es": "El juez acusado pide la palabra, en contra del consejo de su propio abogado."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuremberg-2025",
+      "kind": "film",
+      "title": "Nuremberg",
+      "titleEs": "Núremberg",
+      "year": 2025,
+      "era": "ww2",
+      "period": {
+        "start": "1945-05",
+        "end": "1946-10"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["politics", "true-story", "biography"],
+      "gold": false,
+      "directors": ["James Vanderbilt"],
+      "countries": ["US"],
+      "languages": ["en", "de"],
+      "ids": {
+        "tmdb": 1214931,
+        "tmdbType": "movie",
+        "imdb": "tt29567915",
+        "wikidata": "Q124393313"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Nuremberg_(2025_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Nuremberg_(pel%C3%ADcula_de_2025)"
+      },
+      "synopsis": {
+        "en": "Douglas Kelley, an army psychiatrist, must decide whether the Nazi leaders are fit to stand trial. Hermann Göring receives him with jokes and good manners, and the doctor thinks that he can win the game.",
+        "es": "Douglas Kelley, psiquiatra del ejército, debe decidir si los jerarcas nazis están en condiciones de ser juzgados. Hermann Göring lo recibe con bromas y buenos modales, y el médico cree que puede ganarle la partida."
+      },
+      "history": {
+        "en": [
+          "The film is based on a book by Jack El-Hai. Kelley came home convinced that such men were not monsters or madmen, and that they could appear in any country. Few wanted to hear it. He killed himself in 1958, with cyanide, like Göring.",
+          "Judges from the United States, Britain, France and the Soviet Union tried the leaders between 20 November 1945 and 1 October 1946. Twelve were sentenced to death, seven to prison, and three were acquitted."
+        ],
+        "es": [
+          "La película se basa en un libro de Jack El-Hai. Kelley volvió a casa convencido de que esos hombres no eran monstruos ni locos, y de que podían surgir en cualquier país. Pocos quisieron oírlo. Se suicidó en 1958, con cianuro, como Göring.",
+          "Jueces de Estados Unidos, Gran Bretaña, Francia y la Unión Soviética juzgaron a los jerarcas entre el 20 de noviembre de 1945 y el 1 de octubre de 1946. A doce los condenaron a muerte, a siete a prisión, y tres fueron absueltos."
+        ]
+      },
+      "journey": [
+        {
+          "place": "mondorf",
+          "name": {
+            "en": "Mondorf-les-Bains, Luxembourg",
+            "es": "Mondorf-les-Bains, Luxemburgo"
+          },
+          "coordinates": [6.28, 49.51],
+          "date": "1945",
+          "kind": "camp",
+          "story": {
+            "en": "In a requisitioned spa hotel, the prisoner hands over his pills one by one.",
+            "es": "En un hotel balneario requisado, el prisionero entrega sus pastillas una por una."
+          }
+        },
+        {
+          "place": "nuremberg",
+          "name": {
+            "en": "Palace of Justice, Nuremberg",
+            "es": "Palacio de Justicia, Núremberg"
+          },
+          "coordinates": [11.05, 49.45],
+          "date": "1945-11",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "The lights go out in the courtroom, a film of the camps begins, and Kelley watches the faces in the dock.",
+            "es": "Se apagan las luces de la sala, empieza una película sobre los campos, y Kelley observa las caras en el banquillo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "slaughterhouse-five-1972",
+      "kind": "film",
+      "title": "Slaughterhouse-Five",
+      "titleEs": "Matadero cinco",
+      "year": 1972,
+      "era": "ww2",
+      "period": {
+        "start": "1944-12",
+        "end": "1945-05"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["prisoners"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won the Jury Prize at Cannes in 1972.",
+        "es": "Ganó el Premio del Jurado en Cannes en 1972."
+      },
+      "directors": ["George Roy Hill"],
+      "countries": ["US"],
+      "languages": ["en"],
+      "ids": {
+        "tmdb": 24559,
+        "tmdbType": "movie",
+        "imdb": "tt0069280",
+        "wikidata": "Q648299"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Slaughterhouse-Five_(film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Matadero_cinco_(pel%C3%ADcula)"
+      },
+      "synopsis": {
+        "en": "Billy Pilgrim has come unstuck in time. He opens a door in his suburban house and comes out in the snow of Belgium, among prisoners, on the way to a beautiful city that nobody expects to be bombed.",
+        "es": "Billy Pilgrim se ha desprendido del tiempo. Abre una puerta de su casa de las afueras y sale a la nieve de Bélgica, entre prisioneros, camino de una ciudad hermosa que nadie espera que bombardeen."
+      },
+      "history": {
+        "en": [
+          "Kurt Vonnegut, author of the novel of 1969, was captured in the Ardennes in December 1944 and survived the raid on Dresden in the meat locker of a slaughterhouse. Afterwards the guards made him dig bodies out of the cellars.",
+          "British and American bombers attacked Dresden between 13 and 15 February 1945. A commission of historians put the dead at up to 25,000, far fewer than the figure that Vonnegut had taken from the books of his time."
+        ],
+        "es": [
+          "Kurt Vonnegut, autor de la novela de 1969, fue capturado en las Ardenas en diciembre de 1944 y sobrevivió al bombardeo de Dresde en la cámara frigorífica de un matadero. Después, los guardias lo obligaron a sacar cadáveres de los sótanos.",
+          "Bombarderos británicos y estadounidenses atacaron Dresde entre el 13 y el 15 de febrero de 1945. Una comisión de historiadores calculó hasta 25.000 muertos, muchos menos que la cifra que Vonnegut había tomado de los libros de su época."
+        ]
+      },
+      "journey": [
+        {
+          "place": "schnee-eifel",
+          "name": {
+            "en": "Schnee Eifel ridge",
+            "es": "Sierra de Schnee Eifel"
+          },
+          "coordinates": [6.3748, 50.2659],
+          "date": "1944-12",
+          "kind": "front",
+          "story": {
+            "en": "Billy wanders behind the lines in a silly coat, too confused to be afraid.",
+            "es": "Billy vaga tras las líneas con un abrigo ridículo, demasiado confundido para tener miedo."
+          }
+        },
+        {
+          "place": "dresden",
+          "name": {
+            "en": "Dresden",
+            "es": "Dresde"
+          },
+          "coordinates": [13.74, 51.05],
+          "date": "1945-02-13",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "The prisoners come up from the locker in the morning, and the city is not there.",
+            "es": "Los prisioneros suben de la cámara por la mañana, y la ciudad ya no está."
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-book-thief-2013",
+      "kind": "film",
+      "title": "The Book Thief",
+      "titleEs": "Ladrona de libros",
+      "year": 2013,
+      "era": "ww2",
+      "period": {
+        "start": "1938",
+        "end": "1945"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["home-front", "holocaust"],
+      "gold": false,
+      "directors": ["Brian Percival"],
+      "countries": ["US", "DE"],
+      "languages": ["en", "de"],
+      "ids": {
+        "tmdb": 203833,
+        "tmdbType": "movie",
+        "imdb": "tt0816442",
+        "wikidata": "Q14511981"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/The_Book_Thief_(film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/La_ladrona_de_libros_(pel%C3%ADcula)"
+      },
+      "synopsis": {
+        "en": "Liesel cannot read when she steals her first book, at her brother's grave. Her new father teaches her with letters painted on a cellar wall. Soon the cellar has another guest, who cannot be seen by anyone.",
+        "es": "Liesel no sabe leer cuando roba su primer libro, en la tumba de su hermano. Su nuevo padre le enseña con letras pintadas en la pared de un sótano. Pronto el sótano tiene otro huésped, al que nadie puede ver."
+      },
+      "history": {
+        "en": [
+          "Markus Zusak wrote the novel from the stories of his parents, who grew up in Germany and Austria. Molching is invented, but it stands on the road from Munich to Dachau, along which prisoners were marched.",
+          "From May 1933 the Nazis burned books by Jewish, left-wing and pacifist writers in public bonfires. To hide a Jew in Germany could mean prison or a camp. Even so, some 1,700 people came out of hiding alive in Berlin alone."
+        ],
+        "es": [
+          "Markus Zusak escribió la novela a partir de los relatos de sus padres, que crecieron en Alemania y Austria. Molching es un lugar inventado, pero está en el camino de Múnich a Dachau, por el que hacían marchar a los presos.",
+          "Desde mayo de 1933 los nazis quemaron en hogueras públicas libros de autores judíos, de izquierda y pacifistas. Esconder a un judío en Alemania podía costar la cárcel o un campo. Aun así, solo en Berlín salieron vivas de su escondite unas 1.700 personas."
+        ]
+      },
+      "journey": [
+        {
+          "place": "molching",
+          "name": {
+            "en": "Molching, an invented town near Munich",
+            "es": "Molching, un pueblo inventado cerca de Múnich"
+          },
+          "coordinates": [11.33, 48.21],
+          "date": "1939",
+          "kind": "home",
+          "primary": true,
+          "story": {
+            "en": "When the crowd has gone, a girl puts her hand into the ashes and takes out a book that still smokes.",
+            "es": "Cuando la multitud se ha ido, una niña mete la mano en las cenizas y saca un libro que todavía humea."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kellys-heroes-1970",
+      "kind": "film",
+      "title": "Kelly's Heroes",
+      "titleEs": "El botín de los valientes",
+      "year": 1970,
+      "era": "ww2",
+      "period": {
+        "start": "1944-09",
+        "end": "1944-09"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["combat", "comedy"],
+      "gold": false,
+      "directors": ["Brian G. Hutton"],
+      "countries": ["US", "YU"],
+      "languages": ["en", "de"],
+      "ids": {
+        "tmdb": 11589,
+        "tmdbType": "movie",
+        "imdb": "tt0065938",
+        "wikidata": "Q756920"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Kelly's_Heroes",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Kelly's_Heroes"
+      },
+      "synopsis": {
+        "en": "A drunk German prisoner tells Private Kelly about 14,000 gold bars in a French bank, behind enemy lines. Kelly finds the only way to motivate a tired platoon: a private war, with a share for everyone.",
+        "es": "Un prisionero alemán borracho le habla al soldado Kelly de 14.000 lingotes de oro en un banco francés, tras las líneas enemigas. Kelly encuentra la única forma de animar a un pelotón cansado: una guerra privada, con una parte para cada uno."
+      },
+      "history": {
+        "en": [
+          "The film was shot in Yugoslavia, whose army still had Sherman tanks in service. The three Tigers were Soviet T-34 tanks dressed up with steel plates. Donald Sutherland's hippy tank commander belongs to 1970 more than to 1944.",
+          "In September 1944 the American Third Army ran out of petrol in Lorraine after racing across France. The front stopped for weeks before Nancy and Metz, in rain and mud, which is where the film begins."
+        ],
+        "es": [
+          "La película se rodó en Yugoslavia, cuyo ejército aún tenía en servicio tanques Sherman. Los tres Tiger eran tanques soviéticos T-34 disfrazados con planchas de acero. El tanquista hippy de Donald Sutherland pertenece más a 1970 que a 1944.",
+          "En septiembre de 1944, el Tercer Ejército estadounidense se quedó sin gasolina en Lorena tras cruzar Francia a toda velocidad. El frente se detuvo durante semanas ante Nancy y Metz, entre lluvia y barro, y ahí empieza la película."
+        ]
+      },
+      "journey": [
+        {
+          "place": "lorraine",
+          "name": {
+            "en": "Lorraine",
+            "es": "Lorena"
+          },
+          "coordinates": [6.2, 48.7],
+          "date": "1944-09",
+          "kind": "front",
+          "primary": true,
+          "story": {
+            "en": "With loudspeakers playing music on the turrets, three Shermans come out of a railway tunnel.",
+            "es": "Con altavoces que tocan música en las torretas, tres Sherman salen de un túnel ferroviario."
+          }
+        }
+      ]
+    },
+    {
+      "id": "where-eagles-dare-1968",
+      "kind": "film",
+      "title": "Where Eagles Dare",
+      "titleEs": "Donde las águilas se atreven",
+      "year": 1968,
+      "era": "ww2",
+      "period": {
+        "start": "1944",
+        "end": "1944"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["espionage", "combat"],
+      "gold": false,
+      "directors": ["Brian G. Hutton"],
+      "countries": ["GB", "US"],
+      "languages": ["en"],
+      "ids": {
+        "tmdb": 11046,
+        "tmdbType": "movie",
+        "imdb": "tt0065207",
+        "wikidata": "Q392806"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Where_Eagles_Dare",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Where_Eagles_Dare"
+      },
+      "synopsis": {
+        "en": "An American general who knows the plans of the second front is held in a castle that can only be reached by cable car. Six men and a woman parachute into the snow to bring him out, and one of them is a traitor.",
+        "es": "Un general estadounidense que conoce los planes del segundo frente está preso en un castillo al que solo se llega en teleférico. Seis hombres y una mujer saltan sobre la nieve para sacarlo, y uno de ellos es un traidor."
+      },
+      "history": {
+        "en": [
+          "Alistair MacLean wrote the script and the novel at the same time, at the request of Richard Burton, who wanted a film his sons could enjoy. The castle is Hohenwerfen, south of Salzburg.",
+          "The fear behind the plot was real. The few people who knew the date and place of the landing in Normandy had a special clearance called Bigot, and could not be sent anywhere they might be captured."
+        ],
+        "es": [
+          "Alistair MacLean escribió a la vez el guion y la novela, a petición de Richard Burton, que quería una película que sus hijos pudieran disfrutar. El castillo es el de Hohenwerfen, al sur de Salzburgo.",
+          "El miedo detrás de la trama era real. Las pocas personas que conocían la fecha y el lugar del desembarco en Normandía tenían un permiso especial llamado Bigot, y no se las podía enviar a donde pudieran capturarlas."
+        ]
+      },
+      "journey": [
+        {
+          "place": "schloss-adler",
+          "name": {
+            "en": "Schloss Adler (Hohenwerfen castle)",
+            "es": "Schloss Adler (castillo de Hohenwerfen)"
+          },
+          "coordinates": [13.19, 47.48],
+          "date": "1944",
+          "kind": "base",
+          "primary": true,
+          "story": {
+            "en": "On the roof of a cable car swaying over the abyss, two men fight with ice axes.",
+            "es": "Sobre el techo de un teleférico que se balancea en el abismo, dos hombres pelean con piolets."
+          }
+        }
+      ]
+    },
+    {
+      "id": "overlord-1975",
+      "kind": "film",
+      "title": "Overlord",
+      "titleEs": "Overlord",
+      "year": 1975,
+      "era": "ww2",
+      "period": {
+        "start": "1944",
+        "end": "1944-06-06"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["combat"],
+      "gold": true,
+      "goldReason": {
+        "en": "Won a Silver Bear at Berlin in 1975.",
+        "es": "Ganó un Oso de Plata en Berlín en 1975."
+      },
+      "directors": ["Stuart Cooper"],
+      "countries": ["GB"],
+      "languages": ["en"],
+      "ids": {
+        "tmdb": 55343,
+        "tmdbType": "movie",
+        "imdb": "tt0073502",
+        "wikidata": "Q3429754"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Overlord_(1975_film)"
+      },
+      "synopsis": {
+        "en": "Tom leaves home with a copy of David Copperfield and arrives late at his barracks. He learns to be a soldier, meets a girl and becomes sure that he will die, while the invasion grows around him without needing his name.",
+        "es": "Tom sale de casa con un ejemplar de David Copperfield y llega tarde a su cuartel. Aprende a ser soldado, conoce a una chica y se convence de que va a morir, mientras la invasión crece a su alrededor sin necesitar su nombre."
+      },
+      "history": {
+        "en": [
+          "Stuart Cooper spent years in the archives of the Imperial War Museum and mixed real footage with scenes shot on old lenses by John Alcott, Stanley Kubrick's cameraman. Often it is hard to say which is which.",
+          "Some 156,000 Allied soldiers landed in Normandy on 6 June 1944, and about 4,400 died that day. Close to 29,000 of them came ashore on Sword Beach, where Tom's regiment, the East Yorkshire, was in the first wave."
+        ],
+        "es": [
+          "Stuart Cooper pasó años en los archivos del Imperial War Museum y mezcló imágenes reales con escenas rodadas con lentes antiguas por John Alcott, el director de fotografía de Stanley Kubrick. Muchas veces cuesta distinguir unas de otras.",
+          "Unos 156.000 soldados aliados desembarcaron en Normandía el 6 de junio de 1944, y cerca de 4.400 murieron ese día. Casi 29.000 llegaron por la playa Sword, donde el regimiento de Tom, el East Yorkshire, iba en la primera oleada."
+        ]
+      },
+      "journey": [
+        {
+          "place": "ouistreham",
+          "name": {
+            "en": "Sword Beach, Normandy",
+            "es": "Playa Sword, Normandía"
+          },
+          "coordinates": [-0.27, 49.29],
+          "date": "1944-06-06",
+          "kind": "landing",
+          "primary": true,
+          "story": {
+            "en": "In the landing craft Tom dreams the end, and then the ramp goes down.",
+            "es": "En la lancha de desembarco, Tom sueña el final, y entonces baja la rampa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "never-look-away-2018",
+      "kind": "film",
+      "title": "Never Look Away",
+      "titleEs": "No dejes de mirar",
+      "originalTitle": "Werk ohne Autor",
+      "year": 2018,
+      "era": "ww2",
+      "period": {
+        "start": "1937",
+        "end": "1945-05"
+      },
+      "theaters": ["western-europe"],
+      "tags": ["home-front", "biography"],
+      "gold": false,
+      "directors": ["Florian Henckel von Donnersmarck"],
+      "countries": ["DE"],
+      "languages": ["de", "ru"],
+      "ids": {
+        "tmdb": 423612,
+        "tmdbType": "movie",
+        "imdb": "tt5311542",
+        "wikidata": "Q28796230"
+      },
+      "links": {
+        "wikipediaEn": "https://en.wikipedia.org/wiki/Never_Look_Away_(2018_film)",
+        "wikipediaEs": "https://es.wikipedia.org/wiki/Werk_ohne_Autor"
+      },
+      "synopsis": {
+        "en": "A boy in Dresden sees his young aunt taken away in an ambulance for being different. Years later, already a painter, he falls in love with the daughter of a doctor who has a great deal to hide.",
+        "es": "Un niño de Dresde ve cómo se llevan a su joven tía en una ambulancia por ser diferente. Años después, ya pintor, se enamora de la hija de un médico que tiene mucho que ocultar."
+      },
+      "history": {
+        "en": [
+          "The film takes its shape from the life of Gerhard Richter, born in Dresden in 1932. His aunt Marianne was sterilised and died in an institution in 1945, and his first father-in-law was a doctor of the SS who had directed such operations.",
+          "Between January 1940 and August 1941 the Nazis gassed some 70,000 patients in six killing centres inside the Reich. After protests the gas stopped, but the murders went on with hunger and injections, and part of the staff was sent to build the death camps."
+        ],
+        "es": [
+          "La película toma su forma de la vida de Gerhard Richter, nacido en Dresde en 1932. A su tía Marianne la esterilizaron y murió en una institución en 1945, y su primer suegro era un médico de las SS que había dirigido esas operaciones.",
+          "Entre enero de 1940 y agosto de 1941, los nazis mataron con gas a unos 70.000 pacientes en seis centros dentro del Reich. Tras las protestas cesó el gas, pero los asesinatos siguieron con hambre e inyecciones, y a parte del personal la enviaron a montar los campos de exterminio."
+        ]
+      },
+      "journey": [
+        {
+          "place": "dresden",
+          "name": {
+            "en": "Dresden",
+            "es": "Dresde"
+          },
+          "coordinates": [13.74, 51.05],
+          "date": "1937",
+          "kind": "city",
+          "primary": true,
+          "story": {
+            "en": "In an exhibition made to mock modern art, the aunt whispers to the child that she likes it.",
+            "es": "En una exposición hecha para burlarse del arte moderno, la tía le susurra al niño que a ella le gusta."
+          }
+        },
+        {
+          "place": "dresden",
+          "name": {
+            "en": "Dresden",
+            "es": "Dresde"
+          },
+          "coordinates": [13.74, 51.05],
+          "date": "1945-02",
+          "kind": "home",
+          "story": {
+            "en": "From a hill outside the city, the family watches the sky turn red.",
+            "es": "Desde una colina fuera de la ciudad, la familia ve cómo el cielo se vuelve rojo."
           }
         }
       ]

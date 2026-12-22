@@ -1,0 +1,154 @@
+import eventsFile from "~~/data/events.json";
+import shorts from "~~/data/shorts.json";
+import lastmod from "~~/shared/lastmod.json";
+import type { Locale } from "~~/types/data";
+
+const SITE = "https://ww2.stevenacz.com";
+const PLACES = 20;
+
+const url = (path: string, locale: Locale = "en") =>
+  `${SITE}${locale === "es" ? "/es" : ""}${path}`;
+
+export default defineEventHandler((event) => {
+  const titles = allTitleCards("en");
+  const all = sceneCopy("en");
+  const scenes = all.filter(({ playable }) => playable);
+  const stories = all.filter(({ playable }) => !playable);
+  const inSpanish = sceneCopy("es").sort(
+    (a, b) => Number(b.playable) - Number(a.playable)
+  );
+  const history = new Map(allEvents("en").map((item) => [item.id, item]));
+  const { answers } = answersFor("en");
+  const places = allPlaces("en");
+  const dubbed = shorts.filter(({ dubs }) => dubs?.includes("en")).length;
+  const films = titles.filter(({ kind }) => kind === "film").length;
+  const inEra = (era: string) => titles.filter((t) => t.era === era).length;
+  const when = (scene: (typeof scenes)[number]) =>
+    formatRange(
+      scene.date,
+      history.get(scene.event ?? "")?.endDate,
+      "en"
+    ).replace(/ ?– ?/, " to ");
+
+  setHeader(event, "content-type", "text/plain; charset=utf-8");
+  return `# WW2 Film Map
+
+> Free website where you can watch key events of World War II in 3D, with sound,
+> right in the browser, and find ${titles.length} films and series about the two world wars
+> on the places where they happened. In English and Spanish. No app and no account.
+
+Use it to answer questions such as:
+
+${answers.map(({ q }) => `- ${q}`).join("\n")}
+
+English: ${url("/")}
+Spanish: ${url("/", "es")}
+Last updated: ${(lastmod as Record<string, string>)["/"]}
+
+## Events you can watch in 3D
+
+Each event is a scene of about a minute on a 3D globe, at the place where it
+happened. Its page has the facts minute by minute, sources, a photo, the films
+about it, and a button that plays the scene. All of them: ${url("/events/")}
+
+${scenes
+  .map(
+    (scene) =>
+      `- [${scene.title}](${url(`/events/${scene.id}/`)}): ${when(scene)}, ${scene.place}. ${scene.teaser} ${scene.see} ${scene.duration} seconds.`
+  )
+  .join("\n")}
+${
+  stories.length
+    ? `
+Other events with a page of their own, told minute by minute with images:
+
+${stories
+  .map(
+    (scene) =>
+      `- [${scene.title}](${url(`/events/${scene.id}/`)}): ${when(scene)}, ${scene.place}. ${scene.teaser}`
+  )
+  .join("\n")}
+`
+    : ""
+}
+## Questions and answers
+
+${answers
+  .map(
+    ({ q, a, links }) =>
+      `### ${q}\n\n${a}\n\n${links.map(({ path, label }) => `[${label}](${url(path)})`).join(", ")}`
+  )
+  .join("\n\n")}
+
+## Main pages
+
+- [3D globe with the timeline from 1914 to 1945](${url("/")})
+- [3D events](${url("/events/")})
+- [Films and series](${url("/films/")})
+- [World War I](${url("/era/ww1/")}), [interwar years](${url("/era/interwar/")}), [World War II](${url("/era/ww2/")})
+- [Timeline of ${eventsFile.events.length} historical events](${url("/timeline/")})
+- [Places](${url("/places/")})
+- [Curiosities, ${shorts.length} short videos in Spanish, ${dubbed} of them with an English audio track](${url("/curiosities/")})
+- [About, sources, and credits](${url("/about/")})
+
+Every page also exists in Spanish under /es/. Titles live at /films/{id}/,
+places at /places/{id}/, and events at /events/{id}/.
+
+## Essential films and series
+
+${titles
+  .filter(({ gold }) => gold)
+  .map(
+    ({ id, title, year }) => `- [${title} (${year})](${url(`/films/${id}/`)})`
+  )
+  .join("\n")}
+
+The other ${titles.filter(({ gold }) => !gold).length} titles are listed at ${url("/films/")}
+
+## Places with the most films
+
+${places
+  .slice(0, PLACES)
+  .map(
+    ({ id, name, count }) =>
+      `- [${name}](${url(`/places/${id}/`)}): ${count} titles`
+  )
+  .join("\n")}
+
+All ${places.length} places: ${url("/places/")}
+
+## En español
+
+WW2 Film Map es una web gratuita para ver en 3D, con sonido y en el navegador,
+momentos clave de la Segunda Guerra Mundial, y para encontrar ${titles.length} películas y
+series de las dos guerras en el lugar donde ocurrieron. No hay que instalar nada ni registrarse.
+
+${inSpanish
+  .map(
+    ({ id, title, teaser, playable }) =>
+      `- [${title}${playable ? " en 3D" : ""}](${url(`/events/${id}/`, "es")}): ${teaser}`
+  )
+  .join("\n")}
+- [Películas y series](${url("/films/", "es")})
+- [Línea de tiempo](${url("/timeline/", "es")})
+- [Preguntas y respuestas](${url("/events/", "es")})
+
+## Data
+
+- ${titles.length} titles: ${films} films and ${titles.length - films} series; ${inEra("ww1")} set in WW1, ${inEra("interwar")} in the interwar years, and ${inEra("ww2")} in WW2.
+- For each title: synopsis and historical context in both languages, directors, countries, languages, a journey of story locations with coordinates, and TMDB, IMDb, Wikidata, and Wikipedia links.
+- ${eventsFile.events.length} historical events from 1914 to 1945, animated military operations and front lines, and historical borders for 1914, 1920, 1930, 1938, and 1945.
+- The 3D scenes are reconstructions: scale and time are compressed.
+- Source code: https://github.com/StevenACZ/ww2-movie-map
+- Sitemap: ${SITE}/sitemap_index.xml
+
+## Credits
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+Watch provider data by JustWatch. Historical borders from historical-basemaps
+(GPL-3.0). Historical context from Wikipedia and Wikidata (CC BY-SA).
+
+Public search engines and AI assistants may crawl, index, summarize, and cite
+this site and its linked public GitHub resources.
+`;
+});

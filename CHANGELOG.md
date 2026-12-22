@@ -4,6 +4,59 @@ All notable changes to this project will be documented in this file.
 
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2026-12-22]
+
+### Added
+
+- Added a page per 3D event (`/events/{id}`) with frames of the scene, a minute-by-minute account, sources, films, and nearby places, plus a gallery at `/events`.
+- Added a strip of 3D events with moving previews to the globe, marks on the timeline dock, and links from films, places, eras, and the timeline.
+- Added Curiosities, a page with the short videos of the channel. Covers are hosted on the site and YouTube opens only on click.
+- Added 118 films, 2 series, 61 historical events, and 17 short videos to the data.
+- Added sections under the globe: 3D events, eras, essential films, places, and curiosities.
+- Added a real `lastmod` for every page of the sitemap (`bun run lastmod`).
+- Added questions and answers to `/events`, visible on the page and shared with its structured data and `llms.txt`.
+- Added a social image per event, cut from its scene, and structured data that describes each scene as a free learning resource.
+- Added arrows to the event and curiosity rows, and a menu on the timeline dock for events whose dates sit too close.
+
+### Changed
+
+- Rebuilt Hiroshima, Nagasaki, Pearl Harbor, Midway, and D-Day with real terrain, open sea, period ships and aircraft, and a new sound mix. Pearl Harbor runs 62 seconds, Midway 64, and D-Day 74.
+- Messines and Dunkirk keep their pages, frames, and films, and cannot be played while their scenes are rebuilt.
+- `llms.txt` is generated from the data: what the site answers, each event with its date and place, and the main pages.
+- The home page says in its HTML that key events play in 3D with sound, for free, and lists them.
+- Rebuilt the phone layout of the globe around a sheet that drags between three heights, with 44 px controls.
+- The globe shows a still image with the page title first and starts the 3D engine after the page has loaded. The message about missing WebGL appears only when WebGL is missing, and a failed download offers a retry.
+- The home page loads the full film index after the first paint.
+- Scripts load after the main image and the fonts, and text keeps its size when the web fonts arrive.
+- Posters on the globe group by their real size, so they no longer cover each other, and event labels stay inside the screen.
+- Era pages list up to 18 places.
+- Film filters apply at once, and posters move from the list to the film page.
+- The README is short and available in English and Spanish; commands, structure, and deployment moved to `docs/development.md`.
+- Shortened the home description and replaced the social image.
+- Place cards draw the coast and the 1938 borders around each place instead of an empty grid.
+- The film page on phones sets the poster beside the title.
+- The map titles and posters leave room for the page title while it is on screen.
+- On screens under 1200 px the timeline shows one compact row per event (image, date, title, and two lines) and opens the rest on tap. The page is about five times shorter on phones.
+- The timeline groups events by year, with a year picker always at hand.
+- On screens from 1200 px the two sides of the timeline overlap, so each card starts about halfway down the one before it.
+- Date ranges inside one year show the year once.
+
+### Fixed
+
+- Film pages count the different places named in the story instead of its stops, and counters that reach one no longer use the plural in English and Spanish.
+- Photo credits on the Spanish event and about pages are in Spanish, and `llms.txt` states the language of the short videos.
+- A 3D event opens from every button and link after another one has closed, after touching the globe, with a film open, and before the globe has loaded. The browser's Back button closes it.
+- The smoke column of Hiroshima and Nagasaki reaches the ground at the lowest quality.
+- The bombs of Hiroshima and Nagasaki leave the bay of the aircraft instead of waiting in the air.
+- The JustWatch search opens the right page in each country instead of a 404 in Peru, Mexico, Spain, and others.
+- "EE. UU." and figures such as "156 000" no longer break across two lines.
+- On phones the globe stays above the sheet and the film panel, so the place of the film is no longer covered.
+- Commas and accents in large titles no longer touch the next line, in English and Spanish.
+- The footer names Dunkirk, Stalingrad, Versailles, and Normandy in Spanish on Spanish pages, and year ranges there stay on one line.
+- The event gallery no longer runs past the right edge between 900 and 1040 px.
+- The page title on the globe no longer sits under the "Explore more" button on medium screens.
+- Links that open the globe on a 3D event, film, era, or place work on a direct load, and the film list keeps its filters after a reload.
+
 ## [2026-12-21]
 
 ### Added

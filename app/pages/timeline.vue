@@ -53,7 +53,10 @@
                 { 'is-active': current.era === chapter.era },
               ]"
               :aria-current="current.era === chapter.era ? 'true' : undefined"
-              @click="play(chapter.era)"
+              @click.prevent.stop="
+                play(chapter.era);
+                jump(chapter.era);
+              "
             >
               {{ t(`era.short.${chapter.era}`) }}
               <span class="mono tl-nav__years">{{
@@ -62,26 +65,36 @@
             </a>
           </li>
         </ul>
-        <span
+        <button
+          type="button"
           class="tl-nav__pill mono"
           :class="`tl-nav__pill--${current.era}`"
-          aria-hidden="true"
+          popovertarget="timeline-years"
         >
+          <span class="visually-hidden">{{ t("timelinePage.years") }}</span>
           <TimelineYear :year="current.year" />
-        </span>
+          <Icon name="chevron-down" />
+        </button>
       </div>
     </nav>
 
     <div class="tl-body container">
-      <aside class="tl-side" aria-hidden="true">
+      <div class="tl-side">
         <div class="tl-side__sticky" :class="`tl-side__sticky--${current.era}`">
-          <span class="tl-side__era eyebrow">{{
-            t(`era.${current.era}`)
-          }}</span>
-          <TimelineYear class="tl-side__year stencil" :year="current.year" />
-          <span class="tl-side__bar" />
+          <div class="tl-side__now" aria-hidden="true">
+            <span class="tl-side__era eyebrow">{{
+              t(`era.${current.era}`)
+            }}</span>
+            <TimelineYear class="tl-side__year stencil" :year="current.year" />
+            <span class="tl-side__bar" />
+          </div>
+          <TimelineYears
+            :chapters="chapters"
+            :current="`${current.era}-${current.year}`"
+            @jump="jump"
+          />
         </div>
-      </aside>
+      </div>
 
       <div class="tl-chapters">
         <section
@@ -91,6 +104,7 @@
           class="tl-chapter"
           :class="`tl-chapter--${chapter.era}`"
           :aria-labelledby="`${chapter.era}-title`"
+          tabindex="-1"
         >
           <header class="tl-chapter__head">
             <p class="tl-chapter__num mono">
@@ -105,16 +119,34 @@
           </header>
           <div class="tl-track">
             <span class="tl-track__fill" aria-hidden="true" />
-            <ol class="tl-track__list">
-              <TimelineEventCard
-                v-for="(event, i) in chapter.events"
-                :key="event.id"
-                :event="event"
-                :films="filmsFor(event)"
-                :side="i % 2 === 0 ? 'left' : 'right'"
-                :rank="n === 0 ? i : events.length"
-              />
-            </ol>
+            <section
+              v-for="group in chapter.years"
+              :key="group.key"
+              class="tl-year"
+              :aria-labelledby="group.key"
+            >
+              <h3
+                :id="group.key"
+                class="tl-year__title stencil"
+                :style="{ '--row': group.events[0]!.order + 1 }"
+                tabindex="-1"
+              >
+                {{ group.year }}
+              </h3>
+              <ol class="tl-year__list">
+                <TimelineEventCard
+                  v-for="({ event, order }, i) in group.events"
+                  :key="event.id"
+                  :event="event"
+                  :films="filmsFor(event)"
+                  :side="order % 2 === 0 ? 'left' : 'right'"
+                  :rank="n === 0 ? order : events.length"
+                  :first="i === 0"
+                  :opened="target === event.id"
+                  :style="{ '--row': order + 1 }"
+                />
+              </ol>
+            </section>
           </div>
         </section>
       </div>
@@ -144,10 +176,23 @@ const events = computed(() => data.value?.events ?? []);
 const titles = computed(() => data.value?.titles ?? []);
 
 const chapters = computed(() =>
-  ERAS.map((era) => ({
-    era,
-    events: events.value.filter((event) => event.era === era),
-  }))
+  ERAS.map((era) => {
+    const years = new Map<number, { event: EventCard; order: number }[]>();
+    events.value
+      .filter((event) => event.era === era)
+      .forEach((event, order) => {
+        const year = Number(event.date.slice(0, 4));
+        years.set(year, [...(years.get(year) ?? []), { event, order }]);
+      });
+    return {
+      era,
+      years: [...years].map(([year, list]) => ({
+        key: `${era}-${year}`,
+        year,
+        events: list,
+      })),
+    };
+  })
 );
 
 const films = computed(() => {
@@ -182,9 +227,54 @@ const current = reactive<{ year: number; era: Era }>({
   era: "ww1",
 });
 const root = ref<HTMLElement>();
+const route = useRoute();
+const target = ref("");
 let observer: IntersectionObserver | undefined;
 
+const TAKEOVER = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
+let landing = 0;
+
+// Cards far away have an estimated height, so the target moves while they render.
+async function jump(id: string) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const turn = ++landing;
+  const release = () => landing++;
+  history.replaceState(history.state, "", `#${id}`);
+  for (const type of TAKEOVER)
+    addEventListener(type, release, { once: true, passive: true });
+  let last = NaN;
+  for (let frame = 0, still = 0; frame < 90 && still < 8; frame++) {
+    if (turn !== landing) break;
+    el.scrollIntoView({ block: "start", behavior: "instant" });
+    if (frame === 0) el.focus({ preventScroll: true });
+    await new Promise(requestAnimationFrame);
+    const top = Math.round(el.getBoundingClientRect().top);
+    still = top === last ? still + 1 : 0;
+    last = top;
+  }
+  for (const type of TAKEOVER) removeEventListener(type, release);
+}
+
+async function land(hash: string) {
+  const id = decodeURIComponent(hash.slice(1));
+  if (!id || id === target.value) return;
+  target.value = id;
+  await nextTick();
+  await jump(id);
+  const turn = landing;
+  await document.fonts.ready;
+  if (turn === landing) await jump(id);
+}
+
+// Nuxt hydrates without the hash and puts it back afterwards.
+watch(
+  () => route.hash,
+  (hash) => land(hash)
+);
+
 onMounted(() => {
+  land(route.hash);
   observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
@@ -201,7 +291,10 @@ onMounted(() => {
     .forEach((el) => observer!.observe(el));
 });
 
-onBeforeUnmount(() => observer?.disconnect());
+onBeforeUnmount(() => {
+  landing++;
+  observer?.disconnect();
+});
 
 usePageSeo(() => ({
   path: "/timeline",
@@ -334,8 +427,12 @@ usePageSeo(() => ({
 .tl-nav__inner {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   min-height: var(--nav-h);
+
+  @include up($bp-sm) {
+    gap: 12px;
+  }
 }
 
 .tl-nav__label {
@@ -383,6 +480,14 @@ usePageSeo(() => ({
       background: #12130d;
     }
   }
+
+  @media (max-width: ($bp-sm - 1px)) {
+    padding-inline: 10px;
+
+    &::before {
+      display: none;
+    }
+  }
 }
 
 .tl-nav__years {
@@ -396,9 +501,13 @@ usePageSeo(() => ({
 }
 
 .tl-nav__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
   margin-left: auto;
   flex: none;
-  padding: 6px 12px;
+  padding: 0 12px 0 14px;
   border-radius: 999px;
   border: 1px solid var(--c, var(--line-strong));
   font-size: 1rem;
@@ -420,6 +529,11 @@ usePageSeo(() => ({
     --c: var(--c-ww2);
   }
 
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
   @include up($bp-lg) {
     display: none;
   }
@@ -436,21 +550,29 @@ usePageSeo(() => ({
   }
 }
 
-.tl-side {
-  display: none;
+.tl-side,
+.tl-side__sticky {
+  display: contents;
 
   @include up($bp-lg) {
     display: block;
   }
 }
 
+.tl-side__now {
+  display: none;
+
+  @include up($bp-lg) {
+    display: grid;
+    gap: 10px;
+  }
+}
+
 .tl-side__sticky {
   --c: var(--c-ww1);
   position: sticky;
-  top: calc(var(--header-h) + var(--nav-h) + 32px);
-  padding-top: 48px;
-  display: grid;
-  gap: 10px;
+  top: calc(var(--header-h) + var(--nav-h) + 24px);
+  padding-top: 24px;
 
   &--interwar {
     --c: var(--c-interwar);
@@ -495,9 +617,9 @@ usePageSeo(() => ({
 
 .tl-chapter__head {
   position: relative;
-  padding-block: clamp(56px, 9vw, 110px) clamp(28px, 4vw, 48px);
+  padding-block: clamp(56px, 7vw, 84px) clamp(28px, 4vw, 40px);
 
-  @include up($bp-md) {
+  @include up($bp-lg) {
     text-align: center;
   }
 
@@ -536,6 +658,11 @@ usePageSeo(() => ({
 .tl-track {
   position: relative;
 
+  @include up($bp-lg) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr);
+  }
+
   &::before,
   .tl-track__fill {
     content: "";
@@ -546,7 +673,7 @@ usePageSeo(() => ({
     width: 3px;
     border-radius: 3px;
 
-    @include up($bp-md) {
+    @include up($bp-lg) {
       left: calc(50% - 1.5px);
     }
   }
@@ -556,8 +683,38 @@ usePageSeo(() => ({
   }
 }
 
-.tl-track__list {
-  position: relative;
+.tl-year,
+.tl-year__list {
+  @include up($bp-lg) {
+    display: contents;
+  }
+}
+
+.tl-chapter,
+.tl-year__title {
+  outline: none;
+}
+
+.tl-year__title {
+  width: fit-content;
+  padding: 14px 0 12px 36px;
+  scroll-margin-top: calc(var(--header-h) + var(--nav-h) + 8px);
+  font-size: 2.3rem;
+  line-height: 1;
+  color: var(--era-c);
+
+  @include up($bp-lg) {
+    position: relative;
+    z-index: 2;
+    grid-column: 2;
+    grid-row: var(--row) / span 2;
+    place-self: start center;
+    padding: 8px 0;
+    background: var(--bg);
+  }
+}
+
+.tl-year__list {
   list-style: none;
 }
 

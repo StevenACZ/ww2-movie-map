@@ -15,6 +15,7 @@
     "check:seo": "bun scripts/checks/seo.ts",
     "posters": "bun scripts/images/posters.ts",
     "flags": "bun scripts/images/flags.ts",
+    "lastmod": "bun scripts/seo/lastmod.ts",
     "audit:deps": "bun audit --ignore=GHSA-86w9-cpqp-85rv --ignore=GHSA-vfj7-8cjw-p6xm",
     "verify": "bun run format:check && bun run check:data && bun run typecheck && bun run build && bun run generate && bun run check:seo && bun run audit:deps"
   },
@@ -62,7 +63,7 @@
     "vite": "8.2.6",
     "ws": "8.23.1",
     "yaml": "2.9.0",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "browserslist": "4.28.8",
     "simple-git": "4.0.2",
     "vue": "3.5.42",

@@ -1,0 +1,232 @@
+{
+  "d-day": {
+    "cover": 5,
+    "frames": [
+      {
+        "src": "/img/scenes/d-day-0-1280-b2f8d859.webp",
+        "sm": "/img/scenes/d-day-0-640-4316699d.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-1-1280-46691af0.webp",
+        "sm": "/img/scenes/d-day-1-640-129984f9.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-2-1280-9f907e96.webp",
+        "sm": "/img/scenes/d-day-2-640-50456d04.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-3-1280-b4cda722.webp",
+        "sm": "/img/scenes/d-day-3-640-d4ac77ca.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-4-1280-1d142bc8.webp",
+        "sm": "/img/scenes/d-day-4-640-573a2b9c.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-5-1280-9087ed67.webp",
+        "sm": "/img/scenes/d-day-5-640-6808b754.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-6-1280-01d2aed3.webp",
+        "sm": "/img/scenes/d-day-6-640-c73dd053.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-7-1280-e784a16b.webp",
+        "sm": "/img/scenes/d-day-7-640-3440e8a5.webp"
+      },
+      {
+        "src": "/img/scenes/d-day-8-1280-9ff6248f.webp",
+        "sm": "/img/scenes/d-day-8-640-d7731184.webp"
+      }
+    ],
+    "social": "/img/social/d-day-8f06f320.jpg"
+  },
+  "dunkirk": {
+    "cover": 1,
+    "frames": [
+      {
+        "src": "/img/scenes/dunkirk-0-1280-a2a83ce2.webp",
+        "sm": "/img/scenes/dunkirk-0-640-3dc58f5e.webp"
+      },
+      {
+        "src": "/img/scenes/dunkirk-1-1280-c9750336.webp",
+        "sm": "/img/scenes/dunkirk-1-640-a368373d.webp"
+      },
+      {
+        "src": "/img/scenes/dunkirk-2-1280-c8ebe7b0.webp",
+        "sm": "/img/scenes/dunkirk-2-640-d67fa255.webp"
+      },
+      {
+        "src": "/img/scenes/dunkirk-3-1280-ef03b801.webp",
+        "sm": "/img/scenes/dunkirk-3-640-40a6e914.webp"
+      },
+      {
+        "src": "/img/scenes/dunkirk-4-1280-68237c85.webp",
+        "sm": "/img/scenes/dunkirk-4-640-829a78dd.webp"
+      },
+      {
+        "src": "/img/scenes/dunkirk-5-1280-0baf31cb.webp",
+        "sm": "/img/scenes/dunkirk-5-640-f583e431.webp"
+      },
+      {
+        "src": "/img/scenes/dunkirk-6-1280-2d0ac501.webp",
+        "sm": "/img/scenes/dunkirk-6-640-ad76e4f4.webp"
+      }
+    ],
+    "social": "/img/social/dunkirk-bb728d91.jpg"
+  },
+  "hiroshima": {
+    "cover": 4,
+    "frames": [
+      {
+        "src": "/img/scenes/hiroshima-0-1280-b3666098.webp",
+        "sm": "/img/scenes/hiroshima-0-640-1f154de1.webp"
+      },
+      {
+        "src": "/img/scenes/hiroshima-1-1280-817f05a0.webp",
+        "sm": "/img/scenes/hiroshima-1-640-1be87ced.webp"
+      },
+      {
+        "src": "/img/scenes/hiroshima-2-1280-38fef605.webp",
+        "sm": "/img/scenes/hiroshima-2-640-5a48bd60.webp"
+      },
+      {
+        "src": "/img/scenes/hiroshima-3-1280-048c8f56.webp",
+        "sm": "/img/scenes/hiroshima-3-640-6d0df92c.webp"
+      },
+      {
+        "src": "/img/scenes/hiroshima-4-1280-6733568a.webp",
+        "sm": "/img/scenes/hiroshima-4-640-d0a8d4a7.webp"
+      },
+      {
+        "src": "/img/scenes/hiroshima-5-1280-040c00e6.webp",
+        "sm": "/img/scenes/hiroshima-5-640-2a1b82e0.webp"
+      },
+      {
+        "src": "/img/scenes/hiroshima-6-1280-9455a63b.webp",
+        "sm": "/img/scenes/hiroshima-6-640-aee5a7bd.webp"
+      }
+    ],
+    "social": "/img/social/hiroshima-52025f5f.jpg"
+  },
+  "messines": {
+    "cover": 2,
+    "frames": [
+      {
+        "src": "/img/scenes/messines-0-1280-0df49215.webp",
+        "sm": "/img/scenes/messines-0-640-57f2980e.webp"
+      },
+      {
+        "src": "/img/scenes/messines-1-1280-07dfc207.webp",
+        "sm": "/img/scenes/messines-1-640-77709f72.webp"
+      },
+      {
+        "src": "/img/scenes/messines-2-1280-4f82436d.webp",
+        "sm": "/img/scenes/messines-2-640-5779f872.webp"
+      },
+      {
+        "src": "/img/scenes/messines-3-1280-fad02f89.webp",
+        "sm": "/img/scenes/messines-3-640-d699ddea.webp"
+      },
+      {
+        "src": "/img/scenes/messines-4-1280-4a01045b.webp",
+        "sm": "/img/scenes/messines-4-640-03a6bc5e.webp"
+      }
+    ],
+    "social": "/img/social/messines-fe826fd9.jpg"
+  },
+  "midway": {
+    "cover": 4,
+    "frames": [
+      {
+        "src": "/img/scenes/midway-0-1280-c039fcc8.webp",
+        "sm": "/img/scenes/midway-0-640-a1a01a22.webp"
+      },
+      {
+        "src": "/img/scenes/midway-1-1280-5a284385.webp",
+        "sm": "/img/scenes/midway-1-640-62412453.webp"
+      },
+      {
+        "src": "/img/scenes/midway-2-1280-76e8f0e3.webp",
+        "sm": "/img/scenes/midway-2-640-95852224.webp"
+      },
+      {
+        "src": "/img/scenes/midway-3-1280-c68b9172.webp",
+        "sm": "/img/scenes/midway-3-640-17079114.webp"
+      },
+      {
+        "src": "/img/scenes/midway-4-1280-eac6c833.webp",
+        "sm": "/img/scenes/midway-4-640-b8083b0a.webp"
+      },
+      {
+        "src": "/img/scenes/midway-5-1280-4b0bdcf0.webp",
+        "sm": "/img/scenes/midway-5-640-41dc946b.webp"
+      }
+    ],
+    "social": "/img/social/midway-1d318eaf.jpg"
+  },
+  "nagasaki": {
+    "cover": 4,
+    "frames": [
+      {
+        "src": "/img/scenes/nagasaki-0-1280-09fb7482.webp",
+        "sm": "/img/scenes/nagasaki-0-640-4dadb926.webp"
+      },
+      {
+        "src": "/img/scenes/nagasaki-1-1280-c663c009.webp",
+        "sm": "/img/scenes/nagasaki-1-640-f25d868d.webp"
+      },
+      {
+        "src": "/img/scenes/nagasaki-2-1280-7bd33421.webp",
+        "sm": "/img/scenes/nagasaki-2-640-1ee275f9.webp"
+      },
+      {
+        "src": "/img/scenes/nagasaki-3-1280-cf45c93e.webp",
+        "sm": "/img/scenes/nagasaki-3-640-811e4f63.webp"
+      },
+      {
+        "src": "/img/scenes/nagasaki-4-1280-26b4c868.webp",
+        "sm": "/img/scenes/nagasaki-4-640-3524e2ab.webp"
+      },
+      {
+        "src": "/img/scenes/nagasaki-5-1280-87689dda.webp",
+        "sm": "/img/scenes/nagasaki-5-640-56e2f788.webp"
+      },
+      {
+        "src": "/img/scenes/nagasaki-6-1280-67668f27.webp",
+        "sm": "/img/scenes/nagasaki-6-640-237650ad.webp"
+      }
+    ],
+    "social": "/img/social/nagasaki-ace898a3.jpg"
+  },
+  "pearl-harbor": {
+    "cover": 4,
+    "frames": [
+      {
+        "src": "/img/scenes/pearl-harbor-0-1280-da818952.webp",
+        "sm": "/img/scenes/pearl-harbor-0-640-ff21c59e.webp"
+      },
+      {
+        "src": "/img/scenes/pearl-harbor-1-1280-1ed450e2.webp",
+        "sm": "/img/scenes/pearl-harbor-1-640-f395b364.webp"
+      },
+      {
+        "src": "/img/scenes/pearl-harbor-2-1280-3419ab04.webp",
+        "sm": "/img/scenes/pearl-harbor-2-640-11dd70f7.webp"
+      },
+      {
+        "src": "/img/scenes/pearl-harbor-3-1280-d51f344b.webp",
+        "sm": "/img/scenes/pearl-harbor-3-640-4d803fbb.webp"
+      },
+      {
+        "src": "/img/scenes/pearl-harbor-4-1280-53577c6e.webp",
+        "sm": "/img/scenes/pearl-harbor-4-640-5b95b6a1.webp"
+      },
+      {
+        "src": "/img/scenes/pearl-harbor-5-1280-b56afcac.webp",
+        "sm": "/img/scenes/pearl-harbor-5-640-9fb90143.webp"
+      }
+    ],
+    "social": "/img/social/pearl-harbor-db812422.jpg"
+  }
+}

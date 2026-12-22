@@ -1,8 +1,12 @@
 {
   "timelinePage": {
     "eyebrow": "Chronicle of a world at war",
-    "stats": "{events} events · {films} films and series",
+    "stats": "{events} events and {films} films and series",
     "turningPoint": "Turning point",
-    "commons": "Wikimedia Commons"
+    "commons": "Wikimedia Commons",
+    "years": "Jump to a year",
+    "details": "More about {title}",
+    "unknownAuthor": "Unknown author",
+    "publicDomain": "Public domain"
   }
 }

@@ -72,7 +72,8 @@ function place(
 
 const px = (value: number) => Math.round(value * 2) / 2;
 
-const CLUSTER_RADIUS = 30;
+const CARD = { width: 36, height: 48 };
+const LABEL_INSET = 20;
 
 export class Overlay {
   readonly root: HTMLElement;
@@ -83,7 +84,11 @@ export class Overlay {
   private scale = 1;
   private labels = new Map<string, Placed & { data: LabelInput }>();
   private stops: (Placed & { index: number })[] = [];
-  private events: (Placed & { id: string; piece?: string })[] = [];
+  private events: (Placed & {
+    id: string;
+    piece?: string;
+    width?: number;
+  })[] = [];
   private pieces: (Placed & { id: string; t: number })[] = [];
   private pieceTime = 0;
   private tags = new Map<string, Placed & { label: string }>();
@@ -333,7 +338,7 @@ export class Overlay {
       const title = document.createElement("strong");
       title.textContent = piece.title;
       const date = document.createElement("small");
-      date.textContent = `${piece.date} · ${piece.cta}`;
+      date.textContent = `${piece.date} ${piece.cta}`;
       label.append(title, date);
       el.append(badge, label);
       this.stopLayer.append(el);
@@ -455,20 +460,22 @@ export class Overlay {
       );
     }
 
-    for (const placed of [
-      ...this.stops,
-      ...this.events,
-      ...this.tags.values(),
-    ]) {
+    const pin = (placed: Placed, limit = Infinity) => {
       this.project(placed, camera, width, height);
       place(
         placed.el,
         placed,
         placed.visible
-          ? `translate(${px(placed.x)}px, ${px(placed.y)}px)`
+          ? `translate(${px(Math.min(placed.x, limit))}px, ${px(placed.y)}px)`
           : (placed.css ?? ""),
         placed.visible ? fadeOf(placed.facing).toFixed(2) : "0"
       );
+    };
+    for (const placed of this.stops) pin(placed);
+    for (const placed of this.tags.values()) pin(placed);
+    for (const placed of this.events) {
+      placed.width ??= placed.el.offsetWidth;
+      pin(placed, width - placed.width - LABEL_INSET);
     }
 
     const live = new Set(this.events.map((e) => e.piece));
@@ -511,10 +518,12 @@ export class Overlay {
       y: number;
       members: PlacedMarker[];
     }[] = [];
-    const radius = CLUSTER_RADIUS * Math.max(1, scale * 0.8);
+    const size = Math.max(1, scale * 0.8);
     for (const placed of visible) {
       const hit = clusters.find(
-        (c) => Math.hypot(c.x - placed.x, c.y - placed.y) < radius
+        (c) =>
+          Math.abs(c.x - placed.x) < CARD.width * size &&
+          Math.abs(c.y - placed.y) < CARD.height * size
       );
       if (hit && placed.data.id !== this.selected) hit.members.push(placed);
       else clusters.push({ x: placed.x, y: placed.y, members: [placed] });
