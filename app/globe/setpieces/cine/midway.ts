@@ -19,6 +19,7 @@ import {
 } from "./planes";
 import type { CineDef } from "./scene";
 import {
+  center,
   frameShot,
   type Key,
   noise,
@@ -347,6 +348,7 @@ const cue = (
 
 const scene: CineDef = {
   heavy: 30.4,
+  shots,
   labels: [
     {
       text: "Akagi",
@@ -545,6 +547,7 @@ const scene: CineDef = {
       wind: 118,
       foam: 0.95,
     });
+    scene.floor = (x, z) => ocean.height(x, z);
     root.add(ocean.mesh);
     water.push(ocean.mesh);
     const fx = new Fx(stage, stage.mobile ? 1500 : 2600);
@@ -1164,6 +1167,7 @@ const scene: CineDef = {
         ]);
       } else if (index === 5) {
         const p = fly(PLUNGE, t, at);
+        center(shot, p.x, p.y, p.z);
         behind(
           shot,
           t,
@@ -1187,6 +1191,7 @@ const scene: CineDef = {
         bomb.position.set(x, y, z);
         bomb.quaternion.copy(aim(yaw, pitch, u * 0.8));
         behind(shot, t, [x, y, z], yaw, pitch, 0.0062, 0.0013, 0.03, 0.0002);
+        center(shot, x, y, z);
       } else if (index === 11) {
         const s = t - REST;
         birds.forEach((bird, i) => {

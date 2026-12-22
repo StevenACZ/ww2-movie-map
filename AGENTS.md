@@ -44,6 +44,7 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 ## Data
 
 - `app/globe/setpieces/catalog.ts` is the only list of 3D events: the gallery, pages, strip, timeline marks, sitemap, and `check:seo` follow it. Each one needs text in `*.setpieces.json` and frames in `app/assets/scenes.json` (`public/img/scenes`).
+- 3D scenes depend only on `t` (no `Math.random`, clocks, or accumulated state), so the timeline can jump anywhere. Declare `shots` and `scene.floor`, and frame with `frameShot` so the free camera works. Music lives in `SCORES` (`director/music.ts`).
 - `data/answers.json`: questions and answers of `/events` (visible block, `FAQPage`, and `llms.txt`). `check:seo` compares its counts, both READMEs, and this file with the data; when a scene is added, `which-events` must name it.
 - A new scene also needs `scenes.names.<id>` and `scenes.see.<id>` (one true sentence on what is seen) in `*.events.json`, and `bun scripts/images/social.ts` after its frames change.
 - `PAUSED_SCENES` (`shared/utils/scenes.ts`) lists scenes that keep their page and offer no way to play: no strip, pin, dock mark, duration, or `LearningResource`. `check:seo` ties it to the scenes that remain in `app/globe/setpieces/scenes/` and to `which-events`.

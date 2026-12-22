@@ -3,8 +3,18 @@ import { Vector3 } from "three";
 
 export type Key = [at: number, x: number, y: number, z: number];
 
+export interface Reins {
+  at?: Vector3;
+  yaw?: number | [low: number, high: number];
+  pitch?: [low: number, high: number];
+  zoom?: [near: number, far: number];
+  pan?: number;
+}
+
 export interface Shot {
   at: number;
+  name?: { en: string; es: string };
+  orbit?: Reins;
   eye: Key[];
   look: Key[];
   fov?: [at: number, value: number][];
@@ -49,6 +59,17 @@ export function track(
 
 const target = new Vector3();
 const aside = new Vector3();
+const pivot = new Vector3();
+
+export const rig: {
+  apply:
+    ((camera: PerspectiveCamera, pivot: Vector3, shot: Shot) => void) | null;
+} = { apply: null };
+
+export function center(shot: Shot, x: number, y: number, z: number) {
+  shot.orbit ??= {};
+  (shot.orbit.at ??= new Vector3()).set(x, y, z);
+}
 
 export function shotIndex(shots: readonly Shot[], t: number) {
   let index = 0;
@@ -73,16 +94,17 @@ export function frameShot(
     track(shot.look, 3, t)
   );
   const upright = ramp(1.25, 1, camera.aspect);
+  pivot.copy(shot.orbit?.at ?? shot.focus ?? target);
   if (shot.focus) target.lerp(shot.focus, upright);
-  if (shot.follow)
-    target.lerp(
-      aside.set(
-        track(shot.follow, 1, t),
-        track(shot.follow, 2, t),
-        track(shot.follow, 3, t)
-      ),
-      upright
+  if (shot.follow) {
+    aside.set(
+      track(shot.follow, 1, t),
+      track(shot.follow, 2, t),
+      track(shot.follow, 3, t)
     );
+    if (!shot.orbit?.at) pivot.copy(aside);
+    target.lerp(aside, upright);
+  }
   const reach = camera.position.distanceTo(target);
   const sway = 0.0016 * reach;
   target.x += Math.sin(t * 0.43 + 1) * sway;
@@ -104,6 +126,7 @@ export function frameShot(
     (Math.atan(Math.tan((fov * Math.PI) / 360) * wide) * 360) / Math.PI;
   camera.near = shot.near ?? 0.02;
   camera.far = shot.far ?? 160;
+  rig.apply?.(camera, pivot, shot);
   camera.updateMatrixWorld();
 }
 

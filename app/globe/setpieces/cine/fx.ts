@@ -20,6 +20,7 @@ const SMOKE = 0;
 const SPRAY = 1;
 const GLOW = 2;
 const SPECK = 3;
+const TRACER = 4;
 
 type Spot = readonly [x: number, y: number, z: number];
 export type Window = readonly [from: number, to: number];
@@ -60,6 +61,7 @@ out vec4 vHeat;
 out vec3 vMid;
 out vec3 vWorld;
 out float vSize;
+uniform vec2 uView;
 void main() {
   vQuad = corner;
   vLook = aLook;
@@ -67,7 +69,12 @@ void main() {
   vMid = aPlace.xyz;
   vSize = aPlace.w;
   vec4 view = viewMatrix * vec4(aPlace.xyz, 1.0);
-  view.xy += corner * aPlace.w;
+  if (aLook.x > 3.5) {
+    vec3 along = mat3(viewMatrix) * vec3(sin(aHeat.z) * cos(aHeat.w), sin(aHeat.w), cos(aHeat.z) * cos(aHeat.w));
+    vec3 side = normalize(cross(along, view.xyz) + 1e-9);
+    float pixel = 2.0 * max(-view.z, 0.0) / (projectionMatrix[1][1] * uView.y);
+    view.xyz += along * corner.x * aPlace.w * 60.0 + side * corner.y * max(aPlace.w, pixel * 1.1);
+  } else view.xy += corner * aPlace.w;
   vWorld = (inverse(viewMatrix) * view).xyz;
   gl_Position = projectionMatrix * view;
 }
@@ -94,6 +101,13 @@ vec3 ember(float t) {
   return mix(c, vec3(1.0, 0.92, 0.72), smoothstep(0.78, 1.0, t));
 }
 void main() {
+  if (vLook.x > 3.5) {
+    float own = linear(gl_FragCoord.z);
+    float seen = linear(texture(tDepth, gl_FragCoord.xy / uView).r);
+    float a = smoothstep(-1.0, 0.75, vQuad.x) * smoothstep(1.0, 0.9, vQuad.x) * smoothstep(1.0, 0.25, abs(vQuad.y)) * vLook.w * step(0.0, seen - own);
+    outColor = vec4(mix(ember(vHeat.x), vec3(1.0, 0.9, 0.7), 0.25) * 9.0 * a, a * 0.85);
+    return;
+  }
   float r2 = dot(vQuad, vQuad);
   if (r2 > 1.0) discard;
   float kind = vLook.x;
@@ -135,7 +149,7 @@ void main() {
   float crease = mix(0.5, 1.12, clamp(m.r * 1.25 - 0.18, 0.0, 1.0));
   float mask = cineSunMask(vMid);
   float tone = vHeat.y;
-  vec3 albedo = mix(vec3(0.018, 0.017, 0.017), vec3(0.88, 0.9, 0.91), tone);
+  vec3 albedo = tone > 1.5 ? mix(vec3(0.075, 0.055, 0.038), vec3(0.6, 0.49, 0.335), clamp(tone - 2.0, 0.0, 1.0)) : mix(vec3(0.018, 0.017, 0.017), vec3(0.88, 0.9, 0.91), tone);
   vec3 ambient = mix(uGround * 0.5 + uHorizon * 0.18, uZenith * 0.62 + uHorizon * 0.42, normal.y * 0.5 + 0.5);
   float back = pow(max(dot(normalize(vMid - cameraPosition), uSunDir), 0.0), 4.0) * (1.0 - dens) * 0.9;
   vec3 color = albedo * (uSunColor * 0.29 * (wrap * wrap * crease + back) * mask + ambient * mix(0.7, 1.0, crease));
@@ -250,7 +264,13 @@ export class Fx {
     at: number,
     [x, y, z]: Spot,
     s = 1,
-    { tone = 0.07, smoke = 1, glare = 1, window = [-1e9, 1e9] as Window } = {}
+    {
+      tone = 0.07,
+      smoke = 1,
+      glare = 1,
+      grit = 1,
+      window = [-1e9, 1e9] as Window,
+    } = {}
   ) {
     const [from, to] = window;
     this.add({
@@ -312,7 +332,7 @@ export class Fx {
         from,
         to,
       });
-    this.debris(at, [x, y, z], s, 16, window);
+    this.debris(at, [x, y, z], s, 16, window, grit);
   }
 
   debris(
@@ -320,7 +340,8 @@ export class Fx {
     [x, y, z]: Spot,
     s: number,
     count: number,
-    window: Window = [-1e9, 1e9]
+    window: Window = [-1e9, 1e9],
+    grit = 1
   ) {
     for (let i = 0; i < count; i++) {
       const a = this.next() * Math.PI * 2;
@@ -340,7 +361,7 @@ export class Fx {
         drag: 0.35,
         fall: 1,
         drift: 0,
-        size: (0.00022 + 0.0007 * this.next() ** 2) * Math.sqrt(s),
+        size: (0.00022 + 0.0007 * this.next() ** 2) * Math.sqrt(s) * grit,
         grow: 0,
         heat: hot ? 0.9 : 0,
         cool: 1.4,
@@ -474,7 +495,14 @@ export class Fx {
     from: number,
     to: number,
     s = 1,
-    { tone = 0.06, every = 0.05, life = 3.5, heat = 0, alpha = 0.7 } = {}
+    {
+      tone = 0.06,
+      every = 0.05,
+      life = 3.5,
+      heat = 0,
+      alpha = 0.7,
+      window = [-1e9, 1e9] as Window,
+    } = {}
   ) {
     const at: [number, number, number] = [0, 0, 0];
     for (let t = from; t < to; t += every) {
@@ -496,8 +524,41 @@ export class Fx {
         cool: 0.4,
         tone,
         alpha,
+        from: window[0],
+        to: window[1],
       });
     }
+  }
+
+  tracer(
+    at: number,
+    [x, y, z]: Spot,
+    [tx, ty, tz]: Spot,
+    speed: number,
+    window: Window = [-1e9, 1e9],
+    { life = 1, size = 0.00011, heat = 0.9 } = {}
+  ) {
+    const l = Math.hypot(tx - x, ty - y, tz - z) || 1;
+    this.add({
+      kind: TRACER,
+      birth: at,
+      life,
+      x,
+      y,
+      z,
+      vx: ((tx - x) / l) * speed,
+      vy: ((ty - y) / l) * speed,
+      vz: ((tz - z) / l) * speed,
+      drag: 0.12,
+      fall: 1,
+      drift: 0,
+      size,
+      grow: 0,
+      heat,
+      cool: 9,
+      from: window[0],
+      to: window[1],
+    });
   }
 
   flak(at: number, [x, y, z]: Spot, s = 1, window: Window = [-1e9, 1e9]) {
@@ -625,12 +686,18 @@ export class Fx {
         puff.alpha *
         (puff.kind === GLOW
           ? (1 - u) ** 2
-          : puff.kind === SPECK
+          : puff.kind >= SPECK
             ? Math.min(1, (1 - u) * 6)
             : Math.min(1, u * 14) * Math.min(1, (1 - u) * 2.2) * near);
       this.heat[o] =
         puff.heat > 0 ? puff.heat * Math.exp((-age / puff.cool) * 1.5) : 0;
       this.heat[o + 1] = puff.tone;
+      if (puff.kind === TRACER) {
+        const slow = Math.exp(-puff.drag * age);
+        const vy = puff.vy * slow - G * puff.fall * age;
+        this.heat[o + 2] = Math.atan2(puff.vx, puff.vz);
+        this.heat[o + 3] = Math.atan2(vy, Math.hypot(puff.vx, puff.vz) * slow);
+      }
     }
     const geometry = this.mesh.geometry;
     geometry.instanceCount = count;

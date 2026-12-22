@@ -6,7 +6,7 @@ interface SceneAnchor {
 }
 
 /** Scenes still on the retired engine: they keep their page and cannot be played. */
-export const PAUSED_SCENES: readonly string[] = ["messines", "dunkirk"];
+export const PAUSED_SCENES: readonly string[] = [];
 
 const SCENE_RADIUS_KM = 130;
 const SCENE_WINDOW_MONTHS = 2.5;

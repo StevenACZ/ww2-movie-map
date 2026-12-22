@@ -76,6 +76,7 @@ const localeAreas = [
   "timeline",
   "about",
   "setpieces",
+  "director",
   "events",
 ];
 const localeFiles = (code: string) => [

@@ -211,12 +211,13 @@ vec2 coastal(vec2 p) {
 export const SURF_GLSL = /* glsl */ `
 ${SHORE_GLSL}
 uniform float uSurf;
+uniform float uSilt;
 vec4 surfAt(vec2 p, float gap) {
-  if (uSurf < 0.05) return vec4(0.0, 0.0, 1.0, 1.0);
+  if (uSurf < 0.05) return vec4(0.0, 0.0, 1.0, uSilt);
   vec2 c = coastal(p);
   float w = c.y - ${TIDE};
   float near = smoothstep(6.5, 5.5, abs(c.x));
-  if (w > 0.9 || near <= 0.0) return vec4(0.0, 0.0, 1.0, 1.0);
+  if (w > 0.9 || near <= 0.0) return vec4(0.0, 0.0, 1.0, uSilt);
   float calm = mix(1.0, 0.09 + 0.91 * smoothstep(0.02, 0.55, w), near);
   vec4 n = textureLod(tNoise, vec3(p * 1.7, 0.2 + uTime * 0.004), 0.0);
   vec4 m = textureLod(tNoise, vec3(p * 7.0, 0.6 + uTime * 0.012), 0.0);
@@ -227,7 +228,7 @@ vec4 surfAt(vec2 p, float gap) {
   float live = bank * smoothstep(-0.012, 0.06, w) * each * near;
   float rise = smoothstep(0.0, 0.13, f) * pow(1.0 - f, 2.4) * 1.5;
   float broken = smoothstep(0.2, 0.1, w + (m.r - 0.6) * 0.09);
-  float foam = live * broken * smoothstep(0.0, 0.05, f) * exp(-f * 3.4) * 1.5;
+  float foam = live * broken * smoothstep(0.0, 0.05, f) * exp(-f * 3.4) * 1.5 * mix(0.35, 1.0, smoothstep(0.5, 0.68, n.r * 0.65 + m.g * 0.35)) * min(1.0, uSurf);
   foam = max(foam, near * smoothstep(0.075, 0.0, w) * (0.35 + 0.65 * exp(-f * 2.2)) * mix(0.5, 1.0, smoothstep(0.018, 0.0, w)));
   return vec4(uSurf * live * rise * 0.00125 * smoothstep(0.03, 0.01, gap), foam, calm, exp(-max(w, 0.0) / 0.07) * near);
 }
@@ -264,6 +265,7 @@ const COLOUR = /* glsl */ `
   float fine = (n3.r - 0.6) * 0.5 + (n4.r - 0.6) * 0.75 + (n5.r - 0.6) * 0.8 + (n6.r - 0.6) * 0.7;
   vec3 field = texture2D(tQuilt, gp / ${TILE} + 0.5).rgb;
   float hedge = smoothstep(0.085, 0.045, dot(field, vec3(0.3, 0.6, 0.1)));
+  if (uPlace > 3.5) field = mix(field, vec3(0.115, 0.135, 0.062), 0.2 + 0.4 * smoothstep(0.0006, 0.004, foot));
   field *= 0.78 + 0.36 * n1.b + 0.3 * n0.b + (n2.r - 0.6) * 0.7 + fine * 0.8;
   vec3 land = field;
   gWater = 0.0;

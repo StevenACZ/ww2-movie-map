@@ -455,6 +455,7 @@ function worldAge(t: number) {
 
 const scene: CineDef = {
   heavy: 31.8,
+  shots,
   labels: [
     {
       text: { en: "Urakami valley", es: "Valle de Urakami" },
@@ -583,6 +584,7 @@ const scene: CineDef = {
   async build(stage) {
     const { env, scene: root, after } = stage;
     const relief = await loadRelief(reliefUrl, 1050);
+    scene.floor = (x, z) => Math.max(0, relief.height(x, z));
     const plan = new Plan(HALF, stage.mobile ? 1024 : 2048);
     paint(plan, relief);
     const surface = (x: number, z: number, h: number) =>

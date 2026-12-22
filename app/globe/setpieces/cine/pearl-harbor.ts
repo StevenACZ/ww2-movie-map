@@ -586,6 +586,7 @@ function aboard(ship: Object3D, x: number, y: number, z: number) {
 
 const scene: CineDef = {
   heavy: 33.2,
+  shots,
   labels: [
     {
       text: { en: "Ford Island", es: "Isla Ford" },
@@ -809,6 +810,7 @@ const scene: CineDef = {
   async build(stage) {
     const { env, scene: root } = stage;
     const relief = await loadRelief(reliefUrl, 1250);
+    scene.floor = (x, z) => Math.max(0, relief.height(x, z));
     const plan = new Plan(HALF, stage.mobile ? 1024 : 2048);
     shore(plan, relief, () => false);
     await paint(plan, harbourUrl);

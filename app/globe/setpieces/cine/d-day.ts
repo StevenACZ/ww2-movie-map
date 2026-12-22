@@ -469,6 +469,7 @@ const cue = (
 
 const scene: CineDef = {
   heavy: SAND + 2,
+  shots,
   labels: [
     {
       text: "Pegasus Bridge",
@@ -650,6 +651,7 @@ const scene: CineDef = {
     );
     await stage.breathe();
     const ground = bluff(relief);
+    scene.floor = (x, z) => Math.max(0, ground(x, z));
     const add = <T extends Object3D>(mesh: T) => {
       root.add(mesh);
       return mesh;

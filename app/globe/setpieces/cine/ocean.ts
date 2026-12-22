@@ -130,6 +130,7 @@ export class Ocean {
       uCaps: { value: look.foam },
       uTall: { value: (look.height / 1000) * 0.5 },
       uSurf: { value: 0 },
+      uSilt: { value: 1 },
     };
     const surf = look.surf;
     const material = lit(

@@ -22,6 +22,7 @@
 - **A 3D globe of its own:** historical borders for 1914, 1920, 1930, 1938 and 1945, with no map provider or API keys.
 - **A timeline from 1914 to 1945:** move the date and countries change sides while front lines, tanks, ships and planes move.
 - **Key events in 3D, with sound:** Pearl Harbor, D-Day, Hiroshima and others play on the globe, and each one has its own page with the facts minute by minute.
+- **Director mode in every 3D event:** a timeline, four speeds, a free camera, full screen, and links to an exact second.
 - **Curiosities:** short videos about the machines and strange stories of both wars, linked to their events, places and films.
 - **Follow each story:** every title has its places on the globe, its historical context and where to watch it, with a trailer when there is one.
 - **English and Spanish,** with keyboard support, reduced motion and content that works without JavaScript.

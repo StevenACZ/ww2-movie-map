@@ -7,42 +7,53 @@
     "now": "On the map now",
     "in3d": "Watch in 3D",
     "title": "Special events",
-    "intro": "Seven turning points, reconstructed in 3D on the globe. Scale and time are compressed.",
+    "intro": "Turning points of the war, reconstructed in 3D on the globe. Scale and time are compressed.",
     "watch": "Watch",
-    "close": "Close",
-    "play": "Play",
-    "pause": "Pause",
-    "replay": "Replay",
-    "next": "Next",
-    "previous": "Previous",
-    "progress": "Scene progress",
-    "keys": "Space pauses, Esc closes",
-    "keysStill": "Arrows step, Esc closes",
     "scenes": {
       "messines": {
         "title": "The mines of Messines",
         "place": "Messines Ridge, Flanders",
-        "teaser": "Nineteen mines erupt under the German line within seconds.",
+        "teaser": "Nineteen mines, dug in silence for more than a year, tear open the German front line.",
         "beats": [
           {
-            "time": "Before dawn",
-            "text": "For months, British, Canadian and Australian tunnellers dug beneath the German-held Messines Ridge."
+            "time": "Under the ridge",
+            "text": "Tunnellers dig beneath the German trenches. One man lies back on a wooden cross and pushes the spade with his feet, because the enemy is digging too, and listening."
           },
           {
-            "time": "Night",
-            "text": "Nineteen mines, packed with hundreds of tonnes of ammonal, wait under the German front line."
+            "time": "Spanbroekmolen",
+            "text": "At the end of the tunnel they stack 41 tonnes of explosive, 27 metres underground. Then they block the way back with a long wall of sandbags."
+          },
+          {
+            "time": "7 June 1917, before dawn",
+            "text": "The British guns fall silent. The infantry creeps out of the trenches and lies flat in the open."
           },
           {
             "time": "03:10",
-            "text": "The mines are fired within about 20 seconds of each other."
+            "text": "The signal is given. All along the ridge, the charges are fired."
           },
           {
-            "time": "03:10",
-            "text": "The ridge is torn open by huge craters; the blast was reportedly heard as far away as London."
+            "time": "The ground heaves",
+            "text": "A lieutenant who was there remembered the earth rocking first, and then a black mass rising on pillars of fire."
+          },
+          {
+            "time": "About 20 seconds",
+            "text": "Nineteen mines erupt one after another along the ridge. The blast is heard in London."
+          },
+          {
+            "time": "The attack",
+            "text": "More than 2,200 guns open fire. With earth still raining down, the men get up and run."
           },
           {
             "time": "Dawn",
-            "text": "Behind a creeping barrage, British, Irish, Australian and New Zealand infantry take the ridge."
+            "text": "The infantry advances behind a moving curtain of shells. The new Mark IV tanks go into battle for the first time, and many get stuck in the churned ground."
+          },
+          {
+            "time": "The crater",
+            "text": "The mine at Spanbroekmolen leaves a hole 76 metres wide and 12 deep. The ridge falls that day. The battle lasts a week, with tens of thousands of casualties on both sides."
+          },
+          {
+            "time": "Today",
+            "text": "The crater filled with water. It was bought in 1929 to be kept as a memorial, and it is known as the Pool of Peace."
           }
         ]
       },
@@ -253,6 +264,151 @@
           {
             "time": "Remembering Nagasaki",
             "text": "Tens of thousands of people die. On Christmas Eve 1945, survivors dig a cathedral bell out of the rubble and ring it among the ruins."
+          }
+        ]
+      },
+      "stalingrad": {
+        "title": "Battle of Stalingrad",
+        "place": "Stalingrad, Soviet Union",
+        "teaser": "Months of fighting in the ruins end with an army surrounded in the snow.",
+        "beats": [
+          {
+            "time": "23 August 1942",
+            "text": "Air raids set Stalingrad on fire. In front of the railway station, a fountain of children dancing around a crocodile is left standing."
+          },
+          {
+            "time": "Autumn, on the Volga",
+            "text": "At night, under fire, small boats bring reinforcements across the river. By mid-November drifting ice makes every crossing harder."
+          },
+          {
+            "time": "The ruined city",
+            "text": "The two armies fight for each street, each house and each factory. Small assault groups move from one ruin to the next."
+          },
+          {
+            "time": "19 November, 07:20",
+            "text": "The code word goes out: Siren. At 07:30 rocket launchers and about 3,500 guns and mortars open fire. Operation Uranus begins."
+          },
+          {
+            "time": "The breakthrough",
+            "text": "Soviet tanks break through the Romanian lines guarding the flanks of the German Sixth Army."
+          },
+          {
+            "time": "23 November",
+            "text": "The two arms of the Soviet attack meet at Sovetsky. The Sixth Army is surrounded."
+          },
+          {
+            "time": "The airlift",
+            "text": "Ju 52 transports try to supply the pocket. They are slow, exposed to Soviet fighters, and bring in far less than was promised."
+          },
+          {
+            "time": "Winter among the ruins",
+            "text": "Civilians are still there, most of them women and children, sheltering in cellars and dugouts."
+          },
+          {
+            "time": "31 January to 2 February 1943",
+            "text": "The Sixth Army surrenders. About 91,000 soldiers are taken prisoner. Only a few thousand will ever return home."
+          },
+          {
+            "time": "Volgograd today",
+            "text": "On Mamayev Kurgan stands The Motherland Calls, 85 metres tall from its feet to the tip of the sword. People still climb the hill to remember."
+          }
+        ]
+      },
+      "trinity": {
+        "title": "Trinity",
+        "place": "Jornada del Muerto, New Mexico",
+        "teaser": "The first atomic bomb, tested in the desert before dawn.",
+        "beats": [
+          {
+            "time": "July 1945",
+            "text": "In the New Mexico desert, scientists of the Manhattan Project prepare a weapon that has never been tested. A 30-metre steel tower will hold it."
+          },
+          {
+            "time": "14 July",
+            "text": "An electric winch lifts the bomb, nicknamed the Gadget, to the top of the tower. Mattresses are piled underneath in case it falls."
+          },
+          {
+            "time": "The night before",
+            "text": "Chemist Donald Hornig guards the bomb alone, with a book and a light bulb, while lightning strikes around him. The storm delays the test, planned for 4:00."
+          },
+          {
+            "time": "A few minutes to go",
+            "text": "The rain has stopped. At the shelters, about 9 kilometres from the tower, everyone lies face down on the ground."
+          },
+          {
+            "time": "05:29",
+            "text": "The first 62 thousandths of a second, in slow motion. Then light floods the desert without a sound: the blast takes about 26 seconds to reach the shelter."
+          },
+          {
+            "time": "The fireball rises",
+            "text": "The ball of fire turns into a cloud with a violet glow. The bomb released the energy of about 21,000 tons of TNT."
+          },
+          {
+            "time": "Nine kilometres away",
+            "text": "The witnesses have seen everything in silence. Now the shock wave and the roar reach them, and echo off the mountains."
+          },
+          {
+            "time": "Daybreak",
+            "text": "The cloud climbs more than 11 kilometres. Radioactive dust falls on families who live nearby. Nobody had warned them."
+          },
+          {
+            "time": "The crater",
+            "text": "A Sherman tank lined with lead goes in to collect samples. The heat has melted the sand into green glass, now called trinitite."
+          },
+          {
+            "time": "Remembering Trinity",
+            "text": "A lava obelisk has marked the spot since 1965. Three weeks after the test, an atomic bomb destroyed Hiroshima. Three days later, another fell on Nagasaki."
+          }
+        ]
+      },
+      "bombing-of-berlin": {
+        "title": "Bombing of Berlin",
+        "place": "Berlin, Germany",
+        "teaser": "On a cloudy November night, 764 bombers cross Europe while Berlin goes down to its shelters.",
+        "beats": [
+          {
+            "time": "22 November 1943, England",
+            "text": "Night falls and the bombers take off. 764 aircraft are bound for Berlin, 469 of them Lancasters."
+          },
+          {
+            "time": "On the way",
+            "text": "Cloud covers the whole route. Above it, the crews can see each other for only a little longer, before it is fully dark."
+          },
+          {
+            "time": "Berlin, 19:30",
+            "text": "The sirens sound over a blacked-out city, and people go down to the shelters. The first bombs fall about 25 minutes later."
+          },
+          {
+            "time": "The tower beside the zoo",
+            "text": "Searchlights glow on the underside of the clouds and heavy guns fire from a concrete tower. Inside, the same building is a shelter for civilians."
+          },
+          {
+            "time": "About 20:00, above the clouds",
+            "text": "No one can see the city. The first aircraft drop coloured markers, and the others aim at them. Fires are already turning the clouds red."
+          },
+          {
+            "time": "The bombs",
+            "text": "The bay doors open. For about half an hour bombs fall through the cloud, most of them on the west of the centre."
+          },
+          {
+            "time": "The crews",
+            "text": "26 bombers are lost that night."
+          },
+          {
+            "time": "The west of the city",
+            "text": "Whole blocks of homes are burning. The Kaiser Wilhelm Memorial Church is hit, and its spire breaks."
+          },
+          {
+            "time": "In the shelters",
+            "text": "Underground, people can only listen and wait."
+          },
+          {
+            "time": "The next morning",
+            "text": "About 2,000 people have been killed and 175,000 have lost their homes. That night the bombers return."
+          },
+          {
+            "time": "Berlin today",
+            "text": "The broken tower still stands beside the new church. It was kept as a memorial against war."
           }
         ]
       }

@@ -331,6 +331,8 @@ import type { GlobeStatus } from "~/globe/boot";
 import type { GlobeContext, GlobeHover, GlobeLayers } from "~/globe/engine";
 import type { LonLat } from "~/globe/geo";
 import type { SetPieceId } from "~/globe/setpieces/catalog";
+import { parseTime } from "~/globe/setpieces/director/link";
+import type { StartOptions } from "~/globe/setpieces/player";
 import { FACTION_COLORS, type ColorMode } from "~/globe/palette";
 import type { IconName } from "~/utils/icons";
 import { flagAt, type Flag } from "~/utils/nations";
@@ -432,6 +434,7 @@ function readEntry(from: Record<string, unknown>) {
       ? (from.era as Era)
       : null,
     place: text(from.place),
+    at: parseTime(from.t),
   };
 }
 
@@ -519,14 +522,14 @@ const globe = ref<{
 }>();
 const cinematic = ref(false);
 const setPieces = ref<{
-  watch: (id: SetPieceId) => void;
+  watch: (id: SetPieceId, options?: StartOptions) => void;
   close: () => void;
 }>();
 let leaving = false;
 
 // Before the globe is ready the scene waits in the entry, and onReady opens it.
-function play(id: string) {
-  entry.value = { ...entry.value, event: id };
+function play(id: string, at?: number) {
+  entry.value = { ...entry.value, event: id, at };
   if (world.value) openEntry();
 }
 
@@ -1046,8 +1049,12 @@ function onReady(data: WorldData) {
 }
 
 function openEntry() {
-  const { title, event } = entry.value;
-  if (initialScene.value) setPieces.value?.watch(initialScene.value.id);
+  const { title, event, at } = entry.value;
+  if (initialScene.value)
+    setPieces.value?.watch(
+      initialScene.value.id,
+      at === undefined ? {} : { at, paused: true }
+    );
   else if (!event && title && titleById.value.has(title)) {
     void select(title, { fly: true, travel: false, silent: true });
   }
@@ -1092,7 +1099,7 @@ watch(
   () => readEntry(route.query).event,
   (event) => {
     leaving = false;
-    if (event) return play(event);
+    if (event) return play(event, readEntry(route.query).at);
     entry.value = { ...entry.value, event };
     setPieces.value?.close();
   }

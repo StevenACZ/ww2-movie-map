@@ -50,6 +50,9 @@ Last updated: ${(lastmod as Record<string, string>)["/"]}
 Each event is a scene of about a minute on a 3D globe, at the place where it
 happened. Its page has the facts minute by minute, sources, a photo, the films
 about it, and a button that plays the scene. All of them: ${url("/events/")}
+Every scene can be paused, slowed down, and moved to any second, and the camera
+turns freely, which suits history classes. Add ?event={id}&t={seconds} to the
+home URL to open a scene at an exact moment.
 
 ${scenes
   .map(
