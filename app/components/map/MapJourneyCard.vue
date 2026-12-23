@@ -108,11 +108,11 @@
 </template>
 
 <script setup lang="ts">
-import type { StopCard, StopDetail, TitleCard } from "~~/types/view";
+import type { StopCard, StopDetail, MapTitle } from "~~/types/view";
 import { formatDate } from "~~/shared/utils/time";
 
 const props = defineProps<{
-  card: TitleCard;
+  card: MapTitle;
   stops: (StopCard & Partial<Pick<StopDetail, "story" | "history">>)[];
   index: number;
   paused: boolean;

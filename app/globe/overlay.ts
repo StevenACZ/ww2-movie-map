@@ -51,6 +51,8 @@ interface Placed {
 type PlacedMarker = Placed & {
   data: MarkerInput;
   img?: HTMLImageElement;
+  /** Poster still to load, set aside until the marker shows. */
+  thumb?: string;
   full?: string;
 };
 
@@ -105,6 +107,7 @@ export class Overlay {
     private readonly handlers: {
       select: (id: string) => void;
       cluster: (ids: string[], x: number, y: number) => void;
+      clusterName: (count: number) => string;
       setpiece?: (id: string) => void;
     }
   ) {
@@ -161,19 +164,22 @@ export class Overlay {
       if (this.markers.has(data.id)) continue;
       const el = document.createElement("button");
       el.type = "button";
-      el.className = `gm gm--${data.era}${data.gold ? " gm--gold" : ""}${data.poster ? " gm--poster" : ""}`;
+      el.className = `gm gm--${data.era} is-hidden${data.gold ? " gm--gold" : ""}${data.poster ? " gm--poster" : ""}`;
       el.dataset.id = data.id;
       el.setAttribute("aria-label", `${data.title} (${data.year})`);
       const pin = document.createElement("span");
       pin.className = "gm__pin";
       let img: HTMLImageElement | undefined;
+      let thumb: string | undefined;
       const local = data.poster?.startsWith("/img/posters/");
       if (data.poster) {
         img = document.createElement("img");
-        img.src = local
+        thumb = local
           ? data.poster.replace("/img/posters/", "/img/posters/sm/")
           : `${posterBase}${data.poster}`;
         img.alt = "";
+        img.width = 92;
+        img.height = 138;
         img.loading = "lazy";
         img.decoding = "async";
         pin.append(img);
@@ -190,6 +196,7 @@ export class Overlay {
         el,
         data,
         img,
+        thumb,
         full: local ? data.poster : undefined,
         world: toVec3(data.lonLat[0], data.lonLat[1], 1.004),
         x: 0,
@@ -536,7 +543,10 @@ export class Overlay {
       lead.el.classList.toggle("is-hidden", false);
       if (scale >= 1.6 && lead.full && lead.img) {
         lead.img.src = lead.full;
-        lead.full = undefined;
+        lead.full = lead.thumb = undefined;
+      } else if (lead.thumb && lead.img) {
+        lead.img.src = lead.thumb;
+        lead.thumb = undefined;
       }
       place(
         lead.el,
@@ -563,7 +573,10 @@ export class Overlay {
         if (badge.dataset.ids !== ids) {
           badge.dataset.ids = ids;
           badge.textContent = `+${rest.length}`;
-          badge.setAttribute("aria-label", `${cluster.members.length}`);
+          badge.setAttribute(
+            "aria-label",
+            `+${rest.length}, ${this.handlers.clusterName(cluster.members.length)}`
+          );
         }
         const transform = `translate(${px(lead.x)}px, ${px(lead.y)}px)`;
         if (this.badgeCss.get(badge) !== transform) {

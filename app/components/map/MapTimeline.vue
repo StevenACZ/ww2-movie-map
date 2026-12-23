@@ -177,7 +177,7 @@
 
 <script setup lang="ts">
 import type { Era } from "~~/types/data";
-import type { EventCard, TitleCard } from "~~/types/view";
+import type { MapEvent, MapTitle } from "~~/types/view";
 import type { Scene, SetPieceId } from "~/composables/useScenes";
 import {
   ERA_RANGES,
@@ -215,8 +215,8 @@ const props = defineProps<{
   speed: number;
   era: "all" | Era;
   dateFilter: boolean;
-  events: EventCard[];
-  titles: TitleCard[];
+  events: MapEvent[];
+  titles: MapTitle[];
   scenes: Scene[];
 }>();
 

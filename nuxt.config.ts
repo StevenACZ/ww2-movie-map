@@ -256,6 +256,16 @@ export default defineNuxtConfig({
     },
   },
 
+  hooks: {
+    // The 3D player is a prefetch of 130 KB that most visits never use.
+    "build:manifest"(manifest) {
+      for (const chunk of Object.values(manifest))
+        chunk.dynamicImports = chunk.dynamicImports?.filter(
+          (id) => !id.includes("globe/setpieces/")
+        );
+    },
+  },
+
   nitro: {
     prerender: {
       crawlLinks: true,
@@ -264,8 +274,8 @@ export default defineNuxtConfig({
         ...pagePaths,
         ...pagePaths.map((path) => (path === "/" ? "/es" : `/es${path}`)),
         "/data/world.json",
-        "/data/index/en.json",
-        "/data/index/es.json",
+        "/data/map/en.json",
+        "/data/map/es.json",
         "/data/atlas.json",
         ...titles.flatMap((title) => [
           `/data/titles/en/${title.id}.json`,

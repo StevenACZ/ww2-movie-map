@@ -13,8 +13,12 @@
           'is-on': index === current,
           'is-base': index === scene.cover,
         }"
-        :src="scene.frames[index]!.src"
-        :srcset="`${scene.frames[index]!.sm} 640w, ${scene.frames[index]!.src} 1280w`"
+        :src="near ? scene.frames[index]!.src : undefined"
+        :srcset="
+          near
+            ? `${scene.frames[index]!.sm} 640w, ${scene.frames[index]!.src} 1280w`
+            : undefined
+        "
         :sizes="sizes"
         :alt="index === scene.cover ? alt : ''"
         width="1280"
@@ -23,6 +27,7 @@
         :fetchpriority="eager && index === scene.cover ? 'high' : undefined"
         decoding="async"
       />
+      <HeldImage v-if="held" :src="scene.frames[scene.cover]!.src" :alt="alt" />
     </template>
     <svg
       v-else
@@ -55,6 +60,7 @@ const props = withDefaults(
 );
 
 const root = ref<HTMLElement>();
+const { near, held } = useNearImage(root);
 const current = ref(props.scene.cover);
 const started = ref(false);
 const visible = ref(false);

@@ -31,6 +31,7 @@ import type {
 import { toMonths } from "~~/shared/utils/time";
 
 const loadDirector = () => import("~/globe/setpieces/director/Director.vue");
+const loadPlayer = () => import("~/globe/setpieces/player");
 const Director = defineAsyncComponent(loadDirector);
 
 const props = defineProps<{
@@ -103,7 +104,7 @@ async function watch(id: SetPieceId, options: StartOptions = {}) {
   loading = true;
   try {
     const [{ SetPiecePlayer }] = await Promise.all([
-      import("~/globe/setpieces/player"),
+      loadPlayer(),
       loadDirector(),
     ]);
     if (wanted) player.value ??= new SetPiecePlayer(context, hooks);
@@ -142,7 +143,19 @@ function close() {
 
 defineExpose({ watch, close });
 
+/** The first touch brings the player, so a scene opens without that wait. */
+function prepare() {
+  setTimeout(() => {
+    void Promise.all([loadPlayer(), loadDirector()]).catch(() => {});
+  }, 1500);
+}
+
+onMounted(() =>
+  window.addEventListener("pointerdown", prepare, { once: true, passive: true })
+);
+
 onBeforeUnmount(() => {
+  window.removeEventListener("pointerdown", prepare);
   wanted = null;
   player.value?.dispose();
   player.value = null;

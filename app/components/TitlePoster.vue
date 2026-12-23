@@ -1,13 +1,13 @@
 <template>
-  <div class="poster" :class="[`poster--${era}`, { 'poster--gold': gold }]">
+  <div
+    ref="root"
+    class="poster"
+    :class="[`poster--${era}`, { 'poster--gold': gold }]"
+  >
     <img
       v-if="path"
-      :src="local ? path : `${TMDB_IMAGE}/w342${path}`"
-      :srcset="
-        local
-          ? `${path.replace('/img/posters/', '/img/posters/sm/')} 92w, ${path} 342w`
-          : SIZES.map((w) => `${TMDB_IMAGE}/w${w}${path} ${w}w`).join(', ')
-      "
+      :src="near ? src : undefined"
+      :srcset="near ? srcset : undefined"
       :sizes="sizes"
       :alt="alt ?? ''"
       :loading="eager ? 'eager' : 'lazy'"
@@ -16,8 +16,9 @@
       width="342"
       height="513"
     />
+    <HeldImage v-if="path && held" :src="src" :alt="alt" />
     <div
-      v-else
+      v-if="!path"
       class="poster__ph"
       :role="alt ? 'img' : undefined"
       :aria-label="alt"
@@ -54,7 +55,17 @@ const props = withDefaults(
 
 const { t } = useI18n();
 
+const root = ref<HTMLElement>();
+const { near, held } = useNearImage(root);
 const local = computed(() => !!props.path?.startsWith("/img/posters/"));
+const src = computed(() =>
+  local.value ? props.path! : `${TMDB_IMAGE}/w342${props.path}`
+);
+const srcset = computed(() =>
+  local.value
+    ? `${props.path!.replace("/img/posters/", "/img/posters/sm/")} 92w, ${props.path} 342w`
+    : SIZES.map((w) => `${TMDB_IMAGE}/w${w}${props.path} ${w}w`).join(", ")
+);
 </script>
 
 <style lang="scss" scoped>

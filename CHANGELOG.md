@@ -17,6 +17,7 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Planes bank in their turns and fly in formation, ships leave a wake, and a thin edge tells each side at a glance.
 - Drawing the units of the map takes less time per frame, on desktop and on phones.
+- The home page is lighter on phones, with less than half the data: photos below the map wait until the reader gets near them, the map asks only for the fields it draws, and the globe prepares its shaders before the first frame.
 - On phones, the date panel of the map is a slim bar of one height, so Europe and the battles stay in sight while the story plays; a button opens what is in progress.
 
 ### Fixed

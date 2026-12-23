@@ -12,7 +12,7 @@
 </template>
 
 <script setup lang="ts">
-import type { EventCard, TitleCard, WorldData } from "~~/types/view";
+import type { MapEvent, MapTitle, WorldData } from "~~/types/view";
 import { bootGlobe, type GlobeStatus } from "~/globe/boot";
 import type { GlobeEngine, GlobeHover, GlobeLayers } from "~/globe/engine";
 import type { LonLat } from "~/globe/geo";
@@ -23,8 +23,8 @@ import { SET_PIECE_BY_EVENT, SET_PIECES } from "~/globe/setpieces/catalog";
 
 const props = withDefaults(
   defineProps<{
-    titles: TitleCard[];
-    events: EventCard[];
+    titles: MapTitle[];
+    events: MapEvent[];
     t: number;
     mode: PaletteMode;
     layers: GlobeLayers;
@@ -62,7 +62,7 @@ let disposed = false;
 let engine: GlobeEngine | undefined;
 let world: WorldData | undefined;
 
-function primaryStop(title: TitleCard) {
+function primaryStop(title: MapTitle) {
   return title.stops.find((stop) => stop.primary) ?? title.stops[0];
 }
 
@@ -163,6 +163,7 @@ async function init() {
     zoom: props.zoom !== false,
     onSelect: (id) => emit("select", id),
     onCluster: (ids, x, y) => emit("cluster", ids, x, y),
+    clusterName: (n) => t("map.clusterTitle", { n }),
     onHover: (hover) => emit("hover", hover),
     onSetPiece: (id) => emit("setpiece", id),
     onStatus: (value) => {
@@ -577,6 +578,10 @@ defineExpose({
     top: calc(-2px - 22px * var(--gk, 1));
   }
 
+  .gm.is-hidden & {
+    display: none;
+  }
+
   .gm:hover &,
   .gm:focus-visible &,
   .gm.is-selected & {
@@ -602,24 +607,31 @@ defineExpose({
   position: absolute;
   left: 0;
   top: 0;
-  margin: calc(-24px * var(--gk, 1)) 0 0 calc(6px * var(--gk, 1));
+  margin: calc(-24px * var(--gk, 1) - 2px) 0 0 calc(6px * var(--gk, 1));
   min-width: 24px;
-  height: 20px;
+  height: 24px;
   padding: 0 6px;
-  border-radius: 999px;
-  background: var(--text);
   color: #12130d;
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 700;
-  line-height: 20px;
+  line-height: 24px;
   text-align: center;
   pointer-events: auto;
-  box-shadow: 0 4px 12px rgb(0 0 0 / 0.5);
   z-index: 40;
-  transition: background-color 0.2s $ease-out;
 
-  &:hover {
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 2px 0;
+    border-radius: 999px;
+    background: var(--text);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.5);
+    transition: background-color 0.2s $ease-out;
+  }
+
+  &:hover::before {
     background: var(--gold-2);
   }
 

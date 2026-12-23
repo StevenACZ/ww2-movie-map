@@ -14,9 +14,10 @@
         :auto="auto"
         :eager="eager"
         :sizes="
-          wide
+          sizes ??
+          (wide
             ? '(min-width: 900px) 1320px, 92vw'
-            : '(min-width: 900px) 420px, 92vw'
+            : '(min-width: 900px) 420px, 92vw')
         "
       />
       <span v-if="scene.playable" class="scene__time mono">{{
@@ -68,8 +69,9 @@ withDefaults(
     wide?: boolean;
     auto?: boolean;
     eager?: boolean;
+    sizes?: string;
   }>(),
-  { level: 3 }
+  { level: 3, sizes: undefined }
 );
 
 const { t, locale } = useI18n();

@@ -1,16 +1,21 @@
 <template>
-  <ul class="eras">
+  <ul ref="root" class="eras">
     <li v-for="era in ERAS" :key="era">
       <NuxtLinkLocale :to="`/era/${era}`" class="era" :class="`era--${era}`">
         <img
           class="era__img"
-          :src="ERA_IMAGES[era]"
+          :src="near ? ERA_IMAGES[era] : undefined"
           alt=""
           width="720"
           height="405"
           :loading="eager ? 'eager' : 'lazy'"
           :fetchpriority="eager ? 'high' : undefined"
           decoding="async"
+        />
+        <HeldImage
+          v-if="held"
+          :src="ERA_IMAGES[era]"
+          look="z-index:-2;filter:grayscale(1) sepia(.25) brightness(.85)"
         />
         <span class="era__body">
           <component :is="heading ? 'h3' : 'span'" class="era__name">{{
@@ -45,6 +50,8 @@ defineProps<{
   eager?: boolean;
 }>();
 const { t } = useI18n();
+const root = ref<HTMLElement>();
+const { near, held } = useNearImage(root);
 </script>
 
 <style lang="scss" scoped>

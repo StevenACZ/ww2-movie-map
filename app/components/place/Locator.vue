@@ -1,5 +1,6 @@
 <template>
   <svg
+    ref="root"
     class="locator"
     viewBox="-20 -10 40 20"
     preserveAspectRatio="xMidYMid slice"
@@ -8,7 +9,7 @@
   >
     <g :transform="`scale(${squeeze} 1) translate(${-x} ${-y})`">
       <image
-        href="/img/globe/coast-1938.svg"
+        :href="near ? '/img/globe/coast-1938.svg' : undefined"
         x="-180"
         y="-90"
         width="360"
@@ -30,6 +31,8 @@ const REACH = 6;
 
 const props = defineProps<{ coordinates: LonLat }>();
 
+const root = ref<HTMLElement>();
+const { near } = useNearImage(root);
 const x = computed(() => props.coordinates[0]);
 const y = computed(() => -props.coordinates[1]);
 const squeeze = computed(() =>
