@@ -97,6 +97,7 @@ ${answers
 - [Places](${url("/places/")})
 - [Curiosities, ${shorts.length} short videos in Spanish, ${dubbed} of them with an English audio track](${url("/curiosities/")})
 - [About, sources, and credits](${url("/about/")})
+- [Privacy](${url("/privacy/")})
 
 Every page also exists in Spanish under /es/. Titles live at /films/{id}/,
 places at /places/{id}/, and events at /events/{id}/.

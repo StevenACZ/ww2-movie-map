@@ -150,6 +150,8 @@
       <GuidePicks class="guide" :picks="detail.guide" />
     </section>
 
+    <AdSlot place="event" :text="ownText" />
+
     <section
       v-if="detail?.films.length"
       class="block container"
@@ -267,6 +269,12 @@ const shorts = computed(() =>
     ...(detail.value?.places.map((place) => place.id) ?? []),
   ]).filter((short) => short.topics.includes(scene.value!.era))
 );
+
+const ownText = computed(() => [
+  detail.value?.event?.summary,
+  scene.value?.see,
+  ...beats.value.map((beat) => beat.text),
+]);
 
 const following = computed(() => {
   const index = scenes.value.findIndex((item) => item.id === id);

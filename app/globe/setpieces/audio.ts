@@ -123,7 +123,72 @@ export type SoundName =
   | "surge"
   | "nades"
   | "bursts"
-  | "column";
+  | "column"
+  | "larks"
+  | "wheat"
+  | "diesel"
+  | "t34"
+  | "t34-pass"
+  | "armor"
+  | "carpet"
+  | "sturm"
+  | "ditch"
+  | "zvon"
+  | "rocket-b"
+  | "plate"
+  | "cookoff"
+  | "t34-duel"
+  | "salvo-a"
+  | "salvo-b"
+  | "salvo-c"
+  | "corsair-a"
+  | "corsair-b"
+  | "corsair-c"
+  | "wing-guns-a"
+  | "wing-guns-b"
+  | "amtrac"
+  | "grind"
+  | "ash-walk"
+  | "ash-run"
+  | "lava-cave"
+  | "cave-gun"
+  | "shell-case"
+  | "ash-burst-a"
+  | "ash-burst-b"
+  | "ash-burst-c"
+  | "ash-burst-d"
+  | "far-burst-a"
+  | "far-burst-b"
+  | "far-burst-c"
+  | "pencil"
+  | "tunnel-steps"
+  | "overhead-a"
+  | "overhead-b"
+  | "ship-horns"
+  | "beach-cheer"
+  | "summit-flag"
+  | "speed-graphic"
+  | "b29-landing"
+  | "island-today"
+  | "blackbird"
+  | "soup"
+  | "banner"
+  | "scuff"
+  | "coal"
+  | "park"
+  | "treads"
+  | "rattle-a"
+  | "rattle-b"
+  | "rattle-c"
+  | "rattle-d"
+  | "rattle-e"
+  | "rattle-f"
+  | "rattle-g"
+  | "rattle-h"
+  | "nade-a"
+  | "nade-b"
+  | "nade-c"
+  | "tread-under";
 
 export interface SoundCue {
   at: number;
@@ -269,6 +334,71 @@ const VOICES: Record<SoundName, Voice> = {
   nades: { file: "sp-nades", gain: 0.9 },
   bursts: { file: "sp-bursts", gain: 0.8 },
   column: { file: "sp-column", gain: 0.8 },
+  larks: { file: "sp-larks", gain: 0.5, loop: [0.2, 14.2] },
+  wheat: { file: "sp-wheat", gain: 0.5, loop: [0.2, 14.2] },
+  diesel: { file: "sp-diesel", gain: 0.6, loop: [0.2, 9.2] },
+  t34: { file: "sp-t34", gain: 0.75, loop: [0.2, 10.2] },
+  "t34-pass": { file: "sp-t34-pass", gain: 0.85 },
+  armor: { file: "sp-armor", gain: 0.95 },
+  carpet: { file: "sp-carpet", gain: 0.9 },
+  sturm: { file: "sp-sturm", gain: 0.9 },
+  ditch: { file: "sp-ditch", gain: 0.95 },
+  zvon: { file: "sp-zvon", gain: 0.6 },
+  "rocket-b": { file: "sp-rocket-b", gain: 0.72, loop: [0.2, 5.4] },
+  plate: { file: "sp-plate", gain: 0.9 },
+  cookoff: { file: "sp-cookoff", gain: 1 },
+  "t34-duel": { file: "sp-t34-duel", gain: 0.75, loop: [0.2, 10.2] },
+  "salvo-a": { file: "sp-salvo-a", gain: 0.95 },
+  "salvo-b": { file: "sp-salvo-b", gain: 0.95 },
+  "salvo-c": { file: "sp-salvo-c", gain: 0.95 },
+  "corsair-a": { file: "sp-corsair-a", gain: 0.9 },
+  "corsair-b": { file: "sp-corsair-b", gain: 0.9 },
+  "corsair-c": { file: "sp-corsair-c", gain: 0.9 },
+  "wing-guns-a": { file: "sp-wing-guns-a", gain: 0.8 },
+  "wing-guns-b": { file: "sp-wing-guns-b", gain: 0.8 },
+  amtrac: { file: "sp-amtrac", gain: 0.6, loop: [0.2, 8.4] },
+  grind: { file: "sp-grind", gain: 0.8 },
+  "ash-walk": { file: "sp-ash-walk", gain: 0.8 },
+  "ash-run": { file: "sp-ash-run", gain: 0.8 },
+  "lava-cave": { file: "sp-lava-cave", gain: 0.6, loop: [0.2, 9.4] },
+  "cave-gun": { file: "sp-cave-gun", gain: 1 },
+  "shell-case": { file: "sp-shell-case", gain: 0.6 },
+  "ash-burst-a": { file: "sp-ash-burst-a", gain: 0.95 },
+  "ash-burst-b": { file: "sp-ash-burst-b", gain: 0.95 },
+  "ash-burst-c": { file: "sp-ash-burst-c", gain: 0.95 },
+  "ash-burst-d": { file: "sp-ash-burst-d", gain: 0.95 },
+  "far-burst-a": { file: "sp-far-burst-a", gain: 0.8 },
+  "far-burst-b": { file: "sp-far-burst-b", gain: 0.8 },
+  "far-burst-c": { file: "sp-far-burst-c", gain: 0.8 },
+  pencil: { file: "sp-pencil", gain: 0.6 },
+  "tunnel-steps": { file: "sp-tunnel-steps", gain: 0.6 },
+  "overhead-a": { file: "sp-overhead-a", gain: 0.8 },
+  "overhead-b": { file: "sp-overhead-b", gain: 0.8 },
+  "ship-horns": { file: "sp-ship-horns", gain: 0.7 },
+  "beach-cheer": { file: "sp-beach-cheer", gain: 0.6 },
+  "summit-flag": { file: "sp-summit-flag", gain: 0.6, loop: [0.2, 8.4] },
+  "speed-graphic": { file: "sp-speed-graphic", gain: 0.8 },
+  "b29-landing": { file: "sp-b29-landing", gain: 0.9 },
+  "island-today": { file: "sp-island-today", gain: 0.7 },
+  blackbird: { file: "sp-blackbird", gain: 0.65 },
+  soup: { file: "sp-soup", gain: 0.8 },
+  banner: { file: "sp-banner", gain: 0.7 },
+  scuff: { file: "sp-scuff", gain: 0.7, loop: [0.2, 10.2] },
+  coal: { file: "sp-coal", gain: 0.6 },
+  park: { file: "sp-park", gain: 0.6 },
+  treads: { file: "sp-treads", gain: 0.9 },
+  "rattle-a": { file: "sp-rattle-a", gain: 0.8 },
+  "rattle-b": { file: "sp-rattle-b", gain: 0.8 },
+  "rattle-c": { file: "sp-rattle-c", gain: 0.8 },
+  "rattle-d": { file: "sp-rattle-d", gain: 0.8 },
+  "rattle-e": { file: "sp-rattle-e", gain: 0.8 },
+  "rattle-f": { file: "sp-rattle-f", gain: 0.8 },
+  "rattle-g": { file: "sp-rattle-g", gain: 0.8 },
+  "rattle-h": { file: "sp-rattle-h", gain: 0.8 },
+  "nade-a": { file: "sp-nade-a", gain: 0.9 },
+  "nade-b": { file: "sp-nade-b", gain: 0.9 },
+  "nade-c": { file: "sp-nade-c", gain: 0.9 },
+  "tread-under": { file: "sp-tread-under", gain: 0.9 },
 };
 
 const LOUD = 0.82;

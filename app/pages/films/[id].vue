@@ -53,6 +53,8 @@
       </div>
     </section>
 
+    <AdSlot place="film" :text="ownText" />
+
     <ShortRail :shorts="shorts" />
 
     <section id="watch" class="section container" aria-labelledby="watch-title">
@@ -151,6 +153,11 @@ const placeCount = computed(
   () => new Set(film.value?.journey.map((stop) => stop.name)).size
 );
 const shorts = computed(() => shortsAbout([id]));
+const ownText = computed(() => [
+  film.value?.synopsis,
+  ...(film.value?.history ?? []),
+  ...(film.value?.journey.flatMap((stop) => [stop.story, stop.history]) ?? []),
+]);
 
 function displayName(type: "region" | "language", code: string): string {
   try {

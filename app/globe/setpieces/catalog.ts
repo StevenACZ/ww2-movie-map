@@ -12,7 +12,10 @@ export type SetPieceId =
   | "trinity"
   | "bombing-of-berlin"
   | "battle-of-britain"
-  | "remagen";
+  | "remagen"
+  | "battle-of-kursk"
+  | "iwo-jima"
+  | "fall-of-berlin";
 
 export interface SetPieceMeta {
   id: SetPieceId;
@@ -107,6 +110,19 @@ export const SET_PIECES: SetPieceMeta[] = [
       '<path d="M4 46h56" /><path d="M6 46V22l5 3v-5l6 2v8l5-4v20" fill="currentColor" fill-opacity=".3"/><path d="M10 30h3v5h-3zM16 34h3v5h-3z" /><path d="M30 46c5-7 21-8 28 0" /><path d="M42 41l1-13c-2-1-3-3-3-5l-2-13 4 12h5l7-2-6 5 3 16z" fill="currentColor" fill-opacity=".35"/><circle cx="44.5" cy="19.5" r="2" />',
   },
   {
+    id: "battle-of-kursk",
+    event: "battle-of-kursk",
+    date: "1943-07-12",
+    at: [36.7364, 51.0364],
+    clock: "",
+    era: "ww2",
+    duration: 71.5,
+    beats: [0, 10, 14.8, 20.2, 24.8, 29.8, 35.2, 40.4, 46.6, 53.2, 57.6, 63],
+    stills: [7, 13.5, 17.3, 23.5, 26, 33.5, 37.1, 45, 52.6, 56.2, 60.6, 67.5],
+    vignette:
+      '<path d="M2 50h60" /><path d="M9 38l5-6h27l11 5-3 5H12z" fill="currentColor" fill-opacity=".35"/><path d="M20 32l4-8h11l5 8z" fill="currentColor" fill-opacity=".35"/><path d="M38 28h22" stroke-width="2"/><path d="M12 42h37c3 0 4 2 3 4s-3 4-5 4H15c-3 0-5-2-5-4s0-4 2-4z" /><circle cx="17" cy="46" r="2.6"/><circle cx="24.5" cy="46" r="2.6"/><circle cx="32" cy="46" r="2.6"/><circle cx="39.5" cy="46" r="2.6"/><circle cx="46" cy="45.4" r="2.2"/><path d="M4 22c3-4 8-3 10-6s6-4 9-2" opacity=".6"/>',
+  },
+  {
     id: "bombing-of-berlin",
     event: "bombing-of-berlin",
     date: "1943-11-22",
@@ -133,6 +149,19 @@ export const SET_PIECES: SetPieceMeta[] = [
       '<path d="M4 34c10 3 22 3 30 0s18-3 26 0" /><path d="M4 46h56" /><path d="M10 44l2-4h10v4zM28 44l2-4h10v4zM46 44l2-4h10v4z" fill="currentColor" fill-opacity=".35"/><circle cx="18" cy="12" r="4" /><path d="M14 12l4 8 4-8M44 8l3 6 3-6" />',
   },
   {
+    id: "iwo-jima",
+    event: "battle-of-iwo-jima",
+    date: "1945-02-19",
+    at: [141.2889, 24.7503],
+    clock: "09:00",
+    era: "ww2",
+    duration: 75,
+    beats: [0, 6, 11.5, 16, 27.2, 32.8, 38.8, 44.8, 50, 55.5, 62.7, 67.7],
+    stills: [3, 9, 13.25, 26.5, 29.4, 36.5, 43.2, 47.4, 52, 58.9, 67.3, 70],
+    vignette:
+      '<path d="M4 50c6-2 8-3 12-6 8-6 12-9 20-9s12 3 18 9c2 3 4 4 6 6z" fill="currentColor" fill-opacity=".3"/><path d="M27 37L40 12" stroke-width="2"/><path d="M39 13c5-3 8 2 14-1l-4 9c-5 2-8-2-13 1z" fill="currentColor" fill-opacity=".35"/><path d="M29 35c-3-1-5 1-5 4M31 31c-4-1-7 1-7 4M35 37c-1-3-3-4-5-3" /><path d="M2 56c5-3 9 3 15 0s9 3 15 0 9 3 15 0 9 3 15 0" />',
+  },
+  {
     id: "remagen",
     event: "battle-of-remagen",
     date: "1945-03-07",
@@ -144,6 +173,21 @@ export const SET_PIECES: SetPieceMeta[] = [
     stills: [2.5, 5.2, 7.95, 14.4, 18.1, 26, 35.6, 39.3, 45.2, 51.9, 60],
     vignette:
       '<path d="M2 40h60M14 40C22 18 42 18 50 40M14 40c8-14 28-14 36 0M20 40v-9M26 40V26M32 40V24M38 40V26M44 40v-9" /><path d="M4 40V24h6v16zM54 40V24h6v16z" fill="currentColor" fill-opacity=".35"/><path d="M12 40h5v8h-5zM47 40h5v8h-5z" fill="currentColor" fill-opacity=".3"/><path d="M2 50c5-3 9 3 15 0s9 3 15 0 9 3 15 0 9 3 15 0" />',
+  },
+  {
+    id: "fall-of-berlin",
+    event: "battle-of-berlin",
+    date: "1945-04-30",
+    at: [13.3761, 52.5186],
+    clock: "",
+    era: "ww2",
+    duration: 73,
+    beats: [0, 6, 11.5, 17.5, 22, 27, 34, 38.5, 44.5, 50, 55.5, 60.5, 64.5],
+    stills: [
+      3, 9.4, 12.6, 20.9, 25.4, 31.5, 36, 43.5, 46.5, 52, 57.4, 63.6, 71.5,
+    ],
+    vignette:
+      '<path d="M3 46h58" /><path d="M6 46V28h9v5h34v-5h9v18z" fill="currentColor" fill-opacity=".3"/><path d="M22 33l10-6 10 6M25 46V35M30 46V35M34 46V35M39 46V35" /><path d="M23 26c0-14 18-14 18 0M28 26c0-7 1-10 4-11 3 1 4 4 4 11M32 15v-4" />',
   },
   {
     id: "trinity",

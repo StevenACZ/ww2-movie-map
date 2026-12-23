@@ -517,6 +517,175 @@
             "text": "El puente nunca se reconstruyó. Las torres de la orilla oeste guardan un museo de la paz."
           }
         ]
+      },
+      "battle-of-kursk": {
+        "title": "Batalla de Kursk",
+        "place": "Projorovka, Unión Soviética",
+        "teaser": "Tanques soviéticos y alemanes se encuentran a corta distancia en campos abiertos de trigo y girasoles.",
+        "beats": [
+          {
+            "time": "12 de julio de 1943, por la mañana",
+            "text": "Hay nubes bajas sobre los campos de Projorovka. Alemania lleva una semana intentando cercar a las tropas soviéticas alrededor de Kursk. Ahora un ejército de tanques soviético va a contraatacar."
+          },
+          {
+            "time": "Las 8:00",
+            "text": "La artillería soviética abre el ataque. Los lanzadores Katyusha disparan sus cohetes sobre los campos."
+          },
+          {
+            "time": "Las 8:30",
+            "text": "La orden sale por radio: \"¡Acero! ¡Acero! ¡Acero!\". Los tanques T-34 avanzan."
+          },
+          {
+            "time": "Sobre el blindaje",
+            "text": "Soldados de la 9.ª División Aerotransportada de la Guardia van al ataque subidos a los tanques."
+          },
+          {
+            "time": "El lado alemán",
+            "text": "Un Tiger abre fuego. Aquí combaten solo unos pocos de estos tanques pesados. La mayoría de los tanques alemanes son modelos más ligeros."
+          },
+          {
+            "time": "En campo abierto",
+            "text": "Muchos T-34 son alcanzados mientras cruzan los campos. Los soldados que van sobre este saltan a tierra."
+          },
+          {
+            "time": "Desde el aire",
+            "text": "Los aviones de ataque Il-2 llegan a baja altura. En Kursk usan por primera vez a gran escala pequeñas bombas antitanque."
+          },
+          {
+            "time": "Los dos bandos chocan",
+            "text": "Los tanques terminan mezclados entre el humo y el polvo. Durante décadas se la llamó la mayor batalla de tanques de la historia. Las cifras todavía se discuten."
+          },
+          {
+            "time": "A quemarropa",
+            "text": "De lejos, el Tiger tiene ventaja. Por eso las tripulaciones soviéticas tienen orden de acercarse a toda velocidad."
+          },
+          {
+            "time": "La zanja",
+            "text": "Varios T-34 caen en una zanja antitanque que habían cavado los propios soviéticos."
+          },
+          {
+            "time": "La tarde",
+            "text": "Las tormentas empapan el campo. Los soviéticos han perdido muchos más tanques, pero los alemanes no logran romper el frente. Al día siguiente, Hitler detiene la ofensiva."
+          },
+          {
+            "time": "Hoy",
+            "text": "Un campanario de 59 metros se alza en Projorovka desde 1995 en memoria de los caídos."
+          }
+        ]
+      },
+      "iwo-jima": {
+        "title": "Iwo Jima",
+        "place": "Iwo Jima, al sur de Tokio",
+        "teaser": "Los marines desembarcan en una playa de arena volcánica negra, al pie de un monte lleno de túneles.",
+        "beats": [
+          {
+            "time": "19 de febrero de 1945, por la mañana",
+            "text": "Tras tres días de bombardeo, la flota estadounidense dispara sobre Iwo Jima por última vez antes del desembarco."
+          },
+          {
+            "time": "08:30",
+            "text": "La primera ola va hacia la playa: 68 tractores anfibios blindados con cañón. Detrás van los tractores que llevan a los marines."
+          },
+          {
+            "time": "A ras del agua",
+            "text": "Pilotos de los marines, en cazas Corsair, ametrallan la costa a baja altura mientras llega la primera ola."
+          },
+          {
+            "time": "Hacia las 09:00",
+            "text": "Los tractores anfibios llevan a los primeros marines hasta la playa. En los primeros minutos en tierra hay poco fuego enemigo."
+          },
+          {
+            "time": "La arena negra",
+            "text": "Las botas se hunden en la ceniza volcánica suelta. El primer talud mide hasta 4,5 metros, y subirlo es lento."
+          },
+          {
+            "time": "Dentro del monte Suribachi",
+            "text": "Los artilleros japoneses esperan a que la playa esté llena de hombres y vehículos. Entonces abren fuego."
+          },
+          {
+            "time": "En la playa",
+            "text": "Casi no hay dónde cubrirse. Al anochecer hay unos 30 000 estadounidenses en tierra, y unos 2400 han muerto o están heridos."
+          },
+          {
+            "time": "Los túneles",
+            "text": "Los defensores viven y combaten bajo tierra, en kilómetros de túneles. Muy pocos sobrevivirán."
+          },
+          {
+            "time": "23 de febrero, hacia las 10:30",
+            "text": "Una patrulla iza una bandera pequeña en el monte Suribachi. Abajo los hombres vitorean y los buques hacen sonar las sirenas."
+          },
+          {
+            "time": "Esa tarde",
+            "text": "Una segunda bandera, más grande, ocupa su lugar. Joe Rosenthal toma la foto que el mundo recuerda."
+          },
+          {
+            "time": "4 de marzo de 1945",
+            "text": "La batalla no ha terminado cuando aterriza aquí el primer B-29, averiado y con poco combustible. Bajo fuego japonés, lo reparan y parte el mismo día."
+          },
+          {
+            "time": "Iwo Jima, hoy",
+            "text": "En 1985, veteranos de los dos bandos se reunieron aquí en paz, y la ceremonia continúa. En esta isla murieron más de 6000 estadounidenses y casi todos los defensores."
+          }
+        ]
+      },
+      "fall-of-berlin": {
+        "title": "Caída de Berlín",
+        "place": "Berlín, Alemania",
+        "teaser": "Una de las últimas grandes batallas de Europa, calle por calle, en una ciudad con dos millones de personas.",
+        "beats": [
+          {
+            "time": "16 de abril de 1945, colinas de Seelow",
+            "text": "Antes del amanecer, los cañones y los reflectores soviéticos abren el ataque al este de Berlín. Romper la línea alemana lleva días."
+          },
+          {
+            "time": "25 de abril, el cerco",
+            "text": "Los ejércitos soviéticos rodean la ciudad. Dentro quedan unos dos millones de personas."
+          },
+          {
+            "time": "Las calles",
+            "text": "Se lucha casa por casa."
+          },
+          {
+            "time": "Los últimos defensores",
+            "text": "Mandan a chicos y ancianos a defender la ciudad. Muchos llevan su propia ropa y un brazalete como único uniforme."
+          },
+          {
+            "time": "Los sótanos",
+            "text": "La gente se refugia en sótanos y búnkeres y espera el final."
+          },
+          {
+            "time": "30 de abril, el Reichstag",
+            "text": "Los soldados soviéticos cruzan bajo el fuego un terreno abierto. Los primeros ataques fracasan. Ese día, Hitler se suicida en su búnker, a unos cientos de metros."
+          },
+          {
+            "time": "Hacia el anochecer",
+            "text": "Los atacantes llegan a la escalinata y logran entrar. La lucha sigue dentro del edificio."
+          },
+          {
+            "time": "Esa noche",
+            "text": "Según las fuentes soviéticas, unos soldados izan en la oscuridad una bandera roja sobre el edificio. La foto famosa es una recreación hecha el 2 de mayo."
+          },
+          {
+            "time": "2 de mayo, la rendición",
+            "text": "El general Weidling, comandante de la ciudad, se rinde y ordena a sus hombres dejar de combatir."
+          },
+          {
+            "time": "Hacia el cautiverio",
+            "text": "Los soldados alemanes salen de la ciudad a pie, como prisioneros."
+          },
+          {
+            "time": "Los primeros días de mayo",
+            "text": "Las cocinas de campaña del Ejército Rojo dan de comer a los berlineses. En esas mismas semanas, muchas mujeres y niñas sufren violencia sexual por parte de soldados soviéticos."
+          },
+          {
+            "time": "En las paredes del Reichstag",
+            "text": "Los soldados soviéticos escriben sus nombres, su tierra y el camino que los trajo hasta aquí: Teherán, Bakú, Berlín."
+          },
+          {
+            "time": "Berlín, hoy",
+            "text": "El 8 de mayo de 1945 Alemania se rindió y la guerra en Europa terminó. El Reichstag vuelve a ser la sede del parlamento y algunos de esos mensajes siguen en sus paredes."
+          }
+        ]
       }
     }
   }

@@ -494,5 +494,171 @@
       }
     ],
     "social": "/img/social/remagen-03cb20ad.jpg"
+  },
+  "battle-of-kursk": {
+    "cover": 4,
+    "frames": [
+      {
+        "src": "/img/scenes/battle-of-kursk-0-1280-da8003ac.webp",
+        "sm": "/img/scenes/battle-of-kursk-0-640-85681bfb.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-1-1280-ad2e43b4.webp",
+        "sm": "/img/scenes/battle-of-kursk-1-640-23826a44.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-2-1280-dcfda7b9.webp",
+        "sm": "/img/scenes/battle-of-kursk-2-640-690e47c8.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-3-1280-18e62bca.webp",
+        "sm": "/img/scenes/battle-of-kursk-3-640-73473e80.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-4-1280-560b25c3.webp",
+        "sm": "/img/scenes/battle-of-kursk-4-640-cb7a96a5.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-5-1280-010f69dc.webp",
+        "sm": "/img/scenes/battle-of-kursk-5-640-b2020ffd.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-6-1280-be9a8438.webp",
+        "sm": "/img/scenes/battle-of-kursk-6-640-5cbb6ef8.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-7-1280-8b5aab51.webp",
+        "sm": "/img/scenes/battle-of-kursk-7-640-2439e381.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-8-1280-a47431c9.webp",
+        "sm": "/img/scenes/battle-of-kursk-8-640-93b3c6b5.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-9-1280-d7db4c4b.webp",
+        "sm": "/img/scenes/battle-of-kursk-9-640-4d7c66a9.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-10-1280-dfa86a2b.webp",
+        "sm": "/img/scenes/battle-of-kursk-10-640-7e2225bf.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-kursk-11-1280-5f437945.webp",
+        "sm": "/img/scenes/battle-of-kursk-11-640-2ea6ba27.webp"
+      }
+    ],
+    "social": "/img/social/battle-of-kursk-dbe0f493.jpg"
+  },
+  "iwo-jima": {
+    "cover": 9,
+    "frames": [
+      {
+        "src": "/img/scenes/iwo-jima-0-1280-1af9b842.webp",
+        "sm": "/img/scenes/iwo-jima-0-640-99ecfaa8.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-1-1280-f0fa922c.webp",
+        "sm": "/img/scenes/iwo-jima-1-640-92ec8f01.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-2-1280-c0ada65d.webp",
+        "sm": "/img/scenes/iwo-jima-2-640-31d9ffb4.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-3-1280-af79f428.webp",
+        "sm": "/img/scenes/iwo-jima-3-640-dca87b1d.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-4-1280-ac69e22a.webp",
+        "sm": "/img/scenes/iwo-jima-4-640-475d6293.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-5-1280-2ca24cc2.webp",
+        "sm": "/img/scenes/iwo-jima-5-640-05042dc2.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-6-1280-dcbc2207.webp",
+        "sm": "/img/scenes/iwo-jima-6-640-bfefa9f4.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-7-1280-578c583c.webp",
+        "sm": "/img/scenes/iwo-jima-7-640-f0e384d1.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-8-1280-245b423e.webp",
+        "sm": "/img/scenes/iwo-jima-8-640-1885d24e.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-9-1280-ea2fbad1.webp",
+        "sm": "/img/scenes/iwo-jima-9-640-eff26d51.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-10-1280-fa9b4e88.webp",
+        "sm": "/img/scenes/iwo-jima-10-640-68342957.webp"
+      },
+      {
+        "src": "/img/scenes/iwo-jima-11-1280-edc89c5b.webp",
+        "sm": "/img/scenes/iwo-jima-11-640-030a96e1.webp"
+      }
+    ],
+    "social": "/img/social/iwo-jima-e3f07931.jpg"
+  },
+  "fall-of-berlin": {
+    "cover": 5,
+    "frames": [
+      {
+        "src": "/img/scenes/fall-of-berlin-0-1280-6795de98.webp",
+        "sm": "/img/scenes/fall-of-berlin-0-640-f38c2400.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-1-1280-19c29373.webp",
+        "sm": "/img/scenes/fall-of-berlin-1-640-a2578959.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-2-1280-37983b96.webp",
+        "sm": "/img/scenes/fall-of-berlin-2-640-bf342aad.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-3-1280-2d3c9b21.webp",
+        "sm": "/img/scenes/fall-of-berlin-3-640-68ebb261.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-4-1280-9e574140.webp",
+        "sm": "/img/scenes/fall-of-berlin-4-640-793056d0.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-5-1280-deee75d6.webp",
+        "sm": "/img/scenes/fall-of-berlin-5-640-c05a3d70.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-6-1280-e913e274.webp",
+        "sm": "/img/scenes/fall-of-berlin-6-640-51efa3c1.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-7-1280-7ce501e8.webp",
+        "sm": "/img/scenes/fall-of-berlin-7-640-15cf8dc3.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-8-1280-d066acce.webp",
+        "sm": "/img/scenes/fall-of-berlin-8-640-aec1abab.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-9-1280-a0439821.webp",
+        "sm": "/img/scenes/fall-of-berlin-9-640-be2e9d29.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-10-1280-f0882836.webp",
+        "sm": "/img/scenes/fall-of-berlin-10-640-a4ff6c12.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-11-1280-5c7700d8.webp",
+        "sm": "/img/scenes/fall-of-berlin-11-640-324f13d4.webp"
+      },
+      {
+        "src": "/img/scenes/fall-of-berlin-12-1280-a6c60f20.webp",
+        "sm": "/img/scenes/fall-of-berlin-12-640-812ac750.webp"
+      }
+    ],
+    "social": "/img/social/fall-of-berlin-6a54031b.jpg"
   }
 }

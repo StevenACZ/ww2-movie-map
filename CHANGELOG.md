@@ -17,8 +17,11 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Added the Battle of Britain to the 3D events: September 15, 1940 in 67 seconds and twelve shots, with its own sound.
 - Added the bridge at Remagen to the 3D events: March 7, 1945 in 62 seconds and eighteen shots, with its own sound and music.
 - Added a director mode to the 3D events: a timeline with a mark and a name for each shot, 5 second and frame steps, four speeds, and a free camera that turns around the subject and goes back to the scene with one button.
+- Added the Battle of Kursk to the 3D events: the tanks at Prokhorovka on July 12, 1943, in 72 seconds and thirteen shots, with its own sound and music.
+- Added Iwo Jima to the 3D events: February 19 to March 4, 1945 in 75 seconds and thirteen shots, with its own sound and music.
+- Added the fall of Berlin to the 3D events: April 16 to May 2, 1945 in 73 seconds and thirteen shots, with its own sound and music.
 - Added a class mode: full screen, texts on or off, controls that hide on their own, and links that open a scene at an exact second (`?event=midway&t=33`).
-- Added music to twelve 3D events, with its own volume and credits.
+- Added music to fifteen 3D events, with its own volume and credits.
 - Added a page per 3D event (`/events/{id}`) with frames of the scene, a minute-by-minute account, sources, films, and nearby places, plus a gallery at `/events`.
 - Added a strip of 3D events with moving previews to the globe, marks on the timeline dock, and links from films, places, eras, and the timeline.
 - Added Curiosities, a page with the short videos of the channel. Covers are hosted on the site and YouTube opens only on click.
@@ -27,6 +30,9 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Added a real `lastmod` for every page of the sitemap (`bun run lastmod`).
 - Added questions and answers to `/events`, visible on the page and shared with its structured data and `llms.txt`.
 - Added a social image per event, cut from its scene, and structured data that describes each scene as a free learning resource.
+- Added the credits of the terrain in the 3D events to About, both READMEs, and `public/geo/CREDITS-terrain.md`: U.S. Geological Survey, Copernicus, NOAA, and OpenStreetMap.
+- Added a privacy page in English and Spanish: what the browser keeps, how visits are counted, YouTube, and ads.
+- Added room for one labeled Google AdSense ad on film, event, era, and place pages, never on the globe or in the 3D events. It stays off, with no request to Google, until the publisher id is set.
 - Added arrows to the event and curiosity rows, and a menu on the timeline dock for events whose dates sit too close.
 
 ### Changed

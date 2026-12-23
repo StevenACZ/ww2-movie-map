@@ -206,6 +206,53 @@ export const SCORES: Partial<Record<string, Score>> = {
       [34.7, 0],
     ],
   },
+  "battle-of-kursk": {
+    file: "mu-kursk",
+    title: "At Launch",
+    isrc: "USUAN1100539",
+    gain: 0.2,
+    at: 9.8,
+    level: [
+      [9.8, 0],
+      [10.7, 1.5],
+      [14.6, 1.5],
+      [15.4, 1.1],
+      [19.6, 1.1],
+      [20.2, 1.6],
+      [22.8, 1.4],
+      [24.6, 0],
+    ],
+  },
+  "iwo-jima": {
+    file: "mu-iwo",
+    title: "Lost Time",
+    isrc: "USUAN1500032",
+    gain: 0.17,
+    at: 45.6,
+    level: [
+      [45.6, 0],
+      [47, 0.8],
+      [49.6, 0.8],
+      [50.8, 1],
+      [55, 1],
+      [58.8, 1.25],
+      [61.4, 1],
+      [63, 0],
+    ],
+  },
+  "fall-of-berlin": {
+    file: "mu-fall-of-berlin",
+    title: "Sad Trio",
+    isrc: "USUAN1100089",
+    gain: 0.09,
+    at: 50.3,
+    level: [
+      [50.3, 0],
+      [50.6, 1],
+      [70.5, 1],
+      [72.6, 0],
+    ],
+  },
 };
 
 export const MUSIC_REST = 0.6;

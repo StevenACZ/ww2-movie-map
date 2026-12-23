@@ -153,6 +153,7 @@ note(
   latest([films, events, scenes, shorts, fileDay("app/pages/index.vue")])
 );
 note("/about", fileDay("app/pages/about.vue"));
+note("/privacy", fileDay("app/pages/privacy.vue"));
 
 const sorted = Object.fromEntries(
   Object.entries(days)

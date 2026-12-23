@@ -1,0 +1,60 @@
+{
+  "ads": {
+    "label": "Anuncios"
+  },
+  "privacyPage": {
+    "h1": "Privacidad",
+    "title": "Privacidad y cookies",
+    "description": "Qué guarda WW2 Film Map en tu navegador, cómo se cuentan las visitas, qué hacen YouTube y Google AdSense y cómo desactivar los anuncios personalizados.",
+    "intro": "Esta web no tiene cuentas ni formularios, y nunca te pide tu nombre ni tu correo. Aquí está lo que se guarda y quién más participa.",
+    "browser": {
+      "title": "Qué guarda tu navegador",
+      "text": "Estos datos solo recuerdan cómo dejaste la web. El idioma es una cookie, así que tu navegador la envía a esta web en cada visita; dura un año. Lo demás se queda en tu dispositivo. Puedes borrarlo todo en los ajustes de tu navegador.",
+      "items": {
+        "ww2_locale": "Tu idioma",
+        "ww2_region": "El país que elegiste para saber dónde ver cada título",
+        "ww2_sound": "Si el sonido está activado",
+        "ww2:side": "Si el panel lateral del mapa está abierto",
+        "ww2:director": "Volumen y textos de los eventos en 3D",
+        "ww2_ad_consent": "Que te corresponde el aviso de permiso para anuncios",
+        "vue-router:scroll": "Por dónde ibas en cada página, hasta que cierras la pestaña"
+      }
+    },
+    "visits": {
+      "title": "Cómo se cuentan las visitas",
+      "text": "El servidor de esta web y Cloudflare, la red que la entrega, registran datos técnicos de cada visita: dirección IP, página, navegador y país. Cloudflare Web Analytics suma páginas vistas y tiempos de carga sin usar cookies.",
+      "link": "Política de privacidad de Cloudflare"
+    },
+    "video": {
+      "title": "Videos y enlaces",
+      "text": "Los videos se cargan de YouTube solo cuando abres uno, en su modo de privacidad mejorada. Desde ese momento YouTube recibe tu dirección IP y puede guardar datos en tu navegador. Las páginas también abren una conexión con el servidor de imágenes de The Movie Database. Los enlaces a plataformas, tiendas y Wikipedia llevan a webs con sus propias reglas.",
+      "link": "Política de privacidad de Google"
+    },
+    "ads": {
+      "title": "Anuncios",
+      "intro": "Algunas páginas pueden mostrar un anuncio de Google AdSense, siempre bajo el rótulo “Anuncios”. El globo y sus escenas en 3D nunca lo muestran.",
+      "vendors": "Otros proveedores, incluido Google, usan cookies para mostrar anuncios según tus visitas anteriores a esta web o a otras.",
+      "partners": "Las cookies de publicidad permiten que Google y sus socios te muestren anuncios según tu visita a esta web y a otros sitios de internet.",
+      "optOut": "Puedes desactivar los anuncios personalizados en la configuración de anuncios de Google, y los de otros proveedores en aboutads.info o, en Europa, en youronlinechoices.eu. Seguirás viendo anuncios, pero no según tus intereses.",
+      "links": {
+        "settings": "Configuración de anuncios de Google",
+        "aboutads": "aboutads.info",
+        "eu": "youronlinechoices.eu",
+        "partner": "Cómo usa Google los datos de webs como esta",
+        "vendorList": "Proveedores de anuncios que trabajan con Google"
+      }
+    },
+    "consent": {
+      "title": "Tu decisión en Europa",
+      "text": "En el Espacio Económico Europeo, el Reino Unido y Suiza, un aviso de Google te pide permiso antes de que los anuncios usen cookies o datos personales. Puedes cambiar tu respuesta cuando quieras, tan fácil como la diste.",
+      "button": "Cambiar mi permiso de anuncios",
+      "failed": "No se pudo abrir el aviso. Puede que un bloqueador de anuncios lo impida.",
+      "footer": "Permiso de anuncios"
+    },
+    "contact": {
+      "title": "Preguntas",
+      "text": "Escribe en el repositorio público del proyecto en GitHub. Cualquiera puede leer lo que se publica ahí, así que no incluyas datos personales.",
+      "link": "Preguntar en GitHub"
+    }
+  }
+}

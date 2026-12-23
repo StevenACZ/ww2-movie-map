@@ -61,6 +61,8 @@
       </ul>
     </section>
 
+    <AdSlot place="era" :text="ownText" />
+
     <ShortRail :shorts="shorts" />
 
     <section class="others container" :aria-labelledby="othersId">
@@ -122,6 +124,11 @@ const all = computed(() => data.value?.titles ?? []);
 const titles = computed(() => all.value.filter((title) => title.era === era));
 const gold = computed(() => titles.value.filter((title) => title.gold));
 const others = ERAS.filter((other) => other !== era);
+const ownText = computed(() => [
+  t(`era_page.${era}.intro`),
+  ...scenes.value.map((scene) => scene.teaser),
+  ...(detail.value?.guide.map((pick) => pick.why) ?? []),
+]);
 
 function countFor(other: Era) {
   return all.value.filter((title) => title.era === other).length;

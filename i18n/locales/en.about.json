@@ -17,6 +17,8 @@
     "credits": {
       "eyebrow": "Dossier",
       "borders": "Historical borders",
+      "terrain": "Terrain of the 3D events",
+      "landscape": "Rivers, woods, and towns in the 3D events",
       "wiki": "History, places, filming locations and posters",
       "fonts": "Typefaces",
       "three": "3D globe engine",
@@ -25,7 +27,7 @@
       "flags": "Historical flags",
       "flagsNote": "Flags as flown on each date, from Wikimedia Commons; authors and licenses in /flags/CREDITS.md.",
       "music": "Scene music",
-      "musicNote": "“Heartbreaking”, “Dark Times”, “Crypto”, “Industrial Cinematic” and “At Launch” by Kevin MacLeod (incompetech.com). Excerpts trimmed, faded and level-adjusted; “Crypto” and “Industrial Cinematic” also filtered. Details in /audio/CREDITS.md.",
+      "musicNote": "“Heartbreaking”, “Dark Times”, “Crypto”, “Industrial Cinematic”, “At Launch”, “Lost Time” and “Sad Trio” by Kevin MacLeod (incompetech.com). Excerpts trimmed, faded and level-adjusted; “Crypto” and “Industrial Cinematic” also filtered. Details in /audio/CREDITS.md.",
       "wikiNote": "Posters belong to their studios and come from the Wikipedia article of each title.",
       "apple": "Rental and purchase prices",
       "appleNote": "Read from the Apple TV store of each country. They can change.",

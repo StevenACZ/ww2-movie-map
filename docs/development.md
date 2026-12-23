@@ -40,14 +40,18 @@ bun scripts/tmdb/sync.ts
 ## Project Structure
 
 - `app/globe/`: three.js globe engine.
-- `app/pages/`: globe, 3D events (`/events` and `/events/{id}`), curiosities (`/curiosities`), collection, era, title, place, timeline, and about pages.
+- `app/pages/`: globe, 3D events (`/events` and `/events/{id}`), curiosities (`/curiosities`), collection, era, title, place, timeline, about, and privacy pages.
 - `app/components/`: page areas and shared UI.
 - `server/`: build-time dataset and prerendered JSON payloads.
-- `shared/`: scene, date, and last-modified helpers used by the app, the server, and the scripts.
+- `shared/`: scene, date, ad, and last-modified helpers used by the app, the server, and the scripts.
 - `data/`: titles, events, operations, places, short videos, questions and answers, where to watch and where it was filmed, guides, and TMDB metadata.
-- `public/geo/`: historical border files and their license.
+- `public/geo/`: historical border files, their license, and the terrain credits.
 - `scripts/`: data and SEO checks, Wikipedia lookup, border builder, TMDB sync, and event image, flag, poster, and social card builders.
 - `i18n/locales/`: English and Spanish strings.
+
+## Ads
+
+Ads are off until `shared/ads.ts` has an AdSense publisher id and the id of at least one display unit. To see the slots, use Google's sample publisher `ca-pub-3940256099942544`, any ten digits per slot, and `test: true`; `bun run check:seo` rejects `test: true` so it never ships.
 
 ## Deployment
 
