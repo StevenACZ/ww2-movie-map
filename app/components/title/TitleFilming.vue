@@ -15,7 +15,7 @@
             <image
               v-for="shift in [-360, 0, 360]"
               :key="shift"
-              href="/img/globe/coast-1938.svg"
+              href="/img/globe/coast-1938-20261223.svg"
               :x="shift - 180"
               y="-90"
               width="360"
