@@ -411,6 +411,112 @@
             "text": "The broken tower still stands beside the new church. It was kept as a memorial against war."
           }
         ]
+      },
+      "battle-of-britain": {
+        "title": "Battle of Britain",
+        "place": "London, United Kingdom",
+        "teaser": "On 15 September 1940, fighter pilots climb to meet the bombers heading for London.",
+        "beats": [
+          {
+            "time": "15 September 1940, Dover",
+            "text": "Radar stations on the coast see large formations heading for England."
+          },
+          {
+            "time": "The map at Uxbridge",
+            "text": "In the RAF control room, women plotters follow the raid on a large map. Winston Churchill is visiting that day."
+          },
+          {
+            "time": "Hendon, north London",
+            "text": "The order reaches 504 Squadron. The pilots run to their Hurricanes."
+          },
+          {
+            "time": "11:23",
+            "text": "The squadron is in the air. Others have been taking off since 11:05."
+          },
+          {
+            "time": "Above the clouds",
+            "text": "About 25 Dornier bombers are heading for London, with some 120 fighters to protect them."
+          },
+          {
+            "time": "The attack",
+            "text": "British fighters go after the formation all the way to the city."
+          },
+          {
+            "time": "Head-on",
+            "text": "Some Hurricanes fly straight at the bombers. Six of the 25 Dorniers will not return."
+          },
+          {
+            "time": "The escort",
+            "text": "The German fighters have spent their fuel on the way. As London comes into view, they start to turn back."
+          },
+          {
+            "time": "London, around noon",
+            "text": "White trails fill the sky. In the streets, people look up."
+          },
+          {
+            "time": "Over Victoria station",
+            "text": "Out of ammunition, Sergeant Ray Holmes rams a Dornier with his Hurricane. The bomber falls in front of the station and Holmes comes down by parachute."
+          },
+          {
+            "time": "That evening",
+            "text": "Not every pilot comes back. Two days later, Hitler postpones the invasion."
+          },
+          {
+            "time": "Capel-le-Ferne today",
+            "text": "On the cliffs near Dover, a seated airman looks out over the Channel. Nearly 3,000 airmen fought in the battle."
+          }
+        ]
+      },
+      "remagen": {
+        "title": "The bridge at Remagen",
+        "place": "Remagen, on the Rhine",
+        "teaser": "American scouts reach the Rhine and find a bridge that is still standing.",
+        "beats": [
+          {
+            "time": "7 March 1945, around 1 p.m.",
+            "text": "American scouts reach the Rhine and see a bridge still standing, full of retreating German troops."
+          },
+          {
+            "time": "In the tunnel, on the far bank",
+            "text": "Captain Karl Friesenhahn turns the key to blow up the bridge. He tries again. Nothing happens."
+          },
+          {
+            "time": "The west bank",
+            "text": "New Pershing tanks fire across the river. Their white phosphorus shells cover the German side in smoke."
+          },
+          {
+            "time": "By hand",
+            "text": "A German volunteer runs out under fire and lights the emergency charge himself."
+          },
+          {
+            "time": "The explosion",
+            "text": "Timbers fly and the bridge lifts. When the smoke clears, both sides see the same thing: it is still standing."
+          },
+          {
+            "time": "The dash",
+            "text": "Men of the 9th Armored Division run across, from girder to girder, while machine guns fire from the far towers."
+          },
+          {
+            "time": "Under the deck",
+            "text": "Engineers cut every cable they find. They shoot the thick ones apart."
+          },
+          {
+            "time": "The far bank",
+            "text": "Sergeant Alexander Drabik is the first American soldier across. Lieutenant Karl Timmermann is the first officer."
+          },
+          {
+            "time": "Around midnight",
+            "text": "With the holes patched in a hurry, nine Sherman tanks cross at night."
+          },
+          {
+            "time": "17 March 1945",
+            "text": "Ten days later, the damaged bridge collapses while engineers are repairing it, and 28 of them die. By then, the army is already crossing on other bridges."
+          },
+          {
+            "time": "Today",
+            "text": "The bridge was never rebuilt. The towers on the west bank hold a peace museum."
+          }
+        ]
       }
     }
   }

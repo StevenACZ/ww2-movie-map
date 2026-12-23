@@ -58,6 +58,7 @@ const player = shallowRef<SetPiecePlayer | null>(null);
 const bus: DirectorBus = { frame: null, tap: null };
 let wanted: { id: SetPieceId; options: StartOptions } | null = null;
 let loading = false;
+let opener: Element | null = null;
 
 watchSound(sound.enabled, (enabled) => player.value?.setSound(enabled));
 
@@ -79,12 +80,24 @@ const hooks: PlayerHooks = {
     active.value = null;
     playing.value = false;
     emit("end");
+    void nextTick(() => giveBack());
   },
 };
+
+function giveBack(tries = 24) {
+  const now = document.activeElement;
+  if (active.value || !(opener instanceof HTMLElement) || !opener.isConnected)
+    return;
+  if (now && now !== document.body && now !== opener) return;
+  opener.focus({ preventScroll: true });
+  if (document.activeElement !== opener && tries > 0)
+    setTimeout(() => giveBack(tries - 1), 50);
+}
 
 async function watch(id: SetPieceId, options: StartOptions = {}) {
   const context = props.context();
   if (!context || !isPlayable(id)) return;
+  if (!active.value) opener = document.activeElement;
   wanted = { id, options };
   if (loading) return;
   loading = true;

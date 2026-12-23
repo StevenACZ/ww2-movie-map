@@ -9,5 +9,26 @@
     "theaters": "Theaters of war",
     "tags": "Themes",
     "official": "Official site"
+  },
+  "filming": {
+    "title": "Where it was filmed",
+    "intro": "The real shooting locations, which are not always where the story happens.",
+    "animated": "It is animated, so nothing was filmed on location.",
+    "here": "Where it was filmed",
+    "story": "Where it happens",
+    "near": "Filmed close to where it really happened",
+    "exact": "Two or more sources agree",
+    "one": "From a single source",
+    "source": "Source: {name}",
+    "map": "Open the map"
+  },
+  "guide": {
+    "title": "Where to start",
+    "start": "Start here",
+    "faithful": "True to the facts",
+    "awarded": "Award winner",
+    "other-side": "Another angle",
+    "documentary": "Documentary",
+    "first": "Start with {title}"
   }
 }

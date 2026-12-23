@@ -13,6 +13,7 @@
     "typecheck": "nuxt typecheck",
     "check:data": "bun scripts/data/validate.ts && bun scripts/checks/fronts.ts",
     "check:seo": "bun scripts/checks/seo.ts",
+    "watch": "bun scripts/watch/sync.ts",
     "posters": "bun scripts/images/posters.ts",
     "flags": "bun scripts/images/flags.ts",
     "lastmod": "bun scripts/seo/lastmod.ts",

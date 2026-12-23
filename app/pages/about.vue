@@ -153,26 +153,32 @@ const stats = computed(() => [
 
 const credits = computed(() => [
   {
-    name: "TMDB",
-    role: t("aboutPage.credits.tmdb"),
-    url: "https://www.themoviedb.org",
-    note: t("about.tmdbNotice"),
+    name: "Wikipedia, Wikidata",
+    role: t("aboutPage.credits.wiki"),
+    note: t("aboutPage.credits.wikiNote"),
+    license: "CC BY-SA",
   },
   {
-    name: "JustWatch",
-    role: t("aboutPage.credits.justwatch"),
-    url: "https://www.justwatch.com",
+    name: "Apple TV",
+    role: t("aboutPage.credits.apple"),
+    url: "https://tv.apple.com",
+    note: t("aboutPage.credits.appleNote"),
+  },
+  {
+    name: "YouTube, Netflix, HBO Max",
+    role: t("aboutPage.credits.platforms"),
+    note: t("aboutPage.credits.platformsNote"),
+  },
+  {
+    name: "The Criterion Collection",
+    role: t("aboutPage.credits.discs"),
+    url: "https://www.criterion.com",
   },
   {
     name: "historical-basemaps",
     role: t("aboutPage.credits.borders"),
     url: "https://github.com/aourednik/historical-basemaps",
     license: "GPL-3.0",
-  },
-  {
-    name: "Wikipedia, Wikidata",
-    role: t("aboutPage.credits.wiki"),
-    license: "CC BY-SA",
   },
   {
     name: "Big Shoulders, Inter, JetBrains Mono",

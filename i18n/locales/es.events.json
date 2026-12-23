@@ -58,7 +58,9 @@
       "nagasaki": "Nagasaki",
       "stalingrad": "Stalingrado",
       "bombing-of-berlin": "Bombardeo de Berlín",
-      "trinity": "Prueba Trinity"
+      "trinity": "Prueba Trinity",
+      "battle-of-britain": "Batalla de Inglaterra",
+      "remagen": "Puente de Remagen"
     },
     "see": {
       "messines": "En la escena, unos hombres excavan y cargan un túnel bajo la cresta, las minas estallan una tras otra, avanzan soldados y tanques, y hoy el cráter es una laguna en calma.",
@@ -70,7 +72,9 @@
       "nagasaki": "En la escena, la catedral de Urakami se alza en el valle, el Bockscar lanza la bomba, la nube sube sobre las colinas y una campana cuelga entre las ruinas.",
       "stalingrad": "En la escena, la ciudad arde, los soldados cruzan el Volga en botes, los cohetes y los tanques atacan en la nieve y una columna de prisioneros se aleja de las ruinas.",
       "bombing-of-berlin": "En la escena, los bombarderos vuelan sobre las nubes, la gente llena un refugio, arden una calle y su iglesia, y entre las ruinas una mujer escribe con tiza en un muro.",
-      "trinity": "En la escena, la bomba sube a una torre de acero, caen rayos a su alrededor, un destello ilumina todo el desierto, la nube crece y un tanque cruza el vidrio verde."
+      "trinity": "En la escena, la bomba sube a una torre de acero, caen rayos a su alrededor, un destello ilumina todo el desierto, la nube crece y un tanque cruza el vidrio verde.",
+      "battle-of-britain": "En la escena, las operadoras siguen el ataque en un mapa, los pilotos corren a sus Hurricane, los cazas atacan sobre las nubes y los londinenses miran las estelas. La escena adelanta dos derribos: en realidad, los bombarderos llegaron a Londres sin perder ningún avión, y los que cayeron lo hicieron allí o en el camino de vuelta.",
+      "remagen": "En la escena, una mano gira la llave y no pasa nada. Una carga estalla bajo el puente, los soldados cruzan corriendo, siguen los tanques y el arco cae al Rin."
     }
   },
   "shorts": {

@@ -20,6 +20,8 @@ export default defineEventHandler((event) => {
   const history = new Map(allEvents("en").map((item) => [item.id, item]));
   const { answers } = answersFor("en");
   const places = allPlaces("en");
+  const platforms = watchIndex().titles;
+  const free = titles.filter(({ id }) => platforms[id]?.free === "*");
   const dubbed = shorts.filter(({ dubs }) => dubs?.includes("en")).length;
   const films = titles.filter(({ kind }) => kind === "film").length;
   const inEra = (era: string) => titles.filter((t) => t.era === era).length;
@@ -110,6 +112,22 @@ ${titles
 
 The other ${titles.filter(({ gold }) => !gold).length} titles are listed at ${url("/films/")}
 
+## Where to watch the films
+
+Each film page starts with where to watch it in Peru, Mexico, Spain, Argentina,
+Colombia, Chile, and the United States: free, with a subscription, to rent, or
+to buy, with the local price and the date it was checked. A film without a
+confirmed option says so. ${url("/films/")} filters by platform: add
+?watch=free, ?watch=netflix, or ?watch=rent.
+
+Free and legal, from official channels, in every country:
+
+${free
+  .map(
+    ({ id, title, year }) => `- [${title} (${year})](${url(`/films/${id}/`)})`
+  )
+  .join("\n")}
+
 ## Places with the most films
 
 ${places
@@ -141,7 +159,7 @@ ${inSpanish
 ## Data
 
 - ${titles.length} titles: ${films} films and ${titles.length - films} series; ${inEra("ww1")} set in WW1, ${inEra("interwar")} in the interwar years, and ${inEra("ww2")} in WW2.
-- For each title: synopsis and historical context in both languages, directors, countries, languages, a journey of story locations with coordinates, and TMDB, IMDb, Wikidata, and Wikipedia links.
+- For each title: synopsis and historical context in both languages, directors, countries, languages, a journey of story locations with coordinates, where it was filmed when known, where to watch it, and TMDB, IMDb, Wikidata, and Wikipedia links.
 - ${eventsFile.events.length} historical events from 1914 to 1945, animated military operations and front lines, and historical borders for 1914, 1920, 1930, 1938, and 1945.
 - The 3D scenes are reconstructions: scale and time are compressed.
 - Source code: https://github.com/StevenACZ/ww2-movie-map
@@ -149,9 +167,10 @@ ${inSpanish
 
 ## Credits
 
-This product uses the TMDB API but is not endorsed or certified by TMDB.
-Watch provider data by JustWatch. Historical borders from historical-basemaps
-(GPL-3.0). Historical context from Wikipedia and Wikidata (CC BY-SA).
+Historical context, film posters, and most filming locations from Wikipedia and
+Wikidata (CC BY-SA; posters belong to their studios). Prices from Apple TV; the
+other places to watch checked on the official page of each title. Historical
+borders from historical-basemaps (GPL-3.0).
 
 Public search engines and AI assistants may crawl, index, summarize, and cite
 this site and its linked public GitHub resources.

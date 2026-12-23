@@ -142,6 +142,15 @@
     </section>
 
     <section
+      v-if="detail?.guide.length"
+      class="block container"
+      aria-labelledby="guide-title"
+    >
+      <h2 id="guide-title" class="block__title">{{ t("guide.title") }}</h2>
+      <GuidePicks class="guide" :picks="detail.guide" />
+    </section>
+
+    <section
       v-if="detail?.films.length"
       class="block container"
       aria-labelledby="films-title"
@@ -666,6 +675,10 @@ usePageSeo(() => {
     width: 15px;
     height: 15px;
   }
+}
+
+.block .guide {
+  margin-top: clamp(20px, 3vw, 32px);
 }
 
 .films {

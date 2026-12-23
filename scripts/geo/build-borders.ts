@@ -1,5 +1,6 @@
 // Usage: bun scripts/geo/build-borders.ts           (regenerate public/geo + data/geo)
 //        bun scripts/geo/build-borders.ts --check   (validate the committed outputs)
+//        bun scripts/geo/build-borders.ts --redraw  (apply REDRAWN to the committed outputs)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
@@ -13,6 +14,7 @@ import {
   LICENSE_URL,
   NAME_TO_ID,
   PART_SPLITS,
+  REDRAWN,
   SOURCE_URL,
   YEARS,
   YEAR_NAME_TO_ID,
@@ -367,8 +369,10 @@ function buildYear(year: Year) {
       "force",
     ])
   );
-  const topo = readFileSync(topoPath, "utf8");
-  writeFileSync(join(GEO_OUT, `borders-${year}.json`), topo);
+  writeFileSync(
+    join(GEO_OUT, `borders-${year}.json`),
+    JSON.stringify(redraw(readJson<Topology>(topoPath)))
+  );
   return {
     year,
     interval: chosen,
@@ -438,9 +442,9 @@ type Topology = {
   >;
 };
 
-function decodeTopology(topo: Topology): Map<string, Polygon[]> {
+function decodeArcs(topo: Topology): Ring[] {
   const t = topo.transform;
-  const arcs = topo.arcs.map((arc) => {
+  return topo.arcs.map((arc) => {
     let x = 0;
     let y = 0;
     return arc.map(([dx, dy]) => {
@@ -450,6 +454,46 @@ function decodeTopology(topo: Topology): Map<string, Polygon[]> {
       return [x * t.scale[0] + t.translate[0], y * t.scale[1] + t.translate[1]];
     });
   });
+}
+
+/** Swaps the polygons inside each REDRAWN box for its own islands. */
+function redraw(topo: Topology): Topology {
+  const { scale, translate } = topo.transform!;
+  const arcs = decodeArcs(topo);
+  for (const { id, box, islands } of REDRAWN) {
+    const country = topo.objects.countries!.geometries.find(
+      (g) => g.properties?.id === id
+    );
+    if (country?.type !== "MultiPolygon")
+      throw new Error(`no islands of ${id} to redraw`);
+    const free: number[] = [];
+    country.arcs = country.arcs.filter((polygon: number[][]) => {
+      const refs = polygon.flat().map((ref) => (ref < 0 ? ~ref : ref));
+      if (!inBox(ringCenter(refs.flatMap((ref) => arcs[ref]!)), box))
+        return true;
+      free.push(...refs);
+      return false;
+    });
+    for (const island of islands) {
+      const index = free.shift() ?? topo.arcs.length;
+      let from = [0, 0];
+      topo.arcs[index] = island.map((point) => {
+        const to = point.map((v, i) =>
+          Math.round((v - translate[i]!) / scale[i]!)
+        );
+        const step = to.map((v, i) => v - from[i]!);
+        from = to;
+        return step;
+      });
+      country.arcs.push([[index]]);
+    }
+    if (free.length) throw new Error(`${id}: ${free.length} arcs left over`);
+  }
+  return topo;
+}
+
+function decodeTopology(topo: Topology): Map<string, Polygon[]> {
+  const arcs = decodeArcs(topo);
   const ring = (refs: number[]): Ring =>
     refs.flatMap((ref, i) => {
       const arc = ref < 0 ? [...arcs[~ref]!].reverse() : arcs[ref]!;
@@ -601,6 +645,14 @@ if (process.argv.includes("--check")) {
   for (const e of errors) console.error(`error: ${e}`);
   if (errors.length) process.exit(1);
   console.log(`geo check ok\n\n${spotTable()}`);
+} else if (process.argv.includes("--redraw")) {
+  for (const year of YEARS) {
+    const path = join(GEO_OUT, `borders-${year}.json`);
+    writeFileSync(path, JSON.stringify(redraw(readJson<Topology>(path))));
+  }
+  const errors = check();
+  for (const e of errors) console.error(`error: ${e}`);
+  if (errors.length) process.exit(1);
 } else {
   await build();
   const errors = check();

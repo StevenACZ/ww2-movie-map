@@ -55,7 +55,9 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 - `data/events.json`: historical events. `data/places.json`: place descriptions.
 - `data/operations/{europe,world}.json`: animated units and front-line snapshots.
 - `data/geo/countries.json` and `public/geo/borders-{1914,1920,1930,1938,1945}.json`: country metadata and historical borders.
-- `data/tmdb.json` and `public/data/watch/{id}.json`: written only by `scripts/tmdb/sync.ts`; never edit by hand.
+- `data/tmdb.json` and `public/data/watch/{id}.json`: written only by `scripts/tmdb/sync.ts`; never edit by hand. Empty until a TMDB key exists; `bun run watch` reads the second one.
+- `data/watch.json`: where to watch each title, by country; written only by `bun run watch` (`scripts/watch/sync.ts`) from `data/watch-sources.json`, the only part edited by hand. The script always exits 0 and keeps the previous data of a source that fails.
+- `data/filming.json`: where each title was filmed, apart from the journey, which is where the story happens. `data/guides.json`: what to watch first, by era and by event.
 - `data/posters.json` and `public/img/posters/{,sm/}{id}.webp`: written only by `bun run posters` (Wikipedia infobox posters, 342x513 and 92x138); they take precedence over TMDB poster paths.
 
 Invariants:
@@ -63,8 +65,11 @@ Invariants:
 - Title `id` is kebab-case `slug-year` and the year matches the release year.
 - Every title journey has exactly one `primary` stop.
 - `bun scripts/data/validate.ts` must pass (errors fail; warnings are reviewed).
-- Borders derive from historical-basemaps (GPL-3.0). Keep `public/geo/LICENSE-historical-basemaps.txt` and the About credit; rebuild only with `scripts/geo/build-borders.ts`. After a rebuild run `scripts/geo/build-locator.ts`, which draws `public/img/globe/coast-1938.svg` for `PlaceLocator`.
-- Any page showing TMDB data keeps the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." and credits JustWatch for watch providers.
+- Borders derive from historical-basemaps (GPL-3.0). Keep `public/geo/LICENSE-historical-basemaps.txt` and the About credit; rebuild only with `scripts/geo/build-borders.ts`. `REDRAWN` (`scripts/geo/sources.ts`) replaces islands the source draws displaced, from Natural Earth (public domain); `--redraw` applies it to the committed files without the source, whose current names no longer match. After a rebuild run `scripts/geo/build-locator.ts`, which draws `public/img/globe/coast-1938.svg` for `PlaceLocator`.
+- Credit only the sources in use: Wikipedia and Wikidata, Apple TV, and the official page of each title. If TMDB data ever ships, add its logo, the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." and JustWatch for its providers.
+- A title without an offer in a country is "not confirmed", never "not available". Say "only on disc" only if `sources.tmdb.ok` is true in `data/watch.json`.
+- The country comes from `useRegion()` alone (saved choice, time zone, then Peru in Spanish and the United States in English). Price, link, text, and picker read it; never derive a country elsewhere.
+- Offers change on every deploy: never write their counts in `data/answers.json`, the READMEs, or this file.
 - A place page exists only for places referenced by two or more titles; links to other places break static generation.
 - A region page (`/places/normandy`) is an entry of `data/places.json` with `includes`: the listed places count as stops of the region in the dataset, the atlas, and the globe filter.
 - A place whose name needs an article inside a sentence carries `inName` ("the River Kwai", "el río Kwai"), and `preposition` when English does not say "in".
@@ -78,6 +83,7 @@ bun run format
 bun run verify
 bun scripts/data/validate.ts
 bun scripts/geo/build-borders.ts --check
+bun run watch
 bun scripts/tmdb/sync.ts
 bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 ```
@@ -140,8 +146,8 @@ For SEO work, inspect the generated `dist/public` output for JSON-LD, canonical 
 
 ## Deploy
 
-- Push to `main` triggers GitHub Actions on the self-hosted runner: install, optional TMDB refresh, checks, `generate`, then rsync of `dist/public` to production.
-- A daily schedule rebuilds with fresh TMDB data; the refresh step runs only when the `TMDB_API_KEY` secret exists and never blocks the deploy.
+- Push to `main` triggers GitHub Actions on the self-hosted runner: install, optional TMDB refresh, `bun run watch`, checks, `generate`, then rsync of `dist/public` to production.
+- A daily schedule rebuilds with fresh prices and offers; neither refresh step blocks the deploy, and the TMDB one runs only when the `TMDB_API_KEY` secret exists.
 - A failing dependency audit blocks push and manual deploys. On the daily schedule it deploys anyway, warns, and opens or updates one issue titled "Dependency audit failing on scheduled deploys"; that issue is the signal to patch the dependencies.
 - The workflow deploys only when its SSH configuration is present and validates the live site, `robots.txt`, and sitemap after rsync.
 - After pushing, verify the Actions run and the production URL.

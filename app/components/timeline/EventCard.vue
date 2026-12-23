@@ -324,6 +324,12 @@
           {{ t("timeline.readMore") }}<Icon name="external" />
           <span class="visually-hidden">{{ t("common.external") }}</span>
         </a>
+        <p v-if="starter" class="ev__start">
+          <NuxtLinkLocale :to="`/films/${starter.id}`">
+            <Icon name="film" />{{ t("guide.first", { title: starter.title }) }}
+          </NuxtLinkLocale>
+          {{ starter.why }}
+        </p>
         <div v-if="films.length" class="ev__films">
           <p class="ev__films-label eyebrow">
             {{ t("timeline.filmsOfThisTime") }}
@@ -357,7 +363,7 @@
 <script setup lang="ts">
 import images from "~~/data/event-images.json";
 import type { EventCategory } from "~~/types/data";
-import type { EventCard, TitleCard } from "~~/types/view";
+import type { EventCard, EventStarter, TitleCard } from "~~/types/view";
 
 type EventImage = {
   src: string;
@@ -373,6 +379,7 @@ type EventImage = {
 const props = defineProps<{
   event: EventCard;
   films: TitleCard[];
+  starter?: EventStarter;
   side: "left" | "right";
   rank: number;
   first: boolean;
@@ -1022,6 +1029,33 @@ watch(
   }
 }
 
+.ev__start {
+  margin-top: 16px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: var(--muted);
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    @include tap;
+    font-weight: 600;
+    color: var(--gold-2);
+    transition: color 0.2s $ease-out;
+
+    &:hover {
+      color: var(--paper);
+    }
+  }
+
+  svg {
+    flex: none;
+    width: 16px;
+    height: 16px;
+  }
+}
+
 .ev__films {
   margin-top: 20px;
   padding-top: 16px;
@@ -1099,6 +1133,7 @@ watch(
     }
 
     > .links,
+    > .ev__start,
     > .ev__films {
       flex: 1 0 100%;
     }

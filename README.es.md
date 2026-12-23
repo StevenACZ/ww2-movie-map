@@ -42,8 +42,8 @@ Después abre `http://localhost:3000`. Es un sitio estático hecho con Nuxt 4, V
 
 ## Datos y créditos
 
-- **[TMDB](https://www.themoviedb.org/):** calificaciones y metadatos. Este producto usa la API de TMDB, pero TMDB no lo respalda ni lo certifica.
-- **[JustWatch](https://www.justwatch.com/):** dónde ver cada título, a través de TMDB.
+- **[Apple TV](https://tv.apple.com/):** precios de alquiler y compra, leídos en la tienda de cada país.
+- **YouTube, Netflix, HBO Max, Wikimedia Commons y The Criterion Collection:** las demás opciones para verlas, comprobadas en la página oficial de cada título.
 - **[historical-basemaps](https://github.com/aourednik/historical-basemaps):** fronteras históricas, con licencia GPL-3.0. Mira [su licencia](public/geo/LICENSE-historical-basemaps.txt).
 - **Wikipedia y Wikidata:** contexto histórico e identificadores, con licencia CC BY-SA.
 - **Afiches:** vienen del artículo de Wikipedia de cada título y se muestran en tamaño pequeño para identificarlo.

@@ -8,10 +8,17 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Added where to watch each title at the top of its page: free, subscription, rental, or purchase, with the price and link of the visitor's country and the date it was checked. It covers Peru, Mexico, Spain, Argentina, Colombia, Chile, and the United States. A title without a confirmed option says so and links to a search and to its disc edition.
+- Added a platform filter to Films and to each era, and platform marks on the posters.
+- Added where each title was filmed, on a map that tells it apart from where the story happens.
+- Added what to watch first for each era and for 49 events, with the reason in one line.
+- Added a refresh of prices and offers on each deploy and every day (`bun run watch`). A source that fails keeps its previous data.
 - Added Stalingrad, Berlin, and Trinity to the 3D events, between 72 and 76 seconds long, each with its own sound.
-- Added a director mode to the 3D events: a timeline with a mark and a name for each shot, 5 second and frame steps, four speeds, and a free camera that turns around the subject and goes back to the film with one button.
+- Added the Battle of Britain to the 3D events: September 15, 1940 in 67 seconds and twelve shots, with its own sound.
+- Added the bridge at Remagen to the 3D events: March 7, 1945 in 62 seconds and eighteen shots, with its own sound and music.
+- Added a director mode to the 3D events: a timeline with a mark and a name for each shot, 5 second and frame steps, four speeds, and a free camera that turns around the subject and goes back to the scene with one button.
 - Added a class mode: full screen, texts on or off, controls that hide on their own, and links that open a scene at an exact second (`?event=midway&t=33`).
-- Added music to ten 3D events, with its own volume and credits.
+- Added music to twelve 3D events, with its own volume and credits.
 - Added a page per 3D event (`/events/{id}`) with frames of the scene, a minute-by-minute account, sources, films, and nearby places, plus a gallery at `/events`.
 - Added a strip of 3D events with moving previews to the globe, marks on the timeline dock, and links from films, places, eras, and the timeline.
 - Added Curiosities, a page with the short videos of the channel. Covers are hosted on the site and YouTube opens only on click.
@@ -24,6 +31,8 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Credits now name the sources in use: Wikipedia, Wikidata, Apple TV, and the official page of each title. TMDB and JustWatch were credited for data the site does not carry.
+- Footer links and the breadcrumb of film and era pages have a 44 px touch area on phones.
 - Rebuilt Dunkirk and Messines with new scenes and sound mixes. They run 74 and 68 seconds and can be played again.
 - Rebuilt Hiroshima, Nagasaki, Pearl Harbor, Midway, and D-Day with real terrain, open sea, period ships and aircraft, and a new sound mix. Pearl Harbor runs 62 seconds, Midway 64, and D-Day 74.
 - `llms.txt` is generated from the data: what the site answers, each event with its date and place, and the main pages.
@@ -48,6 +57,9 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 
 - Fixed a freeze when the sound was turned off in the middle of a 3D event.
+- The photo of the Berlin event is from the raids of November 1943. The one before was from July 1944.
+- The Trinity event gives the energy of the explosion as 25,000 tons of TNT, the current estimate.
+- The globe draws the eight main islands of Hawaii in their real place. Oahu sat 17 km too far west, so Pearl Harbor looked as if it were in open sea, and five islands were missing.
 - The mushroom cloud of Hiroshima and Nagasaki no longer loses part of its stem from some angles or on slower graphics cards.
 - Film pages count the different places named in the story instead of its stops, and counters that reach one no longer use the plural in English and Spanish.
 - Photo credits on the Spanish event and about pages are in Spanish, and `llms.txt` states the language of the short videos.

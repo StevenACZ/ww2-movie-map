@@ -12,4 +12,6 @@ export const SCENES: Record<SetPieceId, () => Promise<{ default: CineDef }>> = {
   stalingrad: () => import("../cine/stalingrad"),
   trinity: () => import("../cine/trinity"),
   "bombing-of-berlin": () => import("../cine/bombing-of-berlin"),
+  "battle-of-britain": () => import("../cine/battle-of-britain"),
+  remagen: () => import("../cine/remagen"),
 };

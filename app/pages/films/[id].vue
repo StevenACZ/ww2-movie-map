@@ -14,6 +14,22 @@
       <TitleJourney :journey="film.journey" :place-pages="film.placePages" />
     </section>
 
+    <section
+      v-if="film.filming"
+      class="section container"
+      aria-labelledby="filming-title"
+    >
+      <header class="section__head">
+        <h2 id="filming-title" class="section__title">
+          {{ t("filming.title") }}
+        </h2>
+        <p v-if="film.filming.places.length" class="section__intro">
+          {{ t("filming.intro") }}
+        </p>
+      </header>
+      <TitleFilming :filming="film.filming" :journey="film.journey" />
+    </section>
+
     <SceneSection :scenes="scenes" label="of" />
 
     <section
@@ -43,10 +59,9 @@
       <header class="section__head">
         <h2 id="watch-title" class="section__title">{{ t("title.watch") }}</h2>
       </header>
-      <TitleWatchProviders
-        :id="film.id"
-        :title="film.altTitle ?? film.title"
-        :available="film.streaming"
+      <TitleWatchOptions
+        :watch="film.watch"
+        :query="film.altTitle ?? film.title"
       />
     </section>
 
@@ -243,6 +258,26 @@ usePageSeo(() => {
       `https://www.themoviedb.org/${f.ids.tmdbType}/${f.ids.tmdb}`,
     ],
     contentLocation: places,
+    ...(f.filming?.places.length
+      ? {
+          locationCreated: f.filming.places.map((spot) => ({
+            "@type": "Place",
+            name: spot.name,
+            ...(spot.wide
+              ? {}
+              : {
+                  geo: {
+                    "@type": "GeoCoordinates",
+                    latitude: spot.coordinates[1],
+                    longitude: spot.coordinates[0],
+                  },
+                }),
+          })),
+        }
+      : {}),
+    ...(f.watch.options.length
+      ? { potentialAction: watchActions(f.watch.options) }
+      : {}),
   };
   return {
     path,

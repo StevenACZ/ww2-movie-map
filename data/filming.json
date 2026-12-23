@@ -1,0 +1,5776 @@
+{
+  "checkedAt": "2026-12-22",
+  "titles": {
+    "doctor-zhivago-1965": {
+      "spots": [
+        {
+          "name": {
+            "en": "Soria and Campo de Gómara",
+            "es": "Soria y Campo de Gómara"
+          },
+          "country": "ES",
+          "coordinates": [-2.4667, 41.7667],
+          "scene": {
+            "en": "The Varykino estate and the front of the First World War.",
+            "es": "La finca de Varykino y el frente de la Primera Guerra Mundial."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Doctor_Zhivago_(film)",
+            "https://es.wikipedia.org/wiki/Doctor_Zhivago_(pel%C3%ADcula)",
+            "https://fr.wikipedia.org/wiki/Le_Docteur_Jivago_(film)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Delicias station, Madrid",
+            "es": "Estación de Delicias, Madrid"
+          },
+          "country": "ES",
+          "coordinates": [-3.6929, 40.3993],
+          "scene": {
+            "en": "The Moscow station.",
+            "es": "La estación de Moscú."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Doctor_Zhivago_(film)",
+            "http://www.museodelferrocarril.org/140Delicias/panels/panel14.asp"
+          ]
+        },
+        {
+          "name": {
+            "en": "Aldeadávila Dam",
+            "es": "Presa de Aldeadávila"
+          },
+          "country": "ES",
+          "coordinates": [-6.6856, 41.2117],
+          "scene": {
+            "en": "The first and last scenes.",
+            "es": "La primera y la última escena."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Doctor_Zhivago_(film)",
+            "https://en.wikipedia.org/wiki/Aldeadávila_Dam"
+          ]
+        }
+      ]
+    },
+    "reds-1981": {
+      "spots": [
+        {
+          "name": {
+            "en": "Finland",
+            "es": "Finlandia"
+          },
+          "country": "FI",
+          "coordinates": [27, 65],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q597239"]
+        }
+      ]
+    },
+    "the-wind-that-shakes-the-barley-2006": {
+      "spots": [
+        {
+          "name": {
+            "en": "Kilmainham Gaol",
+            "es": "Kilmainham Gaol"
+          },
+          "country": "IE",
+          "coordinates": [-6.3094, 53.3417],
+          "sources": ["https://www.wikidata.org/wiki/Q827106"]
+        }
+      ]
+    },
+    "michael-collins-1996": {
+      "spots": [
+        {
+          "name": {
+            "en": "Kilmainham Gaol",
+            "es": "Kilmainham Gaol"
+          },
+          "country": "IE",
+          "coordinates": [-6.3094, 53.3417],
+          "sources": ["https://www.wikidata.org/wiki/Q430535"]
+        }
+      ]
+    },
+    "land-and-freedom-1995": {
+      "spots": [
+        {
+          "name": {
+            "en": "Liverpool",
+            "es": "Liverpool"
+          },
+          "country": "GB",
+          "coordinates": [-2.9917, 53.4072],
+          "sources": ["https://www.wikidata.org/wiki/Q643805"]
+        },
+        {
+          "name": {
+            "en": "Mirambel",
+            "es": "Mirambel"
+          },
+          "country": "ES",
+          "coordinates": [-0.3424, 40.5868],
+          "sources": ["https://www.wikidata.org/wiki/Q643805"]
+        }
+      ]
+    },
+    "while-at-war-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Salamanca",
+            "es": "Salamanca"
+          },
+          "country": "ES",
+          "coordinates": [-5.6642, 40.965],
+          "sources": ["https://www.wikidata.org/wiki/Q50682542"]
+        }
+      ]
+    },
+    "cabaret-1972": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bavaria Studios, Munich",
+            "es": "Estudios Bavaria, Múnich"
+          },
+          "country": "DE",
+          "coordinates": [11.5533, 48.0667],
+          "scene": {
+            "en": "The interiors.",
+            "es": "Los interiores."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cabaret_(1972_film)",
+            "https://en.wikipedia.org/wiki/Bavaria_Studios"
+          ]
+        }
+      ]
+    },
+    "the-sound-of-music-1965": {
+      "spots": [
+        {
+          "name": {
+            "en": "Mondsee Abbey",
+            "es": "Abadía de Mondsee"
+          },
+          "country": "AT",
+          "coordinates": [13.35, 47.8572],
+          "scene": {
+            "en": "The church of the wedding.",
+            "es": "La iglesia de la boda."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+            "https://en.wikipedia.org/wiki/Mondsee_Abbey"
+          ]
+        },
+        {
+          "name": {
+            "en": "Mirabell Palace gardens, Salzburg",
+            "es": "Jardines del palacio Mirabell, Salzburgo"
+          },
+          "country": "AT",
+          "coordinates": [13.0419, 47.8056],
+          "scene": {
+            "en": "Part of the song Do-Re-Mi.",
+            "es": "Parte de la canción Do-Re-Mi."
+          },
+          "exact": true,
+          "atStory": "salzburg",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+            "https://en.wikipedia.org/wiki/Mirabell_Palace"
+          ]
+        },
+        {
+          "name": {
+            "en": "Felsenreitschule, Salzburg",
+            "es": "Felsenreitschule, Salzburgo"
+          },
+          "country": "AT",
+          "coordinates": [13.0417, 47.7983],
+          "scene": {
+            "en": "The music festival, before the escape.",
+            "es": "El festival de música, antes de la huida."
+          },
+          "exact": true,
+          "atStory": "salzburg",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+            "https://en.wikipedia.org/wiki/Felsenreitschule"
+          ]
+        },
+        {
+          "name": {
+            "en": "Nonnberg Abbey, Salzburg",
+            "es": "Abadía de Nonnberg, Salzburgo"
+          },
+          "country": "AT",
+          "coordinates": [13.0517, 47.7961],
+          "scene": {
+            "en": "Exteriors of Maria's convent.",
+            "es": "Exteriores del convento de María."
+          },
+          "exact": true,
+          "atStory": "salzburg",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+            "https://en.wikipedia.org/wiki/Nonnberg_Abbey"
+          ]
+        }
+      ]
+    },
+    "the-kings-speech-2010": {
+      "spots": [
+        {
+          "name": {
+            "en": "Ely Cathedral",
+            "es": "Catedral de Ely"
+          },
+          "country": "GB",
+          "coordinates": [0.2639, 52.3986],
+          "scene": {
+            "en": "Plays Westminster Abbey.",
+            "es": "Hace de la abadía de Westminster."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_King's_Speech",
+            "https://www.wikidata.org/wiki/Q160060",
+            "https://en.wikipedia.org/wiki/Ely_Cathedral"
+          ]
+        },
+        {
+          "name": {
+            "en": "Drapers' Hall, London",
+            "es": "Drapers' Hall, Londres"
+          },
+          "country": "GB",
+          "coordinates": [-0.0865, 51.5151],
+          "scene": {
+            "en": "The oath at St James's Palace.",
+            "es": "El juramento en el palacio de St. James."
+          },
+          "exact": true,
+          "atStory": "london",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_King's_Speech",
+            "https://en.wikipedia.org/wiki/Worshipful_Company_of_Drapers"
+          ]
+        },
+        {
+          "name": {
+            "en": "Elland Road, Leeds",
+            "es": "Elland Road, Leeds"
+          },
+          "country": "GB",
+          "coordinates": [-1.5722, 53.7778],
+          "scene": {
+            "en": "The 1925 speech at Wembley.",
+            "es": "El discurso de 1925 en Wembley."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_King's_Speech",
+            "https://www.wikidata.org/wiki/Q160060",
+            "https://en.wikipedia.org/wiki/Elland_Road"
+          ]
+        }
+      ]
+    },
+    "race-2016": {
+      "spots": [
+        {
+          "name": {
+            "en": "Montreal",
+            "es": "Montreal"
+          },
+          "country": "CA",
+          "coordinates": [-73.5868, 45.5033],
+          "sources": ["https://www.wikidata.org/wiki/Q17515125"]
+        },
+        {
+          "name": {
+            "en": "Berlin",
+            "es": "Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.3833, 52.5167],
+          "sources": ["https://www.wikidata.org/wiki/Q17515125"]
+        },
+        {
+          "name": {
+            "en": "Olympiastadion",
+            "es": "Estadio Olímpico de Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.2394, 52.5147],
+          "sources": ["https://www.wikidata.org/wiki/Q17515125"]
+        }
+      ]
+    },
+    "the-boys-in-the-boat-2023": {
+      "spots": [
+        {
+          "name": {
+            "en": "Cotswold Water Park",
+            "es": "Cotswold Water Park"
+          },
+          "country": "GB",
+          "coordinates": [-1.9575, 51.6519],
+          "scene": {
+            "en": "The Berlin regatta and the Washington boathouse.",
+            "es": "La regata de Berlín y el embarcadero de Washington."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Boys_in_the_Boat_(film)",
+            "https://www.wikidata.org/wiki/Q111528279"
+          ]
+        },
+        {
+          "name": {
+            "en": "Molesey Boat Club",
+            "es": "Club de remo Molesey"
+          },
+          "country": "GB",
+          "coordinates": [-0.3513, 51.4072],
+          "scene": {
+            "en": "Additional rowing scenes.",
+            "es": "Más escenas de remo."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Boys_in_the_Boat_(film)",
+            "https://www.wikidata.org/wiki/Q111528279"
+          ]
+        }
+      ]
+    },
+    "the-last-emperor-1987": {
+      "spots": [
+        {
+          "name": {
+            "en": "Forbidden City, Beijing",
+            "es": "Ciudad Prohibida, Pekín"
+          },
+          "country": "CN",
+          "coordinates": [116.3908, 39.9158],
+          "scene": {
+            "en": "The palace itself: first Western feature allowed to film inside.",
+            "es": "El propio palacio: primer largometraje occidental autorizado a rodar dentro."
+          },
+          "exact": true,
+          "atStory": "peking",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Last_Emperor",
+            "https://en.wikipedia.org/wiki/Forbidden_City"
+          ]
+        }
+      ]
+    },
+    "julia-1977": {
+      "spots": [
+        {
+          "name": {
+            "en": "Paris",
+            "es": "París"
+          },
+          "country": "FR",
+          "coordinates": [2.3522, 48.8567],
+          "sources": ["https://www.wikidata.org/wiki/Q1166180"]
+        },
+        {
+          "name": {
+            "en": "Strasbourg-Ville station",
+            "es": "Strasbourg-Ville station"
+          },
+          "country": "FR",
+          "coordinates": [7.7343, 48.5851],
+          "sources": ["https://www.wikidata.org/wiki/Q1166180"]
+        }
+      ]
+    },
+    "the-wind-rises-2013": {
+      "animated": true,
+      "spots": []
+    },
+    "a-special-day-1977": {
+      "spots": [
+        {
+          "name": {
+            "en": "Rome",
+            "es": "Roma"
+          },
+          "country": "VA",
+          "coordinates": [12.4828, 41.8931],
+          "sources": ["https://www.wikidata.org/wiki/Q249782"]
+        }
+      ]
+    },
+    "peaky-blinders-2013": {
+      "spots": [
+        {
+          "name": {
+            "en": "Black Country Living Museum, Dudley",
+            "es": "Black Country Living Museum, Dudley"
+          },
+          "country": "GB",
+          "coordinates": [-2.0767, 52.5217],
+          "scene": {
+            "en": "Many scenes, in an open-air museum of the industrial era.",
+            "es": "Muchas escenas, en un museo al aire libre de la era industrial."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)",
+            "https://www.bclm.co.uk/about/peaky-blinders/337.htm",
+            "https://en.wikipedia.org/wiki/Black_Country_Living_Museum"
+          ]
+        },
+        {
+          "name": {
+            "en": "Keighley and Worth Valley Railway",
+            "es": "Ferrocarril de Keighley y Worth Valley"
+          },
+          "country": "GB",
+          "coordinates": [-1.9491, 53.8306],
+          "scene": {
+            "en": "The railway scenes.",
+            "es": "Las escenas de tren."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)",
+            "https://en.wikipedia.org/wiki/Keighley_&_Worth_Valley_Railway"
+          ]
+        }
+      ]
+    },
+    "babylon-berlin-2017": {
+      "spots": [
+        {
+          "name": {
+            "en": "Babelsberg Studio, Potsdam",
+            "es": "Estudios Babelsberg, Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [13.1194, 52.3869],
+          "scene": {
+            "en": "The permanent 1920s street set.",
+            "es": "El decorado fijo con las calles de los años veinte."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Babylon_Berlin",
+            "https://www.wikidata.org/wiki/Q22998408",
+            "https://en.wikipedia.org/wiki/Babelsberg_Studio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Schöneberg Town Hall, Berlin",
+            "es": "Ayuntamiento de Schöneberg, Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.344, 52.4849],
+          "scene": {
+            "en": "Lobby and paternoster lift of the police headquarters.",
+            "es": "El vestíbulo y el ascensor continuo de la jefatura de policía."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Babylon_Berlin"]
+        },
+        {
+          "name": {
+            "en": "Alexanderplatz, Berlin",
+            "es": "Alexanderplatz, Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.4136, 52.5217],
+          "scene": {
+            "en": "Many of the street scenes.",
+            "es": "Muchas de las escenas de calle."
+          },
+          "exact": true,
+          "atStory": "berlin",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Babylon_Berlin",
+            "https://de.wikipedia.org/wiki/Babylon_Berlin",
+            "https://fr.wikipedia.org/wiki/Babylon_Berlin"
+          ]
+        },
+        {
+          "name": {
+            "en": "Theater am Schiffbauerdamm, Berlin",
+            "es": "Theater am Schiffbauerdamm, Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.3861, 52.5217],
+          "scene": {
+            "en": "The night of The Threepenny Opera, in its original theatre.",
+            "es": "La noche de La ópera de los tres centavos, en su teatro original."
+          },
+          "exact": true,
+          "atStory": "berlin",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Babylon_Berlin",
+            "https://de.wikipedia.org/wiki/Babylon_Berlin"
+          ]
+        }
+      ]
+    },
+    "frantz-2016": {
+      "spots": [
+        {
+          "name": {
+            "en": "Görlitz",
+            "es": "Görlitz"
+          },
+          "country": "DD",
+          "coordinates": [14.991, 51.1563],
+          "sources": ["https://www.wikidata.org/wiki/Q25395940"]
+        },
+        {
+          "name": {
+            "en": "Wernigerode",
+            "es": "Wernigerode"
+          },
+          "country": "DE",
+          "coordinates": [10.7853, 51.835],
+          "sources": ["https://www.wikidata.org/wiki/Q25395940"]
+        },
+        {
+          "name": {
+            "en": "Quedlinburg",
+            "es": "Quedlinburg"
+          },
+          "country": "DE",
+          "coordinates": [11.1472, 51.7917],
+          "sources": ["https://www.wikidata.org/wiki/Q25395940"]
+        },
+        {
+          "name": {
+            "en": "Eymoutiers",
+            "es": "Eymoutiers"
+          },
+          "country": "FR",
+          "coordinates": [1.7425, 45.7389],
+          "sources": ["https://www.wikidata.org/wiki/Q25395940"]
+        }
+      ]
+    },
+    "ay-carmela-1990": {
+      "spots": [
+        {
+          "name": {
+            "en": "Madrid",
+            "es": "Madrid"
+          },
+          "country": "ES",
+          "coordinates": [-3.7033, 40.4169],
+          "sources": ["https://www.wikidata.org/wiki/Q2719268"]
+        }
+      ]
+    },
+    "butterflys-tongue-1999": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pontevedra",
+            "es": "Pontevedra"
+          },
+          "country": "ES",
+          "coordinates": [-8.6475, 42.4336],
+          "sources": ["https://www.wikidata.org/wiki/Q2464930"]
+        },
+        {
+          "name": {
+            "en": "Allariz",
+            "es": "Allariz"
+          },
+          "country": "ES",
+          "coordinates": [-7.8018, 42.1901],
+          "sources": ["https://www.wikidata.org/wiki/Q2464930"]
+        }
+      ]
+    },
+    "the-endless-trench-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Higuera de la Sierra",
+            "es": "Higuera de la Sierra"
+          },
+          "country": "ES",
+          "coordinates": [-6.4479, 37.8365],
+          "sources": ["https://www.wikidata.org/wiki/Q64615222"]
+        },
+        {
+          "name": {
+            "en": "Oiartzun",
+            "es": "Oyarzun"
+          },
+          "country": "ES",
+          "coordinates": [-1.8578, 43.2992],
+          "sources": ["https://www.wikidata.org/wiki/Q64615222"]
+        }
+      ]
+    },
+    "the-conformist-1970": {
+      "spots": [
+        {
+          "name": {
+            "en": "Paris",
+            "es": "París"
+          },
+          "country": "FR",
+          "coordinates": [2.3522, 48.8567],
+          "sources": ["https://www.wikidata.org/wiki/Q1198812"]
+        }
+      ]
+    },
+    "the-great-dictator-1940": {
+      "spots": [
+        {
+          "name": {
+            "en": "Los Angeles",
+            "es": "Los Ángeles"
+          },
+          "country": "US",
+          "coordinates": [-118.2437, 34.0522],
+          "sources": ["https://www.wikidata.org/wiki/Q109116"]
+        },
+        {
+          "name": {
+            "en": "Malibu",
+            "es": "Malibú"
+          },
+          "country": "US",
+          "coordinates": [-118.695, 34.035],
+          "sources": ["https://www.wikidata.org/wiki/Q109116"]
+        }
+      ]
+    },
+    "one-life-2023": {
+      "spots": [
+        {
+          "name": {
+            "en": "Prague",
+            "es": "Praga"
+          },
+          "country": "CZ",
+          "coordinates": [14.4214, 50.0875],
+          "scene": {
+            "en": "Location work in the city where it happened.",
+            "es": "Exteriores en la ciudad donde ocurrió."
+          },
+          "exact": true,
+          "atStory": "prague",
+          "sources": [
+            "https://en.wikipedia.org/wiki/One_Life_(2023_film)",
+            "https://www.praguereporter.com/home/2022/9/2/nicholas-winton-biopic-one-life-with-anthony-hopkins-to-shoot-in-prague-this-autumn",
+            "https://www.screenglobalproduction.com/news/2022/08/31/one-life-films-in-prague-and-uk-with-anthony-hopkins-johnny-flynn"
+          ]
+        },
+        {
+          "name": {
+            "en": "London",
+            "es": "Londres"
+          },
+          "country": "GB",
+          "coordinates": [-0.1275, 51.5072],
+          "scene": {
+            "en": "Location work in September 2022.",
+            "es": "Rodaje en septiembre de 2022."
+          },
+          "exact": true,
+          "atStory": "london",
+          "sources": [
+            "https://en.wikipedia.org/wiki/One_Life_(2023_film)",
+            "https://filmlondon.org.uk/latest/now-filming-in-london-september-2022",
+            "https://www.praguereporter.com/home/2022/9/2/nicholas-winton-biopic-one-life-with-anthony-hopkins-to-shoot-in-prague-this-autumn"
+          ]
+        }
+      ]
+    },
+    "the-damned-1969": {
+      "spots": [
+        {
+          "name": {
+            "en": "Germany",
+            "es": "Alemania"
+          },
+          "country": "DE",
+          "coordinates": [10, 51],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q637849"]
+        },
+        {
+          "name": {
+            "en": "Austria",
+            "es": "Austria"
+          },
+          "country": "AT",
+          "coordinates": [14, 48],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q637849"]
+        },
+        {
+          "name": {
+            "en": "Lake Como",
+            "es": "Lago de Como"
+          },
+          "country": "IT",
+          "coordinates": [9.2667, 46],
+          "sources": ["https://www.wikidata.org/wiki/Q637849"]
+        },
+        {
+          "name": {
+            "en": "Lierna",
+            "es": "Lierna"
+          },
+          "country": "IT",
+          "coordinates": [9.3051, 45.9581],
+          "sources": ["https://www.wikidata.org/wiki/Q637849"]
+        }
+      ]
+    },
+    "all-quiet-on-the-western-front-2022": {
+      "spots": [
+        {
+          "name": {
+            "en": "Milovice, near Prague",
+            "es": "Milovice, cerca de Praga"
+          },
+          "country": "CZ",
+          "coordinates": [14.8906, 50.2289],
+          "scene": {
+            "en": "The war scenes.",
+            "es": "Las escenas de guerra."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Milovice"]
+        },
+        {
+          "name": {
+            "en": "Prague and Barrandov Studios",
+            "es": "Praga y Estudios Barrandov"
+          },
+          "country": "CZ",
+          "coordinates": [14.3916, 50.0307],
+          "scene": {
+            "en": "Base of the 55-day shoot.",
+            "es": "Base de los 55 días de rodaje."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(2022_film)",
+            "https://about.netflix.com/en/news/all-quiet-on-the-western-front-shooting-for-german-netflix-film-directed-by",
+            "https://www.wikidata.org/wiki/Q108837349"
+          ]
+        }
+      ]
+    },
+    "1917-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Salisbury Plain, Wiltshire",
+            "es": "Llanura de Salisbury, Wiltshire"
+          },
+          "country": "GB",
+          "coordinates": [-1.809, 51.155],
+          "scene": {
+            "en": "Open-air sets on the plain.",
+            "es": "Decorados al aire libre en la llanura."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/1917_(2019_film)",
+            "https://www.wikidata.org/wiki/Q62721520"
+          ]
+        },
+        {
+          "name": {
+            "en": "Hankley Common, Surrey",
+            "es": "Hankley Common, Surrey"
+          },
+          "country": "GB",
+          "coordinates": [-0.734, 51.164],
+          "scene": {
+            "en": "A French battlefield.",
+            "es": "Un campo de batalla francés."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/1917_(2019_film)",
+            "https://www.wikidata.org/wiki/Q62721520",
+            "https://en.wikipedia.org/wiki/Hankley_Common"
+          ]
+        },
+        {
+          "name": {
+            "en": "Govan graving docks, Glasgow",
+            "es": "Diques de Govan, Glasgow"
+          },
+          "country": "GB",
+          "coordinates": [-4.3083, 55.8615],
+          "scene": {
+            "en": "Location work in spring 2019.",
+            "es": "Rodaje en exteriores en la primavera de 2019."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/1917_(2019_film)",
+            "https://www.wikidata.org/wiki/Q62721520"
+          ]
+        },
+        {
+          "name": {
+            "en": "Low Force, River Tees",
+            "es": "Low Force, río Tees"
+          },
+          "country": "GB",
+          "coordinates": [-2.1514, 54.6469],
+          "scene": {
+            "en": "The river scene.",
+            "es": "La escena del río."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/1917_(2019_film)",
+            "https://www.wikidata.org/wiki/Q62721520",
+            "https://en.wikipedia.org/wiki/Low_Force"
+          ]
+        }
+      ]
+    },
+    "paths-of-glory-1957": {
+      "spots": [
+        {
+          "name": {
+            "en": "Schleissheim Palace, Bavaria",
+            "es": "Palacio de Schleissheim, Baviera"
+          },
+          "country": "DE",
+          "coordinates": [11.5683, 48.2486],
+          "scene": {
+            "en": "The château of the generals and the trial.",
+            "es": "El palacio de los generales y del juicio."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Paths_of_Glory",
+            "https://scrapsfromtheloft.com/2016/09/24/brutality-military-incompetence-paths-glory-king-country/",
+            "https://www.wikidata.org/wiki/Q747936"
+          ]
+        }
+      ]
+    },
+    "lawrence-of-arabia-1962": {
+      "spots": [
+        {
+          "name": {
+            "en": "Wadi Rum",
+            "es": "Wadi Rum"
+          },
+          "country": "JO",
+          "coordinates": [35.42, 29.5931],
+          "scene": {
+            "en": "The great desert scenes.",
+            "es": "Las grandes escenas del desierto."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+            "https://en.wikipedia.org/wiki/Wadi_Rum"
+          ]
+        },
+        {
+          "name": {
+            "en": "Seville",
+            "es": "Sevilla"
+          },
+          "country": "ES",
+          "coordinates": [-5.9869, 37.3769],
+          "scene": {
+            "en": "Its palaces stand in for Cairo, Jerusalem and Damascus.",
+            "es": "Sus palacios hacen de El Cairo, Jerusalén y Damasco."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+            "https://en.wikipedia.org/wiki/Plaza_de_España,_Seville"
+          ]
+        },
+        {
+          "name": {
+            "en": "Almería province",
+            "es": "Provincia de Almería"
+          },
+          "country": "ES",
+          "coordinates": [-2.4639, 36.8417],
+          "scene": {
+            "en": "The train attacks.",
+            "es": "Los ataques al tren."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+            "https://en.wikipedia.org/wiki/Almería"
+          ]
+        },
+        {
+          "name": {
+            "en": "Ouarzazate",
+            "es": "Uarzazat"
+          },
+          "country": "MA",
+          "coordinates": [-6.9167, 30.9167],
+          "scene": {
+            "en": "The Tafas massacre.",
+            "es": "La masacre de Tafas."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+            "https://en.wikipedia.org/wiki/Ouarzazate"
+          ]
+        }
+      ]
+    },
+    "gallipoli-1981": {
+      "spots": [
+        {
+          "name": {
+            "en": "Egypt",
+            "es": "Egipto"
+          },
+          "country": "EG",
+          "coordinates": [29, 27],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1077160"]
+        },
+        {
+          "name": {
+            "en": "Turkey",
+            "es": "Turquía"
+          },
+          "country": "TR",
+          "coordinates": [36, 39],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1077160"]
+        }
+      ]
+    },
+    "war-horse-2011": {
+      "spots": [
+        {
+          "name": {
+            "en": "Dartmoor, Devon",
+            "es": "Dartmoor, Devon"
+          },
+          "country": "GB",
+          "coordinates": [-4, 50.5667],
+          "scene": {
+            "en": "Albert's farm and its fields.",
+            "es": "La granja de Albert y sus campos."
+          },
+          "exact": true,
+          "atStory": "dartmoor",
+          "sources": [
+            "https://en.wikipedia.org/wiki/War_Horse_(film)",
+            "https://en.wikipedia.org/wiki/Dartmoor"
+          ]
+        },
+        {
+          "name": {
+            "en": "Stratfield Saye House, Hampshire",
+            "es": "Stratfield Saye House, Hampshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.9964, 51.3492],
+          "scene": {
+            "en": "The cavalry charge.",
+            "es": "La carga de caballería."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/War_Horse_(film)",
+            "https://en.wikipedia.org/wiki/Stratfield_Saye_House"
+          ]
+        }
+      ]
+    },
+    "la-grande-illusion-1937": {
+      "spots": [
+        {
+          "name": {
+            "en": "Château du Haut-Koenigsbourg",
+            "es": "Castillo de Haut-Koenigsbourg"
+          },
+          "country": "FR",
+          "coordinates": [7.3442, 48.2494],
+          "sources": ["https://www.wikidata.org/wiki/Q470336"]
+        },
+        {
+          "name": {
+            "en": "Neuf-Brisach",
+            "es": "Neuf-Brisach"
+          },
+          "country": "FR",
+          "coordinates": [7.5283, 48.0181],
+          "sources": ["https://www.wikidata.org/wiki/Q470336"]
+        },
+        {
+          "name": {
+            "en": "Colmar",
+            "es": "Colmar"
+          },
+          "country": "FR",
+          "coordinates": [7.355, 48.0811],
+          "sources": ["https://www.wikidata.org/wiki/Q470336"]
+        },
+        {
+          "name": {
+            "en": "Chamonix-Mont-Blanc",
+            "es": "Chamonix-Mont-Blanc"
+          },
+          "country": "FR",
+          "coordinates": [6.8689, 45.9222],
+          "sources": ["https://www.wikidata.org/wiki/Q470336"]
+        },
+        {
+          "name": {
+            "en": "Épinay-sur-Seine",
+            "es": "Épinay-sur-Seine"
+          },
+          "country": "FR",
+          "coordinates": [2.3083, 48.9547],
+          "sources": ["https://www.wikidata.org/wiki/Q470336"]
+        },
+        {
+          "name": {
+            "en": "Boulogne-Billancourt",
+            "es": "Boulogne-Billancourt"
+          },
+          "country": "FR",
+          "coordinates": [2.2414, 48.8353],
+          "sources": ["https://www.wikidata.org/wiki/Q470336"]
+        }
+      ]
+    },
+    "the-red-baron-2008": {
+      "spots": [
+        {
+          "name": {
+            "en": "Czech Republic",
+            "es": "República Checa"
+          },
+          "country": "CZ",
+          "coordinates": [15, 50],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q835581"]
+        }
+      ]
+    },
+    "beneath-hill-60-2010": {
+      "spots": [
+        {
+          "name": {
+            "en": "Townsville, Queensland",
+            "es": "Townsville, Queensland"
+          },
+          "country": "AU",
+          "coordinates": [146.8167, -19.25],
+          "scene": {
+            "en": "Plays both Australia and the Belgian front.",
+            "es": "Hace de Australia y del frente belga."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Beneath_Hill_60"]
+        }
+      ]
+    },
+    "a-very-long-engagement-2004": {
+      "spots": [
+        {
+          "name": {
+            "en": "Locronan",
+            "es": "Locronan"
+          },
+          "country": "FR",
+          "coordinates": [-4.2072, 48.0986],
+          "sources": ["https://www.wikidata.org/wiki/Q936425"]
+        },
+        {
+          "name": {
+            "en": "Penmarch",
+            "es": "Penmarch"
+          },
+          "country": "FR",
+          "coordinates": [-4.3378, 47.8122],
+          "sources": ["https://www.wikidata.org/wiki/Q936425"]
+        },
+        {
+          "name": {
+            "en": "Ribemont",
+            "es": "Ribemont"
+          },
+          "country": "FR",
+          "coordinates": [3.4583, 49.7956],
+          "sources": ["https://www.wikidata.org/wiki/Q936425"]
+        },
+        {
+          "name": {
+            "en": "Speloncato",
+            "es": "Speloncato"
+          },
+          "country": "FR",
+          "coordinates": [8.9811, 42.5619],
+          "sources": ["https://www.wikidata.org/wiki/Q936425"]
+        },
+        {
+          "name": {
+            "en": "Pleubian",
+            "es": "Pleubian"
+          },
+          "country": "FR",
+          "coordinates": [-3.1397, 48.8417],
+          "sources": ["https://www.wikidata.org/wiki/Q936425"]
+        },
+        {
+          "name": {
+            "en": "Lézardrieux",
+            "es": "Lézardrieux"
+          },
+          "country": "FR",
+          "coordinates": [-3.1072, 48.7853],
+          "sources": ["https://www.wikidata.org/wiki/Q936425"]
+        }
+      ]
+    },
+    "testament-of-youth-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "London",
+            "es": "Londres"
+          },
+          "country": "GB",
+          "coordinates": [-0.1275, 51.5072],
+          "sources": ["https://www.wikidata.org/wiki/Q17018891"]
+        },
+        {
+          "name": {
+            "en": "Goathland",
+            "es": "Goathland"
+          },
+          "country": "GB",
+          "coordinates": [-0.7199, 54.4002],
+          "sources": ["https://www.wikidata.org/wiki/Q17018891"]
+        },
+        {
+          "name": {
+            "en": "Keighley railway station",
+            "es": "Keighley railway station"
+          },
+          "country": "GB",
+          "coordinates": [-1.9011, 53.8679],
+          "sources": ["https://www.wikidata.org/wiki/Q17018891"]
+        },
+        {
+          "name": {
+            "en": "North Yorkshire Moors Railway",
+            "es": "North Yorkshire Moors Railway"
+          },
+          "country": "GB",
+          "coordinates": [-0.7773, 54.251],
+          "sources": ["https://www.wikidata.org/wiki/Q17018891"]
+        },
+        {
+          "name": {
+            "en": "Merton Street",
+            "es": "Merton Street"
+          },
+          "country": "GB",
+          "coordinates": [-1.2518, 51.7514],
+          "sources": ["https://www.wikidata.org/wiki/Q17018891"]
+        },
+        {
+          "name": {
+            "en": "Darley Dale",
+            "es": "Darley Dale"
+          },
+          "country": "GB",
+          "coordinates": [-1.596, 53.166],
+          "sources": ["https://www.wikidata.org/wiki/Q17018891"]
+        }
+      ]
+    },
+    "the-african-queen-1951": {
+      "spots": [
+        {
+          "name": {
+            "en": "Democratic Republic of the Congo",
+            "es": "República Democrática del Congo"
+          },
+          "country": "CD",
+          "coordinates": [23.6561, -2.88],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q384397"]
+        },
+        {
+          "name": {
+            "en": "Turkey",
+            "es": "Turquía"
+          },
+          "country": "TR",
+          "coordinates": [36, 39],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q384397"]
+        }
+      ]
+    },
+    "hells-angels-1930": {
+      "spots": [
+        {
+          "name": {
+            "en": "Sunset Las Palmas Studios",
+            "es": "Sunset Las Palmas Studios"
+          },
+          "country": "US",
+          "coordinates": [-118.3347, 34.0898],
+          "sources": ["https://www.wikidata.org/wiki/Q1068328"]
+        }
+      ]
+    },
+    "the-blue-max-1966": {
+      "spots": [
+        {
+          "name": {
+            "en": "Ardmore Studios",
+            "es": "Ardmore Studios"
+          },
+          "country": "IE",
+          "coordinates": [-6.125, 53.1967],
+          "sources": ["https://www.wikidata.org/wiki/Q1198381"]
+        },
+        {
+          "name": {
+            "en": "Weston Airport",
+            "es": "Weston Airport"
+          },
+          "country": "IE",
+          "coordinates": [-6.4883, 53.3522],
+          "sources": ["https://www.wikidata.org/wiki/Q1198381"]
+        },
+        {
+          "name": {
+            "en": "Casement Aerodrome",
+            "es": "Casement Aerodrome"
+          },
+          "country": "GB",
+          "coordinates": [-6.4511, 53.3017],
+          "sources": ["https://www.wikidata.org/wiki/Q1198381"]
+        },
+        {
+          "name": {
+            "en": "Dublin",
+            "es": "Dublín"
+          },
+          "country": "IE",
+          "coordinates": [-6.2603, 53.3497],
+          "sources": ["https://www.wikidata.org/wiki/Q1198381"]
+        },
+        {
+          "name": {
+            "en": "County Wicklow",
+            "es": "Condado de Wicklow"
+          },
+          "country": "IE",
+          "coordinates": [-6.4167, 53],
+          "sources": ["https://www.wikidata.org/wiki/Q1198381"]
+        },
+        {
+          "name": {
+            "en": "Fermoy",
+            "es": "Fermoy"
+          },
+          "country": "IE",
+          "coordinates": [-8.2761, 52.142],
+          "sources": ["https://www.wikidata.org/wiki/Q1198381"]
+        }
+      ]
+    },
+    "the-water-diviner-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Australia",
+            "es": "Australia"
+          },
+          "country": "AU",
+          "coordinates": [133, -25],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q15411503"]
+        },
+        {
+          "name": {
+            "en": "Turkey",
+            "es": "Turquía"
+          },
+          "country": "TR",
+          "coordinates": [36, 39],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q15411503"]
+        }
+      ]
+    },
+    "oh-what-a-lovely-war-1969": {
+      "spots": [
+        {
+          "name": {
+            "en": "Brighton",
+            "es": "Brighton"
+          },
+          "country": "GB",
+          "coordinates": [-0.1375, 50.8208],
+          "sources": ["https://www.wikidata.org/wiki/Q2545565"]
+        },
+        {
+          "name": {
+            "en": "West Pier",
+            "es": "West Pier"
+          },
+          "country": "GB",
+          "coordinates": [-0.1511, 50.8208],
+          "sources": ["https://www.wikidata.org/wiki/Q2545565"]
+        },
+        {
+          "name": {
+            "en": "Ditchling Beacon",
+            "es": "Ditchling Beacon"
+          },
+          "country": "GB",
+          "coordinates": [-0.1069, 50.9006],
+          "sources": ["https://www.wikidata.org/wiki/Q2545565"]
+        }
+      ]
+    },
+    "dunkirk-2017": {
+      "spots": [
+        {
+          "name": {
+            "en": "Dunkirk beach",
+            "es": "Playa de Dunkerque"
+          },
+          "country": "FR",
+          "coordinates": [2.3775, 51.0383],
+          "scene": {
+            "en": "The evacuation was filmed where it happened.",
+            "es": "La evacuación se rodó donde ocurrió."
+          },
+          "exact": true,
+          "atStory": "dunkirk",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+            "https://www.gamesradar.com/decade-best-movies-2010-2019/4/",
+            "https://theplaylist.net/quentin-tarantino-christopher-nolan-dunkirk-20191231/"
+          ]
+        },
+        {
+          "name": {
+            "en": "Malo-les-Bains",
+            "es": "Malo-les-Bains"
+          },
+          "country": "FR",
+          "coordinates": [2.3775, 51.0383],
+          "scene": {
+            "en": "The opening streets: much of old Dunkirk was destroyed in the war.",
+            "es": "Las calles del comienzo: gran parte del viejo Dunkerque quedó destruida en la guerra."
+          },
+          "exact": true,
+          "atStory": "dunkirk",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+            "https://www.wikidata.org/wiki/Q21935651",
+            "https://en.wikipedia.org/wiki/Dunkirk"
+          ]
+        },
+        {
+          "name": {
+            "en": "Weymouth harbour, Dorset",
+            "es": "Puerto de Weymouth, Dorset"
+          },
+          "country": "GB",
+          "coordinates": [-2.4547, 50.6097],
+          "scene": {
+            "en": "The harbour where the little ships set out.",
+            "es": "El puerto de donde zarpan los barcos civiles."
+          },
+          "exact": true,
+          "atStory": "weymouth",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+            "https://en.wikipedia.org/wiki/Weymouth,_Dorset"
+          ]
+        },
+        {
+          "name": {
+            "en": "Swanage railway station, Dorset",
+            "es": "Estación de Swanage, Dorset"
+          },
+          "country": "GB",
+          "coordinates": [-1.9614, 50.6102],
+          "scene": {
+            "en": "The train home at the end.",
+            "es": "El tren de regreso del final."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+            "https://www.wikidata.org/wiki/Q21935651"
+          ]
+        },
+        {
+          "name": {
+            "en": "IJsselmeer",
+            "es": "IJsselmeer"
+          },
+          "country": "NL",
+          "coordinates": [5.25, 52.8167],
+          "scene": {
+            "en": "The scenes aboard the Moonstone.",
+            "es": "Las escenas a bordo del Moonstone."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+            "https://es.wikipedia.org/wiki/Dunkerque_(pel%C3%ADcula)",
+            "https://de.wikipedia.org/wiki/Dunkirk_(2017)"
+          ]
+        }
+      ]
+    },
+    "darkest-hour-2017": {
+      "spots": [
+        {
+          "name": {
+            "en": "John Rylands Library, Manchester",
+            "es": "Biblioteca John Rylands, Mánchester"
+          },
+          "country": "GB",
+          "coordinates": [-2.2487, 53.4803],
+          "scene": {
+            "en": "Part of the Houses of Parliament.",
+            "es": "Parte del Parlamento británico."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Darkest_Hour_(film)",
+            "https://de.wikipedia.org/wiki/Die_dunkelste_Stunde",
+            "https://fr.wikipedia.org/wiki/Les_Heures_sombres"
+          ]
+        },
+        {
+          "name": {
+            "en": "Manchester Town Hall",
+            "es": "Ayuntamiento de Mánchester"
+          },
+          "country": "GB",
+          "coordinates": [-2.2442, 53.4792],
+          "scene": {
+            "en": "Part of the Houses of Parliament.",
+            "es": "Parte del Parlamento británico."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Darkest_Hour_(film)",
+            "https://de.wikipedia.org/wiki/Die_dunkelste_Stunde"
+          ]
+        },
+        {
+          "name": {
+            "en": "Chartwell, Kent",
+            "es": "Chartwell, Kent"
+          },
+          "country": "GB",
+          "coordinates": [0.0833, 51.2443],
+          "scene": {
+            "en": "Exterior of Churchill's real house.",
+            "es": "Exterior de la casa real de Churchill."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Darkest_Hour_(film)"]
+        },
+        {
+          "name": {
+            "en": "Fort Amherst, Kent",
+            "es": "Fort Amherst, Kent"
+          },
+          "country": "GB",
+          "coordinates": [0.526, 51.387],
+          "scene": {
+            "en": "Ramsay's headquarters and the garrison at Calais.",
+            "es": "El cuartel de Ramsay y la guarnición de Calais."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Darkest_Hour_(film)"]
+        }
+      ]
+    },
+    "battle-of-britain-1969": {
+      "spots": [
+        {
+          "name": {
+            "en": "Duxford",
+            "es": "Duxford"
+          },
+          "country": "GB",
+          "coordinates": [0.1319, 52.0908],
+          "scene": {
+            "en": "A base in 1940, and again for the film.",
+            "es": "Fue base en 1940 y volvió a serlo para la película."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Battle_of_Britain_(film)",
+            "https://en.wikipedia.org/wiki/Duxford_Aerodrome"
+          ]
+        },
+        {
+          "name": {
+            "en": "Tablada airfield, Seville",
+            "es": "Aeródromo de Tablada, Sevilla"
+          },
+          "country": "ES",
+          "coordinates": [-6.0056, 37.3522],
+          "scene": {
+            "en": "The review of the German bombers.",
+            "es": "La revista a los bombarderos alemanes."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Battle_of_Britain_(film)",
+            "https://web.archive.org/web/20160306154025/https://www.flightglobal.com/pdfarchive/view/1968/1968%20-%200505.html",
+            "https://www.reelstreets.com/films/battle-of-britain/"
+          ]
+        },
+        {
+          "name": {
+            "en": "Huelva",
+            "es": "Huelva"
+          },
+          "country": "ES",
+          "coordinates": [-6.95, 37.25],
+          "scene": {
+            "en": "The beach of Dunkirk.",
+            "es": "La playa de Dunkerque."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Battle_of_Britain_(film)",
+            "https://www.reelstreets.com/films/battle-of-britain/"
+          ]
+        },
+        {
+          "name": {
+            "en": "San Sebastián",
+            "es": "San Sebastián"
+          },
+          "country": "ES",
+          "coordinates": [-1.9856, 43.3214],
+          "scene": {
+            "en": "Berlin by night.",
+            "es": "El Berlín nocturno."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Battle_of_Britain_(film)",
+            "https://www.reelstreets.com/films/battle-of-britain/"
+          ]
+        }
+      ]
+    },
+    "das-boot-1981": {
+      "spots": [
+        {
+          "name": {
+            "en": "La Pallice, La Rochelle",
+            "es": "La Pallice, La Rochelle"
+          },
+          "country": "FR",
+          "coordinates": [-1.2278, 46.1583],
+          "scene": {
+            "en": "The submarine pen, a real one.",
+            "es": "La base de submarinos, una auténtica."
+          },
+          "exact": true,
+          "atStory": "la-rochelle",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Das_Boot",
+            "https://www.wikidata.org/wiki/Q62730",
+            "https://en.wikipedia.org/wiki/La_Pallice"
+          ]
+        },
+        {
+          "name": {
+            "en": "Bavaria Studios, Munich",
+            "es": "Estudios Bavaria, Múnich"
+          },
+          "country": "DE",
+          "coordinates": [11.5533, 48.0667],
+          "scene": {
+            "en": "Inside the submarine and the water tank.",
+            "es": "El interior del submarino y el tanque de agua."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Das_Boot"]
+        }
+      ]
+    },
+    "greyhound-2020": {
+      "spots": [
+        {
+          "name": {
+            "en": "USS Kidd, Baton Rouge, Louisiana",
+            "es": "USS Kidd, Baton Rouge, Luisiana"
+          },
+          "country": "US",
+          "coordinates": [-91.1915, 30.4443],
+          "scene": {
+            "en": "The destroyer, a museum ship of the same class.",
+            "es": "El destructor, un barco museo de la misma clase."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Greyhound_(film)",
+            "https://mechtraveller.com/2018/01/tom-hanks-greyhound-movie-set-on-uss-kidd/",
+            "http://www.wbrz.com/news/uss-kidd-back-open-seeing-benefits-from-movie-production/"
+          ]
+        }
+      ]
+    },
+    "memphis-belle-1990": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pinewood Studios",
+            "es": "Pinewood"
+          },
+          "country": "GB",
+          "coordinates": [-0.535, 51.5486],
+          "sources": ["https://www.wikidata.org/wiki/Q653281"]
+        }
+      ]
+    },
+    "masters-of-the-air-2024": {
+      "spots": [
+        {
+          "name": {
+            "en": "Dalton Barracks, Abingdon",
+            "es": "Cuartel Dalton, Abingdon"
+          },
+          "country": "GB",
+          "coordinates": [-1.3167, 51.6908],
+          "scene": {
+            "en": "The air base: it was RAF Abingdon during the war.",
+            "es": "La base aérea: en la guerra fue la RAF Abingdon."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Masters_of_the_Air",
+            "https://www.wikidata.org/wiki/Q72638293",
+            "https://en.wikipedia.org/wiki/Dalton_Barracks"
+          ]
+        },
+        {
+          "name": {
+            "en": "Newland Park, Chalfont St Peter",
+            "es": "Newland Park, Chalfont St Peter"
+          },
+          "country": "GB",
+          "coordinates": [-0.3538, 53.7684],
+          "scene": {
+            "en": "The barracks set.",
+            "es": "El decorado de los barracones."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Masters_of_the_Air"]
+        }
+      ]
+    },
+    "atonement-2007": {
+      "spots": [
+        {
+          "name": {
+            "en": "Redcar beach, North Yorkshire",
+            "es": "Playa de Redcar, Yorkshire del Norte"
+          },
+          "country": "GB",
+          "coordinates": [-1.069, 54.618],
+          "scene": {
+            "en": "The five-minute shot on the beach at Dunkirk.",
+            "es": "El plano de cinco minutos en la playa de Dunkerque."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Atonement_(2007_film)",
+            "https://en.wikipedia.org/wiki/Redcar"
+          ]
+        },
+        {
+          "name": {
+            "en": "Stokesay Court, Shropshire",
+            "es": "Stokesay Court, Shropshire"
+          },
+          "country": "GB",
+          "coordinates": [-2.8179, 52.4029],
+          "scene": {
+            "en": "The Tallis family house.",
+            "es": "La casa de la familia Tallis."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Atonement_(2007_film)",
+            "https://en.wikipedia.org/wiki/Stokesay_Court"
+          ]
+        },
+        {
+          "name": {
+            "en": "Grimsby ice factory",
+            "es": "Fábrica de hielo de Grimsby"
+          },
+          "country": "GB",
+          "coordinates": [-0.08, 53.5675],
+          "scene": {
+            "en": "The streets of Dunkirk.",
+            "es": "Las calles de Dunkerque."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Atonement_(2007_film)",
+            "https://fr.wikipedia.org/wiki/Reviens-moi"
+          ]
+        }
+      ]
+    },
+    "the-imitation-game-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bletchley Park",
+            "es": "Bletchley Park"
+          },
+          "country": "GB",
+          "coordinates": [-0.7411, 51.9981],
+          "scene": {
+            "en": "Part of the shoot took place where the codebreakers worked.",
+            "es": "Parte del rodaje fue donde trabajaron los descifradores."
+          },
+          "exact": true,
+          "atStory": "bletchley-park",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Imitation_Game",
+            "https://en.wikipedia.org/wiki/Bletchley_Park"
+          ]
+        },
+        {
+          "name": {
+            "en": "Sherborne School, Dorset",
+            "es": "Escuela de Sherborne, Dorset"
+          },
+          "country": "GB",
+          "coordinates": [-2.5145, 50.9478],
+          "scene": {
+            "en": "Turing's real school.",
+            "es": "La escuela real de Turing."
+          },
+          "exact": true,
+          "atStory": "sherborne",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Imitation_Game",
+            "https://www.wikidata.org/wiki/Q14918344",
+            "https://en.wikipedia.org/wiki/Sherborne_School"
+          ]
+        },
+        {
+          "name": {
+            "en": "Joyce Grove, Oxfordshire",
+            "es": "Joyce Grove, Oxfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.9889, 51.5738],
+          "scene": {
+            "en": "Location work in a country house.",
+            "es": "Exteriores en una casa de campo."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Imitation_Game",
+            "https://www.wikidata.org/wiki/Q14918344",
+            "https://en.wikipedia.org/wiki/Joyce_Grove"
+          ]
+        }
+      ]
+    },
+    "operation-mincemeat-2021": {
+      "spots": [
+        {
+          "name": {
+            "en": "Saunton Sands, Devon",
+            "es": "Saunton Sands, Devon"
+          },
+          "country": "GB",
+          "coordinates": [-4.2258, 51.1],
+          "scene": {
+            "en": "The landing on the beach.",
+            "es": "El desembarco en la playa."
+          },
+          "sources": [
+            "https://en.wikipedia.org/wiki/Operation_Mincemeat_(film)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Málaga",
+            "es": "Málaga"
+          },
+          "country": "ES",
+          "coordinates": [-4.42, 36.7194],
+          "scene": {
+            "en": "A scene filmed in March 2021.",
+            "es": "Una escena rodada en marzo de 2021."
+          },
+          "sources": [
+            "https://en.wikipedia.org/wiki/Operation_Mincemeat_(film)"
+          ]
+        }
+      ]
+    },
+    "enigma-2001": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pinewood Studios",
+            "es": "Pinewood"
+          },
+          "country": "GB",
+          "coordinates": [-0.535, 51.5486],
+          "sources": ["https://www.wikidata.org/wiki/Q705387"]
+        }
+      ]
+    },
+    "hope-and-glory-1987": {
+      "spots": [
+        {
+          "name": {
+            "en": "Wisley Airfield",
+            "es": "Wisley Airfield"
+          },
+          "country": "GB",
+          "coordinates": [-0.4589, 51.3064],
+          "sources": ["https://www.wikidata.org/wiki/Q1624413"]
+        },
+        {
+          "name": {
+            "en": "Shepperton Lock",
+            "es": "Shepperton Lock"
+          },
+          "country": "GB",
+          "coordinates": [-0.4586, 51.3821],
+          "sources": ["https://www.wikidata.org/wiki/Q1624413"]
+        },
+        {
+          "name": {
+            "en": "Ringwood",
+            "es": "Ringwood"
+          },
+          "country": "GB",
+          "coordinates": [-1.78, 50.85],
+          "sources": ["https://www.wikidata.org/wiki/Q1624413"]
+        }
+      ]
+    },
+    "mrs-miniver-1942": {
+      "spots": [
+        {
+          "name": {
+            "en": "MGM studio, Culver City, California",
+            "es": "Estudio de MGM, Culver City, California"
+          },
+          "country": "US",
+          "coordinates": [-118.4008, 34.0078],
+          "scene": {
+            "en": "The whole English village: the war ruled out filming in England.",
+            "es": "Todo el pueblo inglés: la guerra impidió rodar en Inglaterra."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mrs._Miniver",
+            "https://thenewbev.com/blog/2017/11/mrs-miniver/#:~:text=The%20film%20was%20initially%20supposed,It%20was%20a%20delicate%20balance"
+          ]
+        }
+      ]
+    },
+    "sink-the-bismarck-1960": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pinewood Studios",
+            "es": "Pinewood"
+          },
+          "country": "GB",
+          "coordinates": [-0.535, 51.5486],
+          "sources": ["https://www.wikidata.org/wiki/Q698949"]
+        }
+      ]
+    },
+    "the-battle-of-the-river-plate-1956": {
+      "spots": [
+        {
+          "name": {
+            "en": "Montevideo",
+            "es": "Montevideo"
+          },
+          "country": "UY",
+          "coordinates": [-56.1842, -34.9056],
+          "scene": {
+            "en": "The arrival and departure of the Graf Spee, in the real port.",
+            "es": "La llegada y salida del Graf Spee, en el puerto real."
+          },
+          "exact": true,
+          "atStory": "montevideo",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Battle_of_the_River_Plate_(film)",
+            "https://de.wikipedia.org/wiki/Panzerschiff_Graf_Spee",
+            "https://pl.wikipedia.org/wiki/Bitwa_o_uj%C5%9Bcie_rzeki"
+          ]
+        },
+        {
+          "name": {
+            "en": "Grand Harbour, Valletta",
+            "es": "Gran Puerto, La Valeta"
+          },
+          "country": "MT",
+          "coordinates": [14.5206, 35.895],
+          "scene": {
+            "en": "The ship leaving Montevideo.",
+            "es": "El barco dejando Montevideo."
+          },
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Battle_of_the_River_Plate_(film)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Mġarr harbour, Gozo",
+            "es": "Puerto de Mġarr, Gozo"
+          },
+          "country": "MT",
+          "coordinates": [14.2953, 36.0258],
+          "scene": {
+            "en": "The launch to HMS Ajax.",
+            "es": "La lancha hacia el HMS Ajax."
+          },
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Battle_of_the_River_Plate_(film)"
+          ]
+        }
+      ]
+    },
+    "u-571-2000": {
+      "spots": [
+        {
+          "name": {
+            "en": "San Francisco",
+            "es": "San Francisco"
+          },
+          "country": "US",
+          "coordinates": [-122.4194, 37.775],
+          "sources": ["https://www.wikidata.org/wiki/Q576367"]
+        },
+        {
+          "name": {
+            "en": "Russia",
+            "es": "Rusia"
+          },
+          "country": "RU",
+          "coordinates": [94.25, 66.4167],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q576367"]
+        }
+      ]
+    },
+    "in-which-we-serve-1942": {
+      "spots": [
+        {
+          "name": {
+            "en": "Denham Studios, Buckinghamshire",
+            "es": "Estudios Denham, Buckinghamshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.4992, 51.5867],
+          "scene": {
+            "en": "The interiors.",
+            "es": "Los interiores."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/In_Which_We_Serve",
+            "https://en.wikipedia.org/wiki/Denham_Film_Studios"
+          ]
+        },
+        {
+          "name": {
+            "en": "Dunstable Downs, Bedfordshire",
+            "es": "Dunstable Downs, Bedfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.5363, 51.8642],
+          "scene": {
+            "en": "The family picnic.",
+            "es": "El pícnic familiar."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/In_Which_We_Serve",
+            "https://es.wikipedia.org/wiki/Sangre,_sudor_y_l%C3%A1grimas_(pel%C3%ADcula_de_1942)",
+            "https://de.wikipedia.org/wiki/F%C3%BCr_was_wir_dienen"
+          ]
+        }
+      ]
+    },
+    "the-12th-man-2017": {
+      "spots": [
+        {
+          "name": {
+            "en": "Lyngen",
+            "es": "Lyngenfjorden"
+          },
+          "country": "NO",
+          "coordinates": [20.4373, 69.8671],
+          "sources": ["https://www.wikidata.org/wiki/Q28718411"]
+        }
+      ]
+    },
+    "das-boot-2018": {
+      "spots": [
+        {
+          "name": {
+            "en": "Barrandov Studios",
+            "es": "Barrandov Studios"
+          },
+          "country": "CZ",
+          "coordinates": [14.3872, 50.0296],
+          "sources": ["https://www.wikidata.org/wiki/Q29000995"]
+        }
+      ]
+    },
+    "world-on-fire-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Prague",
+            "es": "Praga"
+          },
+          "country": "CZ",
+          "coordinates": [14.4214, 50.0875],
+          "scene": {
+            "en": "Location work for the first season.",
+            "es": "Exteriores de la primera temporada."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/World_on_Fire_(TV_series)",
+            "https://de.wikipedia.org/wiki/World_on_Fire_(Fernsehserie)",
+            "https://fr.wikipedia.org/wiki/Un_monde_en_feu_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Liverpool",
+            "es": "Liverpool"
+          },
+          "country": "GB",
+          "coordinates": [-2.9917, 53.4072],
+          "scene": {
+            "en": "Location work for the first season.",
+            "es": "Exteriores de la primera temporada."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/World_on_Fire_(TV_series)",
+            "https://de.wikipedia.org/wiki/World_on_Fire_(Fernsehserie)",
+            "https://fr.wikipedia.org/wiki/Un_monde_en_feu_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)"
+          ]
+        }
+      ]
+    },
+    "foyles-war-2002": {
+      "spots": [
+        {
+          "name": {
+            "en": "Hastings, East Sussex",
+            "es": "Hastings, Sussex Oriental"
+          },
+          "country": "GB",
+          "coordinates": [0.5833, 50.855],
+          "scene": {
+            "en": "Foyle's house, on Croft Road.",
+            "es": "La casa de Foyle, en Croft Road."
+          },
+          "exact": true,
+          "atStory": "hastings",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Foyle's_War",
+            "https://www.visit1066country.com/destinations/hastings/foyles-war",
+            "https://en.wikipedia.org/wiki/Hastings"
+          ]
+        }
+      ]
+    },
+    "land-of-mine-2015": {
+      "spots": [
+        {
+          "name": {
+            "en": "Skallingen",
+            "es": "Skallingen"
+          },
+          "country": "DK",
+          "coordinates": [8.2599, 55.5087],
+          "sources": ["https://www.wikidata.org/wiki/Q19702971"]
+        }
+      ]
+    },
+    "the-heroes-of-telemark-1965": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pinewood Studios",
+            "es": "Pinewood"
+          },
+          "country": "GB",
+          "coordinates": [-0.535, 51.5486],
+          "sources": ["https://www.wikidata.org/wiki/Q693747"]
+        }
+      ]
+    },
+    "action-in-the-north-atlantic-1943": {
+      "spots": [
+        {
+          "name": {
+            "en": "California",
+            "es": "California"
+          },
+          "country": "US",
+          "coordinates": [-120, 37],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q785333"]
+        }
+      ]
+    },
+    "stalingrad-1993": {
+      "spots": [
+        {
+          "name": {
+            "en": "Finland",
+            "es": "Finlandia"
+          },
+          "country": "FI",
+          "coordinates": [27.7333, 64.225],
+          "scene": {
+            "en": "Part of the shoot.",
+            "es": "Parte del rodaje."
+          },
+          "wide": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stalingrad_(1993_film)",
+            "https://es.wikipedia.org/wiki/Stalingrado_(pel%C3%ADcula_de_1993)",
+            "https://de.wikipedia.org/wiki/Stalingrad_(1993)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Cervo, Liguria",
+            "es": "Cervo, Liguria"
+          },
+          "country": "IT",
+          "coordinates": [8.1167, 43.9167],
+          "scene": {
+            "en": "The leave before the front.",
+            "es": "El permiso antes del frente."
+          },
+          "exact": true,
+          "atStory": "cervo",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stalingrad_(1993_film)",
+            "https://en.wikipedia.org/wiki/Cervo,_Liguria"
+          ]
+        }
+      ]
+    },
+    "schindlers-list-1993": {
+      "spots": [
+        {
+          "name": {
+            "en": "Schindler's factory, Kraków",
+            "es": "Fábrica de Schindler, Cracovia"
+          },
+          "country": "PL",
+          "coordinates": [19.9617, 50.0474],
+          "scene": {
+            "en": "Exteriors and the staircase of the real factory.",
+            "es": "Los exteriores y la escalera de la fábrica real."
+          },
+          "exact": true,
+          "atStory": "krakow",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Schindler's_List",
+            "https://www.rottentomatoes.com/m/schindlers_list",
+            "https://www.jta.org/archive/schindlers-list-faces-censor-and-censure-by-islamic-countries"
+          ]
+        },
+        {
+          "name": {
+            "en": "Olkusz",
+            "es": "Olkusz"
+          },
+          "country": "PL",
+          "coordinates": [19.5667, 50.2833],
+          "scene": {
+            "en": "Factory interiors, in a similar enamel works.",
+            "es": "Los interiores de la fábrica, en otra planta de esmaltados."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Schindler's_List",
+            "https://es.wikipedia.org/wiki/La_lista_de_Schindler",
+            "https://de.wikipedia.org/wiki/Schindlers_Liste"
+          ]
+        },
+        {
+          "name": {
+            "en": "Outside the gate of Birkenau",
+            "es": "Junto a la entrada de Birkenau"
+          },
+          "country": "PL",
+          "coordinates": [19.1783, 50.0358],
+          "scene": {
+            "en": "A replica was built outside: filming inside the camp was ruled out.",
+            "es": "Se construyó una réplica afuera: se descartó rodar dentro del campo."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Schindler's_List"]
+        },
+        {
+          "name": {
+            "en": "Kraków",
+            "es": "Cracovia"
+          },
+          "country": "PL",
+          "coordinates": [19.9372, 50.0614],
+          "scene": {
+            "en": "Main location of the shoot, 72 days in 1993.",
+            "es": "Ciudad principal del rodaje, 72 días de 1993."
+          },
+          "exact": true,
+          "atStory": "krakow",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Schindler's_List",
+            "https://www.wikidata.org/wiki/Q483941"
+          ]
+        }
+      ]
+    },
+    "the-pianist-2002": {
+      "spots": [
+        {
+          "name": {
+            "en": "Babelsberg Studio, Potsdam",
+            "es": "Estudios Babelsberg, Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [13.1194, 52.3869],
+          "scene": {
+            "en": "The streets of the ghetto.",
+            "es": "Las calles del gueto."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
+            "https://en.wikipedia.org/wiki/Babelsberg_Studio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Beelitz, former military hospital",
+            "es": "Beelitz, antiguo hospital militar"
+          },
+          "country": "DE",
+          "coordinates": [12.9686, 52.2378],
+          "scene": {
+            "en": "The destruction of the Warsaw hospital.",
+            "es": "La destrucción del hospital de Varsovia."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
+            "https://en.wikipedia.org/wiki/Beelitz"
+          ]
+        },
+        {
+          "name": {
+            "en": "Praga district, Warsaw",
+            "es": "Distrito de Praga, Varsovia"
+          },
+          "country": "PL",
+          "coordinates": [21.0333, 52.255],
+          "scene": {
+            "en": "Pre-war streets that survived.",
+            "es": "Calles de antes de la guerra que sobrevivieron."
+          },
+          "exact": true,
+          "atStory": "warsaw",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
+            "https://es.wikipedia.org/wiki/El_pianista",
+            "https://de.wikipedia.org/wiki/Der_Pianist"
+          ]
+        }
+      ]
+    },
+    "downfall-2004": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bavaria Studios, Munich",
+            "es": "Estudios Bavaria, Múnich"
+          },
+          "country": "DE",
+          "coordinates": [11.5533, 48.0667],
+          "scene": {
+            "en": "The bunker, built as a set.",
+            "es": "El búnker, construido como decorado."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Downfall_(2004_film)",
+            "https://en.wikipedia.org/wiki/Bavaria_Studios"
+          ]
+        },
+        {
+          "name": {
+            "en": "Obvodny Canal, Saint Petersburg",
+            "es": "Canal Obvodny, San Petersburgo"
+          },
+          "country": "RU",
+          "coordinates": [30.2606, 59.9093],
+          "scene": {
+            "en": "The ruined streets of Berlin.",
+            "es": "Las calles en ruinas de Berlín."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Downfall_(2004_film)",
+            "https://nl.wikipedia.org/wiki/Der_Untergang",
+            "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BD%D0%BA%D0%B5%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2004)"
+          ]
+        }
+      ]
+    },
+    "enemy-at-the-gates-2001": {
+      "spots": [
+        {
+          "name": {
+            "en": "Lake Altdöbern, Brandenburg",
+            "es": "Lago de Altdöbern, Brandeburgo"
+          },
+          "country": "DE",
+          "coordinates": [14.0333, 51.65],
+          "scene": {
+            "en": "The crossing of the Volga.",
+            "es": "El cruce del Volga."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Enemy_at_the_Gates",
+            "https://de.wikipedia.org/wiki/Duell_%E2%80%93_Enemy_at_the_Gates"
+          ]
+        },
+        {
+          "name": {
+            "en": "Rüdersdorf, near Berlin",
+            "es": "Rüdersdorf, cerca de Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.7844, 52.4717],
+          "scene": {
+            "en": "The ruins of the tractor factory.",
+            "es": "Las ruinas de la fábrica de tractores."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Enemy_at_the_Gates",
+            "https://www.wikidata.org/wiki/Q271006"
+          ]
+        },
+        {
+          "name": {
+            "en": "Krampnitz, near Potsdam",
+            "es": "Krampnitz, cerca de Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [13.0473, 52.461],
+          "scene": {
+            "en": "Red Square in Stalingrad.",
+            "es": "La Plaza Roja de Stalingrado."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Enemy_at_the_Gates",
+            "https://www.wikidata.org/wiki/Q271006",
+            "https://en.wikipedia.org/wiki/Krampnitz"
+          ]
+        }
+      ]
+    },
+    "tuntematon-sotilas-2017": {
+      "spots": [
+        {
+          "name": {
+            "en": "Kymenlaakso",
+            "es": "Kymenlaakso"
+          },
+          "country": "FI",
+          "coordinates": [27, 60.5],
+          "sources": ["https://www.wikidata.org/wiki/Q18633732"]
+        },
+        {
+          "name": {
+            "en": "North Karelia",
+            "es": "Carelia del Norte"
+          },
+          "country": "FI",
+          "coordinates": [30, 63],
+          "sources": ["https://www.wikidata.org/wiki/Q18633732"]
+        },
+        {
+          "name": {
+            "en": "Helsinki",
+            "es": "Helsinki"
+          },
+          "country": "SE",
+          "coordinates": [24.9375, 60.1708],
+          "sources": ["https://www.wikidata.org/wiki/Q18633732"]
+        },
+        {
+          "name": {
+            "en": "Suomenlinna",
+            "es": "Suomenlinna"
+          },
+          "country": "FI",
+          "coordinates": [24.9844, 60.1436],
+          "sources": ["https://www.wikidata.org/wiki/Q18633732"]
+        },
+        {
+          "name": {
+            "en": "Kuhmo",
+            "es": "Kuhmo"
+          },
+          "country": "FI",
+          "coordinates": [29.5181, 64.1278],
+          "sources": ["https://www.wikidata.org/wiki/Q18633732"]
+        },
+        {
+          "name": {
+            "en": "Helsinki Cathedral",
+            "es": "Catedral de Helsinki"
+          },
+          "country": "FI",
+          "coordinates": [24.9521, 60.1704],
+          "sources": ["https://www.wikidata.org/wiki/Q18633732"]
+        }
+      ]
+    },
+    "stalingrad-2013": {
+      "spots": [
+        {
+          "name": {
+            "en": "Krasny Treugolnik factory, Saint Petersburg",
+            "es": "Fábrica Krasny Treugolnik, San Petersburgo"
+          },
+          "country": "RU",
+          "coordinates": [30.2865, 59.9048],
+          "scene": {
+            "en": "The ruined square of Stalingrad.",
+            "es": "La plaza en ruinas de Stalingrado."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stalingrad_(2013_film)",
+            "https://es.wikipedia.org/wiki/Stalingrado_(pel%C3%ADcula_de_2013)"
+          ]
+        }
+      ]
+    },
+    "the-dawns-here-are-quiet-1972": {
+      "spots": [
+        {
+          "name": {
+            "en": "Karelia",
+            "es": "Carelia"
+          },
+          "country": "RU",
+          "coordinates": [32, 63],
+          "sources": ["https://www.wikidata.org/wiki/Q714531"]
+        }
+      ]
+    },
+    "brest-fortress-2010": {
+      "spots": [
+        {
+          "name": {
+            "en": "Brest",
+            "es": "Brest"
+          },
+          "country": "SU",
+          "coordinates": [23.6569, 52.0847],
+          "sources": ["https://www.wikidata.org/wiki/Q23871"]
+        },
+        {
+          "name": {
+            "en": "Pružany",
+            "es": "Pruzhany"
+          },
+          "country": "BY",
+          "coordinates": [24.4625, 52.555],
+          "sources": ["https://www.wikidata.org/wiki/Q23871"]
+        }
+      ]
+    },
+    "cross-of-iron-1977": {
+      "spots": [
+        {
+          "name": {
+            "en": "Croatia",
+            "es": "Croacia"
+          },
+          "country": "HR",
+          "coordinates": [15.4667, 45.25],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q699679"]
+        }
+      ]
+    },
+    "battle-for-sevastopol-2015": {
+      "spots": [
+        {
+          "name": {
+            "en": "Sevastopol",
+            "es": "Sebastopol"
+          },
+          "country": "RU",
+          "coordinates": [33.5225, 44.605],
+          "sources": ["https://www.wikidata.org/wiki/Q16692754"]
+        },
+        {
+          "name": {
+            "en": "Balaklava",
+            "es": "Balaklava"
+          },
+          "country": "RU",
+          "coordinates": [33.598, 44.5053],
+          "sources": ["https://www.wikidata.org/wiki/Q16692754"]
+        },
+        {
+          "name": {
+            "en": "Kyiv",
+            "es": "Kiev"
+          },
+          "country": "UA",
+          "coordinates": [30.5236, 50.45],
+          "sources": ["https://www.wikidata.org/wiki/Q16692754"]
+        },
+        {
+          "name": {
+            "en": "Odesa",
+            "es": "Odesa"
+          },
+          "country": "UA",
+          "coordinates": [30.7325, 46.4842],
+          "sources": ["https://www.wikidata.org/wiki/Q16692754"]
+        },
+        {
+          "name": {
+            "en": "Kamianets-Podilskyi",
+            "es": "Kamianets-Podilskyi"
+          },
+          "country": "SU",
+          "coordinates": [26.5806, 48.6806],
+          "sources": ["https://www.wikidata.org/wiki/Q16692754"]
+        }
+      ]
+    },
+    "katyn-2007": {
+      "spots": [
+        {
+          "name": {
+            "en": "Kraków",
+            "es": "Cracovia"
+          },
+          "country": "PL",
+          "coordinates": [19.9372, 50.0614],
+          "sources": ["https://www.wikidata.org/wiki/Q714713"]
+        }
+      ]
+    },
+    "the-zookeepers-wife-2017": {
+      "spots": [
+        {
+          "name": {
+            "en": "Josefov",
+            "es": "Josefov"
+          },
+          "country": "CZ",
+          "coordinates": [15.9302, 50.3393],
+          "sources": ["https://www.wikidata.org/wiki/Q21528262"]
+        },
+        {
+          "name": {
+            "en": "Žatec",
+            "es": "Žatec"
+          },
+          "country": "CZ",
+          "coordinates": [13.5459, 50.3273],
+          "sources": ["https://www.wikidata.org/wiki/Q21528262"]
+        },
+        {
+          "name": {
+            "en": "Výstaviště Praha",
+            "es": "Výstaviště Praha"
+          },
+          "country": "CZ",
+          "coordinates": [14.4308, 50.1047],
+          "sources": ["https://www.wikidata.org/wiki/Q21528262"]
+        }
+      ]
+    },
+    "son-of-saul-2015": {
+      "spots": [
+        {
+          "name": {
+            "en": "Budapest",
+            "es": "Budapest"
+          },
+          "country": "HU",
+          "coordinates": [19.0408, 47.4983],
+          "sources": ["https://www.wikidata.org/wiki/Q19816400"]
+        }
+      ]
+    },
+    "the-zone-of-interest-2023": {
+      "spots": [
+        {
+          "name": {
+            "en": "Oświęcim",
+            "es": "Oświęcim"
+          },
+          "country": "PL",
+          "coordinates": [19.2214, 50.0381],
+          "scene": {
+            "en": "The house and garden, rebuilt a few steps from the camp.",
+            "es": "La casa y el jardín, recreados a unos pasos del campo."
+          },
+          "exact": true,
+          "atStory": "auschwitz",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)",
+            "https://filmmakermagazine.com/123965-interview-sound-designer-johnnie-burn-the-zone-of-interest/",
+            "https://www.wikidata.org/wiki/Q115993222"
+          ]
+        },
+        {
+          "name": {
+            "en": "Książ Castle",
+            "es": "Castillo de Książ"
+          },
+          "country": "PL",
+          "coordinates": [16.2917, 50.8422],
+          "scene": {
+            "en": "Additional filming in January 2022.",
+            "es": "Rodaje adicional en enero de 2022."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)",
+            "https://dolnyslask.pl/stefa-interesow-nagrodzony-dwoma-oskarami-film-krecono-w-najpiekniejszej-sali-zamku-ksiaz/11322/",
+            "https://www.wikidata.org/wiki/Q115993222"
+          ]
+        },
+        {
+          "name": {
+            "en": "Jelenia Góra",
+            "es": "Jelenia Góra"
+          },
+          "country": "PL",
+          "coordinates": [15.7344, 50.9033],
+          "scene": {
+            "en": "Additional filming in January 2022.",
+            "es": "Rodaje adicional en enero de 2022."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)",
+            "https://www.wikidata.org/wiki/Q115993222"
+          ]
+        }
+      ]
+    },
+    "the-counterfeiters-2007": {
+      "spots": [
+        {
+          "name": {
+            "en": "Monaco",
+            "es": "Mónaco"
+          },
+          "country": "MC",
+          "coordinates": [7.42, 43.7311],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q167411"]
+        },
+        {
+          "name": {
+            "en": "Germany",
+            "es": "Alemania"
+          },
+          "country": "DE",
+          "coordinates": [10, 51],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q167411"]
+        },
+        {
+          "name": {
+            "en": "Vienna",
+            "es": "Viena"
+          },
+          "country": "AT",
+          "coordinates": [16.3725, 48.2083],
+          "sources": ["https://www.wikidata.org/wiki/Q167411"]
+        }
+      ]
+    },
+    "in-darkness-2011": {
+      "spots": [
+        {
+          "name": {
+            "en": "Łódź",
+            "es": "Lodz"
+          },
+          "country": "PL",
+          "coordinates": [19.4667, 51.75],
+          "sources": ["https://www.wikidata.org/wiki/Q699338"]
+        }
+      ]
+    },
+    "a-woman-in-berlin-2008": {
+      "spots": [
+        {
+          "name": {
+            "en": "Cologne",
+            "es": "Colonia"
+          },
+          "country": "DE",
+          "coordinates": [6.9578, 50.9422],
+          "sources": ["https://www.wikidata.org/wiki/Q567598"]
+        }
+      ]
+    },
+    "we-were-the-lucky-ones-2024": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bucharest",
+            "es": "Bucarest"
+          },
+          "country": "RO",
+          "coordinates": [26.0978, 44.4134],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q116910342"]
+        }
+      ]
+    },
+    "liberation-1970": {
+      "spots": [
+        {
+          "name": {
+            "en": "Livadia Palace, Yalta",
+            "es": "Palacio de Livadia, Yalta"
+          },
+          "country": "UA",
+          "coordinates": [34.1433, 44.4678],
+          "scene": {
+            "en": "The Yalta Conference, in the real palace.",
+            "es": "La Conferencia de Yalta, en el palacio real."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liberation_(film_series)",
+            "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_(film,_1971)",
+            "https://it.wikipedia.org/wiki/Liberazione_(serie_di_film)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Pabradė, Lithuania",
+            "es": "Pabradė, Lituania"
+          },
+          "country": "LT",
+          "coordinates": [25.7664, 54.9831],
+          "scene": {
+            "en": "The 1944 offensive in Belarus.",
+            "es": "La ofensiva de 1944 en Bielorrusia."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liberation_(film_series)",
+            "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_(film,_1971)",
+            "https://it.wikipedia.org/wiki/Liberazione_(serie_di_film)"
+          ]
+        }
+      ]
+    },
+    "seventeen-moments-of-spring-1973": {
+      "spots": [
+        {
+          "name": {
+            "en": "Moscow",
+            "es": "Moscú"
+          },
+          "country": "RU",
+          "coordinates": [37.6175, 55.7506],
+          "sources": ["https://www.wikidata.org/wiki/Q472018"]
+        },
+        {
+          "name": {
+            "en": "Berlin",
+            "es": "Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.3833, 52.5167],
+          "sources": ["https://www.wikidata.org/wiki/Q472018"]
+        },
+        {
+          "name": {
+            "en": "Riga",
+            "es": "Riga"
+          },
+          "country": "SU",
+          "coordinates": [24.1069, 56.9475],
+          "sources": ["https://www.wikidata.org/wiki/Q472018"]
+        },
+        {
+          "name": {
+            "en": "Meissen",
+            "es": "Meissen"
+          },
+          "country": "DE",
+          "coordinates": [13.4775, 51.1636],
+          "sources": ["https://www.wikidata.org/wiki/Q472018"]
+        },
+        {
+          "name": {
+            "en": "Tbilisi",
+            "es": "Tiflis"
+          },
+          "country": "SU",
+          "coordinates": [44.7925, 41.7225],
+          "sources": ["https://www.wikidata.org/wiki/Q472018"]
+        }
+      ]
+    },
+    "the-star-2002": {
+      "spots": [
+        {
+          "name": {
+            "en": "Moscow",
+            "es": "Moscú"
+          },
+          "country": "RU",
+          "coordinates": [37.6175, 55.7506],
+          "sources": ["https://www.wikidata.org/wiki/Q2493669"]
+        }
+      ]
+    },
+    "a-generation-1955": {
+      "spots": [
+        {
+          "name": {
+            "en": "Warsaw",
+            "es": "Varsovia"
+          },
+          "country": "PL",
+          "coordinates": [21.0111, 52.23],
+          "sources": ["https://www.wikidata.org/wiki/Q1306396"]
+        }
+      ]
+    },
+    "volhynia-2016": {
+      "spots": [
+        {
+          "name": {
+            "en": "Museum of Folk Culture in Kolbuszowa",
+            "es": "Museum of Folk Culture in Kolbuszowa"
+          },
+          "country": "PL",
+          "coordinates": [21.7794, 50.245],
+          "sources": ["https://www.wikidata.org/wiki/Q27149954"]
+        },
+        {
+          "name": {
+            "en": "Trzęsówka",
+            "es": "Trzęsówka"
+          },
+          "country": "PL",
+          "coordinates": [21.6833, 50.2833],
+          "sources": ["https://www.wikidata.org/wiki/Q27149954"]
+        },
+        {
+          "name": {
+            "en": "Lipnica",
+            "es": "Lipnica"
+          },
+          "country": "PL",
+          "coordinates": [21.8881, 50.2894],
+          "sources": ["https://www.wikidata.org/wiki/Q27149954"]
+        },
+        {
+          "name": {
+            "en": "Jeziorzany",
+            "es": "Jeziorzany"
+          },
+          "country": "PL",
+          "coordinates": [22.2769, 51.6022],
+          "sources": ["https://www.wikidata.org/wiki/Q27149954"]
+        },
+        {
+          "name": {
+            "en": "Bronowo, Podlaskie Voivodeship",
+            "es": "Bronowo, Podlaskie Voivodeship"
+          },
+          "country": "PL",
+          "coordinates": [22.3, 53.1667],
+          "sources": ["https://www.wikidata.org/wiki/Q27149954"]
+        }
+      ]
+    },
+    "sisu-2022": {
+      "spots": [
+        {
+          "name": {
+            "en": "Nuorgam, Utsjoki",
+            "es": "Nuorgam, Utsjoki"
+          },
+          "country": "FI",
+          "coordinates": [27.875, 70.0806],
+          "scene": {
+            "en": "The open country of Lapland.",
+            "es": "Las llanuras de Laponia."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Sisu_(film)",
+            "https://en.wikipedia.org/wiki/Nuorgam"
+          ]
+        }
+      ]
+    },
+    "the-cuckoo-2002": {
+      "spots": [
+        {
+          "name": {
+            "en": "Murmansk Oblast",
+            "es": "Óblast de Múrmansk"
+          },
+          "country": "SU",
+          "coordinates": [34.5667, 68.0333],
+          "sources": ["https://www.wikidata.org/wiki/Q387140"]
+        }
+      ]
+    },
+    "the-shop-on-main-street-1965": {
+      "spots": [
+        {
+          "name": {
+            "en": "Sabinov",
+            "es": "Sabinov"
+          },
+          "country": "SK",
+          "coordinates": [21.1, 49.1],
+          "sources": ["https://www.wikidata.org/wiki/Q595196"]
+        }
+      ]
+    },
+    "closely-watched-trains-1966": {
+      "spots": [
+        {
+          "name": {
+            "en": "Loděnice",
+            "es": "Loděnice"
+          },
+          "country": "CZ",
+          "coordinates": [14.1579, 49.9949],
+          "sources": ["https://www.wikidata.org/wiki/Q738526"]
+        }
+      ]
+    },
+    "anthropoid-2016": {
+      "spots": [
+        {
+          "name": {
+            "en": "Prague",
+            "es": "Praga"
+          },
+          "country": "CZ",
+          "coordinates": [14.4214, 50.0875],
+          "scene": {
+            "en": "The whole film, at the real places where possible.",
+            "es": "Toda la película, en los lugares reales cuando se pudo."
+          },
+          "exact": true,
+          "atStory": "prague",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Anthropoid_(film)",
+            "https://en.wikipedia.org/wiki/Prague"
+          ]
+        }
+      ]
+    },
+    "the-tin-drum-1979": {
+      "spots": [
+        {
+          "name": {
+            "en": "Gdańsk",
+            "es": "Gdansk"
+          },
+          "country": "PL",
+          "coordinates": [18.655, 54.3481],
+          "scene": {
+            "en": "The landmarks of Danzig.",
+            "es": "Los lugares emblemáticos de Danzig."
+          },
+          "exact": true,
+          "atStory": "danzig",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Tin_Drum_(film)",
+            "https://www.wikidata.org/wiki/Q313764"
+          ]
+        },
+        {
+          "name": {
+            "en": "Zagreb",
+            "es": "Zagreb"
+          },
+          "country": "HR",
+          "coordinates": [15.9775, 45.8131],
+          "scene": {
+            "en": "The Polish post office and other streets.",
+            "es": "La oficina de correos polaca y otras calles."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Tin_Drum_(film)",
+            "https://www.wikidata.org/wiki/Q313764"
+          ]
+        }
+      ]
+    },
+    "patton-1970": {
+      "spots": [
+        {
+          "name": {
+            "en": "Volubilis",
+            "es": "Volubilis"
+          },
+          "country": "MA",
+          "coordinates": [-5.5536, 34.0711],
+          "scene": {
+            "en": "The ancient ruins that Patton visits.",
+            "es": "Las ruinas antiguas que visita Patton."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Patton_(film)",
+            "https://fr.wikipedia.org/wiki/Patton_(film)",
+            "https://it.wikipedia.org/wiki/Patton,_generale_d'acciaio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Royal Palace, Rabat",
+            "es": "Palacio Real, Rabat"
+          },
+          "country": "MA",
+          "coordinates": [-6.8347, 34.0044],
+          "scene": {
+            "en": "The review of the Moroccan troops.",
+            "es": "La revista a las tropas marroquíes."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Patton_(film)",
+            "https://fr.wikipedia.org/wiki/Patton_(film)",
+            "https://it.wikipedia.org/wiki/Patton,_generale_d'acciaio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Knutsford, Cheshire",
+            "es": "Knutsford, Cheshire"
+          },
+          "country": "GB",
+          "coordinates": [-2.3708, 53.3025],
+          "scene": {
+            "en": "The speech at the welcome club, in the real place.",
+            "es": "El discurso del club, en el lugar real."
+          },
+          "exact": true,
+          "atStory": "knutsford",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Patton_(film)",
+            "https://en.wikipedia.org/wiki/Knutsford"
+          ]
+        }
+      ]
+    },
+    "the-desert-fox-1951": {
+      "spots": [
+        {
+          "name": {
+            "en": "San Diego",
+            "es": "San Diego"
+          },
+          "country": "US",
+          "coordinates": [-117.1625, 32.715],
+          "sources": ["https://www.wikidata.org/wiki/Q558258"]
+        }
+      ]
+    },
+    "casablanca-1942": {
+      "spots": [
+        {
+          "name": {
+            "en": "Van Nuys Airport, Los Angeles",
+            "es": "Aeropuerto de Van Nuys, Los Ángeles"
+          },
+          "country": "US",
+          "coordinates": [-118.49, 34.2097],
+          "scene": {
+            "en": "The arrival of Major Strasser.",
+            "es": "La llegada del mayor Strasser."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Casablanca_(film)",
+            "https://en.wikipedia.org/wiki/Van_Nuys_Airport"
+          ]
+        },
+        {
+          "name": {
+            "en": "Warner Bros. studio, Burbank",
+            "es": "Estudio de Warner Bros., Burbank"
+          },
+          "country": "US",
+          "coordinates": [-118.3375, 34.1489],
+          "scene": {
+            "en": "Almost the whole film, Rick's Café included.",
+            "es": "Casi toda la película, incluido el Rick's Café."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Casablanca_(film)"]
+        }
+      ]
+    },
+    "the-english-patient-1996": {
+      "spots": [
+        {
+          "name": {
+            "en": "Sant'Anna in Camprena, Pienza",
+            "es": "Sant'Anna in Camprena, Pienza"
+          },
+          "country": "IT",
+          "coordinates": [11.6501, 43.1284],
+          "scene": {
+            "en": "The villa where Hana cares for the patient.",
+            "es": "La villa donde Hana cuida al paciente."
+          },
+          "exact": true,
+          "sources": [
+            "https://www.visittuscany.com/en/attractions/santanna-in-camprena/",
+            "https://www.italia.it/en/tuscany/things-to-do/val-d-orcia-english-patient-gladiator"
+          ]
+        },
+        {
+          "name": {
+            "en": "Tunisia",
+            "es": "Túnez"
+          },
+          "country": "TN",
+          "coordinates": [10.76, 34.74],
+          "scene": {
+            "en": "The desert.",
+            "es": "El desierto."
+          },
+          "wide": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_English_Patient_(film)",
+            "https://de.wikipedia.org/wiki/Der_englische_Patient_(Film)",
+            "https://fr.wikipedia.org/wiki/Le_Patient_anglais"
+          ]
+        }
+      ]
+    },
+    "life-is-beautiful-1997": {
+      "spots": [
+        {
+          "name": {
+            "en": "Arezzo, Tuscany",
+            "es": "Arezzo, Toscana"
+          },
+          "country": "IT",
+          "coordinates": [11.8783, 43.4633],
+          "scene": {
+            "en": "The town of the first half.",
+            "es": "La ciudad de la primera mitad."
+          },
+          "exact": true,
+          "atStory": "arezzo",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Life_Is_Beautiful",
+            "https://en.wikipedia.org/wiki/Arezzo"
+          ]
+        },
+        {
+          "name": {
+            "en": "Papigno, Terni",
+            "es": "Papigno, Terni"
+          },
+          "country": "IT",
+          "coordinates": [12.6414, 42.5619],
+          "scene": {
+            "en": "The camp, in an abandoned factory.",
+            "es": "El campo, en una fábrica abandonada."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Life_Is_Beautiful",
+            "https://de.wikipedia.org/wiki/Das_Leben_ist_sch%C3%B6n_(1997)",
+            "https://it.wikipedia.org/wiki/La_vita_%C3%A8_bella"
+          ]
+        }
+      ]
+    },
+    "the-guns-of-navarone-1961": {
+      "spots": [
+        {
+          "name": {
+            "en": "Lindos, Rhodes",
+            "es": "Lindos, Rodas"
+          },
+          "country": "GR",
+          "coordinates": [28.0833, 36.0833],
+          "scene": {
+            "en": "The acropolis and the bay.",
+            "es": "La acrópolis y la bahía."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Guns_of_Navarone_(film)",
+            "https://www.wikidata.org/wiki/Q756882",
+            "https://en.wikipedia.org/wiki/Lindos"
+          ]
+        },
+        {
+          "name": {
+            "en": "Palace of the Grand Master, Rhodes",
+            "es": "Palacio del Gran Maestre, Rodas"
+          },
+          "country": "GR",
+          "coordinates": [28.2241, 36.4457],
+          "scene": {
+            "en": "Exteriors in the walled city.",
+            "es": "Exteriores en la ciudad amurallada."
+          },
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Guns_of_Navarone_(film)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Shepperton Studios",
+            "es": "Estudios Shepperton"
+          },
+          "country": "GB",
+          "coordinates": [-0.4652, 51.4069],
+          "scene": {
+            "en": "The cliff climb and the cave of the guns.",
+            "es": "La escalada del acantilado y la cueva de los cañones."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Guns_of_Navarone_(film)",
+            "https://www.wikidata.org/wiki/Q756882",
+            "https://en.wikipedia.org/wiki/Shepperton_Studios"
+          ]
+        }
+      ]
+    },
+    "sahara-1943": {
+      "spots": [
+        {
+          "name": {
+            "en": "California",
+            "es": "California"
+          },
+          "country": "US",
+          "coordinates": [-120, 37],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q769280"]
+        }
+      ]
+    },
+    "rome-open-city-1945": {
+      "spots": [
+        {
+          "name": {
+            "en": "Rome",
+            "es": "Roma"
+          },
+          "country": "VA",
+          "coordinates": [12.4828, 41.8931],
+          "sources": ["https://www.wikidata.org/wiki/Q721146"]
+        },
+        {
+          "name": {
+            "en": "Europa",
+            "es": "Europa"
+          },
+          "country": "IT",
+          "coordinates": [12.4697, 41.8313],
+          "sources": ["https://www.wikidata.org/wiki/Q721146"]
+        }
+      ]
+    },
+    "paisan-1946": {
+      "spots": [
+        {
+          "name": {
+            "en": "Florence",
+            "es": "Florencia"
+          },
+          "country": "IT",
+          "coordinates": [11.2542, 43.7714],
+          "sources": ["https://www.wikidata.org/wiki/Q1764086"]
+        }
+      ]
+    },
+    "mediterraneo-1991": {
+      "spots": [
+        {
+          "name": {
+            "en": "Kastellorizo",
+            "es": "Kastelorizo"
+          },
+          "country": "GR",
+          "coordinates": [29.585, 36.145],
+          "sources": ["https://www.wikidata.org/wiki/Q661660"]
+        }
+      ]
+    },
+    "captain-corellis-mandolin-2001": {
+      "spots": [
+        {
+          "name": {
+            "en": "Greece",
+            "es": "Grecia"
+          },
+          "country": "GR",
+          "coordinates": [23, 38.5],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1424825"]
+        }
+      ]
+    },
+    "catch-22-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Santa Teresa Gallura, Sardinia",
+            "es": "Santa Teresa Gallura, Cerdeña"
+          },
+          "country": "IT",
+          "coordinates": [9.1888, 41.2392],
+          "scene": {
+            "en": "End of the shoot, on the coast of Sardinia.",
+            "es": "Final del rodaje, en la costa de Cerdeña."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Catch-22_(miniseries)",
+            "https://fr.wikipedia.org/wiki/Catch-22_(mini-s%C3%A9rie)",
+            "https://pl.wikipedia.org/wiki/Paragraf_22_(serial_telewizyjny)"
+          ]
+        }
+      ]
+    },
+    "the-big-red-one-1980": {
+      "spots": [
+        {
+          "name": {
+            "en": "Israel",
+            "es": "Israel"
+          },
+          "country": "IL",
+          "coordinates": [35, 31],
+          "scene": {
+            "en": "Most of the war, from Africa to Europe.",
+            "es": "Casi toda la guerra, de África a Europa."
+          },
+          "wide": true,
+          "sources": ["https://en.wikipedia.org/wiki/The_Big_Red_One"]
+        },
+        {
+          "name": {
+            "en": "Trim Castle, County Meath",
+            "es": "Castillo de Trim, condado de Meath"
+          },
+          "country": "IE",
+          "coordinates": [-6.7897, 53.555],
+          "scene": {
+            "en": "Part of the shoot, at the castle and in the town.",
+            "es": "Parte del rodaje, en el castillo y en el pueblo."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Big_Red_One",
+            "https://en.wikipedia.org/wiki/Trim_Castle"
+          ]
+        }
+      ]
+    },
+    "malta-story-1953": {
+      "spots": [
+        {
+          "name": {
+            "en": "Malta",
+            "es": "Malta"
+          },
+          "country": "MT",
+          "coordinates": [14.4, 35.9],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1887789"]
+        },
+        {
+          "name": {
+            "en": "Pinewood Studios",
+            "es": "Pinewood"
+          },
+          "country": "GB",
+          "coordinates": [-0.535, 51.5486],
+          "sources": ["https://www.wikidata.org/wiki/Q1887789"]
+        }
+      ]
+    },
+    "sas-rogue-heroes-2022": {
+      "spots": [
+        {
+          "name": {
+            "en": "Erfoud",
+            "es": "Erfoud"
+          },
+          "country": "MA",
+          "coordinates": [-4.2328, 31.4361],
+          "scene": {
+            "en": "The desert of the first season.",
+            "es": "El desierto de la primera temporada."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/SAS%3A_Rogue_Heroes",
+            "https://www.wikidata.org/wiki/Q106153037"
+          ]
+        }
+      ]
+    },
+    "the-night-of-the-shooting-stars-1982": {
+      "spots": [
+        {
+          "name": {
+            "en": "Florence",
+            "es": "Florencia"
+          },
+          "country": "IT",
+          "coordinates": [11.2542, 43.7714],
+          "sources": ["https://www.wikidata.org/wiki/Q928941"]
+        }
+      ]
+    },
+    "the-eight-hundred-2020": {
+      "spots": [
+        {
+          "name": {
+            "en": "Suzhou",
+            "es": "Suzhou"
+          },
+          "country": "CN",
+          "coordinates": [120.6194, 31.3],
+          "sources": ["https://www.wikidata.org/wiki/Q64854696"]
+        },
+        {
+          "name": {
+            "en": "Ningbo",
+            "es": "Ningbo"
+          },
+          "country": "CN",
+          "coordinates": [121.5492, 29.875],
+          "sources": ["https://www.wikidata.org/wiki/Q64854696"]
+        }
+      ]
+    },
+    "letters-from-iwo-jima-2006": {
+      "spots": [
+        {
+          "name": {
+            "en": "Iwo Jima",
+            "es": "Iwo Jima"
+          },
+          "country": "JP",
+          "coordinates": [141.3244, 24.7803],
+          "scene": {
+            "en": "Brief scenes on the real island.",
+            "es": "Escenas breves en la isla real."
+          },
+          "exact": true,
+          "atStory": "iwo-jima",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima",
+            "https://www.clinteastwood.net/filmography/lettersfromiwojima/",
+            "https://en.wikipedia.org/wiki/Iwo_Jima"
+          ]
+        },
+        {
+          "name": {
+            "en": "Iceland",
+            "es": "Islandia"
+          },
+          "country": "IS",
+          "coordinates": [-22.69, 63.82],
+          "scene": {
+            "en": "The battle.",
+            "es": "La batalla."
+          },
+          "wide": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima",
+            "https://de.wikipedia.org/wiki/Letters_from_Iwo_Jima",
+            "https://fr.wikipedia.org/wiki/Lettres_d'Iwo_Jima"
+          ]
+        },
+        {
+          "name": {
+            "en": "Barstow, California",
+            "es": "Barstow, California"
+          },
+          "country": "US",
+          "coordinates": [-117.0167, 34.9],
+          "scene": {
+            "en": "Much of the shoot.",
+            "es": "Gran parte del rodaje."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima"]
+        }
+      ]
+    },
+    "tora-tora-tora-1970": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pearl Harbor, Hawaii",
+            "es": "Pearl Harbor, Hawái"
+          },
+          "country": "US",
+          "coordinates": [-157.9771, 21.3679],
+          "scene": {
+            "en": "The attack, in the real place.",
+            "es": "El ataque, en el lugar real."
+          },
+          "exact": true,
+          "atStory": "pearl-harbor",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tora!_Tora!_Tora!",
+            "http://www.japanfocus.org/-Marie-Thorsten/3462",
+            "https://www.rottentomatoes.com/m/tora_tora_tora"
+          ]
+        },
+        {
+          "name": {
+            "en": "USS Yorktown, off San Diego",
+            "es": "USS Yorktown, frente a San Diego"
+          },
+          "country": "US",
+          "coordinates": [-79.9086, 32.7906],
+          "scene": {
+            "en": "The take-off of the Japanese planes. Today it is a museum ship in South Carolina.",
+            "es": "El despegue de los aviones japoneses. Hoy es un barco museo en Carolina del Sur."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tora!_Tora!_Tora!",
+            "https://en.wikipedia.org/wiki/USS_Yorktown_(CV-10)"
+          ]
+        }
+      ]
+    },
+    "midway-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Honolulu, Hawaii",
+            "es": "Honolulu, Hawái"
+          },
+          "country": "US",
+          "coordinates": [-157.85, 21.3],
+          "scene": {
+            "en": "Start of the shoot, in September 2018.",
+            "es": "Inicio del rodaje, en septiembre de 2018."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Midway_(2019_film)",
+            "https://fr.wikipedia.org/wiki/Midway_(film,_2019)",
+            "https://it.wikipedia.org/wiki/Midway_(film_2019)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Montreal, Quebec",
+            "es": "Montreal, Quebec"
+          },
+          "country": "CA",
+          "coordinates": [-73.5542, 45.5089],
+          "scene": {
+            "en": "Second base of the shoot.",
+            "es": "Segunda base del rodaje."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Midway_(2019_film)",
+            "https://thegww.com/roland-emmerichs-wwii-epic-midway-adds-the-guest-cinematographer/"
+          ]
+        }
+      ]
+    },
+    "hacksaw-ridge-2016": {
+      "spots": [
+        {
+          "name": {
+            "en": "Quarry near Goulburn, New South Wales",
+            "es": "Cantera cerca de Goulburn, Nueva Gales del Sur"
+          },
+          "country": "AU",
+          "coordinates": [149.7206, -34.7558],
+          "scene": {
+            "en": "The cliff of the battle for Okinawa.",
+            "es": "El acantilado de la batalla de Okinawa."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hacksaw_Ridge",
+            "https://en.wikipedia.org/wiki/Goulburn"
+          ]
+        },
+        {
+          "name": {
+            "en": "Bringelly, New South Wales",
+            "es": "Bringelly, Nueva Gales del Sur"
+          },
+          "country": "AU",
+          "coordinates": [150.7323, -33.9218],
+          "scene": {
+            "en": "Land cleared for the battlefield.",
+            "es": "Terreno despejado para el campo de batalla."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hacksaw_Ridge",
+            "https://es.wikipedia.org/wiki/Hasta_el_%C3%BAltimo_hombre",
+            "https://de.wikipedia.org/wiki/Hacksaw_Ridge_%E2%80%93_Die_Entscheidung"
+          ]
+        },
+        {
+          "name": {
+            "en": "Richmond, New South Wales",
+            "es": "Richmond, Nueva Gales del Sur"
+          },
+          "country": "AU",
+          "coordinates": [150.75, -33.6],
+          "scene": {
+            "en": "One of the towns used on location.",
+            "es": "Uno de los pueblos usados en exteriores."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Hacksaw_Ridge"]
+        }
+      ]
+    },
+    "unbroken-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Cockatoo Island, Sydney",
+            "es": "Isla Cockatoo, Sídney"
+          },
+          "country": "AU",
+          "coordinates": [151.1725, -33.8475],
+          "scene": {
+            "en": "The coal camp.",
+            "es": "El campo de prisioneros del carbón."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Unbroken_(film)",
+            "https://en.wikipedia.org/wiki/Cockatoo_Island"
+          ]
+        },
+        {
+          "name": {
+            "en": "Werris Creek, New South Wales",
+            "es": "Werris Creek, Nueva Gales del Sur"
+          },
+          "country": "AU",
+          "coordinates": [150.65, -31.3333],
+          "scene": {
+            "en": "Four days of filming in December 2013.",
+            "es": "Cuatro días de rodaje en diciembre de 2013."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Unbroken_(film)",
+            "https://en.wikipedia.org/wiki/Werris_Creek"
+          ]
+        },
+        {
+          "name": {
+            "en": "Moreton Bay, Queensland",
+            "es": "Bahía de Moreton, Queensland"
+          },
+          "country": "AU",
+          "coordinates": [153.25, -27.25],
+          "scene": {
+            "en": "Scenes at sea.",
+            "es": "Escenas en el mar."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Unbroken_(film)"]
+        }
+      ]
+    },
+    "the-pacific-2010": {
+      "spots": [
+        {
+          "name": {
+            "en": "Port Douglas and Mossman, Queensland",
+            "es": "Port Douglas y Mossman, Queensland"
+          },
+          "country": "AU",
+          "coordinates": [145.4652, -16.4834],
+          "scene": {
+            "en": "The jungle islands.",
+            "es": "Las islas de selva."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Pacific_(miniseries)",
+            "https://es.wikipedia.org/wiki/The_Pacific",
+            "https://de.wikipedia.org/wiki/The_Pacific"
+          ]
+        },
+        {
+          "name": {
+            "en": "Melbourne",
+            "es": "Melbourne"
+          },
+          "country": "AU",
+          "coordinates": [144.9631, -37.8142],
+          "scene": {
+            "en": "The Marines on leave, in the real city.",
+            "es": "El permiso de los marines, en la ciudad real."
+          },
+          "exact": true,
+          "atStory": "melbourne",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Pacific_(miniseries)",
+            "https://es.wikipedia.org/wiki/The_Pacific",
+            "https://de.wikipedia.org/wiki/The_Pacific"
+          ]
+        }
+      ]
+    },
+    "empire-of-the-sun-1987": {
+      "spots": [
+        {
+          "name": {
+            "en": "Shanghai",
+            "es": "Shanghái"
+          },
+          "country": "CN",
+          "coordinates": [121.4861, 31.238],
+          "scene": {
+            "en": "Three weeks in the real streets of the city.",
+            "es": "Tres semanas en las calles reales de la ciudad."
+          },
+          "exact": true,
+          "atStory": "shanghai",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Empire_of_the_Sun_(film)",
+            "https://en.wikipedia.org/wiki/The_Bund"
+          ]
+        },
+        {
+          "name": {
+            "en": "Trebujena, Andalusia",
+            "es": "Trebujena, Andalucía"
+          },
+          "country": "ES",
+          "coordinates": [-6.1667, 36.8667],
+          "scene": {
+            "en": "Location work in the marshes of southern Spain.",
+            "es": "Exteriores en las marismas del sur de España."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Empire_of_the_Sun_(film)",
+            "https://www.wikidata.org/wiki/Q271281"
+          ]
+        },
+        {
+          "name": {
+            "en": "Knutsford, Cheshire",
+            "es": "Knutsford, Cheshire"
+          },
+          "country": "GB",
+          "coordinates": [-2.3708, 53.3025],
+          "scene": {
+            "en": "The houses of the British in Shanghai.",
+            "es": "Las casas de los británicos de Shanghái."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Empire_of_the_Sun_(film)",
+            "https://en.wikipedia.org/wiki/Knutsford"
+          ]
+        }
+      ]
+    },
+    "the-flowers-of-war-2011": {
+      "spots": [
+        {
+          "name": {
+            "en": "Nanjing",
+            "es": "Nankín"
+          },
+          "country": "CN",
+          "coordinates": [118.7789, 32.0608],
+          "sources": ["https://www.wikidata.org/wiki/Q699224"]
+        }
+      ]
+    },
+    "flags-of-our-fathers-2006": {
+      "spots": [
+        {
+          "name": {
+            "en": "Reykjanes, Iceland",
+            "es": "Reykjanes, Islandia"
+          },
+          "country": "IS",
+          "coordinates": [-22.69, 63.82],
+          "scene": {
+            "en": "Most of the shoot, on the bays of Sandvík.",
+            "es": "Gran parte del rodaje, en las bahías de Sandvík."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Flags_of_Our_Fathers_(film)",
+            "https://en.wikipedia.org/wiki/Reykjanes"
+          ]
+        },
+        {
+          "name": {
+            "en": "Chicago",
+            "es": "Chicago"
+          },
+          "country": "US",
+          "coordinates": [-87.6278, 41.8819],
+          "scene": {
+            "en": "A few scenes.",
+            "es": "Unas pocas escenas."
+          },
+          "exact": true,
+          "atStory": "chicago",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Flags_of_Our_Fathers_(film)",
+            "https://www.wikidata.org/wiki/Q464951"
+          ]
+        }
+      ]
+    },
+    "the-thin-red-line-1998": {
+      "spots": [
+        {
+          "name": {
+            "en": "Daintree, Queensland",
+            "es": "Daintree, Queensland"
+          },
+          "country": "AU",
+          "coordinates": [145.4, -16.2],
+          "scene": {
+            "en": "The jungle and hills of Guadalcanal.",
+            "es": "La selva y las colinas de Guadalcanal."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)",
+            "http://content.time.com/time/magazine/article/0,9171,987179,00.html",
+            "https://www.wikidata.org/wiki/Q221491"
+          ]
+        },
+        {
+          "name": {
+            "en": "Solomon Islands",
+            "es": "Islas Salomón"
+          },
+          "country": "SB",
+          "coordinates": [160.235, -9.59],
+          "scene": {
+            "en": "Part of the shoot, in the islands of the real battle.",
+            "es": "Parte del rodaje, en las islas de la batalla real."
+          },
+          "wide": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)",
+            "https://es.wikipedia.org/wiki/La_delgada_l%C3%ADnea_roja_(pel%C3%ADcula_de_1998)",
+            "https://de.wikipedia.org/wiki/Der_schmale_Grat_(1998)"
+          ]
+        }
+      ]
+    },
+    "the-bridge-on-the-river-kwai-1957": {
+      "spots": [
+        {
+          "name": {
+            "en": "Kitulgala, Sri Lanka",
+            "es": "Kitulgala, Sri Lanka"
+          },
+          "country": "LK",
+          "coordinates": [80.4111, 6.9972],
+          "scene": {
+            "en": "The bridge, on the Kelani River.",
+            "es": "El puente, sobre el río Kelani."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai",
+            "https://en.wikipedia.org/wiki/Kitulgala"
+          ]
+        },
+        {
+          "name": {
+            "en": "Mount Lavinia Hotel, Colombo",
+            "es": "Hotel Mount Lavinia, Colombo"
+          },
+          "country": "LK",
+          "coordinates": [79.8619, 6.8333],
+          "scene": {
+            "en": "The military hospital.",
+            "es": "El hospital militar."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai",
+            "https://en.wikipedia.org/wiki/Mount_Lavinia_Hotel"
+          ]
+        }
+      ]
+    },
+    "pearl-harbor-2001": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pearl Harbor, Hawaii",
+            "es": "Pearl Harbor, Hawái"
+          },
+          "country": "US",
+          "coordinates": [-157.9603, 21.3639],
+          "scene": {
+            "en": "Filming at the naval base that was attacked.",
+            "es": "Rodaje en la base naval que fue atacada."
+          },
+          "exact": true,
+          "atStory": "pearl-harbor",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pearl_Harbor_(film)",
+            "https://www.wikidata.org/wiki/Q194413",
+            "https://en.wikipedia.org/wiki/Ford_Island"
+          ]
+        },
+        {
+          "name": {
+            "en": "USS Lexington, Corpus Christi, Texas",
+            "es": "USS Lexington, Corpus Christi, Texas"
+          },
+          "country": "US",
+          "coordinates": [-97.3886, 27.815],
+          "scene": {
+            "en": "The carrier take-offs.",
+            "es": "Los despegues desde el portaaviones."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pearl_Harbor_(film)",
+            "https://en.wikipedia.org/wiki/USS_Lexington_(CV-16)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Baja Studios, Rosarito",
+            "es": "Baja Studios, Rosarito"
+          },
+          "country": "MX",
+          "coordinates": [-117.036, 32.286],
+          "scene": {
+            "en": "The sinking battleships, in the Titanic water tank.",
+            "es": "Los acorazados que se hunden, en el tanque de Titanic."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pearl_Harbor_(film)",
+            "https://en.wikipedia.org/wiki/Baja_Studios"
+          ]
+        }
+      ]
+    },
+    "from-here-to-eternity-1953": {
+      "spots": [
+        {
+          "name": {
+            "en": "Schofield Barracks, Oahu",
+            "es": "Cuartel Schofield, Oahu"
+          },
+          "country": "US",
+          "coordinates": [-158.0633, 21.4978],
+          "scene": {
+            "en": "The barracks, in the real place.",
+            "es": "El cuartel, en el lugar real."
+          },
+          "exact": true,
+          "atStory": "schofield-barracks",
+          "sources": [
+            "https://en.wikipedia.org/wiki/From_Here_to_Eternity",
+            "https://en.wikipedia.org/wiki/Schofield_Barracks"
+          ]
+        },
+        {
+          "name": {
+            "en": "Halona Cove, Oahu",
+            "es": "Cala de Halona, Oahu"
+          },
+          "country": "US",
+          "coordinates": [-157.6764, 21.2822],
+          "scene": {
+            "en": "The kiss in the waves.",
+            "es": "El beso entre las olas."
+          },
+          "exact": true,
+          "atStory": "halona-cove",
+          "sources": [
+            "https://www.to-hawaii.com/oahu/beaches/halona-beach-cove/",
+            "https://en.wikipedia.org/wiki/Hālona_Blowhole"
+          ]
+        }
+      ]
+    },
+    "grave-of-the-fireflies-1988": {
+      "animated": true,
+      "spots": []
+    },
+    "in-this-corner-of-the-world-2016": {
+      "animated": true,
+      "spots": []
+    },
+    "oppenheimer-2023": {
+      "spots": [
+        {
+          "name": {
+            "en": "Ghost Ranch, New Mexico",
+            "es": "Ghost Ranch, Nuevo México"
+          },
+          "country": "US",
+          "coordinates": [-106.474, 36.3298],
+          "scene": {
+            "en": "The town of Los Alamos was rebuilt on this plateau for the exteriors.",
+            "es": "Aquí se reconstruyó el pueblo de Los Álamos para los exteriores."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+            "https://en.wikipedia.org/wiki/Ghost_Ranch"
+          ]
+        },
+        {
+          "name": {
+            "en": "Los Alamos, New Mexico",
+            "es": "Los Álamos, Nuevo México"
+          },
+          "country": "US",
+          "coordinates": [-106.2989, 35.8814],
+          "scene": {
+            "en": "Interiors inside the historic buildings of the real town.",
+            "es": "Interiores en los edificios históricos del pueblo real."
+          },
+          "exact": true,
+          "atStory": "los-alamos",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+            "https://thedirect.com/article/oppenheimer-cast-characters-actors",
+            "https://en.wikipedia.org/wiki/Los_Alamos,_New_Mexico"
+          ]
+        },
+        {
+          "name": {
+            "en": "Institute for Advanced Study, Princeton",
+            "es": "Instituto de Estudios Avanzados, Princeton"
+          },
+          "country": "US",
+          "coordinates": [-74.6678, 40.3317],
+          "scene": {
+            "en": "The scenes at the institute that Oppenheimer directed after the war.",
+            "es": "Las escenas del instituto que Oppenheimer dirigió tras la guerra."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+            "https://patch.com/new-jersey/princeton/christopher-nolan-cillian-murphy-film-princeton-oppenheimer",
+            "https://en.wikipedia.org/wiki/Institute_for_Advanced_Study"
+          ]
+        },
+        {
+          "name": {
+            "en": "University of California, Berkeley",
+            "es": "Universidad de California en Berkeley"
+          },
+          "country": "US",
+          "coordinates": [-122.2583, 37.8719],
+          "scene": {
+            "en": "Campus scenes from his years as a professor.",
+            "es": "Las escenas del campus, de sus años como profesor."
+          },
+          "exact": true,
+          "atStory": "berkeley",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+            "https://en.wikipedia.org/wiki/University_of_California,_Berkeley"
+          ]
+        }
+      ]
+    },
+    "windtalkers-2002": {
+      "spots": [
+        {
+          "name": {
+            "en": "California",
+            "es": "California"
+          },
+          "country": "US",
+          "coordinates": [-120, 37],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1145275"]
+        },
+        {
+          "name": {
+            "en": "Hawaii",
+            "es": "Hawái"
+          },
+          "country": "US",
+          "coordinates": [-158, 21.5],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1145275"]
+        },
+        {
+          "name": {
+            "en": "Utah",
+            "es": "Utah"
+          },
+          "country": "US",
+          "coordinates": [-111.5, 39.5],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1145275"]
+        }
+      ]
+    },
+    "the-great-raid-2005": {
+      "spots": [
+        {
+          "name": {
+            "en": "Philippines",
+            "es": "Filipinas"
+          },
+          "country": "PH",
+          "coordinates": [123, 12],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1584444"]
+        }
+      ]
+    },
+    "merry-christmas-mr-lawrence-1983": {
+      "spots": [
+        {
+          "name": {
+            "en": "Rarotonga, Cook Islands",
+            "es": "Rarotonga, Islas Cook"
+          },
+          "country": "CK",
+          "coordinates": [-159.7781, -21.235],
+          "scene": {
+            "en": "The prison camp.",
+            "es": "El campo de prisioneros."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Merry_Christmas,_Mr._Lawrence",
+            "https://www.wikidata.org/wiki/Q696855",
+            "https://en.wikipedia.org/wiki/Rarotonga"
+          ]
+        },
+        {
+          "name": {
+            "en": "King's College, Auckland",
+            "es": "King's College, Auckland"
+          },
+          "country": "NZ",
+          "coordinates": [174.8382, -36.9584],
+          "scene": {
+            "en": "The school of the flashbacks.",
+            "es": "La escuela de los recuerdos."
+          },
+          "sources": [
+            "https://en.wikipedia.org/wiki/Merry_Christmas,_Mr._Lawrence"
+          ]
+        }
+      ]
+    },
+    "the-railway-man-2013": {
+      "spots": [
+        {
+          "name": {
+            "en": "Australia",
+            "es": "Australia"
+          },
+          "country": "AU",
+          "coordinates": [133, -25],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q4178880"]
+        },
+        {
+          "name": {
+            "en": "Thailand",
+            "es": "Tailandia"
+          },
+          "country": "TH",
+          "coordinates": [101, 14],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q4178880"]
+        },
+        {
+          "name": {
+            "en": "Edinburgh",
+            "es": "Edimburgo"
+          },
+          "country": "GB",
+          "coordinates": [-3.1892, 55.9533],
+          "sources": ["https://www.wikidata.org/wiki/Q4178880"]
+        }
+      ]
+    },
+    "emperor-2012": {
+      "spots": [
+        {
+          "name": {
+            "en": "New Zealand",
+            "es": "Nueva Zelanda"
+          },
+          "country": "NZ",
+          "coordinates": [174, -41.2],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q3724802"]
+        },
+        {
+          "name": {
+            "en": "Japan",
+            "es": "Japón"
+          },
+          "country": "JP",
+          "coordinates": [136, 35],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q3724802"]
+        }
+      ]
+    },
+    "sands-of-iwo-jima-1949": {
+      "spots": [
+        {
+          "name": {
+            "en": "Malibu",
+            "es": "Malibú"
+          },
+          "country": "US",
+          "coordinates": [-118.695, 34.035],
+          "sources": ["https://www.wikidata.org/wiki/Q1143339"]
+        }
+      ]
+    },
+    "a-town-like-alice-1956": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pinewood Studios",
+            "es": "Pinewood"
+          },
+          "country": "GB",
+          "coordinates": [-0.535, 51.5486],
+          "sources": ["https://www.wikidata.org/wiki/Q3425311"]
+        }
+      ]
+    },
+    "kokoda-2006": {
+      "spots": [
+        {
+          "name": {
+            "en": "Queensland",
+            "es": "Queensland"
+          },
+          "country": "AU",
+          "coordinates": [143, -20],
+          "sources": ["https://www.wikidata.org/wiki/Q10968934"]
+        }
+      ]
+    },
+    "lust-caution-2007": {
+      "spots": [
+        {
+          "name": {
+            "en": "Shanghai",
+            "es": "Shanghái"
+          },
+          "country": "CN",
+          "coordinates": [121.4692, 31.2325],
+          "scene": {
+            "en": "Location work in the real city.",
+            "es": "Exteriores en la ciudad real."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Lust,_Caution"]
+        },
+        {
+          "name": {
+            "en": "Ipoh and Penang, Malaysia",
+            "es": "Ipoh y Penang, Malasia"
+          },
+          "country": "MY",
+          "coordinates": [101.075, 4.5972],
+          "scene": {
+            "en": "Hong Kong in the 1930s and 1940s.",
+            "es": "El Hong Kong de los años treinta y cuarenta."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lust,_Caution",
+            "https://en.wikipedia.org/wiki/Ipoh"
+          ]
+        },
+        {
+          "name": {
+            "en": "University of Hong Kong",
+            "es": "Universidad de Hong Kong"
+          },
+          "country": "HK",
+          "coordinates": [114.1378, 22.2842],
+          "scene": {
+            "en": "The university scenes.",
+            "es": "Las escenas de la universidad."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Lust,_Caution"]
+        }
+      ]
+    },
+    "manhattan-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Santa Fe, New Mexico",
+            "es": "Santa Fe, Nuevo México"
+          },
+          "country": "US",
+          "coordinates": [-105.9386, 35.6875],
+          "scene": {
+            "en": "The secret town, on a 12-acre set.",
+            "es": "El pueblo secreto, en un decorado de casi 5 hectáreas."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Manhattan_(TV_series)",
+            "https://it.wikipedia.org/wiki/Manhattan_(serie_televisiva)"
+          ]
+        }
+      ]
+    },
+    "barefoot-gen-1983": {
+      "animated": true,
+      "spots": []
+    },
+    "the-boy-and-the-heron-2023": {
+      "animated": true,
+      "spots": []
+    },
+    "yamato-2005": {
+      "spots": [
+        {
+          "name": {
+            "en": "Japan",
+            "es": "Japón"
+          },
+          "country": "JP",
+          "coordinates": [136, 35],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q698309"]
+        }
+      ]
+    },
+    "hiroshima-mon-amour-1959": {
+      "spots": [
+        {
+          "name": {
+            "en": "Hiroshima",
+            "es": "Hiroshima"
+          },
+          "country": "JP",
+          "coordinates": [132.4519, 34.3914],
+          "scene": {
+            "en": "The love story, in the rebuilt city.",
+            "es": "La historia de amor, en la ciudad reconstruida."
+          },
+          "exact": true,
+          "atStory": "hiroshima",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hiroshima_mon_amour",
+            "https://lithub.com/marguerite-duras-on-writing-the-screenplay-for-alain-resnaiss-hiroshima-mon-amour/",
+            "https://www.rottentomatoes.com/m/hiroshima_mon_amour"
+          ]
+        },
+        {
+          "name": {
+            "en": "Nevers",
+            "es": "Nevers"
+          },
+          "country": "FR",
+          "coordinates": [3.1572, 46.9933],
+          "scene": {
+            "en": "The memories of the war.",
+            "es": "Los recuerdos de la guerra."
+          },
+          "exact": true,
+          "atStory": "nevers",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hiroshima_mon_amour",
+            "https://www.lejsl.com/edition-autun/2014/12/09/la-version-restauree-a-conquis-les-cinephiles",
+            "https://en.wikipedia.org/wiki/Nevers"
+          ]
+        },
+        {
+          "name": {
+            "en": "Autun",
+            "es": "Autun"
+          },
+          "country": "FR",
+          "coordinates": [4.2994, 46.9517],
+          "scene": {
+            "en": "Several scenes set in Nevers.",
+            "es": "Varias escenas situadas en Nevers."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hiroshima_mon_amour",
+            "https://www.lejsl.com/edition-autun/2014/12/09/la-version-restauree-a-conquis-les-cinephiles"
+          ]
+        }
+      ]
+    },
+    "my-way-2011": {
+      "spots": [
+        {
+          "name": {
+            "en": "Saemangeum Seawall",
+            "es": "Dique de Saemangeum"
+          },
+          "country": "KR",
+          "coordinates": [126.4828, 35.8202],
+          "scene": {
+            "en": "The most used location, on the plains of a sea wall.",
+            "es": "La locación más usada, en las llanuras de un dique."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/My_Way_(2011_film)",
+            "http://koreanfilm.or.kr/webzine/sub/feature.jsp?mode=A_VIEW&wbSeq=41"
+          ]
+        },
+        {
+          "name": {
+            "en": "Latvia",
+            "es": "Letonia"
+          },
+          "country": "LV",
+          "coordinates": [25, 57],
+          "scene": {
+            "en": "Location work by the Baltic Sea.",
+            "es": "Exteriores junto al mar Báltico."
+          },
+          "wide": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/My_Way_(2011_film)",
+            "https://www.asiae.co.kr/article/2011070118312700235",
+            "http://koreanfilm.or.kr/webzine/sub/feature.jsp?mode=A_VIEW&wbSeq=41"
+          ]
+        }
+      ]
+    },
+    "back-to-bataan-1945": {
+      "spots": [
+        {
+          "name": {
+            "en": "Philippines",
+            "es": "Filipinas"
+          },
+          "country": "PH",
+          "coordinates": [123, 12],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q1819149"]
+        }
+      ]
+    },
+    "run-silent-run-deep-1958": {
+      "spots": [
+        {
+          "name": {
+            "en": "San Diego",
+            "es": "San Diego"
+          },
+          "country": "US",
+          "coordinates": [-117.1625, 32.715],
+          "sources": ["https://www.wikidata.org/wiki/Q1741380"]
+        }
+      ]
+    },
+    "the-caine-mutiny-1954": {
+      "spots": [
+        {
+          "name": {
+            "en": "California",
+            "es": "California"
+          },
+          "country": "US",
+          "coordinates": [-120, 37],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q5435430"]
+        }
+      ]
+    },
+    "australia-2008": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bowen, Queensland",
+            "es": "Bowen, Queensland"
+          },
+          "country": "AU",
+          "coordinates": [148.2416, -20.0102],
+          "scene": {
+            "en": "Plays Darwin in the 1940s.",
+            "es": "Hace del Darwin de los años cuarenta."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Australia_(2008_film)",
+            "https://en.wikipedia.org/wiki/Bowen,_Queensland"
+          ]
+        },
+        {
+          "name": {
+            "en": "Kununurra, Western Australia",
+            "es": "Kununurra, Australia Occidental"
+          },
+          "country": "AU",
+          "coordinates": [128.7386, -15.7736],
+          "scene": {
+            "en": "The Faraway Downs homestead.",
+            "es": "La hacienda Faraway Downs."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Australia_(2008_film)",
+            "https://en.wikipedia.org/wiki/Kununurra,_Western_Australia"
+          ]
+        }
+      ]
+    },
+    "saving-private-ryan-1998": {
+      "spots": [
+        {
+          "name": {
+            "en": "Curracloe and Ballinesker, County Wexford",
+            "es": "Curracloe y Ballinesker, condado de Wexford"
+          },
+          "country": "IE",
+          "coordinates": [-6.3885, 52.3929],
+          "scene": {
+            "en": "Omaha Beach.",
+            "es": "La playa de Omaha."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+            "https://www.wikidata.org/wiki/Q165817",
+            "https://en.wikipedia.org/wiki/Curracloe"
+          ]
+        },
+        {
+          "name": {
+            "en": "Hatfield Aerodrome, Hertfordshire",
+            "es": "Aeródromo de Hatfield, Hertfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.2508, 51.7658],
+          "scene": {
+            "en": "The invented town of Ramelle and its bridge.",
+            "es": "El pueblo inventado de Ramelle y su puente."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+            "https://en.wikipedia.org/wiki/Hatfield_Aerodrome"
+          ]
+        }
+      ]
+    },
+    "the-forgotten-battle-2020": {
+      "spots": [
+        {
+          "name": {
+            "en": "Netherlands",
+            "es": "Países Bajos"
+          },
+          "country": "NL",
+          "coordinates": [5.55, 52.3167],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q95630703"]
+        },
+        {
+          "name": {
+            "en": "Belgium",
+            "es": "Bélgica"
+          },
+          "country": "BE",
+          "coordinates": [4.6681, 50.6411],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q95630703"]
+        },
+        {
+          "name": {
+            "en": "Lithuania",
+            "es": "Lituania"
+          },
+          "country": "LT",
+          "coordinates": [24, 55.2],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q95630703"]
+        }
+      ]
+    },
+    "battle-of-the-bulge-1965": {
+      "spots": [
+        {
+          "name": {
+            "en": "Madrid",
+            "es": "Madrid"
+          },
+          "country": "ES",
+          "coordinates": [-3.7033, 40.4169],
+          "sources": ["https://www.wikidata.org/wiki/Q700682"]
+        },
+        {
+          "name": {
+            "en": "Sierra de Guadarrama",
+            "es": "sierra de Guadarrama"
+          },
+          "country": "ES",
+          "coordinates": [-3.9562, 40.8501],
+          "sources": ["https://www.wikidata.org/wiki/Q700682"]
+        }
+      ]
+    },
+    "fury-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Shirburn and Pyrton, Oxfordshire",
+            "es": "Shirburn y Pyrton, Oxfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.991, 51.66],
+          "scene": {
+            "en": "Combat scenes in the countryside.",
+            "es": "Escenas de combate en el campo."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/Fury_(2014_film)"]
+        },
+        {
+          "name": {
+            "en": "Bovingdon airfield, Hertfordshire",
+            "es": "Aeródromo de Bovingdon, Hertfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.5433, 51.7269],
+          "scene": {
+            "en": "The opening scene and a tank battle.",
+            "es": "La escena inicial y un combate de tanques."
+          },
+          "exact": true,
+          "sources": [
+            "https://www.wikidata.org/wiki/Q14786561",
+            "https://en.wikipedia.org/wiki/RAF_Bovingdon"
+          ]
+        }
+      ]
+    },
+    "inglourious-basterds-2009": {
+      "spots": [
+        {
+          "name": {
+            "en": "Babelsberg Studio, Potsdam",
+            "es": "Estudios Babelsberg, Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [13.1194, 52.3869],
+          "scene": {
+            "en": "Main studio of the film.",
+            "es": "Estudio principal de la película."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Inglourious_Basterds",
+            "https://www.wikidata.org/wiki/Q153723",
+            "https://en.wikipedia.org/wiki/Babelsberg_Studio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Bad Schandau, Saxony",
+            "es": "Bad Schandau, Sajonia"
+          },
+          "country": "DE",
+          "coordinates": [14.15, 50.9167],
+          "scene": {
+            "en": "Location work near the Czech border.",
+            "es": "Rodaje en exteriores cerca de la frontera checa."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Inglourious_Basterds",
+            "https://en.wikipedia.org/wiki/Bad_Schandau"
+          ]
+        }
+      ]
+    },
+    "band-of-brothers-2001": {
+      "spots": [
+        {
+          "name": {
+            "en": "Hatfield Aerodrome, Hertfordshire",
+            "es": "Aeródromo de Hatfield, Hertfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.2508, 51.7658],
+          "scene": {
+            "en": "Replicas of a dozen European towns, among them Bastogne, Carentan and Eindhoven.",
+            "es": "Réplicas de una docena de pueblos europeos, entre ellos Bastoña, Carentan y Eindhoven."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)",
+            "https://en.wikipedia.org/wiki/Hatfield_Aerodrome"
+          ]
+        },
+        {
+          "name": {
+            "en": "Brienz, Bernese Oberland",
+            "es": "Brienz, Oberland bernés"
+          },
+          "country": "CH",
+          "coordinates": [8.0333, 46.75],
+          "scene": {
+            "en": "Stands in for the last episodes in Germany and Austria.",
+            "es": "Hace de Alemania y Austria en los últimos episodios."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)",
+            "https://en.wikipedia.org/wiki/Brienz"
+          ]
+        }
+      ]
+    },
+    "the-longest-day-1962": {
+      "spots": [
+        {
+          "name": {
+            "en": "Pointe du Hoc, Normandy",
+            "es": "Pointe du Hoc, Normandía"
+          },
+          "country": "FR",
+          "coordinates": [-0.9889, 49.3958],
+          "scene": {
+            "en": "The Rangers' climb, in the real place.",
+            "es": "La escalada de los rangers, en el lugar real."
+          },
+          "exact": true,
+          "atStory": "pointe-du-hoc",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Longest_Day_(film)",
+            "https://it.wikipedia.org/wiki/Il_giorno_pi%C3%B9_lungo"
+          ]
+        },
+        {
+          "name": {
+            "en": "Sainte-Mère-Église, Normandy",
+            "es": "Sainte-Mère-Église, Normandía"
+          },
+          "country": "FR",
+          "coordinates": [-1.3181, 49.4089],
+          "scene": {
+            "en": "The paratroopers over the square, in the real town.",
+            "es": "Los paracaidistas sobre la plaza, en el pueblo real."
+          },
+          "exact": true,
+          "atStory": "sainte-mere-eglise",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Longest_Day_(film)",
+            "https://en.wikipedia.org/wiki/Sainte-Mère-Église"
+          ]
+        },
+        {
+          "name": {
+            "en": "Port-en-Bessin, Normandy",
+            "es": "Port-en-Bessin, Normandía"
+          },
+          "country": "FR",
+          "coordinates": [-0.7539, 49.345],
+          "scene": {
+            "en": "Plays Ouistreham.",
+            "es": "Hace de Ouistreham."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Longest_Day_(film)",
+            "https://en.wikipedia.org/wiki/Port-en-Bessin-Huppain"
+          ]
+        },
+        {
+          "name": {
+            "en": "Saleccia beach, Corsica",
+            "es": "Playa de Saleccia, Córcega"
+          },
+          "country": "FR",
+          "coordinates": [9.2036, 42.7297],
+          "scene": {
+            "en": "One of the landing beaches.",
+            "es": "Una de las playas del desembarco."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Longest_Day_(film)",
+            "https://it.wikipedia.org/wiki/Il_giorno_pi%C3%B9_lungo"
+          ]
+        }
+      ]
+    },
+    "a-bridge-too-far-1977": {
+      "spots": [
+        {
+          "name": {
+            "en": "Deventer",
+            "es": "Deventer"
+          },
+          "country": "NL",
+          "coordinates": [6.15, 52.25],
+          "scene": {
+            "en": "Its bridge over the IJssel plays the one at Arnhem.",
+            "es": "Su puente sobre el IJssel hace del de Arnhem."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/A_Bridge_Too_Far_(film)",
+            "https://en.wikipedia.org/wiki/Deventer"
+          ]
+        },
+        {
+          "name": {
+            "en": "Zutphen",
+            "es": "Zutphen"
+          },
+          "country": "NL",
+          "coordinates": [6.195, 52.14],
+          "scene": {
+            "en": "Some of the town scenes.",
+            "es": "Algunas escenas de pueblo."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/A_Bridge_Too_Far_(film)",
+            "https://de.wikipedia.org/wiki/Die_Br%C3%BCcke_von_Arnheim_(Film)",
+            "https://nl.wikipedia.org/wiki/A_Bridge_Too_Far_(film)"
+          ]
+        },
+        {
+          "name": {
+            "en": "Nijmegen",
+            "es": "Nimega"
+          },
+          "country": "NL",
+          "coordinates": [5.8625, 51.8475],
+          "scene": {
+            "en": "The American river assault, in the real place.",
+            "es": "El asalto estadounidense por el río, en el lugar real."
+          },
+          "exact": true,
+          "atStory": "nijmegen",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A_Bridge_Too_Far_(film)",
+            "https://de.wikipedia.org/wiki/Die_Br%C3%BCcke_von_Arnheim_(Film)",
+            "https://nl.wikipedia.org/wiki/A_Bridge_Too_Far_(film)"
+          ]
+        }
+      ]
+    },
+    "the-great-escape-1963": {
+      "spots": [
+        {
+          "name": {
+            "en": "Geiselgasteig and Perlach Forest, Munich",
+            "es": "Geiselgasteig y bosque de Perlach, Múnich"
+          },
+          "country": "DE",
+          "coordinates": [11.5533, 48.0667],
+          "scene": {
+            "en": "The prison camp and the tunnels.",
+            "es": "El campo de prisioneros y los túneles."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Great_Escape_(film)",
+            "https://en.wikipedia.org/wiki/Bavaria_Studios"
+          ]
+        },
+        {
+          "name": {
+            "en": "Füssen, Bavaria",
+            "es": "Füssen, Baviera"
+          },
+          "country": "DE",
+          "coordinates": [10.7, 47.5667],
+          "scene": {
+            "en": "The station and the motorcycle chase.",
+            "es": "La estación y la persecución en moto."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Great_Escape_(film)",
+            "http://www.eisenbahn-im-film.de/info/escape.htm"
+          ]
+        }
+      ]
+    },
+    "the-dirty-dozen-1967": {
+      "spots": [
+        {
+          "name": {
+            "en": "Aldbury, Hertfordshire",
+            "es": "Aldbury, Hertfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.6, 51.8],
+          "scene": {
+            "en": "The war games.",
+            "es": "Las maniobras militares."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Dirty_Dozen",
+            "https://en.wikipedia.org/wiki/Aldbury"
+          ]
+        },
+        {
+          "name": {
+            "en": "Ashridge House, Hertfordshire",
+            "es": "Ashridge House, Hertfordshire"
+          },
+          "country": "GB",
+          "coordinates": [-0.5594, 51.7996],
+          "scene": {
+            "en": "The military prison of the credits.",
+            "es": "La prisión militar de los créditos."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Dirty_Dozen",
+            "https://en.wikipedia.org/wiki/Ashridge"
+          ]
+        }
+      ]
+    },
+    "is-paris-burning-1966": {
+      "spots": [
+        {
+          "name": {
+            "en": "Persan-Beaumont Airport",
+            "es": "Persan-Beaumont Airport"
+          },
+          "country": "FR",
+          "coordinates": [2.3131, 49.1658],
+          "sources": ["https://www.wikidata.org/wiki/Q909561"]
+        },
+        {
+          "name": {
+            "en": "rue de Rivoli",
+            "es": "Rue de Rivoli"
+          },
+          "country": "FR",
+          "coordinates": [2.3537, 48.8569],
+          "sources": ["https://www.wikidata.org/wiki/Q909561"]
+        },
+        {
+          "name": {
+            "en": "quai de l'Horloge",
+            "es": "quai de l'Horloge"
+          },
+          "country": "FR",
+          "coordinates": [2.3443, 48.8568],
+          "sources": ["https://www.wikidata.org/wiki/Q909561"]
+        },
+        {
+          "name": {
+            "en": "pont au Change",
+            "es": "Pont au Change"
+          },
+          "country": "FR",
+          "coordinates": [2.3468, 48.8567],
+          "sources": ["https://www.wikidata.org/wiki/Q909561"]
+        },
+        {
+          "name": {
+            "en": "rue de Sévigné",
+            "es": "rue de Sévigné"
+          },
+          "country": "FR",
+          "coordinates": [2.3626, 48.8565],
+          "sources": ["https://www.wikidata.org/wiki/Q909561"]
+        },
+        {
+          "name": {
+            "en": "place des Vosges",
+            "es": "Plaza de los Vosgos"
+          },
+          "country": "FR",
+          "coordinates": [2.3656, 48.8556],
+          "sources": ["https://www.wikidata.org/wiki/Q909561"]
+        }
+      ]
+    },
+    "army-of-shadows-1969": {
+      "spots": [
+        {
+          "name": {
+            "en": "Lyon",
+            "es": "Lyon"
+          },
+          "country": "FR",
+          "coordinates": [4.835, 45.7675],
+          "sources": ["https://www.wikidata.org/wiki/Q681225"]
+        },
+        {
+          "name": {
+            "en": "16th arrondissement of Paris",
+            "es": "XVI Distrito de París"
+          },
+          "country": "FR",
+          "coordinates": [2.2765, 48.8636],
+          "sources": ["https://www.wikidata.org/wiki/Q681225"]
+        },
+        {
+          "name": {
+            "en": "Studios de la Victorine",
+            "es": "Studios de la Victorine"
+          },
+          "country": "FR",
+          "coordinates": [7.2175, 43.6739],
+          "sources": ["https://www.wikidata.org/wiki/Q681225"]
+        },
+        {
+          "name": {
+            "en": "Fort de Cormeilles",
+            "es": "Fort de Cormeilles"
+          },
+          "country": "FR",
+          "coordinates": [2.1958, 48.9837],
+          "sources": ["https://www.wikidata.org/wiki/Q681225"]
+        }
+      ]
+    },
+    "black-book-2006": {
+      "spots": [
+        {
+          "name": {
+            "en": "Germany",
+            "es": "Alemania"
+          },
+          "country": "DE",
+          "coordinates": [10, 51],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q163549"]
+        },
+        {
+          "name": {
+            "en": "London",
+            "es": "Londres"
+          },
+          "country": "GB",
+          "coordinates": [-0.1275, 51.5072],
+          "sources": ["https://www.wikidata.org/wiki/Q163549"]
+        }
+      ]
+    },
+    "soldier-of-orange-1977": {
+      "spots": [
+        {
+          "name": {
+            "en": "Amsterdam",
+            "es": "Ámsterdam"
+          },
+          "country": "FR",
+          "coordinates": [4.8833, 52.3667],
+          "sources": ["https://www.wikidata.org/wiki/Q62746"]
+        }
+      ]
+    },
+    "the-diary-of-anne-frank-1959": {
+      "spots": [
+        {
+          "name": {
+            "en": "Amsterdam",
+            "es": "Ámsterdam"
+          },
+          "country": "FR",
+          "coordinates": [4.8833, 52.3667],
+          "sources": ["https://www.wikidata.org/wiki/Q707986"]
+        }
+      ]
+    },
+    "sarahs-key-2010": {
+      "spots": [
+        {
+          "name": {
+            "en": "Gare de Saint-Jean-de-Braye",
+            "es": "Gare de Saint-Jean-de-Braye"
+          },
+          "country": "FR",
+          "coordinates": [1.9778, 47.9099],
+          "sources": ["https://www.wikidata.org/wiki/Q1781433"]
+        },
+        {
+          "name": {
+            "en": "Vélodrome de Vincennes",
+            "es": "Velódromo de Vincennes"
+          },
+          "country": "FR",
+          "coordinates": [2.4117, 48.826],
+          "sources": ["https://www.wikidata.org/wiki/Q1781433"]
+        },
+        {
+          "name": {
+            "en": "Perdreauville",
+            "es": "Perdreauville"
+          },
+          "country": "FR",
+          "coordinates": [1.6286, 48.9644],
+          "sources": ["https://www.wikidata.org/wiki/Q1781433"]
+        }
+      ]
+    },
+    "valkyrie-2008": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bendlerblock, Berlin",
+            "es": "Bendlerblock, Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.3614, 52.5069],
+          "scene": {
+            "en": "The building where the plot was run and its leaders shot.",
+            "es": "El edificio donde se dirigió el complot y se fusiló a sus líderes."
+          },
+          "exact": true,
+          "atStory": "berlin",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Valkyrie_(film)",
+            "https://www.wikidata.org/wiki/Q159054",
+            "https://en.wikipedia.org/wiki/Bendlerblock"
+          ]
+        },
+        {
+          "name": {
+            "en": "Former Air Ministry, Berlin",
+            "es": "Antiguo Ministerio del Aire, Berlín"
+          },
+          "country": "DE",
+          "coordinates": [13.384, 52.5087],
+          "scene": {
+            "en": "Location work in the real building.",
+            "es": "Exteriores en el edificio real."
+          },
+          "exact": true,
+          "atStory": "berlin",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Valkyrie_(film)",
+            "https://fr.wikipedia.org/wiki/Walkyrie_(film)"
+          ]
+        }
+      ]
+    },
+    "the-monuments-men-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Bad Grund, Harz",
+            "es": "Bad Grund, Harz"
+          },
+          "country": "DE",
+          "coordinates": [10.2383, 51.8114],
+          "scene": {
+            "en": "Exteriors of the mines.",
+            "es": "Los exteriores de las minas."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/The_Monuments_Men"]
+        },
+        {
+          "name": {
+            "en": "Babelsberg Studio, Potsdam",
+            "es": "Estudios Babelsberg, Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [13.1194, 52.3869],
+          "scene": {
+            "en": "Main studio of the film.",
+            "es": "Estudio principal de la película."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Monuments_Men",
+            "https://en.wikipedia.org/wiki/Babelsberg_Studio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Duxford, Cambridgeshire",
+            "es": "Duxford, Cambridgeshire"
+          },
+          "country": "GB",
+          "coordinates": [0.1294, 52.0931],
+          "scene": {
+            "en": "The flights and the American base.",
+            "es": "Los vuelos y la base estadounidense."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Monuments_Men",
+            "https://es.wikipedia.org/wiki/The_Monuments_Men",
+            "https://fr.wikipedia.org/wiki/Monuments_Men"
+          ]
+        },
+        {
+          "name": {
+            "en": "Rye, East Sussex",
+            "es": "Rye, Sussex Oriental"
+          },
+          "country": "GB",
+          "coordinates": [0.73, 50.95],
+          "scene": {
+            "en": "End of the shoot.",
+            "es": "Cierre del rodaje."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/The_Monuments_Men"]
+        }
+      ]
+    },
+    "the-bridge-at-remagen-1969": {
+      "spots": [
+        {
+          "name": {
+            "en": "Davle, on the Vltava",
+            "es": "Davle, a orillas del Moldava"
+          },
+          "country": "CZ",
+          "coordinates": [14.3867, 49.8931],
+          "scene": {
+            "en": "Its old bridge, with towers and a tunnel built for the film, plays the one at Remagen.",
+            "es": "Su viejo puente, con torres y un túnel levantados para la película, hace del de Remagen."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Bridge_at_Remagen",
+            "https://de.wikipedia.org/wiki/Die_Br%C3%BCcke_von_Remagen"
+          ]
+        },
+        {
+          "name": {
+            "en": "Most",
+            "es": "Most"
+          },
+          "country": "CZ",
+          "coordinates": [13.6367, 50.5031],
+          "scene": {
+            "en": "The streets of Remagen. The old town was being torn down for a coal mine, so real buildings were blown up.",
+            "es": "Las calles de Remagen. El casco antiguo se demolía para una mina de carbón, así que volaron edificios reales."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Bridge_at_Remagen",
+            "https://de.wikipedia.org/wiki/Die_Br%C3%BCcke_von_Remagen"
+          ]
+        },
+        {
+          "name": {
+            "en": "Castel Gandolfo, Lazio",
+            "es": "Castel Gandolfo, Lacio"
+          },
+          "country": "IT",
+          "coordinates": [12.6519, 41.7469],
+          "scene": {
+            "en": "The bridge scenes left unfinished when Soviet troops entered Czechoslovakia in August 1968.",
+            "es": "Las escenas del puente que faltaban cuando las tropas soviéticas entraron en Checoslovaquia en agosto de 1968."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Bridge_at_Remagen",
+            "https://de.wikipedia.org/wiki/Die_Br%C3%BCcke_von_Remagen"
+          ]
+        }
+      ]
+    },
+    "stalag-17-1953": {
+      "spots": [
+        {
+          "name": {
+            "en": "Woodland Hills",
+            "es": "Woodland Hills"
+          },
+          "country": "US",
+          "coordinates": [-118.605, 34.1683],
+          "sources": ["https://www.wikidata.org/wiki/Q1356753"]
+        }
+      ]
+    },
+    "la-grande-vadrouille-1966": {
+      "spots": [
+        {
+          "name": {
+            "en": "Gare de Santeny - Servon",
+            "es": "Gare de Santeny - Servon"
+          },
+          "country": "FR",
+          "coordinates": [2.5757, 48.7152],
+          "sources": ["https://www.wikidata.org/wiki/Q487789"]
+        },
+        {
+          "name": {
+            "en": "Rue Bertin-Poirée",
+            "es": "Rue Bertin-Poirée"
+          },
+          "country": "FR",
+          "coordinates": [2.3449, 48.8589],
+          "sources": ["https://www.wikidata.org/wiki/Q487789"]
+        },
+        {
+          "name": {
+            "en": "Pierre-Perthuis",
+            "es": "Pierre-Perthuis"
+          },
+          "country": "FR",
+          "coordinates": [3.7969, 47.4358],
+          "sources": ["https://www.wikidata.org/wiki/Q487789"]
+        }
+      ]
+    },
+    "diplomacy-2014": {
+      "spots": [
+        {
+          "name": {
+            "en": "Paris",
+            "es": "París"
+          },
+          "country": "FR",
+          "coordinates": [2.3522, 48.8567],
+          "sources": ["https://www.wikidata.org/wiki/Q15990773"]
+        }
+      ]
+    },
+    "lore-2012": {
+      "spots": [
+        {
+          "name": {
+            "en": "Germany",
+            "es": "Alemania"
+          },
+          "country": "DE",
+          "coordinates": [10, 51],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q421583"]
+        }
+      ]
+    },
+    "jojo-rabbit-2019": {
+      "spots": [
+        {
+          "name": {
+            "en": "Žatec",
+            "es": "Žatec"
+          },
+          "country": "CZ",
+          "coordinates": [13.5444, 50.33],
+          "scene": {
+            "en": "Jojo's town.",
+            "es": "El pueblo de Jojo."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jojo_Rabbit",
+            "https://filmcommission.cz/en/film/jojo-rabbit/",
+            "https://en.wikipedia.org/wiki/Žatec"
+          ]
+        },
+        {
+          "name": {
+            "en": "Barrandov Studios, Prague",
+            "es": "Estudios Barrandov, Praga"
+          },
+          "country": "CZ",
+          "coordinates": [14.3916, 50.0307],
+          "scene": {
+            "en": "Interiors, among them the Betzler house.",
+            "es": "Los interiores, entre ellos la casa de los Betzler."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jojo_Rabbit",
+            "https://www.wikidata.org/wiki/Q54862508",
+            "https://en.wikipedia.org/wiki/Barrandov_Studios"
+          ]
+        }
+      ]
+    },
+    "forbidden-games-1952": {
+      "spots": [
+        {
+          "name": {
+            "en": "Studios de la Victorine",
+            "es": "Studios de la Victorine"
+          },
+          "country": "FR",
+          "coordinates": [7.2175, 43.6739],
+          "sources": ["https://www.wikidata.org/wiki/Q976558"]
+        },
+        {
+          "name": {
+            "en": "Aiguines",
+            "es": "Aiguines"
+          },
+          "country": "FR",
+          "coordinates": [6.2436, 43.7758],
+          "sources": ["https://www.wikidata.org/wiki/Q976558"]
+        },
+        {
+          "name": {
+            "en": "Puget-Théniers",
+            "es": "Puget-Théniers"
+          },
+          "country": "FR",
+          "coordinates": [6.8936, 43.9561],
+          "sources": ["https://www.wikidata.org/wiki/Q976558"]
+        },
+        {
+          "name": {
+            "en": "La Foux",
+            "es": "La Foux"
+          },
+          "country": "FR",
+          "coordinates": [6.58, 43.2623],
+          "sources": ["https://www.wikidata.org/wiki/Q976558"]
+        },
+        {
+          "name": {
+            "en": "Pont d'Aiguines",
+            "es": "Pont d'Aiguines"
+          },
+          "country": "FR",
+          "coordinates": [6.2274, 43.7991],
+          "sources": ["https://www.wikidata.org/wiki/Q976558"]
+        }
+      ]
+    },
+    "flame-and-citron-2008": {
+      "spots": [
+        {
+          "name": {
+            "en": "Czech Republic",
+            "es": "República Checa"
+          },
+          "country": "CZ",
+          "coordinates": [15, 50],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q682574"]
+        }
+      ]
+    },
+    "the-six-triple-eight-2024": {
+      "spots": [
+        {
+          "name": {
+            "en": "Cedartown, Georgia",
+            "es": "Cedartown, Georgia"
+          },
+          "country": "US",
+          "coordinates": [-85.2539, 34.0153],
+          "scene": {
+            "en": "Location work in March 2023.",
+            "es": "Rodaje en exteriores en marzo de 2023."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Six_Triple_Eight",
+            "https://es.wikipedia.org/wiki/Seis_Triple_Ocho",
+            "https://fr.wikipedia.org/wiki/Messag%C3%A8res_de_guerre"
+          ]
+        },
+        {
+          "name": {
+            "en": "Atlanta",
+            "es": "Atlanta"
+          },
+          "country": "US",
+          "coordinates": [-84.39, 33.7489],
+          "scene": {
+            "en": "Start of the shoot, in January 2023.",
+            "es": "Inicio del rodaje, en enero de 2023."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Six_Triple_Eight",
+            "https://www.wikidata.org/wiki/Q116634301"
+          ]
+        }
+      ]
+    },
+    "judgment-at-nuremberg-1961": {
+      "spots": [
+        {
+          "name": {
+            "en": "Nuremberg",
+            "es": "Núremberg"
+          },
+          "country": "DE",
+          "coordinates": [11.0775, 49.4539],
+          "sources": ["https://www.wikidata.org/wiki/Q309545"]
+        }
+      ]
+    },
+    "nuremberg-2025": {
+      "spots": [
+        {
+          "name": {
+            "en": "Budapest",
+            "es": "Budapest"
+          },
+          "country": "HU",
+          "coordinates": [19.0514, 47.4925],
+          "scene": {
+            "en": "Main location of the shoot, in 2024.",
+            "es": "Ciudad principal del rodaje, en 2024."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Nuremberg_(2025_film)",
+            "https://en.wikipedia.org/wiki/Budapest"
+          ]
+        }
+      ]
+    },
+    "slaughterhouse-five-1972": {
+      "spots": [
+        {
+          "name": {
+            "en": "Czech Republic",
+            "es": "República Checa"
+          },
+          "country": "CZ",
+          "coordinates": [15, 50],
+          "wide": true,
+          "sources": ["https://www.wikidata.org/wiki/Q648299"]
+        }
+      ]
+    },
+    "the-book-thief-2013": {
+      "spots": [
+        {
+          "name": {
+            "en": "Babelsberg Studio, Potsdam",
+            "es": "Estudios Babelsberg, Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [13.1194, 52.3869],
+          "scene": {
+            "en": "Main studio of the film.",
+            "es": "Estudio principal de la película."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Book_Thief_(film)",
+            "https://en.wikipedia.org/wiki/Babelsberg_Studio"
+          ]
+        },
+        {
+          "name": {
+            "en": "Marquardt Palace, Potsdam",
+            "es": "Palacio de Marquardt, Potsdam"
+          },
+          "country": "DE",
+          "coordinates": [12.9632, 52.458],
+          "scene": {
+            "en": "One of the locations.",
+            "es": "Una de las locaciones."
+          },
+          "sources": ["https://en.wikipedia.org/wiki/The_Book_Thief_(film)"]
+        }
+      ]
+    },
+    "kellys-heroes-1970": {
+      "spots": [
+        {
+          "name": {
+            "en": "Vižinada, Istria",
+            "es": "Vižinada, Istria"
+          },
+          "country": "HR",
+          "coordinates": [13.7667, 45.3333],
+          "scene": {
+            "en": "The town with the bank.",
+            "es": "El pueblo del banco."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kelly's_Heroes",
+            "https://en.wikipedia.org/wiki/Vižinada"
+          ]
+        },
+        {
+          "name": {
+            "en": "Novi Sad",
+            "es": "Novi Sad"
+          },
+          "country": "RS",
+          "coordinates": [19.8425, 45.2542],
+          "scene": {
+            "en": "City scenes.",
+            "es": "Escenas de ciudad."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kelly's_Heroes",
+            "https://www.021.rs/story/Novi-Sad/Vesti/116261/VIDEO-Ovi-svetski-filmovi-su-snimani-u-Novom-Sadu.html"
+          ]
+        }
+      ]
+    },
+    "where-eagles-dare-1968": {
+      "spots": [
+        {
+          "name": {
+            "en": "Hohenwerfen Castle, Werfen",
+            "es": "Castillo de Hohenwerfen, Werfen"
+          },
+          "country": "AT",
+          "coordinates": [13.1878, 47.4819],
+          "scene": {
+            "en": "The fortress, called Schloss Adler in the film.",
+            "es": "La fortaleza, llamada Schloss Adler en la película."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Where_Eagles_Dare",
+            "https://en.wikipedia.org/wiki/Hohenwerfen_Castle"
+          ]
+        },
+        {
+          "name": {
+            "en": "Feuerkogel cable car, Ebensee",
+            "es": "Teleférico de Feuerkogel, Ebensee"
+          },
+          "country": "AT",
+          "coordinates": [13.7225, 47.8163],
+          "scene": {
+            "en": "The cable car.",
+            "es": "El teleférico."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Where_Eagles_Dare",
+            "https://de.wikipedia.org/wiki/Agenten_sterben_einsam",
+            "https://fr.wikipedia.org/wiki/Quand_les_aigles_attaquent"
+          ]
+        },
+        {
+          "name": {
+            "en": "Lofer",
+            "es": "Lofer"
+          },
+          "country": "AT",
+          "coordinates": [12.6936, 47.5858],
+          "scene": {
+            "en": "The village.",
+            "es": "El pueblo."
+          },
+          "exact": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Where_Eagles_Dare",
+            "https://en.wikipedia.org/wiki/Lofer"
+          ]
+        }
+      ]
+    }
+  }
+}

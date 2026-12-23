@@ -1,5 +1,5 @@
 <template>
-  <div class="lv">
+  <div class="lv" :class="{ 'is-dense': dense }">
     <button
       type="button"
       class="lv__mute"
@@ -36,25 +36,32 @@
         @input="set(row.key, $event)"
       />
     </div>
-    <p v-if="score" class="lv__credit">
-      <a :href="trackUrl(score)" target="_blank" rel="noopener">{{
-        score.title
-      }}</a
-      >, Kevin MacLeod,
-      <a
-        href="https://creativecommons.org/licenses/by/4.0/"
-        target="_blank"
-        rel="noopener license"
-        >CC BY 4.0</a
-      >
-    </p>
+    <div class="lv__foot">
+      <p v-if="score" class="lv__credit">
+        <a :href="trackUrl(score)" target="_blank" rel="noopener">{{
+          score.title
+        }}</a
+        >, Kevin MacLeod,
+        <a
+          href="https://creativecommons.org/licenses/by/4.0/"
+          target="_blank"
+          rel="noopener license"
+          >CC BY 4.0</a
+        >
+      </p>
+      <slot />
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import { type Score, trackUrl } from "./music";
 
-const props = defineProps<{ score: Score | null; enabled: boolean }>();
+const props = defineProps<{
+  score: Score | null;
+  enabled: boolean;
+  dense?: boolean;
+}>();
 defineEmits<{ toggle: [] }>();
 const effects = defineModel<number>("effects", { required: true });
 const music = defineModel<number>("music", { required: true });
@@ -151,6 +158,49 @@ function set(key: "effects" | "music", event: Event) {
       display: inline-block;
       min-width: 44px;
       padding-block: 15px;
+    }
+  }
+}
+
+.lv.is-dense {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  column-gap: 6px;
+
+  .lv__mute {
+    grid-row: span 2;
+    justify-content: center;
+    padding: 0;
+
+    span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  .lv__row {
+    grid-template-columns: 62px minmax(0, 1fr);
+  }
+
+  .lv__foot {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .lv__credit {
+    flex: 1;
+    min-width: 0;
+    padding-block: 0;
+
+    a {
+      padding-block: 12px;
+      margin-block: -12px;
     }
   }
 }

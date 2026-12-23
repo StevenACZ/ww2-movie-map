@@ -1,0 +1,1549 @@
+{
+  "countries": {
+    "PE": {
+      "name": {
+        "en": "Peru",
+        "es": "Perú"
+      },
+      "search": "https://www.justwatch.com/pe/buscar?q={q}",
+      "physical": "https://www.amazon.com/s?k={q}&i=movies-tv"
+    },
+    "MX": {
+      "name": {
+        "en": "Mexico",
+        "es": "México"
+      },
+      "search": "https://www.justwatch.com/mx/buscar?q={q}",
+      "physical": "https://www.amazon.com.mx/s?k={q}&i=dvd"
+    },
+    "ES": {
+      "name": {
+        "en": "Spain",
+        "es": "España"
+      },
+      "search": "https://www.justwatch.com/es/buscar?q={q}",
+      "physical": "https://www.amazon.es/s?k={q}&i=dvd"
+    },
+    "AR": {
+      "name": {
+        "en": "Argentina",
+        "es": "Argentina"
+      },
+      "search": "https://www.justwatch.com/ar/buscar?q={q}",
+      "physical": "https://www.amazon.com/s?k={q}&i=movies-tv"
+    },
+    "CO": {
+      "name": {
+        "en": "Colombia",
+        "es": "Colombia"
+      },
+      "search": "https://www.justwatch.com/co/buscar?q={q}",
+      "physical": "https://www.amazon.com/s?k={q}&i=movies-tv"
+    },
+    "CL": {
+      "name": {
+        "en": "Chile",
+        "es": "Chile"
+      },
+      "search": "https://www.justwatch.com/cl/buscar?q={q}",
+      "physical": "https://www.amazon.com/s?k={q}&i=movies-tv"
+    },
+    "US": {
+      "name": {
+        "en": "United States",
+        "es": "Estados Unidos"
+      },
+      "search": "https://www.justwatch.com/us/search?q={q}",
+      "physical": "https://www.amazon.com/s?k={q}&i=movies-tv"
+    }
+  },
+  "elsewhere": {
+    "search": "https://www.justwatch.com/us/search?q={q}",
+    "physical": "https://www.amazon.com/s?k={q}&i=movies-tv"
+  },
+  "providers": {
+    "apple-tv": {
+      "name": "Apple TV Store",
+      "url": "https://tv.apple.com"
+    },
+    "apple-tv-plus": {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com"
+    },
+    "netflix": {
+      "name": "Netflix",
+      "url": "https://www.netflix.com"
+    },
+    "hbo-max": {
+      "name": "HBO Max",
+      "url": "https://www.hbomax.com"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "url": "https://www.youtube.com"
+    },
+    "commons": {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org"
+    },
+    "criterion": {
+      "name": "The Criterion Collection",
+      "url": "https://www.criterion.com"
+    }
+  },
+  "channels": {
+    "@Mosfilm_eng": {
+      "name": "Mosfilm",
+      "url": "https://www.youtube.com/@Mosfilm_eng"
+    },
+    "@MosfilmRuOfficial": {
+      "name": "Mosfilm (Russian channel)",
+      "url": "https://www.youtube.com/@MosfilmRuOfficial"
+    },
+    "@gorkyfilmstudio": {
+      "name": "Gorky Film Studio",
+      "url": "https://www.youtube.com/@gorkyfilmstudio"
+    },
+    "@28panfilovcev": {
+      "name": "Panfilov's 28 Men film studio",
+      "url": "https://www.youtube.com/@28panfilovcev"
+    },
+    "@FilmandClips": {
+      "name": "Film&Clips (Minerva Pictures)",
+      "url": "https://www.youtube.com/@FilmandClips"
+    },
+    "@ABSstarcinema": {
+      "name": "ABS-CBN Star Cinema",
+      "url": "https://www.youtube.com/@ABSstarcinema"
+    }
+  },
+  "titles": {
+    "13-minutes-2015": {
+      "apple": [
+        "1248104045",
+        "1192577126",
+        "1071592916",
+        "1055155701",
+        "1092839605",
+        "1119324447"
+      ]
+    },
+    "13-roses-2007": {
+      "apple": ["1545017351"]
+    },
+    "1917-2019": {
+      "apple": [
+        "1490807532",
+        "1494013240",
+        "1493441031",
+        "1492469162",
+        "1494459379",
+        "1511802369",
+        "1522579735",
+        "1493208771",
+        "1495253847",
+        "1491175147",
+        "1760388673"
+      ]
+    },
+    "1944-2015": {
+      "apple": ["1262531046", "1142724837", "1510852692", "1091731503"]
+    },
+    "a-bridge-too-far-1977": {
+      "apple": ["328205183"]
+    },
+    "a-farewell-to-arms-1932": {
+      "commons": {
+        "file": "A Farewell to Arms (1932).webm",
+        "in": ["US"]
+      }
+    },
+    "a-generation-1955": {
+      "criterion": "921"
+    },
+    "a-hidden-life-2019": {
+      "apple": ["1491845089", "1505424459", "1491875708", "1507137995"]
+    },
+    "a-man-escaped-1956": {
+      "apple": ["607291278", "1190692038", "1418176151", "1249200978"],
+      "criterion": "27848"
+    },
+    "a-special-day-1977": {
+      "apple": ["1038240790", "1190731913"],
+      "criterion": "28659"
+    },
+    "a-very-long-engagement-2004": {
+      "apple": ["297991369", "566077952", "368966996", "622188192"]
+    },
+    "aces-high-1976": {
+      "apple": ["994043192"]
+    },
+    "action-in-the-north-atlantic-1943": {
+      "apple": ["284935265", "625644658"]
+    },
+    "admiral-2008": {
+      "apple": ["1454730275"]
+    },
+    "all-quiet-on-the-western-front-1930": {
+      "apple": ["313782317", "385850883", "735265027", "734790545"]
+    },
+    "all-quiet-on-the-western-front-2022": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81260280",
+          "evidence": "https://www.netflix.com/title/81260280",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "all-the-light-we-cannot-see-2023": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81083008",
+          "evidence": "https://www.netflix.com/title/81083008",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "amarcord-1973": {
+      "apple": ["514093550"],
+      "criterion": "208"
+    },
+    "anthropoid-2016": {
+      "apple": [
+        "1138451419",
+        "1314831773",
+        "1146902846",
+        "1521746158",
+        "1181738369",
+        "6784761740"
+      ]
+    },
+    "anzio-1968": {
+      "apple": ["299197560", "553924686"]
+    },
+    "april-9th-2015": {
+      "apple": ["1039363188"]
+    },
+    "army-of-crime-2009": {
+      "apple": ["895871446"]
+    },
+    "army-of-shadows-1969": {
+      "apple": ["894772426", "1769418855", "1776698439"],
+      "criterion": "153"
+    },
+    "arsenal-1929": {
+      "youtube": [
+        {
+          "channel": "@MosfilmRuOfficial",
+          "ids": ["iIq0UDHvqic"],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "ashes-and-diamonds-1958": {
+      "apple": ["950203213"],
+      "criterion": "342"
+    },
+    "assassination-2015": {
+      "apple": ["1054363808", "1165129940"]
+    },
+    "atonement-2007": {
+      "apple": [
+        "276437300",
+        "492277114",
+        "1049119197",
+        "859032051",
+        "670174920",
+        "299771367",
+        "849483803",
+        "1678793025"
+      ]
+    },
+    "attack-on-leningrad-2009": {
+      "apple": ["470479330"]
+    },
+    "au-revoir-les-enfants-1987": {
+      "apple": ["1179766473", "1233434685"],
+      "criterion": "549"
+    },
+    "australia-2008": {
+      "apple": ["299642115", "400880048", "451725177", "399378240"]
+    },
+    "back-to-1942-2012": {
+      "apple": ["639358331"]
+    },
+    "back-to-bataan-1945": {
+      "apple": ["286028415", "625659170"]
+    },
+    "ballad-of-a-soldier-1959": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["8zooDjp0VrE"],
+          "audio": "ru",
+          "subs": ["es"]
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["Vsnius8Ka_I"],
+          "audio": "ru",
+          "subs": []
+        }
+      ],
+      "criterion": "343"
+    },
+    "band-of-brothers-2001": {
+      "editorial": [
+        {
+          "provider": "hbo-max",
+          "type": "sub",
+          "in": ["PE", "MX", "ES", "AR", "CO", "CL", "US"],
+          "url": "https://www.hbomax.com/show/6a0a0227-f567-46ba-9a2d-04374c5f6193",
+          "evidence": "https://www.hbomax.com/pe/es/show/6a0a0227-f567-46ba-9a2d-04374c5f6193",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "battle-for-sevastopol-2015": {
+      "apple": ["1189143390", "1437929995", "1103892420", "1222706315"]
+    },
+    "battle-of-the-bulge-1965": {
+      "apple": ["296517378", "610807894", "621549504"]
+    },
+    "battleground-1949": {
+      "apple": ["289189102", "589995303", "637584415"]
+    },
+    "beneath-hill-60-2010": {
+      "apple": ["1476358912", "1478444533"]
+    },
+    "betrayed-2020": {
+      "apple": ["1579391579", "1563069908"]
+    },
+    "black-book-2006": {
+      "apple": ["274167573", "1498150758"]
+    },
+    "black-rain-1989": {
+      "apple": ["1542222696"]
+    },
+    "blizzard-of-souls-2019": {
+      "apple": [
+        "1557786647",
+        "1588987942",
+        "1539156000",
+        "1512840671",
+        "1574393758"
+      ]
+    },
+    "brest-fortress-2010": {
+      "apple": ["673112939"]
+    },
+    "cabaret-1972": {
+      "apple": ["278873289"]
+    },
+    "captain-corellis-mandolin-2001": {
+      "apple": ["1083354596", "1531384316"]
+    },
+    "casablanca-1942": {
+      "apple": [
+        "282640192",
+        "582668909",
+        "416396684",
+        "417123372",
+        "517206769",
+        "423533854",
+        "366884972"
+      ]
+    },
+    "catch-22-1970": {
+      "apple": ["291773012"]
+    },
+    "chapaev-1934": {
+      "commons": {
+        "file": "1934 Чапаев.webm",
+        "in": ["US"]
+      }
+    },
+    "closely-watched-trains-1966": {
+      "apple": ["1466134283"],
+      "criterion": "212"
+    },
+    "come-and-see-1985": {
+      "apple": ["1450100690", "1672155193"],
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["_BWVqR4tX84"],
+          "audio": "ru",
+          "subs": ["es"]
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["zjIiApN6cfg"],
+          "audio": "ru",
+          "subs": ["en"]
+        }
+      ],
+      "criterion": "28895"
+    },
+    "darkest-hour-2017": {
+      "apple": [
+        "1309380440",
+        "1324793871",
+        "1323265030",
+        "1412902302",
+        "1330799453",
+        "1324890496"
+      ]
+    },
+    "das-boot-1981": {
+      "apple": ["522474678", "719872920", "471581728"]
+    },
+    "days-of-glory-2006": {
+      "apple": ["1558577613", "1574262005"]
+    },
+    "defiance-2008": {
+      "apple": ["307085428", "1478961164", "967322314"]
+    },
+    "diamonds-of-the-night-1964": {
+      "apple": ["1455704179"],
+      "criterion": "29375"
+    },
+    "doctor-zhivago-1965": {
+      "apple": ["272602984", "661547364", "629026957", "517424073"]
+    },
+    "downfall-2004": {
+      "apple": ["1514514909", "554009019", "313594880"]
+    },
+    "dunkirk-2017": {
+      "apple": ["1300354540"]
+    },
+    "emperor-2012": {
+      "apple": ["659219225", "888742373", "804721675"]
+    },
+    "empire-of-the-sun-1987": {
+      "apple": ["286533857", "417605682", "579244590"]
+    },
+    "enemy-at-the-gates-2001": {
+      "apple": ["211682344", "391254934", "611638066", "952672928", "668423514"]
+    },
+    "europa-europa-1990": {
+      "criterion": "28040"
+    },
+    "fate-of-a-man-1959": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["O7xGW8UvBKQ"],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "fires-on-the-plain-1959": {
+      "criterion": "347",
+      "apple": ["1828009301"]
+    },
+    "five-graves-to-cairo-1943": {
+      "apple": ["1844882368"]
+    },
+    "flags-of-our-fathers-2006": {
+      "apple": ["578211697", "536802417", "591355237", "444960381"]
+    },
+    "flame-and-citron-2008": {
+      "apple": ["373185624", "1498485495"]
+    },
+    "flyboys-2006": {
+      "apple": ["1250392485", "1573985076"]
+    },
+    "for-whom-the-bell-tolls-1943": {
+      "apple": ["314527677"]
+    },
+    "forbidden-games-1952": {
+      "criterion": "350"
+    },
+    "frantz-2016": {
+      "apple": ["1228932227", "1234407037", "1230642488"]
+    },
+    "from-here-to-eternity-1953": {
+      "apple": ["263361945", "557200747", "554020697"]
+    },
+    "fury-2014": {
+      "apple": ["922628991"]
+    },
+    "gallipoli-1981": {
+      "apple": ["208510983"]
+    },
+    "grave-of-the-fireflies-1988": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": ["PE", "MX", "AR", "CO", "CL", "ES"],
+          "url": "https://www.netflix.com/title/557010",
+          "evidence": "https://about.netflix.com/en/news/netflix-extends-partnership-to-release-studio-ghibli-films-ex-us-japan",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "greyhound-2020": {
+      "editorial": [
+        {
+          "provider": "apple-tv-plus",
+          "type": "sub",
+          "in": "*",
+          "url": "https://tv.apple.com/{cc}/movie/umc.cmc.o5z5ztufuu3uv8lx7m0jcega",
+          "evidence": "https://tv.apple.com/pe/movie/umc.cmc.o5z5ztufuu3uv8lx7m0jcega",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "hacksaw-ridge-2016": {
+      "apple": [
+        "1168450249",
+        "1195212280",
+        "1165432312",
+        "1207044758",
+        "1192720099",
+        "1523384142",
+        "1275148524",
+        "1180528883",
+        "1202481130",
+        "1207446248"
+      ]
+    },
+    "hells-angels-1930": {
+      "commons": {
+        "file": "Hell's Angels (1930).webm",
+        "in": ["US"]
+      },
+      "criterion": "28987",
+      "apple": ["1891479622"]
+    },
+    "hiroshima-mon-amour-1959": {
+      "apple": ["997914549", "545041621", "1359910483"],
+      "criterion": "217"
+    },
+    "hope-and-glory-1987": {
+      "apple": ["347526597"]
+    },
+    "ice-cold-in-alex-1958": {
+      "apple": ["1501898704", "1339281802"]
+    },
+    "in-darkness-2011": {
+      "apple": ["530956846", "524404236", "961156477"]
+    },
+    "in-the-fog-2012": {
+      "apple": ["703829021"]
+    },
+    "in-this-corner-of-the-world-2016": {
+      "apple": [
+        "1514851740",
+        "1293551546",
+        "1277878012",
+        "1255471697",
+        "1338862390",
+        "1168956089",
+        "1291639604"
+      ]
+    },
+    "in-which-we-serve-1942": {
+      "apple": ["643049952"],
+      "criterion": "28185"
+    },
+    "inglourious-basterds-2009": {
+      "apple": [
+        "1454826860",
+        "333325378",
+        "347545267",
+        "597132157",
+        "389728092",
+        "645198536"
+      ]
+    },
+    "ip-man-2008": {
+      "apple": ["549476281", "345830816", "1299357184", "668536835"]
+    },
+    "is-paris-burning-1966": {
+      "apple": ["925853888"]
+    },
+    "ivans-childhood-1962": {
+      "apple": ["470884389", "1100398219", "1173906116"],
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["6Lnb1bI0VIk"],
+          "audio": "ru",
+          "subs": []
+        }
+      ],
+      "criterion": "830"
+    },
+    "jojo-rabbit-2019": {
+      "apple": [
+        "1482852559",
+        "1493241831",
+        "1495485740",
+        "1483145981",
+        "1495105185"
+      ]
+    },
+    "journeys-end-2017": {
+      "apple": ["1356395904", "1337842764", "1438782459"]
+    },
+    "joyeux-noel-2005": {
+      "apple": ["287641944", "412026456", "522155026", "493849304"]
+    },
+    "judgment-at-nuremberg-1961": {
+      "apple": ["1735047242"]
+    },
+    "kanal-1957": {
+      "criterion": "916"
+    },
+    "katyn-2007": {
+      "apple": ["351048509"]
+    },
+    "kellys-heroes-1970": {
+      "apple": ["529892048", "414600180", "657670856"]
+    },
+    "king-rat-1965": {
+      "apple": ["299049465", "536524080"]
+    },
+    "la-grande-illusion-1937": {
+      "apple": ["547974260", "1547931811"],
+      "criterion": "351"
+    },
+    "lacombe-lucien-1974": {
+      "criterion": "776"
+    },
+    "land-of-mine-2015": {
+      "apple": ["1204995201", "1140206200", "1246695962"]
+    },
+    "lawrence-of-arabia-1962": {
+      "apple": [
+        "533825997",
+        "530185124",
+        "565687298",
+        "642849856",
+        "425899976",
+        "568501804",
+        "553393798",
+        "732703944"
+      ]
+    },
+    "le-silence-de-la-mer-1949": {
+      "apple": ["972286135"],
+      "criterion": "27979"
+    },
+    "lee-2023": {
+      "apple": ["1767908276", "1799091167", "1822594910"]
+    },
+    "letters-from-iwo-jima-2006": {
+      "apple": ["305570626", "625977677", "537026127"]
+    },
+    "liberation-1970": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": [
+            "pvLtI7M0l6E",
+            "GC13XOGqBhA",
+            "BA4KyvLfAM4",
+            "OOyMOlqjVKs",
+            "6BI9C_1oFs8"
+          ],
+          "audio": "ru",
+          "subs": ["es"]
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": [
+            "9ZraM-TvRXA",
+            "o25BkpllHc0",
+            "5he2R6o-ym0",
+            "-Y-JjqJOd5c",
+            "Eb7q6Q_l3Ic"
+          ],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "life-is-beautiful-1997": {
+      "apple": ["1520275183", "598323994"]
+    },
+    "lion-of-the-desert-1981": {
+      "apple": ["956022474", "1802378042"]
+    },
+    "lore-2012": {
+      "apple": ["633740154", "816136791", "658875522", "600587991", "656179875"]
+    },
+    "lust-caution-2007": {
+      "apple": ["274593289", "381504227", "6797698800"]
+    },
+    "malta-story-1953": {
+      "apple": ["423377263"]
+    },
+    "many-wars-ago-1970": {
+      "apple": ["467373434"],
+      "youtube": [
+        {
+          "channel": "@FilmandClips",
+          "ids": ["jgYTQQNRBD4"],
+          "audio": "it",
+          "subs": ["en", "es", "fr"]
+        }
+      ]
+    },
+    "masters-of-the-air-2024": {
+      "editorial": [
+        {
+          "provider": "apple-tv-plus",
+          "type": "sub",
+          "in": "*",
+          "url": "https://tv.apple.com/{cc}/show/umc.cmc.7bxcni0vwgll9kmicq738k5q2",
+          "evidence": "https://tv.apple.com/pe/show/umc.cmc.7bxcni0vwgll9kmicq738k5q2",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "max-manus-2008": {
+      "apple": ["440188022", "400664109"]
+    },
+    "memphis-belle-1990": {
+      "apple": ["419295821", "658857182", "657007682"]
+    },
+    "mephisto-1981": {
+      "apple": ["1521926944"]
+    },
+    "merry-christmas-mr-lawrence-1983": {
+      "criterion": "27512"
+    },
+    "michael-collins-1996": {
+      "apple": ["293758197", "646610961", "623021351"]
+    },
+    "midway-2019": {
+      "apple": [
+        "1485448967",
+        "1484077654",
+        "1497418487",
+        "1485005306",
+        "1544456718",
+        "1483584932",
+        "1482409252",
+        "1498247727"
+      ]
+    },
+    "mr-jones-2019": {
+      "apple": [
+        "1496678719",
+        "1543929894",
+        "1537671132",
+        "1534066685",
+        "1495205221",
+        "1542430752",
+        "1521032390"
+      ]
+    },
+    "mr-klein-1976": {
+      "criterion": "28112"
+    },
+    "mrs-miniver-1942": {
+      "apple": ["318667871", "595116894", "587260460"]
+    },
+    "munich-the-edge-of-war-2021": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81144852",
+          "evidence": "https://www.netflix.com/title/81144852",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "my-way-2011": {
+      "apple": ["530833383", "558558658", "515254944"]
+    },
+    "narvik-2022": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81166149",
+          "evidence": "https://www.netflix.com/title/81166149",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "never-look-away-2018": {
+      "apple": [
+        "1448727965",
+        "1459308659",
+        "1437559002",
+        "1489542885",
+        "1545892052",
+        "1450276287",
+        "1477583616",
+        "1773470975"
+      ]
+    },
+    "night-and-fog-1956": {
+      "apple": ["950105714", "545033321", "896118769"],
+      "criterion": "238"
+    },
+    "number-24-2024": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81664509",
+          "evidence": "https://www.netflix.com/title/81664509",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "nuremberg-2025": {
+      "apple": ["1855876456", "1873291159", "1883932207"]
+    },
+    "october-1928": {
+      "youtube": [
+        {
+          "channel": "@MosfilmRuOfficial",
+          "ids": ["qzGWtXFa018"],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "oh-what-a-lovely-war-1969": {
+      "apple": ["1039648362"]
+    },
+    "one-life-2023": {
+      "apple": ["1741466697", "6784385379"]
+    },
+    "operation-mincemeat-2021": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": ["PE", "MX", "AR", "CO", "CL", "US"],
+          "url": "https://www.netflix.com/title/81428563",
+          "evidence": "https://uk.finance.yahoo.com/news/netflix-strikes-15m-north-america-193453616.html",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "oppenheimer-2023": {
+      "apple": ["1710346379", "1710495188"]
+    },
+    "oro-plata-mata-1982": {
+      "apple": ["1108076496"],
+      "youtube": [
+        {
+          "channel": "@ABSstarcinema",
+          "ids": ["iokC13BjSFY"],
+          "audio": "tl",
+          "subs": []
+        }
+      ]
+    },
+    "overlord-1975": {
+      "apple": ["514696835"],
+      "criterion": "550"
+    },
+    "paisan-1946": {
+      "criterion": "2415"
+    },
+    "panfilovs-28-2016": {
+      "apple": ["1182166656"],
+      "youtube": [
+        {
+          "channel": "@28panfilovcev",
+          "ids": ["kSozhsNc3eI"],
+          "audio": "ru",
+          "subs": ["en"]
+        }
+      ]
+    },
+    "paradise-road-1997": {
+      "apple": ["292643895", "292706809"]
+    },
+    "passchendaele-2008": {
+      "apple": ["1565425292", "1519771529", "296237409"]
+    },
+    "paths-of-glory-1957": {
+      "apple": ["280272328"],
+      "criterion": "27522"
+    },
+    "patton-1970": {
+      "apple": ["399776411"]
+    },
+    "peaky-blinders-2013": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": ["PE", "MX", "ES", "AR", "CO", "CL", "US"],
+          "url": "https://www.netflix.com/title/80002479",
+          "evidence": "https://www.netflix.com/title/80002479",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "pearl-harbor-2001": {
+      "apple": ["207105360", "418904026", "593301184", "369586774", "399958165"]
+    },
+    "race-2016": {
+      "apple": [
+        "1080534579",
+        "1157793776",
+        "1476435019",
+        "1131083369",
+        "1248002951",
+        "1496045122",
+        "1138120834"
+      ]
+    },
+    "reds-1981": {
+      "apple": ["326828861"]
+    },
+    "rome-open-city-1945": {
+      "apple": ["1413738253", "1038562141", "1037884445", "1318994493"],
+      "criterion": "975"
+    },
+    "sahara-1943": {
+      "apple": ["557210380", "603469860"]
+    },
+    "sands-of-iwo-jima-1949": {
+      "apple": ["696015660"]
+    },
+    "sarahs-key-2010": {
+      "apple": ["1223613156", "896114477"]
+    },
+    "saving-private-ryan-1998": {
+      "apple": ["374883182", "318105883", "566893041", "660704802", "661328235"]
+    },
+    "schindlers-list-1993": {
+      "apple": ["587742072", "592806209", "621589083", "592061873", "937961520"]
+    },
+    "see-you-up-there-2017": {
+      "apple": ["1531204254", "1291861775", "1473081979", "1438162784"]
+    },
+    "sergeant-york-1941": {
+      "apple": ["602514378", "793756416"]
+    },
+    "seventeen-moments-of-spring-1973": {
+      "youtube": [
+        {
+          "channel": "@gorkyfilmstudio",
+          "ids": [
+            "8ftGvvUD1Nw",
+            "Znk8k-02_Gc",
+            "BHWAwMJscA8",
+            "EdfM49NOb6k",
+            "Jxasb8meSXI",
+            "1itXbzq2PNY",
+            "L0ztUC95fnk",
+            "0WuxmzNjPjM",
+            "AGi5oeDXnWQ",
+            "zPVIkdGAHLc",
+            "CUQGga7Xo6k",
+            "9X_mFz4w87s"
+          ],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "shoah-1985": {
+      "criterion": "27968"
+    },
+    "shoulder-arms-1918": {
+      "commons": {
+        "file": "Shoulder Arms (1918 film).webm",
+        "in": ["US"]
+      }
+    },
+    "sisu-2022": {
+      "apple": ["1682550662", "1686476358"]
+    },
+    "slaughterhouse-five-1972": {
+      "apple": ["305787371"]
+    },
+    "son-of-saul-2015": {
+      "apple": ["1070659789", "1394197277", "1773460277"]
+    },
+    "sophie-scholl-the-final-days-2005": {
+      "apple": ["1725561832"]
+    },
+    "stalag-17-1953": {
+      "apple": ["361339194"]
+    },
+    "stalingrad-2013": {
+      "apple": ["826804294"]
+    },
+    "t-34-2019": {
+      "apple": [
+        "1462870935",
+        "1477072432",
+        "1476099171",
+        "1475785114",
+        "1499993727",
+        "1505485097",
+        "1459375692",
+        "1449606744",
+        "1471622969"
+      ]
+    },
+    "tatlong-taong-walang-diyos-1976": {
+      "apple": ["1436130772"],
+      "youtube": [
+        {
+          "channel": "@ABSstarcinema",
+          "ids": ["jni8Rtr8LYw"],
+          "audio": "tl",
+          "subs": []
+        }
+      ]
+    },
+    "testament-of-youth-2014": {
+      "apple": ["1033807461", "956550929", "1055255786"]
+    },
+    "the-12th-man-2017": {
+      "apple": ["1369236748", "1445738259", "1520467385"]
+    },
+    "the-african-queen-1951": {
+      "apple": ["363388763", "1188038444", "1177254055"]
+    },
+    "the-ascent-1977": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["PAcfM7gbMps"],
+          "audio": "ru",
+          "subs": ["es"]
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["v21lQ449T3Y"],
+          "audio": "ru",
+          "subs": []
+        }
+      ],
+      "criterion": "561"
+    },
+    "the-battleship-island-2017": {
+      "apple": ["1376592330", "1400576734"]
+    },
+    "the-big-parade-1925": {
+      "apple": ["1397708285"],
+      "commons": {
+        "file": "The Big Parade.webm",
+        "in": ["US"]
+      }
+    },
+    "the-big-red-one-1980": {
+      "apple": ["611704554", "612116714"]
+    },
+    "the-blue-max-1966": {
+      "apple": ["308257413"]
+    },
+    "the-book-thief-2013": {
+      "apple": ["738247072", "830255757"]
+    },
+    "the-boy-and-the-heron-2023": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": ["PE", "MX", "AR", "CO", "CL", "ES"],
+          "url": "https://www.netflix.com/title/81725555",
+          "evidence": "https://about.netflix.com/en/news/the-boy-and-the-heron-to-stream-on-netflix-around-the-world",
+          "checkedAt": "2026-12-22"
+        },
+        {
+          "provider": "hbo-max",
+          "type": "sub",
+          "in": ["US"],
+          "url": "https://www.hbomax.com/movie/a654e7de-e954-411e-8304-73b5060e6dcc",
+          "evidence": "https://www.hbomax.com/movie/a654e7de-e954-411e-8304-73b5060e6dcc",
+          "checkedAt": "2026-12-22"
+        }
+      ],
+      "apple": ["1804194565", "1764144417", "1720484219"]
+    },
+    "the-boys-in-the-boat-2023": {
+      "apple": ["1718627081"]
+    },
+    "the-bridge-1959": {
+      "apple": ["995349587"],
+      "criterion": "27972"
+    },
+    "the-bridge-at-remagen-1969": {
+      "apple": ["278551921"]
+    },
+    "the-bridge-on-the-river-kwai-1957": {
+      "apple": ["542652214", "469860723"]
+    },
+    "the-burmese-harp-1956": {
+      "criterion": "817",
+      "apple": ["1827576180"]
+    },
+    "the-caine-mutiny-1954": {
+      "apple": ["322481500", "541042219"]
+    },
+    "the-captain-2017": {
+      "apple": [
+        "1436553505",
+        "1530485549",
+        "1435971473",
+        "1477971548",
+        "1437563902",
+        "1439369247"
+      ]
+    },
+    "the-conformist-1970": {
+      "apple": ["914207124", "467376409"]
+    },
+    "the-counterfeiters-2007": {
+      "apple": ["517499926"]
+    },
+    "the-cranes-are-flying-1957": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["2rINnJat-5k"],
+          "audio": "ru",
+          "subs": []
+        }
+      ],
+      "criterion": "547"
+    },
+    "the-cruel-sea-1953": {
+      "apple": ["895843668", "1803753981"]
+    },
+    "the-dam-busters-1955": {
+      "apple": ["1781096193"]
+    },
+    "the-damned-1969": {
+      "criterion": "31319"
+    },
+    "the-dawns-here-are-quiet-1972": {
+      "youtube": [
+        {
+          "channel": "@gorkyfilmstudio",
+          "ids": ["wk6TCpXjPFU", "ESoJZ0CJosc"],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "the-diary-of-anne-frank-1959": {
+      "apple": ["762437941"]
+    },
+    "the-dirty-dozen-1967": {
+      "apple": ["300645709", "391102249", "591574365", "458943098"]
+    },
+    "the-eight-hundred-2020": {
+      "apple": ["1581751906"]
+    },
+    "the-endless-trench-2019": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/80242912",
+          "evidence": "https://www.netflix.com/title/80242912",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-english-patient-1996": {
+      "apple": ["1520502078", "1540146597", "1524342409"],
+      "criterion": "33811"
+    },
+    "the-flowers-of-war-2011": {
+      "apple": ["895481767", "535746456"]
+    },
+    "the-forgotten-battle-2020": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81166791",
+          "evidence": "https://www.netflix.com/title/81166791",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-garden-of-the-finzi-continis-1970": {
+      "apple": ["595928620"]
+    },
+    "the-great-dictator-1940": {
+      "apple": [
+        "481843688",
+        "456644681",
+        "1236826226",
+        "1026870199",
+        "1017829963",
+        "1192802033"
+      ],
+      "criterion": "27605"
+    },
+    "the-great-escape-1963": {
+      "apple": ["268746886"],
+      "criterion": "29149"
+    },
+    "the-great-raid-2005": {
+      "apple": ["1520321918", "1531238632"]
+    },
+    "the-guernsey-literary-and-potato-peel-pie-society-2018": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": ["PE", "MX", "AR", "CO", "CL", "US"],
+          "url": "https://www.netflix.com/title/80223371",
+          "evidence": "https://www.netflix.com/title/80223371",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-guns-of-navarone-1961": {
+      "apple": ["320383228", "553382480", "473900225"]
+    },
+    "the-heroes-of-telemark-1965": {
+      "apple": ["1546762367"]
+    },
+    "the-imitation-game-2014": {
+      "apple": [
+        "1217935395",
+        "954864551",
+        "908562871",
+        "953410550",
+        "958108420",
+        "931433199",
+        "1036271011",
+        "967159041",
+        "960890541"
+      ]
+    },
+    "the-kings-choice-2016": {
+      "apple": [
+        "1269894339",
+        "1218588413",
+        "1299434647",
+        "1322691782",
+        "1174390681"
+      ]
+    },
+    "the-kings-speech-2010": {
+      "apple": [
+        "1217954398",
+        "1411327539",
+        "1478483445",
+        "446899829",
+        "1478482435",
+        "517958751",
+        "439204218",
+        "453089704"
+      ]
+    },
+    "the-last-emperor-1987": {
+      "apple": ["1174683438", "1176199148", "1674081778", "530101015"],
+      "criterion": "254"
+    },
+    "the-last-metro-1980": {
+      "apple": ["515436597", "1626477424", "1324420045"],
+      "criterion": "1084"
+    },
+    "the-longest-day-1962": {
+      "apple": ["276869865", "493284199", "368944278", "496834497"]
+    },
+    "the-monuments-men-2014": {
+      "apple": [
+        "805855075",
+        "831246493",
+        "830342473",
+        "1088874298",
+        "1077142665"
+      ]
+    },
+    "the-night-of-the-shooting-stars-1982": {
+      "apple": ["1490352611", "1383351213", "1680613224"]
+    },
+    "the-pacific-2010": {
+      "editorial": [
+        {
+          "provider": "hbo-max",
+          "type": "sub",
+          "in": ["PE", "MX", "ES", "AR", "CO", "CL", "US"],
+          "url": "https://www.hbomax.com/show/b930854b-fb6b-43fe-b38b-251b2d290fd0",
+          "evidence": "https://www.hbomax.com/pe/es/show/b930854b-fb6b-43fe-b38b-251b2d290fd0",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-pianist-2002": {
+      "apple": [
+        "1326154898",
+        "1574802294",
+        "1436719579",
+        "920201101",
+        "895852537",
+        "1490944773"
+      ]
+    },
+    "the-promise-2016": {
+      "apple": [
+        "1230134243",
+        "1476442603",
+        "1476440602",
+        "1760079839",
+        "1783198737"
+      ]
+    },
+    "the-railway-man-2013": {
+      "apple": ["1223192441", "777656037", "1522570012"]
+    },
+    "the-red-baron-2008": {
+      "apple": ["370838256", "432170219"]
+    },
+    "the-resistance-banker-2018": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/80244019",
+          "evidence": "https://www.netflix.com/title/80244019",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-round-up-2010": {
+      "apple": ["631904589", "386484922", "451548869"]
+    },
+    "the-shop-on-main-street-1965": {
+      "apple": ["1034824179"],
+      "criterion": "669"
+    },
+    "the-six-triple-eight-2024": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81590591",
+          "evidence": "https://www.netflix.com/title/81590591",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-sound-of-music-1965": {
+      "apple": ["378981574"]
+    },
+    "the-star-2002": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["ys9GnKzWww0"],
+          "audio": "es",
+          "subs": []
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["RxiKLT7SV_A"],
+          "audio": "ru",
+          "subs": ["es"]
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["RuvGH4l0yjs"],
+          "audio": "en",
+          "subs": []
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["qfET14Fyhq0"],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "the-thin-red-line-1998": {
+      "apple": ["271553155", "446061027", "424550364"],
+      "criterion": "27513"
+    },
+    "the-tin-drum-1979": {
+      "apple": ["589923524", "1194731977", "526207538"],
+      "criterion": "789"
+    },
+    "the-train-1964": {
+      "apple": ["293630988"]
+    },
+    "the-water-diviner-2014": {
+      "apple": ["983098248", "1476425019", "1020773606", "1760063025"]
+    },
+    "the-wind-rises-2013": {
+      "apple": ["1526745234", "1639603675", "6788883912", "1555033598"],
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": ["PE", "MX", "AR", "CO", "CL", "ES"],
+          "url": "https://www.netflix.com/title/70293674",
+          "evidence": "https://about.netflix.com/en/news/netflix-extends-partnership-to-release-studio-ghibli-films-ex-us-japan",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "the-wind-that-shakes-the-barley-2006": {
+      "apple": ["265889132"]
+    },
+    "the-zone-of-interest-2023": {
+      "apple": ["1733975077", "1725669686"]
+    },
+    "the-zookeepers-wife-2017": {
+      "apple": ["1222108747", "1226637046", "1259058476", "1763425602"]
+    },
+    "their-finest-2016": {
+      "apple": ["1237744788", "1223615147", "1459169726", "1295273898"]
+    },
+    "they-fought-for-their-country-1975": {
+      "youtube": [
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["SOyeluZmy8Y"],
+          "audio": "ru",
+          "subs": ["es"]
+        },
+        {
+          "channel": "@Mosfilm_eng",
+          "ids": ["gOxKScK1KOU"],
+          "audio": "ru",
+          "subs": []
+        }
+      ]
+    },
+    "they-shall-not-grow-old-2018": {
+      "apple": ["1443053454"]
+    },
+    "they-were-expendable-1945": {
+      "apple": ["319100698", "633295847"]
+    },
+    "thirty-seconds-over-tokyo-1944": {
+      "apple": ["318795026", "650290248", "638009162"]
+    },
+    "to-be-or-not-to-be-1942": {
+      "apple": ["507285869", "1817258822"],
+      "criterion": "27690"
+    },
+    "tobruk-1967": {
+      "apple": ["1880431974"]
+    },
+    "tolkien-2019": {
+      "apple": [
+        "1460717521",
+        "1467861972",
+        "1467859899",
+        "1460719366",
+        "1478036246"
+      ]
+    },
+    "tora-tora-tora-1970": {
+      "apple": ["759671038", "1017196478"]
+    },
+    "transatlantic-2023": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81473474",
+          "evidence": "https://www.netflix.com/title/81473474",
+          "checkedAt": "2026-12-22"
+        }
+      ]
+    },
+    "tuntematon-sotilas-2017": {
+      "apple": ["1451015330", "1436663615", "1475972850"]
+    },
+    "twelve-oclock-high-1949": {
+      "apple": ["811793561"]
+    },
+    "twenty-four-eyes-1954": {
+      "criterion": "745"
+    },
+    "two-women-1960": {
+      "apple": ["1433383233", "1255333734", "582145293"]
+    },
+    "u-571-2000": {
+      "apple": ["297439008", "390925142", "1490949229", "1706304610"]
+    },
+    "unbroken-2014": {
+      "apple": ["948410118", "951894860", "958234554"]
+    },
+    "valkyrie-2008": {
+      "apple": ["312089915", "529447171"]
+    },
+    "volhynia-2016": {
+      "apple": ["1449879927"]
+    },
+    "war-horse-2011": {
+      "apple": ["495876188", "526337092"]
+    },
+    "war-sailor-2022": {
+      "editorial": [
+        {
+          "provider": "netflix",
+          "type": "sub",
+          "in": "*",
+          "url": "https://www.netflix.com/title/81643922",
+          "evidence": "https://about.netflix.com/en/news/critically-acclaimed-film-war-sailor-adapted-to-netflix-series",
+          "checkedAt": "2026-12-22",
+          "note": {
+            "en": "Netflix carries the three-episode series cut of the film.",
+            "es": "Netflix tiene la versión en serie de tres episodios."
+          }
+        }
+      ]
+    },
+    "westfront-1918-1930": {
+      "apple": ["1335067237"],
+      "criterion": "28137"
+    },
+    "where-eagles-dare-1968": {
+      "apple": ["318848210", "514573408", "527041413", "639090537"]
+    },
+    "while-at-war-2019": {
+      "apple": ["1563991580"]
+    },
+    "windtalkers-2002": {
+      "apple": ["261351758"]
+    },
+    "wings-1927": {
+      "apple": ["505070184"],
+      "commons": {
+        "file": "Wings (1927).webm",
+        "in": ["US"]
+      }
+    },
+    "winter-in-wartime-2008": {
+      "apple": ["445603985"]
+    }
+  }
+}

@@ -9,5 +9,26 @@
     "theaters": "Escenarios de guerra",
     "tags": "Temas",
     "official": "Sitio oficial"
+  },
+  "filming": {
+    "title": "Dónde se rodó",
+    "intro": "Los sitios reales del rodaje, que no siempre son donde ocurre la historia.",
+    "animated": "Es de animación: no hubo rodaje en exteriores.",
+    "here": "Donde se rodó",
+    "story": "Donde ocurre",
+    "near": "Rodada cerca de donde ocurrió de verdad",
+    "exact": "Dos o más fuentes coinciden",
+    "one": "Según una sola fuente",
+    "source": "Fuente: {name}",
+    "map": "Abrir el mapa"
+  },
+  "guide": {
+    "title": "Por dónde empezar",
+    "start": "Empieza por aquí",
+    "faithful": "Fiel a los hechos",
+    "awarded": "Premiada",
+    "other-side": "Otra mirada",
+    "documentary": "Documental",
+    "first": "Empieza por {title}"
   }
 }

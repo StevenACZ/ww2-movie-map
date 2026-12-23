@@ -411,6 +411,112 @@
             "text": "La torre rota sigue en pie junto a la iglesia nueva. Se conservó como memorial contra la guerra."
           }
         ]
+      },
+      "battle-of-britain": {
+        "title": "Batalla de Inglaterra",
+        "place": "Londres, Reino Unido",
+        "teaser": "El 15 de septiembre de 1940, los pilotos de caza suben al encuentro de los bombarderos que van hacia Londres.",
+        "beats": [
+          {
+            "time": "15 de septiembre de 1940, Dover",
+            "text": "Los radares de la costa detectan grandes formaciones que se dirigen a Inglaterra."
+          },
+          {
+            "time": "El mapa de Uxbridge",
+            "text": "En el centro de mando de la RAF, las operadoras siguen el ataque sobre un gran mapa. Winston Churchill está de visita ese día."
+          },
+          {
+            "time": "Hendon, norte de Londres",
+            "text": "La orden llega al Escuadrón 504. Los pilotos corren hacia sus Hurricane."
+          },
+          {
+            "time": "11:23",
+            "text": "El escuadrón ya está en el aire. Otros despegan desde las 11:05."
+          },
+          {
+            "time": "Sobre las nubes",
+            "text": "Unos 25 bombarderos Dornier van hacia Londres, con cerca de 120 cazas de escolta."
+          },
+          {
+            "time": "El ataque",
+            "text": "Los cazas británicos atacan la formación durante todo el camino a la ciudad."
+          },
+          {
+            "time": "De frente",
+            "text": "Algunos Hurricane vuelan directo contra los bombarderos. Seis de los 25 Dornier no volverán."
+          },
+          {
+            "time": "La escolta",
+            "text": "Los cazas alemanes han gastado su combustible en el camino. Cuando aparece Londres, empiezan a dar la vuelta."
+          },
+          {
+            "time": "Londres, hacia el mediodía",
+            "text": "El cielo se llena de estelas blancas. En las calles, la gente mira hacia arriba."
+          },
+          {
+            "time": "Sobre la estación Victoria",
+            "text": "Sin munición, el sargento Ray Holmes embiste un Dornier con su Hurricane. El bombardero cae frente a la estación y Holmes baja en paracaídas."
+          },
+          {
+            "time": "Al anochecer",
+            "text": "No todos los pilotos vuelven. Dos días después, Hitler aplaza la invasión."
+          },
+          {
+            "time": "Capel-le-Ferne, hoy",
+            "text": "En los acantilados cerca de Dover, un aviador sentado mira al Canal. Casi 3000 aviadores lucharon en la batalla."
+          }
+        ]
+      },
+      "remagen": {
+        "title": "El puente de Remagen",
+        "place": "Remagen, a orillas del Rin",
+        "teaser": "Los exploradores estadounidenses llegan al Rin y encuentran un puente todavía en pie.",
+        "beats": [
+          {
+            "time": "7 de marzo de 1945, hacia la 1 de la tarde",
+            "text": "Los exploradores estadounidenses llegan al Rin y ven un puente en pie, lleno de tropas alemanas en retirada."
+          },
+          {
+            "time": "En el túnel, en la otra orilla",
+            "text": "El capitán Karl Friesenhahn gira la llave para volar el puente. Lo intenta otra vez. No pasa nada."
+          },
+          {
+            "time": "La orilla oeste",
+            "text": "Los nuevos tanques Pershing disparan hacia la otra orilla. Sus proyectiles de fósforo blanco cubren de humo el lado alemán."
+          },
+          {
+            "time": "A mano",
+            "text": "Un voluntario alemán corre entre las balas y enciende él mismo la carga de emergencia."
+          },
+          {
+            "time": "La explosión",
+            "text": "Vuelan los maderos y el puente se levanta. Cuando el humo se abre, los dos bandos ven lo mismo: sigue en pie."
+          },
+          {
+            "time": "La carrera",
+            "text": "Hombres de la 9.ª División Blindada cruzan corriendo, de viga en viga, mientras las ametralladoras disparan desde las torres del otro lado."
+          },
+          {
+            "time": "Bajo el tablero",
+            "text": "Los ingenieros cortan cada cable que encuentran. Los más gruesos los parten a tiros."
+          },
+          {
+            "time": "La otra orilla",
+            "text": "El sargento Alexander Drabik es el primer soldado estadounidense en cruzar. El teniente Karl Timmermann es el primer oficial."
+          },
+          {
+            "time": "Hacia la medianoche",
+            "text": "Con los agujeros reparados a toda prisa, nueve tanques Sherman cruzan de noche."
+          },
+          {
+            "time": "17 de marzo de 1945",
+            "text": "Diez días después, el puente dañado se derrumba mientras los ingenieros lo reparan, y mueren 28 de ellos. Para entonces, el ejército ya cruza por otros puentes."
+          },
+          {
+            "time": "Hoy",
+            "text": "El puente nunca se reconstruyó. Las torres de la orilla oeste guardan un museo de la paz."
+          }
+        ]
       }
     }
   }

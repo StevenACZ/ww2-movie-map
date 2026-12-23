@@ -8,6 +8,7 @@
     @pointerenter="onPanel($event, true)"
     @pointerleave="onPanel($event, false)"
     @click="onClick"
+    @input="wake"
   >
     <Transition name="dir-pop">
       <button
@@ -23,7 +24,7 @@
       </p>
     </Transition>
 
-    <div v-if="texts" class="dir__story">
+    <div v-if="texts && open !== 'more'" class="dir__story">
       <p class="dir__clock mono">{{ story?.time }}</p>
       <div class="dir__copy" aria-live="polite">
         <p class="dir__label">
@@ -103,7 +104,7 @@
         <span class="dir__time mono">{{ clock(meta.duration) }}</span>
       </div>
 
-      <div v-if="open === 'more'" :id="trayId" class="dir__tray">
+      <div v-if="open === 'more'" :id="trayId" ref="tray" class="dir__tray">
         <div class="dir__speeds" role="group" :aria-label="t('director.speed')">
           <button
             v-for="value in SPEEDS"
@@ -123,20 +124,21 @@
           v-model:music-on="mix.musicOn"
           :score="score"
           :enabled="sound.enabled.value"
+          dense
           @toggle="sound.toggle()"
-        />
-        <div class="dir__tools">
+        >
           <button
             v-for="tool in tools"
             :key="tool.key"
             type="button"
-            class="dir__tool"
+            class="dir__btn"
+            :aria-label="tool.label"
             :aria-pressed="tool.pressed"
-            @click="tool.run"
+            @click="pick(tool.run)"
           >
-            <Glyph :name="tool.glyph" /><span>{{ tool.label }}</span>
+            <Glyph :name="tool.glyph" />
           </button>
-        </div>
+        </Levels>
       </div>
 
       <div class="dir__row" role="group" :aria-label="t('director.tools')">
@@ -250,6 +252,7 @@
         <template v-else>
           <span class="dir__gap" />
           <button
+            ref="more"
             type="button"
             class="dir__btn"
             :aria-label="
@@ -294,6 +297,8 @@ import type { DirectorBus } from "./state";
 
 const SPEEDS = [0.25, 0.5, 1, 2];
 const IDLE_MS = 2800;
+const TRAY_MS = 5000;
+const STOPS = "a[href], button, input, [tabindex='0']";
 const STORE = "ww2:director";
 
 const props = defineProps<{
@@ -322,6 +327,8 @@ const fill = ref<HTMLElement>();
 const thumb = ref<HTMLElement>();
 const nowEl = ref<HTMLElement>();
 const main = ref<HTMLButtonElement>();
+const tray = ref<HTMLElement>();
+const more = ref<HTMLButtonElement>();
 
 const idle = ref(false);
 const dragging = ref(false);
@@ -352,7 +359,6 @@ let noticeTimer: ReturnType<typeof setTimeout> | undefined;
 let hintTimer: ReturnType<typeof setTimeout> | undefined;
 let observer: ResizeObserver | undefined;
 let query: MediaQueryList | undefined;
-let opener: HTMLElement | null = null;
 
 const title = computed(() => t(`setpieces.scenes.${props.meta.id}.title`));
 const beats = computed(() =>
@@ -386,6 +392,11 @@ function advance() {
   if (!props.still) props.player.toggle();
   else if (ended.value) props.player.replay();
   else props.player.shot(1);
+}
+
+function pick(run: () => void) {
+  open.value = null;
+  run();
 }
 
 const tools = computed<
@@ -510,18 +521,30 @@ function canHide() {
     !open.value &&
     !dragging.value &&
     !overPanel &&
-    !root.value?.querySelector(":focus-visible")
+    !held()
   );
+}
+
+function held() {
+  return !!root.value?.querySelector(":focus-visible, :active");
 }
 
 function wake() {
   idle.value = false;
   clearTimeout(idleTimer);
   if (!props.playing) return;
-  idleTimer = setTimeout(() => {
-    if (canHide()) idle.value = true;
-    else if (props.playing) wake();
-  }, IDLE_MS);
+  const opened = open.value === "more";
+  idleTimer = setTimeout(
+    () => {
+      if (opened && !held()) open.value = null;
+      else if (canHide()) {
+        idle.value = true;
+        return;
+      }
+      if (props.playing) wake();
+    },
+    opened ? TRAY_MS : IDLE_MS
+  );
 }
 
 function onPanel(event: PointerEvent, inside: boolean) {
@@ -657,6 +680,22 @@ const KEYS: Record<string, (event: KeyboardEvent) => void> = {
   "-": () => props.player.steer("zoom", 1.16),
 };
 
+function loop(event: KeyboardEvent) {
+  const host = root.value;
+  const from = document.activeElement;
+  const outer = !from || from === document.body || from === host;
+  if (!host || (!outer && !host.contains(from))) return;
+  const stops = [...host.querySelectorAll<HTMLElement>(STOPS)].filter(
+    (el) => !el.matches(":disabled") && el.getClientRects().length > 0
+  );
+  const [first, last] = [stops[0], stops.at(-1)];
+  if (!outer && from !== (event.shiftKey ? first : last)) return;
+  event.preventDefault();
+  void nextTick(() =>
+    (event.shiftKey ? last : first)?.focus({ preventScroll: true })
+  );
+}
+
 function onKey(event: KeyboardEvent) {
   const target = event.target as HTMLElement | null;
   if (event.ctrlKey || event.metaKey || event.altKey) return;
@@ -673,8 +712,8 @@ function onKey(event: KeyboardEvent) {
   if (event.key === " " && target?.closest("button, a")) return;
   if (event.key === "Tab") {
     wake();
-    if (!event.shiftKey && document.activeElement === document.body)
-      root.value?.focus({ preventScroll: true });
+    loop(event);
+    return;
   }
   const act = KEYS[event.key.toLowerCase()];
   if (!act) return;
@@ -721,6 +760,17 @@ watch(mix, () => {
 });
 watch(() => [props.playing, props.ready], wake);
 watch(
+  () => props.playing,
+  (playing) => {
+    if (playing && open.value === "more") open.value = null;
+  }
+);
+watch(open, (now, was) => {
+  const at = document.activeElement;
+  if (was !== "more" || now || !tray.value?.contains(at)) return;
+  if (at?.matches(":focus-visible")) more.value?.focus({ preventScroll: true });
+});
+watch(
   () => props.ready,
   (ready) => ready && teach()
 );
@@ -732,7 +782,6 @@ watch(
 restore();
 
 onMounted(() => {
-  opener = document.activeElement as HTMLElement | null;
   props.bus.frame = paint;
   props.bus.tap = onTap;
   props.player.setMix(mix);
@@ -769,7 +818,6 @@ onBeforeUnmount(() => {
   document.removeEventListener("fullscreenchange", onFull);
   document.documentElement.classList.remove("dir-full");
   if (document.fullscreenElement) void document.exitFullscreen();
-  if (opener?.isConnected) opener.focus({ preventScroll: true });
 });
 </script>
 
@@ -835,7 +883,7 @@ onBeforeUnmount(() => {
   gap: 18px;
   padding: 12px 18px 2px;
   transition:
-    transform 0.45s $ease-out,
+    transform 0.3s $ease-out,
     opacity 0.2s $ease-out;
 
   @include down($bp-sm) {
@@ -900,7 +948,7 @@ onBeforeUnmount(() => {
 
 .dir__deck {
   padding: 4px var(--pad) 10px;
-  transition: opacity 0.35s $ease-out;
+  transition: opacity 0.25s $ease-out 0.15s;
 }
 
 .dir.is-peeking {
@@ -921,11 +969,14 @@ onBeforeUnmount(() => {
   .dir__deck {
     visibility: hidden;
     transition:
-      opacity 0.35s $ease-out,
-      visibility 0s 0.35s;
+      opacity 0.15s $ease-out,
+      visibility 0s 0.15s;
   }
 
   .dir__story {
+    transition:
+      transform 0.45s $ease-out 0.12s,
+      opacity 0.2s $ease-out;
     transform: translateY(var(--drop, 84px));
     text-shadow:
       0 1px 2px rgb(0 0 0 / 0.95),
@@ -1218,28 +1269,6 @@ onBeforeUnmount(() => {
     button {
       flex: 1;
     }
-  }
-}
-
-.dir__tools {
-  display: grid;
-}
-
-.dir__tool {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  padding: 0 6px;
-  border-radius: var(--radius-sm);
-  font-size: 0.92rem;
-  color: var(--text);
-  text-align: left;
-
-  svg {
-    width: 20px;
-    height: 20px;
-    color: var(--gold);
   }
 }
 

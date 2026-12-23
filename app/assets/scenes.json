@@ -390,5 +390,109 @@
       }
     ],
     "social": "/img/social/trinity-0f542b7a.jpg"
+  },
+  "battle-of-britain": {
+    "cover": 5,
+    "frames": [
+      {
+        "src": "/img/scenes/battle-of-britain-0-1280-ec6a609d.webp",
+        "sm": "/img/scenes/battle-of-britain-0-640-9974e84c.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-1-1280-3470a884.webp",
+        "sm": "/img/scenes/battle-of-britain-1-640-35013cc6.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-2-1280-924984a1.webp",
+        "sm": "/img/scenes/battle-of-britain-2-640-56a13542.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-3-1280-54da8b28.webp",
+        "sm": "/img/scenes/battle-of-britain-3-640-4d973030.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-4-1280-c61ea207.webp",
+        "sm": "/img/scenes/battle-of-britain-4-640-feb62483.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-5-1280-2573178f.webp",
+        "sm": "/img/scenes/battle-of-britain-5-640-82aa7b5d.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-6-1280-b8b714b5.webp",
+        "sm": "/img/scenes/battle-of-britain-6-640-c3037d22.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-7-1280-b5a46dd7.webp",
+        "sm": "/img/scenes/battle-of-britain-7-640-7b5f6be5.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-8-1280-6d4e9288.webp",
+        "sm": "/img/scenes/battle-of-britain-8-640-6913b928.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-9-1280-2d841f8e.webp",
+        "sm": "/img/scenes/battle-of-britain-9-640-681a5e88.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-10-1280-99f9b64d.webp",
+        "sm": "/img/scenes/battle-of-britain-10-640-fa68f657.webp"
+      },
+      {
+        "src": "/img/scenes/battle-of-britain-11-1280-431cf295.webp",
+        "sm": "/img/scenes/battle-of-britain-11-640-09ef3a08.webp"
+      }
+    ],
+    "social": "/img/social/battle-of-britain-ed772247.jpg"
+  },
+  "remagen": {
+    "cover": 2,
+    "frames": [
+      {
+        "src": "/img/scenes/remagen-0-1280-546699eb.webp",
+        "sm": "/img/scenes/remagen-0-640-5c2325d8.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-1-1280-dd1fa5c2.webp",
+        "sm": "/img/scenes/remagen-1-640-b3d5e965.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-2-1280-87e3b238.webp",
+        "sm": "/img/scenes/remagen-2-640-ce4dd4ed.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-3-1280-51d462b5.webp",
+        "sm": "/img/scenes/remagen-3-640-8b50f3c1.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-4-1280-ef258ae0.webp",
+        "sm": "/img/scenes/remagen-4-640-de345490.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-5-1280-bb8ae689.webp",
+        "sm": "/img/scenes/remagen-5-640-b482718e.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-6-1280-50410968.webp",
+        "sm": "/img/scenes/remagen-6-640-cb181abe.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-7-1280-40a10941.webp",
+        "sm": "/img/scenes/remagen-7-640-f5909fbe.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-8-1280-1d2463a2.webp",
+        "sm": "/img/scenes/remagen-8-640-430a6042.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-9-1280-8ccfdfc1.webp",
+        "sm": "/img/scenes/remagen-9-640-f2a76fc9.webp"
+      },
+      {
+        "src": "/img/scenes/remagen-10-1280-93096c2a.webp",
+        "sm": "/img/scenes/remagen-10-640-398fb941.webp"
+      }
+    ],
+    "social": "/img/social/remagen-03cb20ad.jpg"
   }
 }
