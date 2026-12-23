@@ -47,6 +47,7 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Fixed a freeze when the sound was turned off in the middle of a 3D event.
 - The mushroom cloud of Hiroshima and Nagasaki no longer loses part of its stem from some angles or on slower graphics cards.
 - Film pages count the different places named in the story instead of its stops, and counters that reach one no longer use the plural in English and Spanish.
 - Photo credits on the Spanish event and about pages are in Spanish, and `llms.txt` states the language of the short videos.
