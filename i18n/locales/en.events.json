@@ -55,16 +55,22 @@
       "midway": "Midway",
       "d-day": "D-Day",
       "hiroshima": "Hiroshima",
-      "nagasaki": "Nagasaki"
+      "nagasaki": "Nagasaki",
+      "stalingrad": "Stalingrad",
+      "bombing-of-berlin": "Berlin bombing",
+      "trinity": "Trinity test"
     },
     "see": {
-      "messines": "In the scene, the mines glow under the ridge, blow up one after another, and the infantry advances between the craters behind a curtain of smoke.",
-      "dunkirk": "In the scene, lines of soldiers wait on the beach, a destroyer loads at the mole, small boats reach the sand under the bombs, and the ships sail for England.",
+      "messines": "In the scene, men dig and load a tunnel under the ridge, the mines erupt one after another, soldiers and tanks advance, and today the crater is a quiet pond.",
+      "dunkirk": "In the scene, soldiers queue on the beach and the mole, small boats fill with men, bombs fall around a destroyer, and rifles topped with helmets remain on the sand.",
       "pearl-harbor": "In the scene, planes take off from a carrier at dawn, cross the clouds over Oahu, reach Battleship Row, and the Arizona burns. It ends at the white memorial.",
       "midway": "In the scene, torpedo bombers skim the sea toward the Japanese carriers, dive bombers appear above the clouds, a carrier explodes, and another burns at sunset.",
       "d-day": "In the scene, gliders land by Pegasus Bridge, paratroopers jump at night, the fleet opens fire, and landing craft reach Omaha. It ends among the white crosses of Colleville.",
       "hiroshima": "In the scene, the city wakes along its rivers, the Enola Gay drops the bomb, the cloud rises over the delta, and lanterns float past the ruined dome.",
-      "nagasaki": "In the scene, the Urakami cathedral stands in the valley, the Bockscar drops the bomb, the cloud rises above the hills, and a bell hangs among the ruins."
+      "nagasaki": "In the scene, the Urakami cathedral stands in the valley, the Bockscar drops the bomb, the cloud rises above the hills, and a bell hangs among the ruins.",
+      "stalingrad": "In the scene, the city burns, soldiers cross the Volga in boats, rockets and tanks attack across the snow, and a long column of prisoners walks away from the ruins.",
+      "bombing-of-berlin": "In the scene, bombers fly above the clouds, people hurry to a shelter, a street and its church burn, and among the ruins a woman writes on a wall in chalk.",
+      "trinity": "In the scene, the bomb is hoisted up a steel tower, lightning strikes around it, a flash lights the whole desert, the cloud rises, and a tank crosses the green glass."
     }
   },
   "shorts": {

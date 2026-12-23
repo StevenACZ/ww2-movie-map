@@ -8,6 +8,10 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Added Stalingrad, Berlin, and Trinity to the 3D events, between 72 and 76 seconds long, each with its own sound.
+- Added a director mode to the 3D events: a timeline with a mark and a name for each shot, 5 second and frame steps, four speeds, and a free camera that turns around the subject and goes back to the film with one button.
+- Added a class mode: full screen, texts on or off, controls that hide on their own, and links that open a scene at an exact second (`?event=midway&t=33`).
+- Added music to ten 3D events, with its own volume and credits.
 - Added a page per 3D event (`/events/{id}`) with frames of the scene, a minute-by-minute account, sources, films, and nearby places, plus a gallery at `/events`.
 - Added a strip of 3D events with moving previews to the globe, marks on the timeline dock, and links from films, places, eras, and the timeline.
 - Added Curiosities, a page with the short videos of the channel. Covers are hosted on the site and YouTube opens only on click.
@@ -20,8 +24,8 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Rebuilt Dunkirk and Messines with new scenes and sound mixes. They run 74 and 68 seconds and can be played again.
 - Rebuilt Hiroshima, Nagasaki, Pearl Harbor, Midway, and D-Day with real terrain, open sea, period ships and aircraft, and a new sound mix. Pearl Harbor runs 62 seconds, Midway 64, and D-Day 74.
-- Messines and Dunkirk keep their pages, frames, and films, and cannot be played while their scenes are rebuilt.
 - `llms.txt` is generated from the data: what the site answers, each event with its date and place, and the main pages.
 - The home page says in its HTML that key events play in 3D with sound, for free, and lists them.
 - Rebuilt the phone layout of the globe around a sheet that drags between three heights, with 44 px controls.
@@ -44,6 +48,7 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 
 - Fixed a freeze when the sound was turned off in the middle of a 3D event.
+- The mushroom cloud of Hiroshima and Nagasaki no longer loses part of its stem from some angles or on slower graphics cards.
 - Film pages count the different places named in the story instead of its stops, and counters that reach one no longer use the plural in English and Spanish.
 - Photo credits on the Spanish event and about pages are in Spanish, and `llms.txt` states the language of the short videos.
 - A 3D event opens from every button and link after another one has closed, after touching the globe, with a film open, and before the globe has loaded. The browser's Back button closes it.

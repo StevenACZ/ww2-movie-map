@@ -7,7 +7,10 @@ export type SetPieceId =
   | "midway"
   | "d-day"
   | "hiroshima"
-  | "nagasaki";
+  | "nagasaki"
+  | "stalingrad"
+  | "trinity"
+  | "bombing-of-berlin";
 
 export interface SetPieceMeta {
   id: SetPieceId;
@@ -27,12 +30,12 @@ export const SET_PIECES: SetPieceMeta[] = [
     id: "messines",
     event: "battle-of-messines",
     date: "1917-06-07",
-    at: [2.895, 50.763],
+    at: [2.8617, 50.7758],
     clock: "03:10",
     era: "ww1",
-    duration: 28,
-    beats: [0, 5, 9, 15, 21],
-    stills: [2.5, 7, 11.5, 17, 25],
+    duration: 68,
+    beats: [0, 6.5, 12, 19, 21.5, 29, 34.5, 42, 48.5, 54.5],
+    stills: [3, 9.5, 16.4, 20.2, 25.6, 31.2, 39.35, 44.8, 49.4, 63],
     vignette:
       '<path d="M4 44h56" stroke-width="2"/><path d="M4 44c8-4 14-6 22-6s16 3 34 6" fill="currentColor" fill-opacity=".18"/><path d="M14 40c-2-8 2-14 6-16-1 4 2 6 4 4 0-5 3-9 7-10-2 5 1 8 3 7 1-4 4-6 7-6-3 4-1 8 1 9 2-3 5-3 7-2-4 3-4 10-6 14" fill="currentColor" fill-opacity=".35"/><path d="M8 40c1-3 3-4 5-4M50 40c1-3 3-4 5-4" />',
   },
@@ -43,9 +46,9 @@ export const SET_PIECES: SetPieceMeta[] = [
     at: [2.3764, 51.0378],
     clock: "",
     era: "ww2",
-    duration: 72,
+    duration: 74,
     beats: [0, 10, 20, 33, 44, 56, 65],
-    stills: [4, 15, 25, 39.5, 48, 61, 68],
+    stills: [1.8, 12.5, 22.5, 41, 49.1, 58.2, 71],
     vignette:
       '<path d="M4 46c6 2 10 2 16 0s10-2 16 0 10 2 16 0 6-2 8-1" /><path d="M14 40h14l-3 4H17z" fill="currentColor" fill-opacity=".35"/><path d="M36 38h16l-3 5H39z" fill="currentColor" fill-opacity=".35"/><path d="M21 40v-8l5 6M44 38v-7" /><path d="M50 10c-4 2-5 6-3 10s0 8-4 10M56 8c-3 3-3 7-1 10" stroke-width="2.4" opacity=".7"/>',
   },
@@ -76,6 +79,32 @@ export const SET_PIECES: SetPieceMeta[] = [
       '<path d="M6 46h52" /><path d="M8 46l4-4h40l4 4" fill="currentColor" fill-opacity=".3"/><path d="M40 42v-5h4v5" /><path d="M24 8l2 10M20 12l12-2M28 22l2 10" /><path d="M22 40c0-6 4-8 4-14" stroke-width="2.4" opacity=".6"/>',
   },
   {
+    id: "stalingrad",
+    event: "battle-of-stalingrad",
+    date: "1942-11-19",
+    at: [44.5147, 48.7086],
+    clock: "07:20",
+    era: "ww2",
+    duration: 75,
+    beats: [0, 6.5, 13, 19.5, 31, 37.5, 43, 49.5, 56, 64],
+    stills: [4.1, 9.2, 18.4, 27.6, 36.6, 41.6, 47, 53, 61, 69],
+    vignette:
+      '<path d="M4 46h56" /><path d="M6 46V22l5 3v-5l6 2v8l5-4v20" fill="currentColor" fill-opacity=".3"/><path d="M10 30h3v5h-3zM16 34h3v5h-3z" /><path d="M30 46c5-7 21-8 28 0" /><path d="M42 41l1-13c-2-1-3-3-3-5l-2-13 4 12h5l7-2-6 5 3 16z" fill="currentColor" fill-opacity=".35"/><circle cx="44.5" cy="19.5" r="2" />',
+  },
+  {
+    id: "bombing-of-berlin",
+    event: "bombing-of-berlin",
+    date: "1943-11-22",
+    at: [13.335, 52.505],
+    clock: "20:00",
+    era: "ww2",
+    duration: 72,
+    beats: [0, 6, 12, 18, 23.5, 31, 36, 41.5, 49, 55, 62],
+    stills: [5.2, 10, 16.8, 19, 27.5, 33.2, 39.8, 43.5, 50.4, 60.6, 66],
+    vignette:
+      '<path d="M4 46h56" /><path d="M20 46V25l3-6 2 3 3-7 3 5 2-2 3 7v21z" fill="currentColor" fill-opacity=".35"/><path d="M26 46v-5c0-3 4-3 4 0v5M26 28h1.5v6H26zM29 28h1.5v6H29z" /><path d="M43 46V15l3-2 3 2v31" fill="currentColor" fill-opacity=".18"/><path d="M43 22h6M43 29h6M43 36h6M46 13v33" /><path d="M12 46L5 8M14 46l4-38M55 46l4-38" stroke-opacity=".45"/>',
+  },
+  {
     id: "d-day",
     event: "d-day",
     date: "1944-06-06",
@@ -87,6 +116,19 @@ export const SET_PIECES: SetPieceMeta[] = [
     stills: [2.5, 17.5, 23, 28.95, 34.5, 42.2, 55.5, 62, 71],
     vignette:
       '<path d="M4 34c10 3 22 3 30 0s18-3 26 0" /><path d="M4 46h56" /><path d="M10 44l2-4h10v4zM28 44l2-4h10v4zM46 44l2-4h10v4z" fill="currentColor" fill-opacity=".35"/><circle cx="18" cy="12" r="4" /><path d="M14 12l4 8 4-8M44 8l3 6 3-6" />',
+  },
+  {
+    id: "trinity",
+    event: "trinity-test",
+    date: "1945-07-16",
+    at: [-106.4753, 33.6772],
+    clock: "05:29",
+    era: "ww2",
+    duration: 76,
+    beats: [0, 5, 10, 19, 26.5, 37, 49.5, 58.6, 63.6, 69],
+    stills: [2, 8, 13.05, 21, 28.6, 42, 56.6, 62, 64.6, 73],
+    vignette:
+      '<path d="M4 48h56" /><path d="M12 48l5-30h6l5 30M14 38h12M15.5 29h9M14 38l11-9M26 38l-10.5-9" /><path d="M15 18h10v-6H15z" fill="currentColor" fill-opacity=".35"/><path d="M36 48a11 11 0 0 1 22 0z" fill="currentColor" fill-opacity=".35"/><path d="M47 31v-7M37 35l-4-5M57 35l4-5" />',
   },
   {
     id: "hiroshima",

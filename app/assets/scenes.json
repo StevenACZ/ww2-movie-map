@@ -45,35 +45,35 @@
     "cover": 1,
     "frames": [
       {
-        "src": "/img/scenes/dunkirk-0-1280-a2a83ce2.webp",
-        "sm": "/img/scenes/dunkirk-0-640-3dc58f5e.webp"
+        "src": "/img/scenes/dunkirk-0-1280-5c596e65.webp",
+        "sm": "/img/scenes/dunkirk-0-640-9217b234.webp"
       },
       {
-        "src": "/img/scenes/dunkirk-1-1280-c9750336.webp",
-        "sm": "/img/scenes/dunkirk-1-640-a368373d.webp"
+        "src": "/img/scenes/dunkirk-1-1280-d4dd565d.webp",
+        "sm": "/img/scenes/dunkirk-1-640-a55889fc.webp"
       },
       {
-        "src": "/img/scenes/dunkirk-2-1280-c8ebe7b0.webp",
-        "sm": "/img/scenes/dunkirk-2-640-d67fa255.webp"
+        "src": "/img/scenes/dunkirk-2-1280-e89fd7ec.webp",
+        "sm": "/img/scenes/dunkirk-2-640-fffb4c9a.webp"
       },
       {
-        "src": "/img/scenes/dunkirk-3-1280-ef03b801.webp",
-        "sm": "/img/scenes/dunkirk-3-640-40a6e914.webp"
+        "src": "/img/scenes/dunkirk-3-1280-92a30a75.webp",
+        "sm": "/img/scenes/dunkirk-3-640-99f089aa.webp"
       },
       {
-        "src": "/img/scenes/dunkirk-4-1280-68237c85.webp",
-        "sm": "/img/scenes/dunkirk-4-640-829a78dd.webp"
+        "src": "/img/scenes/dunkirk-4-1280-f2bacfb8.webp",
+        "sm": "/img/scenes/dunkirk-4-640-0d89b5a6.webp"
       },
       {
-        "src": "/img/scenes/dunkirk-5-1280-0baf31cb.webp",
-        "sm": "/img/scenes/dunkirk-5-640-f583e431.webp"
+        "src": "/img/scenes/dunkirk-5-1280-2fb91e10.webp",
+        "sm": "/img/scenes/dunkirk-5-640-67f4d57e.webp"
       },
       {
-        "src": "/img/scenes/dunkirk-6-1280-2d0ac501.webp",
-        "sm": "/img/scenes/dunkirk-6-640-ad76e4f4.webp"
+        "src": "/img/scenes/dunkirk-6-1280-5fc24cd1.webp",
+        "sm": "/img/scenes/dunkirk-6-640-25954502.webp"
       }
     ],
-    "social": "/img/social/dunkirk-bb728d91.jpg"
+    "social": "/img/social/dunkirk-22cd2658.jpg"
   },
   "hiroshima": {
     "cover": 4,
@@ -110,30 +110,50 @@
     "social": "/img/social/hiroshima-52025f5f.jpg"
   },
   "messines": {
-    "cover": 2,
+    "cover": 6,
     "frames": [
       {
-        "src": "/img/scenes/messines-0-1280-0df49215.webp",
-        "sm": "/img/scenes/messines-0-640-57f2980e.webp"
+        "src": "/img/scenes/messines-0-1280-f67809f4.webp",
+        "sm": "/img/scenes/messines-0-640-eaaae728.webp"
       },
       {
-        "src": "/img/scenes/messines-1-1280-07dfc207.webp",
-        "sm": "/img/scenes/messines-1-640-77709f72.webp"
+        "src": "/img/scenes/messines-1-1280-53b9c708.webp",
+        "sm": "/img/scenes/messines-1-640-52d35a3d.webp"
       },
       {
-        "src": "/img/scenes/messines-2-1280-4f82436d.webp",
-        "sm": "/img/scenes/messines-2-640-5779f872.webp"
+        "src": "/img/scenes/messines-2-1280-dccb04c7.webp",
+        "sm": "/img/scenes/messines-2-640-340744e5.webp"
       },
       {
-        "src": "/img/scenes/messines-3-1280-fad02f89.webp",
-        "sm": "/img/scenes/messines-3-640-d699ddea.webp"
+        "src": "/img/scenes/messines-3-1280-72633409.webp",
+        "sm": "/img/scenes/messines-3-640-44ffbdb3.webp"
       },
       {
-        "src": "/img/scenes/messines-4-1280-4a01045b.webp",
-        "sm": "/img/scenes/messines-4-640-03a6bc5e.webp"
+        "src": "/img/scenes/messines-4-1280-70e33bfc.webp",
+        "sm": "/img/scenes/messines-4-640-66d2ca1f.webp"
+      },
+      {
+        "src": "/img/scenes/messines-5-1280-056b0d1a.webp",
+        "sm": "/img/scenes/messines-5-640-5bc6a2f3.webp"
+      },
+      {
+        "src": "/img/scenes/messines-6-1280-db5ac28c.webp",
+        "sm": "/img/scenes/messines-6-640-d8ad73a3.webp"
+      },
+      {
+        "src": "/img/scenes/messines-7-1280-76a9049d.webp",
+        "sm": "/img/scenes/messines-7-640-dbf28f9c.webp"
+      },
+      {
+        "src": "/img/scenes/messines-8-1280-db243400.webp",
+        "sm": "/img/scenes/messines-8-640-37b1d36f.webp"
+      },
+      {
+        "src": "/img/scenes/messines-9-1280-627d4a7d.webp",
+        "sm": "/img/scenes/messines-9-640-5f265892.webp"
       }
     ],
-    "social": "/img/social/messines-fe826fd9.jpg"
+    "social": "/img/social/messines-30a92e2b.jpg"
   },
   "midway": {
     "cover": 4,
@@ -228,5 +248,147 @@
       }
     ],
     "social": "/img/social/pearl-harbor-db812422.jpg"
+  },
+  "stalingrad": {
+    "cover": 0,
+    "frames": [
+      {
+        "src": "/img/scenes/stalingrad-0-1280-51adb971.webp",
+        "sm": "/img/scenes/stalingrad-0-640-b4fb82ca.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-1-1280-a262ec5c.webp",
+        "sm": "/img/scenes/stalingrad-1-640-410c9857.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-2-1280-a59b7fa3.webp",
+        "sm": "/img/scenes/stalingrad-2-640-30f4dcad.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-3-1280-3ee0b6b5.webp",
+        "sm": "/img/scenes/stalingrad-3-640-8502f72e.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-4-1280-7a672ec1.webp",
+        "sm": "/img/scenes/stalingrad-4-640-0061937b.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-5-1280-7fef35ab.webp",
+        "sm": "/img/scenes/stalingrad-5-640-16a5d372.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-6-1280-42d62086.webp",
+        "sm": "/img/scenes/stalingrad-6-640-be7fb437.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-7-1280-fb3739e7.webp",
+        "sm": "/img/scenes/stalingrad-7-640-a6098f2f.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-8-1280-ee10038b.webp",
+        "sm": "/img/scenes/stalingrad-8-640-b3151958.webp"
+      },
+      {
+        "src": "/img/scenes/stalingrad-9-1280-b2708f20.webp",
+        "sm": "/img/scenes/stalingrad-9-640-6b2dbffb.webp"
+      }
+    ],
+    "social": "/img/social/stalingrad-1e7b30ba.jpg"
+  },
+  "bombing-of-berlin": {
+    "cover": 7,
+    "frames": [
+      {
+        "src": "/img/scenes/bombing-of-berlin-0-1280-790e69b4.webp",
+        "sm": "/img/scenes/bombing-of-berlin-0-640-8fafb714.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-1-1280-72734ab7.webp",
+        "sm": "/img/scenes/bombing-of-berlin-1-640-23d883ad.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-2-1280-a487fbe6.webp",
+        "sm": "/img/scenes/bombing-of-berlin-2-640-e72d1967.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-3-1280-1869977f.webp",
+        "sm": "/img/scenes/bombing-of-berlin-3-640-659fd43f.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-4-1280-2ad2a867.webp",
+        "sm": "/img/scenes/bombing-of-berlin-4-640-8cb3e68a.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-5-1280-777278c0.webp",
+        "sm": "/img/scenes/bombing-of-berlin-5-640-df25783d.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-6-1280-183a2772.webp",
+        "sm": "/img/scenes/bombing-of-berlin-6-640-f39d0488.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-7-1280-c79eba7b.webp",
+        "sm": "/img/scenes/bombing-of-berlin-7-640-73e9cbfc.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-8-1280-6dd0268c.webp",
+        "sm": "/img/scenes/bombing-of-berlin-8-640-66b6f560.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-9-1280-d7473c1f.webp",
+        "sm": "/img/scenes/bombing-of-berlin-9-640-ee9cfd58.webp"
+      },
+      {
+        "src": "/img/scenes/bombing-of-berlin-10-1280-f883b43b.webp",
+        "sm": "/img/scenes/bombing-of-berlin-10-640-007341e2.webp"
+      }
+    ],
+    "social": "/img/social/bombing-of-berlin-94c4bcff.jpg"
+  },
+  "trinity": {
+    "cover": 5,
+    "frames": [
+      {
+        "src": "/img/scenes/trinity-0-1280-584643ac.webp",
+        "sm": "/img/scenes/trinity-0-640-5ba5d377.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-1-1280-145e8d4b.webp",
+        "sm": "/img/scenes/trinity-1-640-c1f7a7e9.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-2-1280-3999f2cd.webp",
+        "sm": "/img/scenes/trinity-2-640-64c46744.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-3-1280-ec4d3d43.webp",
+        "sm": "/img/scenes/trinity-3-640-c5f124ba.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-4-1280-a5cd70ea.webp",
+        "sm": "/img/scenes/trinity-4-640-78421114.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-5-1280-f5e6282d.webp",
+        "sm": "/img/scenes/trinity-5-640-9278a7dc.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-6-1280-3b2e8a22.webp",
+        "sm": "/img/scenes/trinity-6-640-8996d0df.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-7-1280-2584fae9.webp",
+        "sm": "/img/scenes/trinity-7-640-93c8f854.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-8-1280-54ebab18.webp",
+        "sm": "/img/scenes/trinity-8-640-f89dd939.webp"
+      },
+      {
+        "src": "/img/scenes/trinity-9-1280-957a2758.webp",
+        "sm": "/img/scenes/trinity-9-640-569d91e2.webp"
+      }
+    ],
+    "social": "/img/social/trinity-0f542b7a.jpg"
   }
 }

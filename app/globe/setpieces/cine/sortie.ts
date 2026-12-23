@@ -1,6 +1,6 @@
 import { type Group, type Mesh, Vector3 } from "three";
 import { aim, BAY, bay, bomb, bomber } from "./aircraft";
-import { ramp, type Shot } from "./shots";
+import { center, ramp, type Shot } from "./shots";
 import type { CineStage } from "./stage";
 
 export interface SortieSpec {
@@ -160,6 +160,8 @@ export class Sortie {
       shot.fov = [[t, 44]];
       shot.near = 0.0014;
     }
+    if (step === 0 || step === 1) center(shot, p.x, p.y, p.z);
+    else if (step === 3) center(shot, f.x, f.y, f.z);
     if (step >= 0 && step <= 2) stage.shadow(p.x, p.z, 0.05, p.y);
     else if (step === 3) stage.shadow(f.x, f.z, 0.004, f.y);
   }

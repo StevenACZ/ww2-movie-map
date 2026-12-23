@@ -18,13 +18,18 @@
       "es": "¿Qué batallas de la Segunda Guerra Mundial se pueden ver en 3D?"
     },
     "a": {
-      "en": "WW2 Film Map has 3D scenes of the attack on Pearl Harbor, the Battle of Midway, the D-Day landings in Normandy, and the atomic bombings of Hiroshima and Nagasaki. Each one plays with sound, and its page tells the same facts minute by minute. More than 150 other events, without a scene, are on the timeline from 1914 to 1945.",
-      "es": "WW2 Film Map tiene escenas 3D del ataque a Pearl Harbor, la batalla de Midway, el desembarco de Normandía en el Día D y los bombardeos atómicos de Hiroshima y Nagasaki. Cada una se reproduce con sonido, y su página cuenta los mismos hechos minuto a minuto. Más de 150 eventos más, sin escena, están en la línea de tiempo de 1914 a 1945."
+      "en": "WW2 Film Map has 3D scenes of the Dunkirk evacuation, the attack on Pearl Harbor, the battles of Midway and Stalingrad, the bombing of Berlin, D-Day, the Trinity test, and the atomic bombings of Hiroshima and Nagasaki. Another shows the First World War: the mines of Messines. Each one plays with sound. More than 150 other events, without a scene, are on the timeline from 1914 to 1945.",
+      "es": "WW2 Film Map tiene escenas 3D de la evacuación de Dunkerque, el ataque a Pearl Harbor, las batallas de Midway y Stalingrado, el bombardeo de Berlín, el Día D, la prueba Trinity y las bombas atómicas de Hiroshima y Nagasaki. Otra es de la Primera Guerra Mundial: las minas de Messines. Todas tienen sonido. Más de 150 eventos sin escena están en la línea de tiempo de 1914 a 1945."
     },
     "links": [
+      "/events/messines/",
+      "/events/dunkirk/",
       "/events/pearl-harbor/",
       "/events/midway/",
+      "/events/stalingrad/",
+      "/events/bombing-of-berlin/",
       "/events/d-day/",
+      "/events/trinity/",
       "/events/hiroshima/",
       "/events/nagasaki/",
       "/timeline/"
@@ -85,15 +90,17 @@
       "es": "¿Qué película ver sobre cada evento de la Segunda Guerra Mundial?"
     },
     "a": {
-      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017) for the evacuation, Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019) for Midway, The Longest Day (1962) or Saving Private Ryan (1998) for D-Day, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series, each with its real story.",
-      "es": "WW2 Film Map reúne las películas ambientadas en cada evento. Para empezar: Dunkerque (2017) para la evacuación, Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019) para Midway, El día más largo (1962) o Rescatando al soldado Ryan (1998) para el Día D, y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series, cada una con su historia real."
+      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017), Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019), Stalingrad (1993), The Longest Day (1962) or Saving Private Ryan (1998) for D-Day, Oppenheimer (2023) for the Trinity test, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series, each with its real story.",
+      "es": "WW2 Film Map reúne las películas ambientadas en cada evento. Para empezar: Dunkerque (2017), Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019), Stalingrado (1993), El día más largo (1962) o Rescatando al soldado Ryan (1998) para el Día D, Oppenheimer (2023) para la prueba Trinity y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series, cada una con su historia real."
     },
     "links": [
       "/films/dunkirk-2017/",
       "/films/tora-tora-tora-1970/",
       "/films/midway-2019/",
+      "/films/stalingrad-1993/",
       "/films/the-longest-day-1962/",
       "/films/saving-private-ryan-1998/",
+      "/films/oppenheimer-2023/",
       "/films/in-this-corner-of-the-world-2016/",
       "/films/"
     ]
@@ -147,8 +154,8 @@
       "es": "¿También incluye la Primera Guerra Mundial?"
     },
     "a": {
-      "en": "Yes, WW2 Film Map covers 1914 to 1945: the First World War, the interwar years and the Second World War. It has 47 films and series set in the First World War, 45 in the interwar years and 250 in the Second. The mines of Messines, which exploded under the German lines in Belgium in 1917, have their own page, minute by minute.",
-      "es": "Sí, WW2 Film Map abarca de 1914 a 1945: la Primera Guerra Mundial, el periodo de entreguerras y la Segunda Guerra Mundial. Tiene 47 películas y series de la Primera Guerra Mundial, 45 de entreguerras y 250 de la Segunda. Las minas de Messines, que estallaron bajo las líneas alemanas en Bélgica en 1917, tienen su propia página, minuto a minuto."
+      "en": "Yes, WW2 Film Map covers 1914 to 1945: the First World War, the interwar years and the Second World War. It has 47 films and series set in the First World War, 45 in the interwar years and 250 in the Second. The First World War has its own 3D scene, the mines of Messines, which exploded under the German lines in Belgium in 1917.",
+      "es": "Sí, WW2 Film Map abarca de 1914 a 1945: la Primera Guerra Mundial, el periodo de entreguerras y la Segunda Guerra Mundial. Tiene 47 películas y series de la Primera Guerra Mundial, 45 de entreguerras y 250 de la Segunda. La Primera tiene su propia escena 3D: las minas de Messines, que estallaron bajo las líneas alemanas en Bélgica en 1917."
     },
     "links": ["/era/ww1/", "/era/interwar/", "/era/ww2/", "/events/messines/"]
   }

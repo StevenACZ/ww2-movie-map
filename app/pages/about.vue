@@ -189,7 +189,14 @@ const credits = computed(() => [
     role: t("aboutPage.credits.sounds"),
     url: "https://freesound.org",
     note: t("aboutPage.credits.soundsNote"),
-    license: "CC0, CC BY 4.0",
+    license: "CC0, CC BY 3.0, CC BY 4.0",
+  },
+  {
+    name: "Kevin MacLeod",
+    role: t("aboutPage.credits.music"),
+    url: "https://incompetech.com",
+    note: t("aboutPage.credits.musicNote"),
+    license: "CC BY 4.0",
   },
   {
     name: "Wikimedia Commons",

@@ -599,6 +599,7 @@ function worldAge(t: number) {
 
 const scene: CineDef = {
   heavy: 30.6,
+  shots,
   labels: [
     {
       text: { en: "Aioi Bridge", es: "Puente Aioi" },
@@ -698,6 +699,7 @@ const scene: CineDef = {
   async build(stage) {
     const { env, scene: root, after } = stage;
     const relief = await loadRelief(reliefUrl, 1150);
+    scene.floor = (x, z) => Math.max(0, relief.height(x, z));
     const plan = new Plan(6.4, stage.mobile ? 1024 : 2048);
     paint(plan, relief);
     const inTown = (x: number, z: number) =>

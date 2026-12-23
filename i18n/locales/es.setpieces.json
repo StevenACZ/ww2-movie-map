@@ -7,42 +7,53 @@
     "now": "Ahora en el mapa",
     "in3d": "Ver en 3D",
     "title": "Eventos especiales",
-    "intro": "Siete momentos decisivos, reconstruidos en 3D sobre el globo. La escala y el tiempo están comprimidos.",
+    "intro": "Momentos decisivos de la guerra, reconstruidos en 3D sobre el globo. La escala y el tiempo están comprimidos.",
     "watch": "Ver",
-    "close": "Cerrar",
-    "play": "Reproducir",
-    "pause": "Pausar",
-    "replay": "Repetir",
-    "next": "Siguiente",
-    "previous": "Anterior",
-    "progress": "Progreso de la escena",
-    "keys": "Espacio pausa, Esc cierra",
-    "keysStill": "Flechas avanzan, Esc cierra",
     "scenes": {
       "messines": {
         "title": "Las minas de Messines",
         "place": "Cresta de Messines, Flandes",
-        "teaser": "Diecinueve minas estallan bajo la línea alemana en segundos.",
+        "teaser": "Diecinueve minas, excavadas en silencio durante más de un año, abren la primera línea alemana.",
         "beats": [
           {
-            "time": "Antes del alba",
-            "text": "Durante meses, zapadores británicos, canadienses y australianos excavaron bajo la cresta de Messines, en poder alemán."
+            "time": "Bajo la cresta",
+            "text": "Los zapadores excavan bajo las trincheras alemanas. Uno se recuesta sobre una cruz de madera y empuja la pala con los pies, porque el enemigo también excava, y escucha."
           },
           {
-            "time": "Noche",
-            "text": "Diecinueve minas, cargadas con cientos de toneladas de amonal, esperan bajo la primera línea alemana."
+            "time": "Spanbroekmolen",
+            "text": "Al final del túnel apilan 41 toneladas de explosivo, a 27 metros bajo tierra. Después cierran el paso con un largo muro de sacos de arena."
+          },
+          {
+            "time": "7 de junio de 1917, antes del alba",
+            "text": "Los cañones británicos callan. La infantería sale en silencio de las trincheras y se tiende en campo abierto."
           },
           {
             "time": "03:10",
-            "text": "Las minas estallan en unos 20 segundos, una tras otra."
+            "text": "Llega la señal. A lo largo de toda la cresta se detonan las cargas."
           },
           {
-            "time": "03:10",
-            "text": "Enormes cráteres abren la cresta; se dice que la explosión se oyó hasta en Londres."
+            "time": "El suelo se levanta",
+            "text": "Un teniente que estuvo allí recordaba que primero se meció la tierra, y luego subió una masa negra sobre pilares de fuego."
           },
           {
-            "time": "Amanecer",
-            "text": "Tras una cortina de artillería, infantería británica, irlandesa, australiana y neozelandesa toma la cresta."
+            "time": "Unos 20 segundos",
+            "text": "Diecinueve minas estallan una tras otra a lo largo de la cresta. El estruendo se oye en Londres."
+          },
+          {
+            "time": "El ataque",
+            "text": "Más de 2200 cañones abren fuego. Todavía llueve tierra cuando los hombres se levantan y corren."
+          },
+          {
+            "time": "Amanece",
+            "text": "La infantería avanza detrás de una cortina de obuses que se va moviendo. Los nuevos tanques Mark IV combaten por primera vez, y muchos se atascan en el terreno removido."
+          },
+          {
+            "time": "El cráter",
+            "text": "La mina de Spanbroekmolen deja un hoyo de 76 metros de ancho y 12 de hondo. La cresta cae ese mismo día. La batalla dura una semana y deja decenas de miles de bajas en cada bando."
+          },
+          {
+            "time": "Hoy",
+            "text": "El cráter se llenó de agua. Lo compraron en 1929 para conservarlo como memorial, y se lo conoce como el Estanque de la Paz."
           }
         ]
       },
@@ -253,6 +264,151 @@
           {
             "time": "Recordar Nagasaki",
             "text": "Mueren decenas de miles de personas. En la Nochebuena de 1945, los sobrevivientes desentierran una campana de la catedral y la hacen sonar entre las ruinas."
+          }
+        ]
+      },
+      "stalingrad": {
+        "title": "Batalla de Stalingrado",
+        "place": "Stalingrado, Unión Soviética",
+        "teaser": "Meses de lucha entre ruinas terminan con un ejército cercado en la nieve.",
+        "beats": [
+          {
+            "time": "23 de agosto de 1942",
+            "text": "Los bombardeos incendian Stalingrado. Frente a la estación de tren queda en pie una fuente de niños que bailan alrededor de un cocodrilo."
+          },
+          {
+            "time": "Otoño, en el Volga",
+            "text": "De noche y bajo el fuego, botes pequeños cruzan el río con refuerzos. A mediados de noviembre, el hielo a la deriva complica cada viaje."
+          },
+          {
+            "time": "La ciudad en ruinas",
+            "text": "Los dos ejércitos pelean por cada calle, cada casa y cada fábrica. Pequeños grupos de asalto avanzan de una ruina a otra."
+          },
+          {
+            "time": "19 de noviembre, 07:20",
+            "text": "Se transmite la palabra clave: Sirena. A las 07:30 abren fuego los lanzacohetes y unos 3500 cañones y morteros. Empieza la Operación Urano."
+          },
+          {
+            "time": "La ruptura",
+            "text": "Los tanques soviéticos rompen las líneas rumanas que cubren los flancos del Sexto Ejército alemán."
+          },
+          {
+            "time": "23 de noviembre",
+            "text": "Los dos brazos del ataque soviético se encuentran en Sovetski. El Sexto Ejército queda cercado."
+          },
+          {
+            "time": "El puente aéreo",
+            "text": "Los Ju 52 intentan abastecer a los cercados. Son lentos, están expuestos a los cazas soviéticos y llevan mucho menos de lo prometido."
+          },
+          {
+            "time": "Invierno entre las ruinas",
+            "text": "Todavía hay civiles en la ciudad, en su mayoría mujeres y niños, refugiados en sótanos y cuevas cavadas en la tierra."
+          },
+          {
+            "time": "Del 31 de enero al 2 de febrero de 1943",
+            "text": "El Sexto Ejército se rinde. Unos 91 000 soldados caen prisioneros. Solo unos pocos miles volverán a casa."
+          },
+          {
+            "time": "Volgogrado, hoy",
+            "text": "En la colina Mamáyev se alza La Madre Patria llama, de 85 metros desde los pies hasta la punta de la espada. La gente sigue subiendo para recordar."
+          }
+        ]
+      },
+      "trinity": {
+        "title": "Trinity",
+        "place": "Jornada del Muerto, Nuevo México",
+        "teaser": "La primera bomba atómica, probada en el desierto antes del amanecer.",
+        "beats": [
+          {
+            "time": "Julio de 1945",
+            "text": "En el desierto de Nuevo México, los científicos del Proyecto Manhattan preparan un arma que nunca se ha probado. La sostendrá una torre de acero de 30 metros."
+          },
+          {
+            "time": "14 de julio",
+            "text": "Un cabrestante eléctrico sube la bomba, apodada Gadget, a lo alto de la torre. Abajo hay colchones apilados por si se cae."
+          },
+          {
+            "time": "La noche anterior",
+            "text": "El químico Donald Hornig cuida la bomba a solas, con un libro y una bombilla, mientras caen rayos a su alrededor. La tormenta retrasa la prueba, prevista para las 4:00."
+          },
+          {
+            "time": "Faltan pocos minutos",
+            "text": "Ya no llueve. En los refugios, a unos 9 kilómetros de la torre, todos se tienden boca abajo en el suelo."
+          },
+          {
+            "time": "05:29",
+            "text": "Las primeras 62 milésimas de segundo, en cámara lenta. Luego la luz inunda el desierto sin ningún ruido: el estallido tarda unos 26 segundos en llegar al refugio."
+          },
+          {
+            "time": "La bola de fuego sube",
+            "text": "La bola de fuego se convierte en una nube con un resplandor violeta. La bomba liberó la energía de unas 25 000 toneladas de TNT."
+          },
+          {
+            "time": "A nueve kilómetros",
+            "text": "Los testigos lo han visto todo en silencio. Ahora los alcanzan la onda expansiva y el estruendo, que retumba en las montañas."
+          },
+          {
+            "time": "Amanece",
+            "text": "La nube sube más de 11 kilómetros. El polvo radiactivo cae sobre familias que viven cerca. Nadie les había avisado."
+          },
+          {
+            "time": "El cráter",
+            "text": "Un tanque Sherman forrado de plomo entra a tomar muestras. El calor ha fundido la arena en un vidrio verde que hoy se llama trinitita."
+          },
+          {
+            "time": "Recordar Trinity",
+            "text": "Un obelisco de lava marca el lugar desde 1965. Tres semanas después de la prueba, una bomba atómica destruyó Hiroshima. Tres días más tarde, otra cayó sobre Nagasaki."
+          }
+        ]
+      },
+      "bombing-of-berlin": {
+        "title": "Bombardeo de Berlín",
+        "place": "Berlín, Alemania",
+        "teaser": "En una noche nublada de noviembre, 764 bombarderos cruzan Europa mientras Berlín baja a sus refugios.",
+        "beats": [
+          {
+            "time": "22 de noviembre de 1943, Inglaterra",
+            "text": "Anochece y los bombarderos despegan. 764 aviones van hacia Berlín; 469 son Lancaster."
+          },
+          {
+            "time": "En camino",
+            "text": "Las nubes cubren toda la ruta. Por encima, las tripulaciones aún se ven unas a otras, hasta que oscurece del todo."
+          },
+          {
+            "time": "Berlín, 19:30",
+            "text": "Suenan las sirenas en una ciudad sin luces y la gente baja a los refugios. Las primeras bombas caen unos 25 minutos después."
+          },
+          {
+            "time": "La torre junto al zoológico",
+            "text": "Los reflectores iluminan las nubes por debajo y los cañones disparan desde una torre de hormigón. Por dentro, ese mismo edificio es un refugio para civiles."
+          },
+          {
+            "time": "Hacia las 20:00, sobre las nubes",
+            "text": "Nadie ve la ciudad. Los primeros aviones sueltan marcadores de colores y los demás apuntan a ellos. Los incendios ya tiñen las nubes de rojo."
+          },
+          {
+            "time": "Las bombas",
+            "text": "Se abren las compuertas. Durante cerca de media hora las bombas atraviesan las nubes y caen sobre todo en el oeste del centro."
+          },
+          {
+            "time": "Las tripulaciones",
+            "text": "Esa noche se pierden 26 bombarderos."
+          },
+          {
+            "time": "El oeste de la ciudad",
+            "text": "Arden manzanas enteras de viviendas. La Iglesia Memorial Kaiser Wilhelm es alcanzada y su aguja se quiebra."
+          },
+          {
+            "time": "En los refugios",
+            "text": "Bajo tierra solo queda escuchar y esperar."
+          },
+          {
+            "time": "La mañana siguiente",
+            "text": "Han muerto unas 2000 personas y 175 000 se han quedado sin casa. Esa noche vuelven los bombarderos."
+          },
+          {
+            "time": "Berlín, hoy",
+            "text": "La torre rota sigue en pie junto a la iglesia nueva. Se conservó como memorial contra la guerra."
           }
         ]
       }

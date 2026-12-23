@@ -1,7 +1,7 @@
 import { Matrix4, Vector3 } from "three";
 import type { GlobeContext } from "../engine";
 import { easeInOut, slerp, toVec3 } from "../geo";
-import { SetPieceAudio, sustained } from "./audio";
+import { SetPieceAudio } from "./audio";
 import {
   beatAt,
   SET_PIECES,
@@ -10,6 +10,10 @@ import {
 } from "./catalog";
 import type { CineDef } from "./cine/scene";
 import { CineStage, QUALITY } from "./cine/stage";
+import { DirectorInput } from "./director/input";
+import { type Mark, marksOf } from "./director/marks";
+import { SCORES, SetPieceMusic } from "./director/music";
+import { FreeCamera } from "./director/rig";
 import { SCENES } from "./scenes";
 
 export interface PlayerHooks {
@@ -17,7 +21,26 @@ export interface PlayerHooks {
   beat(index: number): void;
   state(playing: boolean): void;
   end(): void;
+  closing?(): void;
+  camera?(free: boolean): void;
+  marks?(marks: readonly Mark[]): void;
+  ready?(): void;
+  finished?(over: boolean): void;
+  tap?(touch: boolean): void;
 }
+
+export interface StartOptions {
+  at?: number;
+  paused?: boolean;
+}
+
+export interface Mix {
+  effects: number;
+  music: number;
+  musicOn: boolean;
+}
+
+export const FRAME = 1 / 30;
 
 type Phase = "intro" | "run" | "outro";
 
@@ -59,6 +82,17 @@ export class SetPiecePlayer {
   private step = 0;
   private cue = 0;
   private near = 0.01;
+  private speed = 1;
+  private sound = false;
+  private scrubbing = false;
+  private settle = false;
+  private steered = false;
+  private over = false;
+  private mix: Mix = { effects: 1, music: 0.6, musicOn: true };
+  private music: SetPieceMusic | null = null;
+  private marks: readonly Mark[] = [];
+  private input: DirectorInput | null = null;
+  private readonly rig: FreeCamera;
   private readonly still: boolean;
   private readonly probe = new Vector3();
   private readonly from = new Vector3();
@@ -75,9 +109,21 @@ export class SetPiecePlayer {
     private readonly hooks: PlayerHooks
   ) {
     this.still = ctx.reducedMotion;
+    this.rig = new FreeCamera(!this.still, (free) => {
+      if (free) this.steered = true;
+      this.hooks.camera?.(free);
+    });
   }
 
-  start(id: SetPieceId, sound: boolean) {
+  get time() {
+    return this.t;
+  }
+
+  get canSteer() {
+    return !!this.stage && this.phase === "run";
+  }
+
+  start(id: SetPieceId, sound: boolean, options: StartOptions = {}) {
     if (this.meta) this.finish(false);
     const meta = SET_PIECES.find((entry) => entry.id === id);
     if (!meta) return;
@@ -88,14 +134,21 @@ export class SetPiecePlayer {
     this.from.copy(camera.position);
     toVec3(meta.at[0], meta.at[1], LOW, this.low);
     toVec3(meta.at[0], meta.at[1], HIGH, this.high);
+    this.sound = sound;
     this.audio = this.still ? null : new SetPieceAudio(sound);
-    this.step = 0;
+    this.audio?.setSpeed(this.speed);
+    this.audio?.setVolume(this.mix.effects);
     this.beat = -1;
     this.cue = 0;
     this.veil = 0;
     this.ready = false;
     this.dirty = true;
-    this.t = this.still ? meta.stills[0]! : 0;
+    this.over = false;
+    this.scrubbing = false;
+    const at = Math.max(0, Math.min(meta.duration, options.at ?? 0));
+    this.steered = options.at !== undefined;
+    this.step = this.still ? beatAt(meta, at) : 0;
+    this.t = this.still ? meta.stills[this.step]! : at;
     this.phase = "intro";
     this.phaseU = 0;
     const angle = this.dirA
@@ -104,8 +157,22 @@ export class SetPiecePlayer {
       .angleTo(this.dirB.copy(this.low).normalize());
     this.phaseLength = this.still ? 0.01 : 1.7 + angle * 0.9;
     this.arc = Math.min(0.9, angle * 0.5);
-    this.playing = !this.still;
+    this.playing = !this.still && !options.paused;
+    if (!this.playing) this.audio?.pause();
     this.removeTicker = this.ctx.addTicker(this.tick);
+    this.rig.attach();
+    this.input = new DirectorInput(this.ctx.renderer.domElement, {
+      ready: () => this.canSteer,
+      grab: () => this.canSteer && this.rig.grab(),
+      release: () => this.rig.release(),
+      orbit: (dx, dy) => this.rig.orbit(-dx * Math.PI, dy * Math.PI),
+      slide: (dx, dy) => this.rig.slide(dx, dy),
+      zoom: (factor) => this.rig.zoom(factor),
+      tap: (touch) => this.hooks.tap?.(touch),
+    });
+    document.addEventListener("visibilitychange", this.onVisible);
+    window.addEventListener("pointerdown", this.unlock, true);
+    window.addEventListener("keydown", this.unlock, true);
     this.hooks.state(this.playing);
     void this.open(id, ++this.token);
   }
@@ -131,9 +198,13 @@ export class SetPiecePlayer {
       this.def = def;
       this.stage = stage;
       this.update = update;
+      this.rig.floor = def.floor ?? (() => 0);
+      this.marks = marksOf(def, this.meta!);
+      this.hooks.marks?.(this.marks);
+      this.score();
       this.warm = this.still
         ? [this.t]
-        : [...this.meta!.stills, def.heavy, def.heavy + 0.02, 0];
+        : [...this.meta!.stills, def.heavy, def.heavy + 0.02, this.t];
       this.labels();
       this.ctx.present({ opaque: this.opaque, draw: this.draw });
     } catch (error) {
@@ -171,6 +242,63 @@ export class SetPiecePlayer {
     if (!this.warm.length) this.ready = true;
   }
 
+  private score() {
+    const ac = this.audio?.context;
+    const score = this.meta && SCORES[this.meta.id];
+    if (!ac || !score || this.music) return;
+    this.music = new SetPieceMusic(
+      ac,
+      score,
+      this.mix.musicOn ? this.mix.music : 0
+    );
+    this.music.setSpeed(this.speed);
+  }
+
+  private sync() {
+    const cues = this.def?.cues;
+    if (!cues) return;
+    this.cue = cues.findIndex((cue) => cue.at > this.t);
+    if (this.cue < 0) this.cue = cues.length;
+    if (this.scrubbing || this.veil <= 0) return;
+    this.audio?.sync(cues, this.t);
+    if (this.playing) this.music?.play(this.t);
+    else this.music?.pause();
+  }
+
+  private onVisible = () => {
+    if (!this.playing || this.phase === "outro") return;
+    if (document.hidden) {
+      this.audio?.pause();
+      this.music?.pause();
+    } else {
+      this.audio?.resume();
+      this.sync();
+    }
+  };
+
+  private unlock = () => {
+    if (!this.audio?.locked) return;
+    this.audio.resume();
+    this.sync();
+  };
+
+  private setPlaying(playing: boolean) {
+    if (playing === this.playing) return;
+    this.playing = playing;
+    if (playing) this.audio?.resume();
+    else this.audio?.pause();
+    if (playing && this.veil > 0 && !this.scrubbing) this.music?.play(this.t);
+    else this.music?.pause();
+    this.dirty = true;
+    this.hooks.state(playing);
+  }
+
+  private setOver(over: boolean) {
+    if (over === this.over) return;
+    this.over = over;
+    this.hooks.finished?.(over);
+  }
+
   toggle() {
     if (!this.meta) return;
     if (this.still) {
@@ -178,11 +306,119 @@ export class SetPiecePlayer {
       return;
     }
     if (this.phase === "outro") return;
-    this.playing = !this.playing;
-    if (this.playing) this.audio?.resume();
-    else this.audio?.pause();
+    if (this.t >= this.meta.duration) {
+      this.replay();
+      return;
+    }
+    if (this.playing) this.steered = true;
+    this.setPlaying(!this.playing);
+  }
+
+  pause() {
+    if (!this.still && this.phase !== "outro") this.setPlaying(false);
+  }
+
+  seek(t: number) {
+    const meta = this.meta;
+    if (!meta || this.phase === "outro") return;
+    this.steered = true;
+    if (this.still) {
+      this.step = beatAt(meta, t);
+      this.t = meta.stills[this.step]!;
+      this.dirty = true;
+      return;
+    }
+    this.t = Math.max(0, Math.min(meta.duration, t));
+    this.dirty = this.settle = true;
+    const last = this.t >= meta.duration;
+    if (last) this.setPlaying(false);
+    this.setOver(last);
+    this.sync();
+  }
+
+  private turn(direction: 1 | -1) {
+    const last = this.meta!.beats.length - 1;
+    this.step = Math.max(0, Math.min(last, this.step + direction));
+    this.t = this.meta!.stills[this.step]!;
     this.dirty = true;
-    this.hooks.state(this.playing);
+  }
+
+  skip(seconds: number) {
+    if (!this.meta) return;
+    if (this.still) this.turn(seconds > 0 ? 1 : -1);
+    else this.seek(this.t + seconds);
+  }
+
+  nudge(frames: number) {
+    if (this.still) return;
+    this.pause();
+    this.seek(this.t + frames * FRAME);
+  }
+
+  shot(direction: 1 | -1) {
+    const meta = this.meta;
+    if (!meta) return;
+    if (this.still) {
+      this.skip(direction);
+      return;
+    }
+    const marks = this.marks.length
+      ? this.marks.map((mark) => mark.at)
+      : meta.beats;
+    if (direction > 0) {
+      const next = marks.find((at) => at > this.t + 0.02);
+      this.seek(next ?? meta.duration);
+    } else {
+      const grace = this.playing ? 1 : 0.05;
+      const past = marks.filter((at) => at < this.t - grace);
+      this.seek(past.at(-1) ?? 0);
+    }
+  }
+
+  scrub(active: boolean) {
+    if (this.still || active === this.scrubbing || !this.meta) return;
+    this.scrubbing = active;
+    if (active) {
+      this.audio?.cut();
+      this.music?.pause();
+    } else this.sync();
+  }
+
+  setSpeed(speed: number) {
+    this.speed = speed;
+    this.audio?.setSpeed(speed);
+    this.music?.setSpeed(speed);
+    if (this.phase !== "outro") this.sync();
+  }
+
+  setMix(mix: Mix) {
+    this.mix = { ...mix };
+    this.audio?.setVolume(mix.effects);
+    this.music?.setVolume(mix.musicOn ? mix.music : 0);
+    this.dirty = true;
+  }
+
+  recenter() {
+    this.rig.recenter();
+    if (!this.still && !this.over && this.phase === "run")
+      this.setPlaying(true);
+  }
+
+  swing() {
+    if (this.rig.free) this.recenter();
+    else this.steer("orbit", 0);
+  }
+
+  steer(kind: "orbit" | "slide" | "zoom", x: number, y = 0) {
+    if (!this.canSteer || !this.rig.grab()) return;
+    if (kind === "orbit") this.rig.orbit(x, y);
+    else if (kind === "slide") this.rig.slide(x, y);
+    else this.rig.zoom(x);
+    this.rig.release();
+  }
+
+  direct() {
+    this.steered = true;
   }
 
   next() {
@@ -204,37 +440,37 @@ export class SetPiecePlayer {
   }
 
   setSound(enabled: boolean) {
-    if (!this.meta || this.still) return;
+    if (!this.meta || this.still || enabled === this.sound) return;
+    this.sound = enabled;
+    this.music?.dispose();
+    this.music = null;
     this.audio?.dispose();
     this.audio = null;
     if (!enabled || this.phase === "outro") return;
     this.audio = new SetPieceAudio(true);
+    this.audio.setSpeed(this.speed);
+    this.audio.setVolume(this.mix.effects);
     if (!this.playing) this.audio.pause();
-    const cues = this.def?.cues;
-    if (!cues) return;
-    this.audio.load(cues);
-    for (const cue of cues)
-      if (sustained(cue) && cue.at <= this.t && cue.at + cue.length! > this.t)
-        this.audio.play(cue, this.t - cue.at);
+    if (!this.def) return;
+    this.audio.load(this.def.cues);
+    this.score();
+    this.sync();
   }
 
   replay() {
     if (!this.meta) return;
-    this.step = 0;
-    this.t = this.still ? this.meta.stills[0]! : 0;
-    this.cue = 0;
-    this.dirty = true;
-    if (this.phase === "outro") this.phase = "run";
-    if (!this.still) {
-      this.playing = true;
-      this.audio?.stop();
-      this.audio?.resume();
-      this.hooks.state(true);
+    if (this.phase === "outro") {
+      this.phase = "intro";
+      this.phaseU = 1;
     }
+    this.rig.reset();
+    this.seek(0);
+    if (!this.still) this.setPlaying(true);
   }
 
   close() {
     if (!this.meta) return;
+    if (this.phase !== "outro") this.hooks.closing?.();
     if (this.still || this.veil <= 0) {
       this.finish(true);
       return;
@@ -251,7 +487,9 @@ export class SetPiecePlayer {
     this.phaseU = 0;
     this.phaseLength = 1.7;
     this.arc = 0;
+    this.rig.recenter();
     this.audio?.release(1.5);
+    this.music?.release(1.5);
   }
 
   private labels() {
@@ -335,19 +573,28 @@ export class SetPiecePlayer {
       this.preheat();
       this.dirty = true;
     }
-    const live = this.playing || this.still;
     if (this.phase === "intro") {
       this.phaseU = Math.min(1, this.phaseU + dt / this.phaseLength);
-      if (this.ready && this.phaseU > 0.6 && live) {
+      if (this.ready && this.phaseU > 0.6) {
+        const hidden = this.veil === 0;
         this.veil = this.still ? 1 : Math.min(1, this.veil + dt / VEIL_IN);
-        if (this.veil >= 1) this.phase = "run";
+        if (hidden) this.sync();
+        if (this.veil >= 1) {
+          this.phase = "run";
+          this.hooks.ready?.();
+        }
       }
     } else if (this.phase === "outro") {
       this.phaseU = Math.min(1, this.phaseU + dt / this.phaseLength);
       this.veil = Math.max(0, this.veil - dt / VEIL_OUT);
     }
-    if (this.playing && this.veil > 0 && this.phase !== "outro") {
-      this.t = Math.min(meta.duration, this.t + dt);
+    if (
+      this.playing &&
+      this.veil > 0 &&
+      !this.scrubbing &&
+      this.phase !== "outro"
+    ) {
+      this.t = Math.min(meta.duration, this.t + dt * this.speed);
       this.dirty = true;
       const cues = this.def!.cues;
       while (this.cue < cues.length && cues[this.cue]!.at <= this.t) {
@@ -356,11 +603,23 @@ export class SetPiecePlayer {
       }
       if (this.phase === "run" && this.stage!.frameTime(dt * 1000))
         settled = this.stage!.level;
-      if (this.t >= meta.duration) this.beginOutro();
+      this.music?.frame(this.t);
+      if (this.t >= meta.duration) {
+        if (this.steered) {
+          this.setPlaying(false);
+          this.setOver(true);
+        } else this.beginOutro();
+      }
     }
+    if (this.rig.step(dt)) this.dirty = true;
+    this.fit();
     const changed = this.phase !== "run" || this.dirty;
-    if (changed && this.veil > 0) this.update!(this.t);
-    this.dirty = false;
+    if (changed && this.veil > 0) {
+      this.rig.clock(this.t);
+      this.update!(this.t);
+    }
+    this.dirty = this.settle;
+    this.settle = false;
     this.place();
     this.applyLabels();
     const beat = this.still ? this.step : beatAt(meta, this.t);
@@ -375,6 +634,15 @@ export class SetPiecePlayer {
     }
     return changed;
   };
+
+  private fit() {
+    if (!this.stage) return;
+    const { clientWidth, clientHeight } = this.ctx.container;
+    const aspect = Math.max(1, clientWidth) / Math.max(1, clientHeight);
+    if (Math.abs(aspect - this.stage.camera.aspect) < 1e-4) return;
+    this.stage.camera.aspect = aspect;
+    this.dirty = true;
+  }
 
   private place() {
     if (this.still || this.phase === "run") return;
@@ -402,6 +670,15 @@ export class SetPiecePlayer {
     this.token++;
     this.removeTicker?.();
     this.removeTicker = null;
+    this.input?.dispose();
+    this.input = null;
+    this.rig.detach();
+    document.removeEventListener("visibilitychange", this.onVisible);
+    window.removeEventListener("pointerdown", this.unlock, true);
+    window.removeEventListener("keydown", this.unlock, true);
+    this.marks = [];
+    this.music?.dispose();
+    this.music = null;
     this.audio?.dispose();
     this.audio = null;
     this.labelsEl?.remove();

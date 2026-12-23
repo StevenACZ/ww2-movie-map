@@ -55,16 +55,22 @@
       "midway": "Midway",
       "d-day": "Día D",
       "hiroshima": "Hiroshima",
-      "nagasaki": "Nagasaki"
+      "nagasaki": "Nagasaki",
+      "stalingrad": "Stalingrado",
+      "bombing-of-berlin": "Bombardeo de Berlín",
+      "trinity": "Prueba Trinity"
     },
     "see": {
-      "messines": "En la escena, las minas brillan bajo la cresta, estallan una tras otra y la infantería avanza entre los cráteres tras una cortina de humo.",
-      "dunkirk": "En la escena, filas de soldados esperan en la playa, un destructor embarca tropas en el espigón, los botes llegan a la arena bajo las bombas y los buques zarpan hacia Inglaterra.",
+      "messines": "En la escena, unos hombres excavan y cargan un túnel bajo la cresta, las minas estallan una tras otra, avanzan soldados y tanques, y hoy el cráter es una laguna en calma.",
+      "dunkirk": "En la escena, los soldados hacen fila en la playa y el espigón, los botes se llenan, caen bombas junto a un destructor y en la arena vacía quedan fusiles con cascos.",
       "pearl-harbor": "En la escena, los aviones despegan de un portaaviones al amanecer, cruzan las nubes sobre Oahu, llegan a la Fila de Acorazados y el Arizona arde. Termina en el monumento blanco.",
       "midway": "En la escena, los torpederos vuelan a ras del mar hacia los portaaviones japoneses, los bombarderos en picado aparecen sobre las nubes, un portaaviones estalla y otro arde al atardecer.",
       "d-day": "En la escena, los planeadores aterrizan junto al puente Pegasus, los paracaidistas saltan de noche, la flota abre fuego y las lanchas llegan a Omaha. Termina entre las cruces blancas de Colleville.",
       "hiroshima": "En la escena, la ciudad amanece entre sus ríos, el Enola Gay lanza la bomba, la nube sube sobre el delta y unos faroles flotan junto a la cúpula en ruinas.",
-      "nagasaki": "En la escena, la catedral de Urakami se alza en el valle, el Bockscar lanza la bomba, la nube sube sobre las colinas y una campana cuelga entre las ruinas."
+      "nagasaki": "En la escena, la catedral de Urakami se alza en el valle, el Bockscar lanza la bomba, la nube sube sobre las colinas y una campana cuelga entre las ruinas.",
+      "stalingrad": "En la escena, la ciudad arde, los soldados cruzan el Volga en botes, los cohetes y los tanques atacan en la nieve y una columna de prisioneros se aleja de las ruinas.",
+      "bombing-of-berlin": "En la escena, los bombarderos vuelan sobre las nubes, la gente llena un refugio, arden una calle y su iglesia, y entre las ruinas una mujer escribe con tiza en un muro.",
+      "trinity": "En la escena, la bomba sube a una torre de acero, caen rayos a su alrededor, un destello ilumina todo el desierto, la nube crece y un tanque cruza el vidrio verde."
     }
   },
   "shorts": {

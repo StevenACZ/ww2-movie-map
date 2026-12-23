@@ -1760,8 +1760,8 @@
         "es": "Evacuación de Dunkerque"
       },
       "summary": {
-        "en": "Trapped against the coast, more than 338,000 British and French soldiers were rescued by warships and hundreds of civilian 'little ships'. The army lost its equipment, but saving its men let Britain keep fighting.",
-        "es": "Acorralados contra la costa, más de 338 000 soldados británicos y franceses fueron rescatados por buques de guerra y cientos de pequeñas embarcaciones civiles. El ejército perdió su equipo, pero salvar a sus hombres permitió al Reino Unido seguir luchando."
+        "en": "The Dunkirk evacuation, known as Operation Dynamo, took place from 26 May to 4 June 1940 on the north coast of France. Warships and hundreds of small boats rescued 338,226 Allied soldiers, most of them British and French, who were trapped by the German army. The British left behind most of their tanks and heavy guns, but saving their men let them keep fighting.",
+        "es": "La evacuación de Dunkerque, llamada Operación Dinamo, se hizo del 26 de mayo al 4 de junio de 1940 en la costa norte de Francia. Buques de guerra y cientos de embarcaciones pequeñas rescataron a 338 226 soldados aliados, en su mayoría británicos y franceses, cercados por el ejército alemán. Los británicos dejaron atrás la mayor parte de sus tanques y cañones pesados, pero salvar a sus hombres les permitió seguir luchando."
       },
       "coordinates": [2.3764, 51.0378],
       "place": {
@@ -1769,7 +1769,11 @@
         "es": "Dunkerque, Francia"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Dinamo"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Dinamo",
+      "sources": [
+        "https://www.iwm.org.uk/history/second-world-war/dunkirk/what-you-need-to-know-about-the-dunkirk-evacuations",
+        "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/operation-dynamo-things-you-need-to-know/"
+      ]
     },
     {
       "id": "armistice-1940",
@@ -2418,8 +2422,8 @@
         "es": "Batalla de Stalingrado"
       },
       "summary": {
-        "en": "German forces fought street by street for the city on the Volga, until a Soviet counteroffensive in November encircled the Sixth Army. Its surrender in February 1943 was Germany's first great defeat and a turning point of the war.",
-        "es": "Las fuerzas alemanas lucharon calle por calle por la ciudad a orillas del Volga, hasta que una contraofensiva soviética en noviembre cercó al Sexto Ejército. Su rendición en febrero de 1943 fue la primera gran derrota alemana y un punto de inflexión de la guerra."
+        "en": "The Battle of Stalingrad was fought from 17 July 1942 to 2 February 1943 in the city on the Volga that is now Volgograd, Russia. On 19 November the Soviet army attacked on both sides of the city and four days later closed a ring around the German Sixth Army. Its surrender was a turning point of the war.",
+        "es": "La batalla de Stalingrado se libró del 17 de julio de 1942 al 2 de febrero de 1943 en la ciudad del Volga que hoy se llama Volgogrado, en Rusia. El 19 de noviembre el ejército soviético atacó a ambos lados de la ciudad y cuatro días después cerró un cerco sobre el Sexto Ejército alemán. Su rendición fue un punto de inflexión de la guerra."
       },
       "coordinates": [44.5147, 48.7086],
       "place": {
@@ -3561,8 +3565,8 @@
         "es": "Trinity: primera prueba atómica"
       },
       "summary": {
-        "en": "The Manhattan Project detonated the first nuclear weapon in the New Mexico desert. Its success, reported to Truman at Potsdam, opened the nuclear age and made the atomic bombing of Japan possible weeks later.",
-        "es": "El Proyecto Manhattan detonó la primera arma nuclear en el desierto de Nuevo México. Su éxito, informado a Truman en Potsdam, abrió la era nuclear e hizo posible el bombardeo atómico de Japón semanas después."
+        "en": "Trinity was the first nuclear test in history. At 5:29 on 16 July 1945, scientists of the Manhattan Project, led at Los Alamos by J. Robert Oppenheimer, set off a plutonium bomb on a steel tower in the New Mexico desert. Less than four weeks later, a bomb of the same type devastated Nagasaki.",
+        "es": "Trinity fue la primera prueba nuclear de la historia. A las 5:29 del 16 de julio de 1945, los científicos del Proyecto Manhattan, dirigidos en Los Álamos por J. Robert Oppenheimer, detonaron una bomba de plutonio sobre una torre de acero en el desierto de Nuevo México. Menos de cuatro semanas después, una bomba del mismo tipo devastó Nagasaki."
       },
       "coordinates": [-106.4753, 33.6772],
       "place": {

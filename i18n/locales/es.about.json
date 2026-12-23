@@ -23,9 +23,11 @@
       "fonts": "Tipografías",
       "three": "Motor del globo 3D",
       "sounds": "Efectos de sonido",
-      "soundsNote": "Grabaciones de juskiddink, relwin, duckduckpony y Cheeseheadburger (CC BY 4.0) y de autores CC0, recortadas y mezcladas para este sitio.",
+      "soundsNote": "Grabaciones de juskiddink, relwin, duckduckpony y Cheeseheadburger (CC BY 4.0), de Fight2FlyPhoto (CC BY 3.0) y de autores CC0, recortadas y mezcladas para este sitio.",
       "flags": "Banderas históricas",
-      "flagsNote": "Banderas de cada fecha, de Wikimedia Commons; autores y licencias en /flags/CREDITS.md."
+      "flagsNote": "Banderas de cada fecha, de Wikimedia Commons; autores y licencias en /flags/CREDITS.md.",
+      "music": "Música de las escenas",
+      "musicNote": "“Heartbreaking”, “Dark Times”, “Crypto”, “Industrial Cinematic” y “At Launch” de Kevin MacLeod (incompetech.com). Fragmentos recortados, con fundidos y nivel ajustado; “Crypto” e “Industrial Cinematic” también filtradas. Detalle en /audio/CREDITS.md."
     },
     "authorEyebrow": "Autor",
     "error": {

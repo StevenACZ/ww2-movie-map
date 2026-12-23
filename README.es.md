@@ -22,6 +22,7 @@
 - **Un globo 3D propio:** fronteras históricas de 1914, 1920, 1930, 1938 y 1945, sin proveedor de mapas ni claves de API.
 - **Una línea de tiempo de 1914 a 1945:** mueve la fecha y los países cambian de bando mientras avanzan frentes, tanques, barcos y aviones.
 - **Eventos clave en 3D, con sonido:** Pearl Harbor, el Día D, Hiroshima y otros se reproducen sobre el globo, y cada uno tiene su propia página con los hechos minuto a minuto.
+- **Modo director en cada evento en 3D:** línea de tiempo, cuatro velocidades, cámara libre, pantalla completa y enlaces a un segundo exacto.
 - **Curiosidades:** videos cortos sobre las máquinas y las historias raras de las dos guerras, enlazados con sus eventos, lugares y películas.
 - **Sigue cada historia:** cada título tiene sus lugares en el globo, su contexto histórico y dónde verlo, con tráiler cuando existe.
 - **Inglés y español,** con uso por teclado, movimiento reducido y contenido que funciona sin JavaScript.

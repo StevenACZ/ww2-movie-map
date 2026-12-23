@@ -28,7 +28,63 @@ export type SoundName =
   | "tank"
   | "ramp"
   | "sand"
-  | "skid";
+  | "skid"
+  | "siren"
+  | "boots"
+  | "gulls"
+  | "rocket"
+  | "oar"
+  | "collapse"
+  | "cannon"
+  | "steps"
+  | "troop"
+  | "sled"
+  | "tracks"
+  | "walk"
+  | "truck"
+  | "hoist"
+  | "tin-rain"
+  | "rain"
+  | "thunder"
+  | "crack"
+  | "alarm"
+  | "toads"
+  | "reel"
+  | "desert"
+  | "gust"
+  | "crawl"
+  | "visit"
+  | "roll"
+  | "echo"
+  | "lancaster"
+  | "raid-siren"
+  | "hose"
+  | "cart"
+  | "town"
+  | "chalk"
+  | "flak-a"
+  | "flak-b"
+  | "flak-c"
+  | "masonry"
+  | "grit"
+  | "latch"
+  | "dig"
+  | "sacks"
+  | "nightbird"
+  | "signal"
+  | "mine"
+  | "clods"
+  | "gun"
+  | "gun-b"
+  | "gun-c"
+  | "gun-d"
+  | "gun-e"
+  | "peal"
+  | "whistle"
+  | "charge"
+  | "barrage"
+  | "pond"
+  | "grass";
 
 export interface SoundCue {
   at: number;
@@ -79,19 +135,85 @@ const VOICES: Record<SoundName, Voice> = {
   ramp: { file: "sp-ramp", gain: 0.85 },
   sand: { file: "sp-sand", gain: 0.85, vary: 0.05 },
   skid: { file: "sp-skid", gain: 0.85 },
+  siren: { file: "sp-siren", gain: 0.6 },
+  boots: { file: "sp-boots", gain: 0.6 },
+  gulls: { file: "sp-gulls", gain: 0.45 },
+  rocket: { file: "sp-rocket", gain: 0.75, loop: [0.2, 5.4] },
+  oar: { file: "sp-oar", gain: 0.6, loop: [0.2, 6.5] },
+  collapse: { file: "sp-collapse", gain: 0.95 },
+  cannon: { file: "sp-cannon", gain: 0.8, vary: 0.05 },
+  steps: { file: "sp-steps", gain: 0.6, loop: [0.2, 20] },
+  troop: { file: "sp-troop", gain: 0.5, loop: [0.2, 10.2] },
+  sled: { file: "sp-sled", gain: 0.5 },
+  tracks: { file: "sp-tank", gain: 0.85, loop: [0.1, 8.1] },
+  walk: { file: "sp-walk", gain: 0.5, loop: [0.2, 10.2] },
+  truck: { file: "sp-truck", gain: 0.6, loop: [0.2, 6.2] },
+  hoist: { file: "sp-hoist", gain: 0.5, loop: [0.2, 6.2] },
+  "tin-rain": { file: "sp-tin-rain", gain: 0.6, loop: [0.2, 6.2] },
+  rain: { file: "sp-rain", gain: 0.55, loop: [0.2, 6.2] },
+  thunder: { file: "sp-thunder", gain: 0.85 },
+  crack: { file: "sp-crack", gain: 0.6 },
+  alarm: { file: "sp-alarm", gain: 0.3 },
+  toads: { file: "sp-toads", gain: 0.6, loop: [0.2, 9.2] },
+  reel: { file: "sp-reel", gain: 0.5, loop: [0.2, 4.1] },
+  desert: { file: "sp-desert", gain: 0.6, loop: [0.2, 14.2] },
+  gust: { file: "sp-gust", gain: 0.8 },
+  crawl: { file: "sp-crawl", gain: 0.7 },
+  visit: { file: "sp-visit", gain: 0.6 },
+  roll: { file: "sp-roll", gain: 0.6 },
+  echo: { file: "sp-echo", gain: 0.8 },
+  lancaster: { file: "sp-lancaster", gain: 0.85 },
+  "raid-siren": { file: "sp-raid-siren", gain: 0.5 },
+  hose: { file: "sp-hose", gain: 0.4, loop: [0.2, 14.2] },
+  cart: { file: "sp-cart", gain: 0.5, loop: [0.2, 8.2] },
+  town: { file: "sp-town", gain: 0.5, loop: [0.2, 14.2] },
+  chalk: { file: "sp-chalk", gain: 0.6 },
+  "flak-a": { file: "sp-flak-a", gain: 0.9 },
+  "flak-b": { file: "sp-flak-b", gain: 0.9 },
+  "flak-c": { file: "sp-flak-c", gain: 0.9 },
+  masonry: { file: "sp-masonry", gain: 0.95 },
+  grit: { file: "sp-grit", gain: 0.5 },
+  latch: { file: "sp-latch", gain: 0.6 },
+  dig: { file: "sp-dig", gain: 0.6 },
+  sacks: { file: "sp-sacks", gain: 0.7 },
+  nightbird: { file: "sp-nightbird", gain: 0.5 },
+  signal: { file: "sp-signal", gain: 0.6 },
+  mine: { file: "sp-mine", gain: 1 },
+  clods: { file: "sp-clods", gain: 0.7 },
+  gun: { file: "sp-gun", gain: 0.9 },
+  "gun-b": { file: "sp-gun-b", gain: 0.9 },
+  "gun-c": { file: "sp-gun-c", gain: 0.9 },
+  "gun-d": { file: "sp-gun-d", gain: 0.9 },
+  "gun-e": { file: "sp-gun-e", gain: 0.9 },
+  peal: { file: "sp-peal", gain: 0.9 },
+  whistle: { file: "sp-whistle", gain: 0.5 },
+  charge: { file: "sp-charge", gain: 0.6 },
+  barrage: { file: "sp-barrage", gain: 0.8 },
+  pond: { file: "sp-pond", gain: 0.5, loop: [0.2, 9.6] },
+  grass: { file: "sp-grass", gain: 0.6 },
 };
 
 const LOUD = 0.82;
+const TAKE_IN = 0.025;
+const TAKE_OUT = 0.012;
 
 type Pending = SoundCue & { since: number };
+
+function scatter(at: number) {
+  const s = Math.sin(at * 127.1 + 311.7) * 43758.5453;
+  return s - Math.floor(s);
+}
 
 export class SetPieceAudio {
   private ctx: AudioContext | null = null;
   private bus: GainNode | null = null;
   private master: GainNode | null = null;
+  private take: GainNode | null = null;
   private paused = false;
+  private speed = 1;
+  private volume = 1;
   private pending: Pending[] = [];
-  private readonly sources = new Set<AudioBufferSourceNode>();
+  private readonly sources = new Map<AudioBufferSourceNode, AudioNode[]>();
   private readonly samples = new Map<SoundName, AudioBuffer>();
 
   constructor(enabled: boolean) {
@@ -134,6 +256,29 @@ export class SetPieceAudio {
     if (ac.state === "suspended") void ac.resume();
   }
 
+  get context() {
+    return this.ctx;
+  }
+
+  get locked() {
+    return !this.paused && this.ctx?.state === "suspended";
+  }
+
+  setSpeed(speed: number) {
+    this.speed = speed;
+  }
+
+  setVolume(volume: number) {
+    this.volume = volume;
+    if (!this.ctx || !this.master) return;
+    this.master.gain.setTargetAtTime(LOUD * volume, this.ctx.currentTime, 0.03);
+  }
+
+  sync(cues: readonly SoundCue[], t: number) {
+    this.cut();
+    for (const cue of cues) if (cue.at <= t) this.play(cue, t - cue.at);
+  }
+
   load(cues: readonly SoundCue[]) {
     const ac = this.ctx;
     if (!ac) return;
@@ -147,7 +292,10 @@ export class SetPieceAudio {
 
   play(cue: SoundCue, late = 0) {
     if (!this.ctx || cue.level <= 0) return;
-    this.pending.push({ ...cue, since: this.ctx.currentTime - late });
+    this.pending.push({
+      ...cue,
+      since: this.ctx.currentTime - late / this.speed,
+    });
     this.flush();
   }
 
@@ -166,13 +314,16 @@ export class SetPieceAudio {
     const elapsed = Math.max(0, ac.currentTime - cue.since);
     const rate =
       (cue.rate ?? 1) *
+      (voice.loop ? 1 : this.speed) *
       (voice.vary && !voice.loop
-        ? 1 - voice.vary + Math.random() * voice.vary * 2
+        ? 1 - voice.vary + scatter(cue.at) * voice.vary * 2
         : 1);
     const whole = buffer.duration / rate;
+    const length =
+      cue.length === undefined ? undefined : cue.length / this.speed;
     const duration = voice.loop
-      ? (cue.length ?? 8)
-      : Math.min(whole, cue.length ?? whole);
+      ? (length ?? 8 / this.speed)
+      : Math.min(whole, length ?? whole);
     const remaining = duration - elapsed;
     if (remaining <= 0.05) return;
     const at = Math.max(ac.currentTime, cue.since) + 0.02;
@@ -214,8 +365,8 @@ export class SetPieceAudio {
       tail = panner;
       nodes.push(panner);
     }
-    tail.connect(this.bus);
-    this.sources.add(source);
+    tail.connect(this.output());
+    this.sources.set(source, nodes);
     source.onended = () => {
       this.sources.delete(source);
       for (const node of nodes) node.disconnect();
@@ -223,8 +374,11 @@ export class SetPieceAudio {
     const peak = Math.max(0.0002, voice.gain * cue.level);
     if (voice.loop) {
       const [from, to] = voice.loop;
-      const rise = Math.min(cue.fade?.[0] ?? 1.4, remaining / 2);
-      const fall = Math.min(cue.fade?.[1] ?? 1.4, remaining / 2);
+      const rise =
+        elapsed > 0.3
+          ? Math.min(0.12, remaining / 2)
+          : Math.min((cue.fade?.[0] ?? 1.4) / this.speed, remaining / 2);
+      const fall = Math.min((cue.fade?.[1] ?? 1.4) / this.speed, remaining / 2);
       const span = to - from;
       source.loop = true;
       source.loopStart = from;
@@ -267,14 +421,59 @@ export class SetPieceAudio {
     gain.linearRampToValueAtTime(0, now + seconds);
   }
 
+  private output() {
+    const ac = this.ctx!;
+    if (this.take) return this.take;
+    const take = ac.createGain();
+    const from = ac.currentTime + 0.02;
+    take.gain.setValueAtTime(0, from);
+    take.gain.linearRampToValueAtTime(1, from + TAKE_IN);
+    take.connect(this.bus!);
+    this.take = take;
+    return take;
+  }
+
+  cut() {
+    const { ctx, take } = this;
+    if (!ctx || !take || !this.sources.size || ctx.state !== "running") {
+      this.stop();
+      return;
+    }
+    this.pending = [];
+    this.restore();
+    const now = ctx.currentTime;
+    take.gain.cancelScheduledValues(now);
+    take.gain.setValueAtTime(take.gain.value, now);
+    take.gain.linearRampToValueAtTime(0, now + TAKE_OUT);
+    let left = this.sources.size;
+    for (const [source, nodes] of this.sources) {
+      source.onended = () => {
+        for (const node of nodes) node.disconnect();
+        if (--left === 0) take.disconnect();
+      };
+      source.stop(now + TAKE_OUT + 0.01);
+    }
+    this.sources.clear();
+    this.take = null;
+  }
+
+  private restore() {
+    if (!this.master) return;
+    this.master.gain.cancelScheduledValues(0);
+    this.master.gain.value = LOUD * this.volume;
+  }
+
   stop() {
     this.pending = [];
-    if (this.ctx && this.master) {
-      this.master.gain.cancelScheduledValues(0);
-      this.master.gain.value = LOUD;
+    this.restore();
+    for (const [source, nodes] of this.sources) {
+      source.onended = null;
+      source.stop();
+      for (const node of nodes) node.disconnect();
     }
-    for (const source of this.sources) source.stop();
     this.sources.clear();
+    this.take?.disconnect();
+    this.take = null;
   }
 
   dispose() {
@@ -285,8 +484,4 @@ export class SetPieceAudio {
     this.master = null;
     this.samples.clear();
   }
-}
-
-export function sustained(cue: SoundCue) {
-  return !!VOICES[cue.kind].loop;
 }

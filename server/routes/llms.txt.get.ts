@@ -23,12 +23,14 @@ export default defineEventHandler((event) => {
   const dubbed = shorts.filter(({ dubs }) => dubs?.includes("en")).length;
   const films = titles.filter(({ kind }) => kind === "film").length;
   const inEra = (era: string) => titles.filter((t) => t.era === era).length;
-  const when = (scene: (typeof scenes)[number]) =>
-    formatRange(
-      scene.date,
-      history.get(scene.event ?? "")?.endDate,
+  const when = (scene: (typeof scenes)[number]) => {
+    const past = history.get(scene.event ?? "");
+    return formatRange(
+      past?.endDate ? past.date : scene.date,
+      past?.endDate,
       "en"
     ).replace(/ ?– ?/, " to ");
+  };
 
   setHeader(event, "content-type", "text/plain; charset=utf-8");
   return `# WW2 Film Map
@@ -50,6 +52,9 @@ Last updated: ${(lastmod as Record<string, string>)["/"]}
 Each event is a scene of about a minute on a 3D globe, at the place where it
 happened. Its page has the facts minute by minute, sources, a photo, the films
 about it, and a button that plays the scene. All of them: ${url("/events/")}
+Every scene can be paused, slowed down, and moved to any second, and the camera
+turns freely, which suits history classes. Add ?event={id}&t={seconds} to the
+home URL to open a scene at an exact moment.
 
 ${scenes
   .map(
