@@ -60,7 +60,10 @@
       "bombing-of-berlin": "Berlin bombing",
       "trinity": "Trinity test",
       "battle-of-britain": "Battle of Britain",
-      "remagen": "Bridge at Remagen"
+      "remagen": "Bridge at Remagen",
+      "battle-of-kursk": "Battle of Kursk",
+      "iwo-jima": "Iwo Jima",
+      "fall-of-berlin": "Fall of Berlin"
     },
     "see": {
       "messines": "In the scene, men dig and load a tunnel under the ridge, the mines erupt one after another, soldiers and tanks advance, and today the crater is a quiet pond.",
@@ -74,7 +77,10 @@
       "bombing-of-berlin": "In the scene, bombers fly above the clouds, people hurry to a shelter, a street and its church burn, and among the ruins a woman writes on a wall in chalk.",
       "trinity": "In the scene, the bomb is hoisted up a steel tower, lightning strikes around it, a flash lights the whole desert, the cloud rises, and a tank crosses the green glass.",
       "battle-of-britain": "In the scene, women track the raid on a map, pilots run to their Hurricanes, fighters attack bombers above the clouds, and Londoners look up at the white trails. The scene brings two losses forward: in reality the bombers reached London without losing an aircraft, and those that fell did so there or on the way home.",
-      "remagen": "In the scene, a hand turns the key and nothing happens. A charge bursts under the bridge, soldiers run across, tanks follow at night, and the arch falls into the Rhine."
+      "remagen": "In the scene, a hand turns the key and nothing happens. A charge bursts under the bridge, soldiers run across, tanks follow at night, and the arch falls into the Rhine.",
+      "battle-of-kursk": "In the scene, rockets rise from trucks, T-34 tanks cross the wheat with soldiers on top, a Tiger waits among sunflowers, and a soldier takes off his helmet in the rain. The scene adds the loss of a Tiger: in reality, none of the four that held off that attack was lost.",
+      "iwo-jima": "In the scene, the fleet fires on the island, boots sink into black sand, a hidden gun opens fire, six men raise the flag, and two old enemies shake hands.",
+      "fall-of-berlin": "In the scene, searchlights open the attack, soldiers cross a square to the Reichstag, a flag goes up on its roof at night, and an army cook serves soup to civilians. The prisoners at the Brandenburg Gate are an illustration: the sources describe columns on foot, but do not name that place."
     }
   },
   "shorts": {

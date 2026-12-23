@@ -27,6 +27,12 @@
         <NuxtLinkLocale to="/places">{{ t("nav.places") }}</NuxtLinkLocale>
         <NuxtLinkLocale to="/curiosities">{{ t("shorts.nav") }}</NuxtLinkLocale>
         <NuxtLinkLocale to="/about">{{ t("nav.about") }}</NuxtLinkLocale>
+        <NuxtLinkLocale to="/privacy">{{ t("privacyPage.h1") }}</NuxtLinkLocale>
+        <NuxtLinkLocale
+          v-if="adConsent.applies"
+          :to="{ path: '/privacy', hash: '#ad-choices' }"
+          >{{ t("privacyPage.consent.footer") }}</NuxtLinkLocale
+        >
       </nav>
 
       <nav class="footer__col" :aria-label="t('era.all')">
@@ -65,6 +71,7 @@
 const ERAS = ["ww1", "interwar", "ww2"] as const;
 
 const { t } = useI18n();
+onMounted(recallConsent);
 const marks = computed(() => [
   "1914",
   t("footer.marks.sarajevo"),

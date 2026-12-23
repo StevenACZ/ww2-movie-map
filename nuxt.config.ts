@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { hardSpacesPlugin } from "./scripts/build/hard-spaces";
+import { ADS, ADS_ON } from "./shared/ads";
 import lastmod from "./shared/lastmod.json";
 import { regionIndex } from "./shared/utils/places";
 
@@ -54,6 +55,7 @@ const pagePaths = [
   "/films",
   "/timeline",
   "/about",
+  "/privacy",
   "/places",
   "/era/ww1",
   "/era/interwar",
@@ -75,6 +77,7 @@ const localeAreas = [
   "places",
   "timeline",
   "about",
+  "privacy",
   "setpieces",
   "director",
   "events",
@@ -101,14 +104,19 @@ const notFoundPage = (html: string) => {
     );
 };
 
+// Google only supports a nonce, which a static site cannot give, or a looser
+// policy: the hosts of its ads and of its consent message change without notice.
+// The policy of the first page rules every page opened from it, so it is one for all.
+const forAds = (sources: string) => (ADS_ON ? ` ${sources}` : "");
+
 const contentSecurityPolicy = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
-  "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://image.tmdb.org https://i.ytimg.com",
-  "font-src 'self' data:",
-  "connect-src 'self' https://cloudflareinsights.com https://image.tmdb.org",
-  "frame-src https://www.youtube-nocookie.com",
+  `script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com${forAds(ADS.unsafeEval ? "https: 'unsafe-eval'" : "https:")}`,
+  `style-src 'self' 'unsafe-inline'${forAds("https://fonts.googleapis.com")}`,
+  `img-src 'self' data: blob: https://image.tmdb.org https://i.ytimg.com${forAds("https:")}`,
+  `font-src 'self' data:${forAds("https://fonts.gstatic.com")}`,
+  `connect-src 'self' https://cloudflareinsights.com https://image.tmdb.org${forAds("https:")}`,
+  `frame-src https://www.youtube-nocookie.com${forAds("https:")}`,
   "object-src 'none'",
   "media-src 'self' blob:",
   "worker-src 'self' blob:",

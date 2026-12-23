@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { adErrors, ADS, ADS_ON } from "../../shared/ads";
 import { isPlayable, PAUSED_SCENES } from "../../shared/utils/scenes";
 import type {
   EventsFile,
@@ -19,8 +20,12 @@ const PLURAL_FOR_ONE =
 const MIN_TIMELINE_PLACES = 30;
 const MIN_ERA_PLACES = 8;
 const LINKED_PLACES = ["dunkirk", "stalingrad", "moscow", "new-york"];
+const AD_PAGES = /^(\/es)?\/(films|events|era|places)\/[^/]+\/$/;
 const LOCALES: Locale[] = ["en", "es"];
 const errors: string[] = [];
+
+errors.push(...adErrors().map((error) => `shared/ads.ts: ${error}`));
+if (ADS.test) errors.push("shared/ads.ts: test ads are on, and they never pay");
 
 const readJson = <T>(path: string) =>
   JSON.parse(readFileSync(join(ROOT, path), "utf8")) as T;
@@ -120,6 +125,7 @@ for (const locale of LOCALES) {
     "/films/",
     "/timeline/",
     "/about/",
+    "/privacy/",
     "/places/",
     "/era/ww1/",
     "/era/interwar/",
@@ -136,6 +142,7 @@ for (const locale of LOCALES) {
   );
   const seen = new Map<string, string>();
   let suffixed = 0;
+  let withAd = 0;
   for (const path of pages) {
     const html = read(path);
     const title = titleOf(html);
@@ -154,6 +161,12 @@ for (const locale of LOCALES) {
       />\s*(Foto: )?(Public domain|Unknown author)/.test(html)
     )
       errors.push(`${path}: photo credit in English`);
+    const ads = html.match(/<aside class="ad /g)?.length ?? 0;
+    if (ads > (ADS_ON && AD_PAGES.test(path) ? 1 : 0))
+      errors.push(`${path}: ${ads} ad slots`);
+    withAd += ads;
+    if (!html.includes(`href="${base}/privacy/"`))
+      errors.push(`${path}: no link to the privacy page`);
     if (/"@type":"(Event|VideoObject)"/.test(html))
       errors.push(`${path}: structured data the page cannot back`);
     for (const id of PAUSED_SCENES)
@@ -335,7 +348,7 @@ for (const locale of LOCALES) {
   }
 
   console.log(
-    `${locale}: ${pages.length} pages, ${placeIds.length} places, ${suffixed}/${titles.length} film titles with suffix, ${timeline.size} places on the timeline, ${eras.map(({ size }) => size).join("/")} on the eras, ${entries.size} sitemap URLs`
+    `${locale}: ${pages.length} pages, ${placeIds.length} places, ${suffixed}/${titles.length} film titles with suffix, ${timeline.size} places on the timeline, ${eras.map(({ size }) => size).join("/")} on the eras, ${entries.size} sitemap URLs, ${withAd} pages with an ad`
   );
 }
 

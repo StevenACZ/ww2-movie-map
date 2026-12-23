@@ -18,8 +18,8 @@
       "es": "¿Qué batallas de la Segunda Guerra Mundial se pueden ver en 3D?"
     },
     "a": {
-      "en": "WW2 Film Map has 3D scenes of Dunkirk, the Battle of Britain, Pearl Harbor, Midway, Stalingrad, the bombing of Berlin, D-Day, the bridge at Remagen, the Trinity test, and the atomic bombings of Hiroshima and Nagasaki. Another shows the First World War: the mines of Messines. Each one plays with sound. More than 150 other events, without a scene, are on the timeline from 1914 to 1945.",
-      "es": "WW2 Film Map tiene escenas 3D de Dunkerque, la batalla de Inglaterra, Pearl Harbor, Midway, Stalingrado, el bombardeo de Berlín, el Día D, el puente de Remagen, la prueba Trinity y las bombas atómicas de Hiroshima y Nagasaki. Otra es de la Primera Guerra Mundial: las minas de Messines. Todas tienen sonido. Más de 150 eventos sin escena están en la línea de tiempo de 1914 a 1945."
+      "en": "WW2 Film Map has 3D scenes of Dunkirk, the Battle of Britain, Pearl Harbor, Midway, Stalingrad, Kursk, the bombing of Berlin, D-Day, Iwo Jima, the bridge at Remagen, the fall of Berlin, the Trinity test, and the atomic bombings of Hiroshima and Nagasaki. Another shows the First World War: the mines of Messines. All have sound. More than 150 other events are on the timeline from 1914 to 1945.",
+      "es": "WW2 Film Map tiene escenas 3D de Dunkerque, la batalla de Inglaterra, Pearl Harbor, Midway, Stalingrado, Kursk, el bombardeo de Berlín, el Día D, Iwo Jima, el puente de Remagen, la caída de Berlín, la prueba Trinity y las bombas atómicas de Hiroshima y Nagasaki. Otra es de la Primera Guerra Mundial: las minas de Messines. Todas tienen sonido. La línea de tiempo suma más de 150 eventos."
     },
     "links": [
       "/events/messines/",
@@ -28,9 +28,12 @@
       "/events/pearl-harbor/",
       "/events/midway/",
       "/events/stalingrad/",
+      "/events/battle-of-kursk/",
       "/events/bombing-of-berlin/",
       "/events/d-day/",
+      "/events/iwo-jima/",
       "/events/remagen/",
+      "/events/fall-of-berlin/",
       "/events/trinity/",
       "/events/hiroshima/",
       "/events/nagasaki/",
@@ -104,8 +107,8 @@
       "es": "¿Qué película ver sobre cada evento de la Segunda Guerra Mundial?"
     },
     "a": {
-      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017), Battle of Britain (1969), Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019), Stalingrad (1993), Saving Private Ryan (1998) for D-Day, The Bridge at Remagen (1969), Oppenheimer (2023) for the Trinity test, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series, each with its real story.",
-      "es": "WW2 Film Map reúne las películas de cada evento. Para empezar: Dunkerque (2017), La batalla de Inglaterra (1969), Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019), Stalingrado (1993), Rescatando al soldado Ryan (1998) para el Día D, El puente de Remagen (1969), Oppenheimer (2023) para la prueba Trinity y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series, cada una con su historia real."
+      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017), Battle of Britain (1969), Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019), Stalingrad (1993), Liberation (1970) for Kursk, Saving Private Ryan (1998) for D-Day, Letters from Iwo Jima (2006), The Bridge at Remagen (1969), Downfall (2004) for Berlin in 1945, Oppenheimer (2023) for Trinity, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series.",
+      "es": "WW2 Film Map reúne las películas de cada evento, como Dunkerque (2017), La batalla de Inglaterra (1969), Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019), Stalingrado (1993), Liberación (1970) para Kursk, Rescatando al soldado Ryan (1998) para el Día D, Cartas desde Iwo Jima (2006), El puente de Remagen (1969), La caída (2004) para Berlín en 1945, Oppenheimer (2023) para Trinity y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series."
     },
     "links": [
       "/films/dunkirk-2017/",
@@ -113,8 +116,11 @@
       "/films/tora-tora-tora-1970/",
       "/films/midway-2019/",
       "/films/stalingrad-1993/",
+      "/films/liberation-1970/",
       "/films/saving-private-ryan-1998/",
+      "/films/letters-from-iwo-jima-2006/",
       "/films/the-bridge-at-remagen-1969/",
+      "/films/downfall-2004/",
       "/films/oppenheimer-2023/",
       "/films/in-this-corner-of-the-world-2016/",
       "/films/"
@@ -177,6 +183,54 @@
       "es": "En lo principal, sí: WW2 Film Map enlaza la película con la captura real del puente Ludendorff, el 7 de marzo de 1945. La película de 1969 se basa en un libro de historia de Ken Hechler, pero cambia los nombres: su teniente Hartman representa a Karl Timmermann, el primer oficial en cruzar. El puente real resistió la explosión alemana y se derrumbó diez días después."
     },
     "links": ["/events/remagen/", "/films/the-bridge-at-remagen-1969/"]
+  },
+  {
+    "id": "kursk-largest-tank-battle",
+    "q": {
+      "en": "Was Kursk the largest tank battle in history?",
+      "es": "¿Fue Kursk la mayor batalla de tanques de la historia?"
+    },
+    "a": {
+      "en": "Probably not, at least not at Prokhorovka, its most famous clash, and WW2 Film Map explains why. For decades it was said that up to 2,000 tanks met there on 12 July 1943. When the archives opened, historians found that the figures had been greatly exaggerated. The Soviets lost far more tanks, but the German breakthrough never came.",
+      "es": "Probablemente no, al menos no en Projorovka, su choque más famoso, y WW2 Film Map explica por qué. Durante décadas se dijo que allí se enfrentaron hasta 2000 tanques el 12 de julio de 1943. Al abrirse los archivos, los historiadores vieron que las cifras eran muy exageradas. Los soviéticos perdieron muchos más tanques, pero la ruptura alemana no llegó."
+    },
+    "links": [
+      "/events/battle-of-kursk/",
+      "/films/liberation-1970/",
+      "/places/kursk/"
+    ]
+  },
+  {
+    "id": "iwo-jima-flag-photo",
+    "q": {
+      "en": "Was the Iwo Jima flag photo staged?",
+      "es": "¿La foto de la bandera de Iwo Jima fue un montaje?"
+    },
+    "a": {
+      "en": "No. WW2 Film Map tells the story of that day, 23 February 1945. In the morning, Marines raised a small flag on Mount Suribachi. In the afternoon a larger one took its place, and Joe Rosenthal photographed it as it went up, without posing anyone. The doubt came later, because he also took a group picture for which the men did pose.",
+      "es": "No. WW2 Film Map cuenta la historia de ese día, el 23 de febrero de 1945. Por la mañana, los marines izaron una bandera pequeña en el monte Suribachi. Por la tarde la cambiaron por otra más grande, y Joe Rosenthal la fotografió mientras subía, sin hacer posar a nadie. La duda nació después, porque también tomó una foto de grupo en la que sí posaron."
+    },
+    "links": [
+      "/events/iwo-jima/",
+      "/films/flags-of-our-fathers-2006/",
+      "/places/iwo-jima/"
+    ]
+  },
+  {
+    "id": "downfall-accuracy",
+    "q": {
+      "en": "Is the movie Downfall historically accurate?",
+      "es": "¿La película La caída es fiel a la historia?"
+    },
+    "a": {
+      "en": "Largely, yes: WW2 Film Map links it to the real Battle of Berlin, in April 1945. The 2004 film is based on a book by the historian Joachim Fest and on the memoirs of Traudl Junge, Hitler's secretary, who was in the bunker. Not everything is real: Peter, the boy who fights in the streets, is an invented character inspired by a real one.",
+      "es": "En gran parte, sí: WW2 Film Map la enlaza con la batalla de Berlín real, en abril de 1945. La película de 2004 se basa en un libro del historiador Joachim Fest y en las memorias de Traudl Junge, la secretaria de Hitler, que estuvo en el búnker. No todo es real: Peter, el chico que combate en las calles, es un personaje inventado a partir de un niño real."
+    },
+    "links": [
+      "/events/fall-of-berlin/",
+      "/films/downfall-2004/",
+      "/places/berlin/"
+    ]
   },
   {
     "id": "classroom",

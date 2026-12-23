@@ -86,7 +86,9 @@
               </a>
               <template v-else>{{ credit.name }}</template>
             </p>
-            <p v-if="credit.note" class="credit__note">{{ credit.note }}</p>
+            <p v-if="credit.note" class="credit__note" :lang="credit.noteLang">
+              {{ credit.note }}
+            </p>
           </div>
           <span v-if="credit.license" class="credit__license mono">{{
             credit.license
@@ -141,6 +143,10 @@ const STEPS = [
   { key: "step3", art: "play" },
 ] as const;
 
+// The wording the data providers ask for, so it is not translated.
+const TERRAIN_CREDIT =
+  "United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers. Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.";
+
 const { t, locale } = useI18n();
 const config = useRuntimeConfig();
 
@@ -179,6 +185,21 @@ const credits = computed(() => [
     role: t("aboutPage.credits.borders"),
     url: "https://github.com/aourednik/historical-basemaps",
     license: "GPL-3.0",
+  },
+  {
+    name: "Mapzen Terrain Tiles",
+    role: t("aboutPage.credits.terrain"),
+    url: "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    note: TERRAIN_CREDIT,
+    noteLang: "en",
+  },
+  {
+    name: "OpenStreetMap",
+    role: t("aboutPage.credits.landscape"),
+    url: "https://www.openstreetmap.org/copyright",
+    note: "© OpenStreetMap contributors",
+    noteLang: "en",
+    license: "ODbL",
   },
   {
     name: "Big Shoulders, Inter, JetBrains Mono",

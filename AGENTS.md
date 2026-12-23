@@ -31,12 +31,13 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 ## Structure
 
 - `app/globe/`: own three.js globe engine (countries, historical borders, front lines, units, overlay, palette). No map tiles, no map API keys.
-- `app/pages/`: `/` (globe with 1914–1945 timeline, sections below it), `/events`, `/events/[id]`, `/curiosities`, `/films`, `/films/[id]`, `/era/{ww1,interwar,ww2}`, `/places`, `/places/[id]`, `/timeline`, `/about`.
+- `app/pages/`: `/` (globe with 1914–1945 timeline, sections below it), `/events`, `/events/[id]`, `/curiosities`, `/films`, `/films/[id]`, `/era/{ww1,interwar,ww2}`, `/places`, `/places/[id]`, `/timeline`, `/about`, `/privacy`.
 - `app/components/{map,home,scene,short,title,collection,place,timeline,about}/`: page areas; shared `Icon.vue`, `TitlePoster.vue`, `TitleTile.vue`, `AppHeader`, `AppFooter`, `AppLogo`.
 - `app/composables/`: `usePageSeo`, `useIndexData`, `useMapIndex` (home: full index after the first paint), `useScenes`, `useShorts`, `useSheet`, `useSwipePanel`, `useSound`, `useLenis`.
 - `app/utils/seo.ts`: site URL, localized paths, TMDB image URLs, JSON-LD helpers.
 - `app/assets/scss/`: `main.scss` (CSS variables, global classes) and `_tokens.scss` (auto-injected breakpoints, easings, mixins).
 - `server/utils/dataset.ts`, `server/api/**`, `server/routes/data/**`: build-time dataset and prerendered JSON payloads.
+- `shared/ads.ts`: every AdSense setting; `app/components/ad/Slot.vue` and `app/utils/ads.ts` use it.
 - `shared/utils/time.ts`: date helpers and era ranges. `types/data.ts` (source schema), `types/view.ts` (payloads).
 - `i18n/locales/`: base `en.json`/`es.json` plus one file per area (`en.<area>.json`, `es.<area>.json`).
 - `scripts/`: data validator, Wikipedia lookup, border builder, TMDB sync, event images and posters (`scripts/images/`).
@@ -66,6 +67,7 @@ Invariants:
 - Every title journey has exactly one `primary` stop.
 - `bun scripts/data/validate.ts` must pass (errors fail; warnings are reviewed).
 - Borders derive from historical-basemaps (GPL-3.0). Keep `public/geo/LICENSE-historical-basemaps.txt` and the About credit; rebuild only with `scripts/geo/build-borders.ts`. `REDRAWN` (`scripts/geo/sources.ts`) replaces islands the source draws displaced, from Natural Earth (public domain); `--redraw` applies it to the committed files without the source, whose current names no longer match. After a rebuild run `scripts/geo/build-locator.ts`, which draws `public/img/globe/coast-1938.svg` for `PlaceLocator`.
+- Every relief in `app/globe/setpieces/cine/dem/` has a row in `public/geo/CREDITS-terrain.md` with its real sources, read from the `x-amz-meta-x-imagery-sources` header of its tiles. The About credit covers 3DEP, SRTM, GMTED2010, EU-DEM, ETOPO1, and OpenStreetMap; a relief from any other source needs its own wording there.
 - Credit only the sources in use: Wikipedia and Wikidata, Apple TV, and the official page of each title. If TMDB data ever ships, add its logo, the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." and JustWatch for its providers.
 - A title without an offer in a country is "not confirmed", never "not available". Say "only on disc" only if `sources.tmdb.ok` is true in `data/watch.json`.
 - The country comes from `useRegion()` alone (saved choice, time zone, then Peru in Spanish and the United States in English). Price, link, text, and picker read it; never derive a country elsewhere.
@@ -113,6 +115,16 @@ bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 - Use `https://www.youtube-nocookie.com` for embedded trailers.
 - Any new external image, media, or API host must be added deliberately to the CSP in `nuxt.config.ts`.
 - Any URL rendered into HTML/CSS must come from public HTTPS data and be validated or allowlisted when it can reach attributes, embeds, or inline styles.
+
+## Ads
+
+- `shared/ads.ts` is the only place for the AdSense ids. While `client` is empty there are no ads, the CSP stays closed, and nothing is requested from Google. `check:seo` fails on a malformed id, on `test: true`, and on a second slot in a page.
+- One manual unit per page, at most: film (after the historical context), event (between the guide and the films), era and place (near the end). Never on the globe, 3D scenes, director mode, timeline, indexes, About, or a page under `AD_MIN_WORDS`. No auto, anchor, or full-screen ads.
+- Sizes are fixed: 300x250, 336x280 from 480 px, 728x90 from 800 px. The space is reserved before the request and closes out of sight when Google has no ad, without moving what is being read.
+- The label is "Advertisements" or "Anuncios"; the AdSense policy admits no other wording.
+- With ids set, the CSP opens `script-src`, `frame-src`, `img-src`, and `connect-src` to `https:`, plus Google Fonts: Google publishes no list of hosts, and a static site cannot give a nonce. The rest stays closed.
+- `app/plugins/globe-without-ads.client.ts` opens the globe with a full navigation when the page already loaded the ad tag, so the 3D never shares a document with it.
+- `/privacy` lists every key the site stores and every third party. Update it, and `UPDATED` in `privacy.vue`, when either changes.
 
 ## UI Guidelines
 

@@ -1,0 +1,60 @@
+{
+  "ads": {
+    "label": "Advertisements"
+  },
+  "privacyPage": {
+    "h1": "Privacy",
+    "title": "Privacy and cookies",
+    "description": "What WW2 Film Map keeps in your browser, how visits are counted, what YouTube and Google AdSense do, and how to turn off personalized ads.",
+    "intro": "This site has no accounts and no forms, and it never asks for your name or your email. This page lists what is stored and who else takes part.",
+    "browser": {
+      "title": "What your browser keeps",
+      "text": "These entries only remember how you left the site. The language is a cookie, so your browser sends it with each request to this site; it lasts one year. The rest stays on your device. You can delete them all in the settings of your browser.",
+      "items": {
+        "ww2_locale": "Your language",
+        "ww2_region": "The country you chose to see where to watch each title",
+        "ww2_sound": "Whether the sound is on",
+        "ww2:side": "Whether the side panel of the map is open",
+        "ww2:director": "Volume and texts of the 3D events",
+        "ww2_ad_consent": "That the consent message for ads applies to you",
+        "vue-router:scroll": "Your place on each page, until you close the tab"
+      }
+    },
+    "visits": {
+      "title": "How visits are counted",
+      "text": "The server of this site and Cloudflare, the network that delivers it, log technical data of each visit: IP address, page, browser, and country. Cloudflare Web Analytics adds page views and loading times without cookies.",
+      "link": "Cloudflare privacy policy"
+    },
+    "video": {
+      "title": "Videos and links",
+      "text": "Videos load from YouTube only when you open one, in its privacy-enhanced mode. From then on YouTube receives your IP address and may store data in your browser. Pages also open a connection to the image server of The Movie Database. Links to platforms, shops, and Wikipedia lead to sites with rules of their own.",
+      "link": "Google privacy policy"
+    },
+    "ads": {
+      "title": "Ads",
+      "intro": "Some pages may show one Google AdSense ad, always under the label “Advertisements”. The globe and its 3D scenes never do.",
+      "vendors": "Third party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.",
+      "partners": "Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the Internet.",
+      "optOut": "You can turn off personalized ads in Google Ads Settings, and those of other vendors at aboutads.info or, in Europe, at youronlinechoices.eu. Ads will still appear, but they will not follow your interests.",
+      "links": {
+        "settings": "Google Ads Settings",
+        "aboutads": "aboutads.info",
+        "eu": "youronlinechoices.eu",
+        "partner": "How Google uses data from sites like this one",
+        "vendorList": "Ad vendors that work with Google"
+      }
+    },
+    "consent": {
+      "title": "Your choice in Europe",
+      "text": "In the European Economic Area, the United Kingdom, and Switzerland, a message from Google asks for your permission before ads use cookies or personal data. You can change your answer at any time, as easily as you gave it.",
+      "button": "Change my ad choices",
+      "failed": "The message could not be opened. An ad blocker may be stopping it.",
+      "footer": "Ad choices"
+    },
+    "contact": {
+      "title": "Questions",
+      "text": "Write in the public repository of the project on GitHub. Anyone can read what is posted there, so leave out personal data.",
+      "link": "Ask on GitHub"
+    }
+  }
+}

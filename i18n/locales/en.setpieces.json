@@ -517,6 +517,175 @@
             "text": "The bridge was never rebuilt. The towers on the west bank hold a peace museum."
           }
         ]
+      },
+      "battle-of-kursk": {
+        "title": "Battle of Kursk",
+        "place": "Prokhorovka, Soviet Union",
+        "teaser": "Soviet and German tanks meet at close range in open fields of wheat and sunflowers.",
+        "beats": [
+          {
+            "time": "12 July 1943, morning",
+            "text": "Low clouds hang over the fields of Prokhorovka. Germany has spent a week trying to surround the Soviet troops around Kursk. Now a Soviet tank army is about to strike back."
+          },
+          {
+            "time": "8:00 a.m.",
+            "text": "Soviet artillery opens the attack. Katyusha launchers fire their rockets over the fields."
+          },
+          {
+            "time": "8:30 a.m.",
+            "text": "The order goes out by radio: \"Steel! Steel! Steel!\". The T-34 tanks move forward."
+          },
+          {
+            "time": "On the armour",
+            "text": "Soldiers of the 9th Guards Airborne Division ride into the attack on top of the tanks."
+          },
+          {
+            "time": "The German side",
+            "text": "A Tiger opens fire. Only a few of these heavy tanks are fighting here. Most of the German tanks are lighter models."
+          },
+          {
+            "time": "In the open",
+            "text": "Many T-34s are hit as they cross the fields. The soldiers riding on this one jump off."
+          },
+          {
+            "time": "From the air",
+            "text": "Il-2 attack aircraft come in low. At Kursk they use small anti-tank bombs on a large scale for the first time."
+          },
+          {
+            "time": "The two sides collide",
+            "text": "The tanks end up mixed together in smoke and dust. For decades this was called the largest tank battle in history. The figures are still debated."
+          },
+          {
+            "time": "Point-blank",
+            "text": "At long range the Tiger has the advantage, so the Soviet crews have orders to close in at full speed."
+          },
+          {
+            "time": "The ditch",
+            "text": "Several T-34s fall into an anti-tank ditch that the Soviets themselves had dug."
+          },
+          {
+            "time": "The afternoon",
+            "text": "Thunderstorms soak the field. The Soviets have lost far more tanks, but the Germans do not break through. The next day, Hitler halts the offensive."
+          },
+          {
+            "time": "Today",
+            "text": "A 59-metre bell tower has stood at Prokhorovka since 1995 in memory of the fallen."
+          }
+        ]
+      },
+      "iwo-jima": {
+        "title": "Iwo Jima",
+        "place": "Iwo Jima, south of Tokyo",
+        "teaser": "US Marines land on a beach of black volcanic sand, below a mountain full of tunnels.",
+        "beats": [
+          {
+            "time": "19 February 1945, morning",
+            "text": "After three days of bombardment, the American fleet fires on Iwo Jima one last time before the landing."
+          },
+          {
+            "time": "08:30",
+            "text": "The first wave heads for the beach: 68 armoured amphibious tractors with guns. The tractors carrying the Marines follow."
+          },
+          {
+            "time": "Just above the water",
+            "text": "Marine pilots in Corsairs strafe the shore at low level while the first wave comes in."
+          },
+          {
+            "time": "Around 09:00",
+            "text": "Amphibious tractors carry the first Marines to the beach. In the first minutes ashore, there is little enemy fire."
+          },
+          {
+            "time": "The black sand",
+            "text": "Boots sink into loose volcanic ash. The first bank is up to 4.5 metres high, and climbing it is slow."
+          },
+          {
+            "time": "Inside Mount Suribachi",
+            "text": "The Japanese gunners wait until the beach is full of men and vehicles. Then they open fire."
+          },
+          {
+            "time": "On the beach",
+            "text": "There is almost no cover. By nightfall some 30,000 Americans are ashore, and about 2,400 have been killed or wounded."
+          },
+          {
+            "time": "The tunnels",
+            "text": "The defenders live and fight underground, in kilometres of tunnels. Very few of them will survive."
+          },
+          {
+            "time": "23 February, about 10:30",
+            "text": "A patrol raises a small flag on Mount Suribachi. Men cheer below, and the ships sound their sirens."
+          },
+          {
+            "time": "That afternoon",
+            "text": "A second, larger flag takes its place. Joe Rosenthal takes the photograph that the world remembers."
+          },
+          {
+            "time": "4 March 1945",
+            "text": "The battle is not over when the first B-29 lands here, damaged and short of fuel. Under Japanese fire, it is repaired and leaves the same day."
+          },
+          {
+            "time": "Iwo Jima today",
+            "text": "In 1985, veterans of both sides met here in peace, and the ceremony continues. More than 6,000 Americans and almost all of the defenders died on this island."
+          }
+        ]
+      },
+      "fall-of-berlin": {
+        "title": "Fall of Berlin",
+        "place": "Berlin, Germany",
+        "teaser": "One of Europe's last great battles is fought street by street, in a city of two million people.",
+        "beats": [
+          {
+            "time": "16 April 1945, Seelow Heights",
+            "text": "Before dawn, Soviet guns and searchlights open the attack east of Berlin. It takes days to break the German line."
+          },
+          {
+            "time": "25 April, the ring",
+            "text": "Soviet armies surround the city. About two million people are still inside."
+          },
+          {
+            "time": "The streets",
+            "text": "The fighting goes from house to house."
+          },
+          {
+            "time": "The last defenders",
+            "text": "Boys and old men are sent to defend the city. Many wear their own clothes, with only an armband for a uniform."
+          },
+          {
+            "time": "The cellars",
+            "text": "People take shelter in cellars and bunkers and wait for the end."
+          },
+          {
+            "time": "30 April, the Reichstag",
+            "text": "Soviet soldiers cross open ground under fire. The first attacks fail. That day, Hitler kills himself in his bunker, a few hundred metres away."
+          },
+          {
+            "time": "Towards evening",
+            "text": "The attackers reach the steps and get inside. The fighting goes on within the building."
+          },
+          {
+            "time": "That night",
+            "text": "According to Soviet accounts, soldiers raise a red flag over the building in the dark. The famous photograph is a re-enactment made on 2 May."
+          },
+          {
+            "time": "2 May, the surrender",
+            "text": "General Weidling, commander of the city, surrenders and orders his men to stop fighting."
+          },
+          {
+            "time": "Into captivity",
+            "text": "German soldiers leave the city on foot, as prisoners."
+          },
+          {
+            "time": "The first days of May",
+            "text": "Red Army field kitchens feed the people of Berlin. In those same weeks, many women and girls suffer sexual violence by Soviet soldiers."
+          },
+          {
+            "time": "On the walls of the Reichstag",
+            "text": "Soviet soldiers write their names, their homes and the road that brought them here: Tehran, Baku, Berlin."
+          },
+          {
+            "time": "Berlin today",
+            "text": "On 8 May 1945 Germany surrendered and the war in Europe was over. The Reichstag is once again the seat of parliament, and some of those messages are still on its walls."
+          }
+        ]
       }
     }
   }

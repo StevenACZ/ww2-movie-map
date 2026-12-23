@@ -60,7 +60,10 @@
       "bombing-of-berlin": "Bombardeo de Berlín",
       "trinity": "Prueba Trinity",
       "battle-of-britain": "Batalla de Inglaterra",
-      "remagen": "Puente de Remagen"
+      "remagen": "Puente de Remagen",
+      "battle-of-kursk": "Batalla de Kursk",
+      "iwo-jima": "Iwo Jima",
+      "fall-of-berlin": "Caída de Berlín"
     },
     "see": {
       "messines": "En la escena, unos hombres excavan y cargan un túnel bajo la cresta, las minas estallan una tras otra, avanzan soldados y tanques, y hoy el cráter es una laguna en calma.",
@@ -74,7 +77,10 @@
       "bombing-of-berlin": "En la escena, los bombarderos vuelan sobre las nubes, la gente llena un refugio, arden una calle y su iglesia, y entre las ruinas una mujer escribe con tiza en un muro.",
       "trinity": "En la escena, la bomba sube a una torre de acero, caen rayos a su alrededor, un destello ilumina todo el desierto, la nube crece y un tanque cruza el vidrio verde.",
       "battle-of-britain": "En la escena, las operadoras siguen el ataque en un mapa, los pilotos corren a sus Hurricane, los cazas atacan sobre las nubes y los londinenses miran las estelas. La escena adelanta dos derribos: en realidad, los bombarderos llegaron a Londres sin perder ningún avión, y los que cayeron lo hicieron allí o en el camino de vuelta.",
-      "remagen": "En la escena, una mano gira la llave y no pasa nada. Una carga estalla bajo el puente, los soldados cruzan corriendo, siguen los tanques y el arco cae al Rin."
+      "remagen": "En la escena, una mano gira la llave y no pasa nada. Una carga estalla bajo el puente, los soldados cruzan corriendo, siguen los tanques y el arco cae al Rin.",
+      "battle-of-kursk": "En la escena, salen cohetes de los camiones, los T-34 cruzan el trigo con soldados encima, un Tiger espera entre girasoles y un soldado se quita el casco bajo la lluvia. La escena añade la pérdida de un Tiger: en realidad, no se perdió ninguno de los cuatro que frenaron ese ataque.",
+      "iwo-jima": "En la escena, la flota bombardea la isla, las botas se hunden en arena negra, un cañón oculto dispara, seis hombres alzan la bandera y dos viejos enemigos se dan la mano.",
+      "fall-of-berlin": "En la escena, los reflectores abren el ataque, los soldados cruzan la plaza hacia el Reichstag, una bandera sube de noche al tejado y un cocinero militar reparte sopa. Los prisioneros ante la Puerta de Brandeburgo son una ilustración: las fuentes hablan de columnas a pie, sin nombrar ese lugar."
     }
   },
   "shorts": {

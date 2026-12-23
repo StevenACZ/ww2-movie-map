@@ -103,6 +103,8 @@
       </ol>
     </section>
 
+    <AdSlot place="place" :text="ownText" />
+
     <ShortRail :shorts="shorts" />
 
     <section
@@ -180,6 +182,14 @@ const globeTime = computed(() => {
 const paragraphs = computed(() =>
   (place.value?.description ?? "").split(/\n\s*\n/).filter((p) => p.trim())
 );
+
+const ownText = computed(() => [
+  place.value?.description,
+  ...(place.value?.titles.flatMap((title) =>
+    title.here.map((stop) => stop.story)
+  ) ?? []),
+  ...(place.value?.events.map((event) => event.summary) ?? []),
+]);
 
 function seoDescription(detail: PlaceDetail): string {
   const names = [...new Set(detail.titles.map((title) => title.title))];
