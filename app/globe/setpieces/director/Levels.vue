@@ -149,6 +149,7 @@ function set(key: "effects" | "music", event: Event) {
 
     @media (pointer: coarse) {
       display: inline-block;
+      min-width: 44px;
       padding-block: 15px;
     }
   }

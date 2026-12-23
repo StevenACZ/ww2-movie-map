@@ -132,6 +132,7 @@ const sink = (t: number): Triple => {
 
 const scene: CineDef = {
   heavy: 30,
+  shots,
   labels: [
     {
       text: "Avro Lancaster",

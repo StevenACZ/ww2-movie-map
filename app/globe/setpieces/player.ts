@@ -597,8 +597,10 @@ export class SetPiecePlayer {
       this.t = Math.min(meta.duration, this.t + dt * this.speed);
       this.dirty = true;
       const cues = this.def!.cues;
-      while (this.cue < cues.length && cues[this.cue]!.at <= this.t)
-        this.audio?.play(cues[this.cue++]!);
+      while (this.cue < cues.length && cues[this.cue]!.at <= this.t) {
+        const cue = cues[this.cue++]!;
+        this.audio?.play(cue);
+      }
       if (this.phase === "run" && this.stage!.frameTime(dt * 1000))
         settled = this.stage!.level;
       this.music?.frame(this.t);
