@@ -21,6 +21,14 @@ import type {
   WatchOffer,
   WatchSources,
 } from "../../types/watch";
+import {
+  AIR_CRAFTS,
+  CARRIER_CRAFTS,
+  CRAFT_IDS,
+  SHIP_CRAFTS,
+  SUBMARINE_CRAFTS,
+  type CraftId,
+} from "../../shared/crafts";
 
 const ROOT = join(import.meta.dir, "../..");
 const ERA = ["ww1", "interwar", "ww2"];
@@ -92,6 +100,13 @@ const UNITS = [
   "fighter",
   "bomber",
 ];
+const UNIT_CRAFTS: Partial<Record<string, readonly CraftId[]>> = {
+  ship: SHIP_CRAFTS,
+  carrier: CARRIER_CRAFTS,
+  submarine: SUBMARINE_CRAFTS,
+  fighter: AIR_CRAFTS,
+  bomber: AIR_CRAFTS,
+};
 const ERA_RANGE: Record<string, [string, string]> = {
   ww1: ["1914-06", "1919-06"],
   interwar: ["1917-01", "1939-09"],
@@ -368,6 +383,19 @@ function checkOperations(path: string) {
       err(w, "start after end");
     if (!Array.isArray(o.path) || o.path.length < 2)
       err(w, "path needs 2+ points");
+    for (const key of ["craft", "escort", "foe"] as const)
+      if (o[key] !== undefined && !CRAFT_IDS.includes(o[key]))
+        err(w, `${key} ${o[key]}`);
+    const fits = UNIT_CRAFTS[o.unit];
+    if (o.craft && !fits?.includes(o.craft))
+      err(w, `craft ${o.craft} does not fit unit ${o.unit}`);
+    if ((o.escort || o.foe) && !fits)
+      err(w, `escort and foe need a ship or aircraft, not ${o.unit}`);
+    if (o.oneWay !== undefined) {
+      if (o.oneWay !== true) err(w, "oneWay must be true or absent");
+      if (!o.loop || fits !== AIR_CRAFTS)
+        err(w, "oneWay is only for looping aircraft");
+    }
     o.path?.forEach((p, i) => checkCoords(`${w}.path[${i}]`, p));
   });
   console.log(`${path}: ${data.operations.length} operations`);

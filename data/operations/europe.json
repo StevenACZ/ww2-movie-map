@@ -26,7 +26,9 @@
         [6.8, 51.3]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Defence_of_the_Reich"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Defence_of_the_Reich",
+      "craft": "fw190",
+      "foe": "b17"
     },
     {
       "id": "poland-army-group-north",
@@ -170,14 +172,16 @@
       "start": "1940-04-07",
       "end": "1940-04-09",
       "path": [
-        [8.58, 53.55],
+        [8.28, 53.67],
         [4.8, 58.5],
         [4.3, 61.5],
         [8.0, 65.5],
         [14.2, 68.0],
-        [17.43, 68.44]
+        [16.53, 68.53],
+        [16.73, 68.53]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Weserübung"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Weserübung",
+      "craft": "destroyer"
     },
     {
       "id": "weserubung-trondheim",
@@ -196,13 +200,16 @@
       "start": "1940-04-07",
       "end": "1940-04-09",
       "path": [
-        [8.7, 53.87],
+        [8.62, 53.98],
+        [8.33, 54.07],
         [4.5, 59.0],
         [4.8, 62.5],
-        [9.6, 63.7],
-        [10.39, 63.43]
+        [8.88, 63.72],
+        [9.6, 63.7]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Weserübung"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Weserübung",
+      "craft": "cruiser",
+      "escort": "destroyer"
     },
     {
       "id": "weserubung-oslo",
@@ -221,13 +228,17 @@
       "start": "1940-04-08",
       "end": "1940-04-09",
       "path": [
-        [10.15, 54.33],
+        [10.18, 54.52],
+        [10.88, 54.98],
+        [11.03, 55.27],
+        [10.88, 55.82],
+        [11.23, 56.48],
         [11.3, 57.2],
         [10.6, 59.05],
-        [10.63, 59.66],
-        [10.75, 59.91]
+        [10.53, 59.17]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Weserübung"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Weserübung",
+      "craft": "cruiser"
     },
     {
       "id": "fall-gelb-sichelschnitt",
@@ -278,14 +289,17 @@
       "start": "1940-05-26",
       "end": "1940-06-04",
       "path": [
-        [1.32, 51.12],
+        [1.48, 51.07],
         [1.8, 51.3],
-        [2.37, 51.05],
+        [2.38, 51.22],
+        [1.73, 51.22],
         [1.7, 51.05],
-        [1.32, 51.12]
+        [1.48, 51.07]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Dunkirk_evacuation"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+      "craft": "destroyer",
+      "foe": "ju87"
     },
     {
       "id": "battle-of-britain-luftwaffe",
@@ -315,7 +329,10 @@
         [2.3, 49.9]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Britain"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+      "craft": "he111",
+      "escort": "bf109",
+      "foe": "spitfireMk1"
     },
     {
       "id": "battle-of-britain-raf",
@@ -343,7 +360,9 @@
         [0.03, 51.33]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Britain"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+      "craft": "spitfireMk1",
+      "foe": "bf109"
     },
     {
       "id": "the-blitz",
@@ -370,7 +389,8 @@
         [1.15, 49.02]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/The_Blitz"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/The_Blitz",
+      "craft": "he111"
     },
     {
       "id": "atlantic-hx-convoys",
@@ -390,16 +410,24 @@
       "start": "1939-09-16",
       "end": "1945-05-08",
       "path": [
-        [-63.57, 44.65],
+        [-63.38, 44.47],
         [-53.0, 46.5],
         [-35.0, 53.0],
         [-20.0, 57.0],
         [-8.0, 55.6],
+        [-6.27, 55.38],
+        [-6.02, 55.38],
+        [-5.88, 55.27],
         [-5.8, 55.3],
-        [-3.0, 53.43]
+        [-5.82, 55.17],
+        [-4.77, 53.73],
+        [-3.22, 53.42]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic",
+      "craft": "merchant",
+      "escort": "corvette",
+      "foe": "uboatVii"
     },
     {
       "id": "atlantic-u-boat-patrols",
@@ -418,16 +446,17 @@
       "start": "1940-07-07",
       "end": "1944-08-31",
       "path": [
-        [-3.37, 47.73],
-        [-8.0, 47.0],
-        [-20.0, 52.0],
-        [-32.0, 55.0],
-        [-25.0, 48.0],
-        [-10.0, 46.5],
-        [-2.2, 47.27]
+        [-3.37, 47.4],
+        [-8, 47],
+        [-20, 52],
+        [-32, 55],
+        [-25, 48],
+        [-10, 46.5],
+        [-3.37, 47.4]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic",
+      "craft": "uboatVii"
     },
     {
       "id": "arctic-convoys",
@@ -446,17 +475,27 @@
       "start": "1941-08-21",
       "end": "1945-05-30",
       "path": [
-        [-21.6, 64.4],
+        [-22.02, 64.22],
+        [-23.88, 64.38],
+        [-24.77, 65.28],
+        [-24.77, 65.78],
+        [-24.72, 65.83],
+        [-22.62, 66.72],
         [-15.0, 67.5],
         [-8.0, 70.0],
         [5.0, 72.5],
         [19.0, 73.4],
         [26.0, 72.3],
+        [30.68, 70.92],
+        [33.43, 69.53],
         [33.3, 69.4],
-        [33.08, 68.97]
+        [33.43, 69.42],
+        [33.48, 69.33]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Arctic_convoys_of_World_War_II"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Arctic_convoys_of_World_War_II",
+      "craft": "merchant",
+      "escort": "destroyer"
     },
     {
       "id": "bismarck-sortie",
@@ -476,19 +515,39 @@
       "start": "1941-05-18",
       "end": "1941-05-27",
       "path": [
-        [18.53, 54.52],
-        [15.0, 55.2],
+        [18.62, 54.57],
+        [18.33, 55.07],
+        [15.08, 55.32],
+        [14.73, 55.57],
+        [14.03, 54.98],
+        [12.38, 54.73],
+        [11.78, 54.38],
+        [10.88, 54.57],
+        [10.73, 54.82],
+        [10.98, 55.07],
+        [11.03, 55.27],
         [10.9, 55.4],
         [11.3, 57.3],
-        [5.25, 60.33],
+        [10.33, 57.98],
+        [6.62, 57.67],
+        [5.43, 58.33],
+        [5.03, 58.88],
+        [4.73, 59.97],
+        [4.88, 60.38],
+        [4.98, 60.38],
         [-1.0, 64.5],
+        [-16.52, 66.78],
+        [-26.12, 66.58],
         [-27.0, 66.3],
         [-31.2, 63.3],
         [-35.0, 57.0],
         [-27.0, 50.0],
         [-16.2, 48.17]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck",
+      "craft": "bismarck",
+      "escort": "cruiser",
+      "foe": "swordfish"
     },
     {
       "id": "bismarck-home-fleet-pursuit",
@@ -507,7 +566,12 @@
       "start": "1941-05-22",
       "end": "1941-05-27",
       "path": [
-        [-3.1, 58.9],
+        [-2.67, 58.88],
+        [-1.97, 58.92],
+        [-1.88, 59.08],
+        [-1.88, 59.58],
+        [-4.38, 61.02],
+        [-11.38, 61.22],
         [-12.0, 61.5],
         [-24.0, 63.8],
         [-30.5, 62.5],
@@ -515,7 +579,10 @@
         [-20.0, 49.5],
         [-16.3, 48.2]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck",
+      "craft": "battleship",
+      "escort": "destroyer",
+      "foe": "bismarck"
     },
     {
       "id": "barbarossa-army-group-north",
@@ -863,7 +930,7 @@
       "era": "ww2",
       "name": {
         "en": "Battle of the Dnieper and the liberation of Kiev",
-        "es": "Batalla del Dniéper y liberación de Kiev"
+        "es": "El Dniéper: liberación de Kiev"
       },
       "summary": {
         "en": "Soviet fronts race from Kharkov and Poltava to the Dnieper, force crossings at Bukrin and Lyutezh and liberate Kiev on 6 November.",
@@ -970,38 +1037,62 @@
       "id": "rommel-advance",
       "era": "ww2",
       "name": {
-        "en": "Rommel's advance across Libya",
-        "es": "El avance de Rommel por Libia"
+        "en": "Rommel's first advance in Libya",
+        "es": "Primer avance de Rommel en Libia"
       },
       "summary": {
-        "en": "The Afrika Korps drives east from Tripoli and El Agheila, besieges Tobruk, takes it in June 1942 and pursues the British to El Alamein.",
-        "es": "El Afrika Korps avanza al este desde Trípoli y El Agheila, sitia Tobruk, la toma en junio de 1942 y persigue a los británicos hasta El Alamein."
+        "en": "Rommel takes El Agheila on 24 March 1941, drives the British out of Cyrenaica, besieges Tobruk from 11 April and stops at the Egyptian border.",
+        "es": "Rommel toma El Agheila el 24 de marzo de 1941, expulsa a los británicos de Cirenaica, sitia Tobruk desde el 11 de abril y se detiene en la frontera egipcia."
       },
       "faction": "axis",
       "unit": "tank",
       "count": 5,
       "start": "1941-03-24",
-      "end": "1942-07-01",
+      "end": "1941-04-30",
       "path": [
-        [13.19, 32.89],
-        [16.59, 31.2],
         [19.23, 30.26],
         [20.22, 30.76],
         [22.3, 31.7],
         [23.3, 32.15],
-        [23.96, 32.08],
-        [25.09, 31.76],
-        [27.24, 31.35],
+        [23.96, 32.0],
+        [25.09, 31.6]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Sonnenblume"
+    },
+    {
+      "id": "rommel-advance-1942",
+      "era": "ww2",
+      "name": {
+        "en": "Rommel's advance to El Alamein",
+        "es": "El avance de Rommel a El Alamein"
+      },
+      "summary": {
+        "en": "From 21 January 1942 Rommel returns from El Agheila, retakes Benghazi, wins at Gazala, captures Tobruk on 21 June and is stopped at El Alamein.",
+        "es": "Desde el 21 de enero de 1942 Rommel vuelve desde El Agheila, recupera Bengasi, vence en Gazala, toma Tobruk el 21 de junio y es detenido en El Alamein."
+      },
+      "faction": "axis",
+      "unit": "tank",
+      "count": 5,
+      "start": "1942-01-21",
+      "end": "1942-07-01",
+      "path": [
+        [19.23, 30.26],
+        [20.2, 31.9],
+        [22.3, 32.2],
+        [23.3, 32.05],
+        [23.96, 32.0],
+        [25.09, 31.6],
+        [27.24, 31.3],
         [28.95, 30.83]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Western_Desert_campaign"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Gazala"
     },
     {
       "id": "el-alamein-pursuit",
       "era": "ww2",
       "name": {
-        "en": "Second El Alamein and the pursuit to Tunisia",
-        "es": "Segunda batalla de El Alamein y la persecución hasta Túnez"
+        "en": "El Alamein to Tunisia: the pursuit of Rommel",
+        "es": "De El Alamein a Túnez: la persecución de Rommel"
       },
       "summary": {
         "en": "Montgomery's Eighth Army breaks the Axis line at El Alamein and pursues Rommel 2,000 km through Tobruk, Benghazi and Tripoli to the Mareth Line.",
@@ -1043,13 +1134,16 @@
       "start": "1942-10-24",
       "end": "1942-11-08",
       "path": [
-        [-76.3, 36.95],
+        [-76.07, 37.12],
+        [-73.32, 36.77],
         [-50.0, 34.5],
         [-25.0, 33.5],
         [-10.0, 33.8],
-        [-7.6, 33.6]
+        [-7.67, 33.72]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Torch"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Torch",
+      "craft": "liner",
+      "escort": "destroyer"
     },
     {
       "id": "torch-mediterranean-task-forces",
@@ -1070,13 +1164,27 @@
       "end": "1942-11-08",
       "path": [
         [-4.9, 55.9],
+        [-5.02, 55.67],
+        [-4.92, 55.38],
+        [-5.47, 54.82],
+        [-5.42, 54.12],
+        [-5.77, 52.73],
+        [-6.47, 51.88],
         [-12.0, 50.0],
         [-12.0, 40.0],
+        [-8.97, 36.62],
+        [-5.62, 35.92],
+        [-5.57, 35.97],
         [-5.35, 36.0],
-        [-0.64, 35.75],
+        [-0.72, 35.92],
+        [-0.27, 36.22],
+        [1.38, 36.82],
+        [2.93, 37.02],
         [3.06, 36.8]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Torch"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Torch",
+      "craft": "liner",
+      "escort": "destroyer"
     },
     {
       "id": "tunisia-campaign",
@@ -1187,8 +1295,8 @@
       "id": "salerno-to-rome",
       "era": "ww2",
       "name": {
-        "en": "Salerno and the road to Rome",
-        "es": "Salerno y el camino a Roma"
+        "en": "Italian campaign: Salerno to Rome",
+        "es": "Campaña de Italia: de Salerno a Roma"
       },
       "summary": {
         "en": "The US Fifth Army lands at Salerno, takes Naples, fights up to the Gustav Line at Cassino and enters Rome on 4 June 1944.",
@@ -1228,12 +1336,18 @@
       "start": "1944-01-21",
       "end": "1944-01-22",
       "path": [
-        [14.25, 40.85],
-        [13.9, 40.95],
+        [14.23, 40.67],
+        [13.93, 40.52],
+        [13.68, 40.88],
+        [13.78, 40.92],
+        [13.18, 41.17],
         [13.2, 41.25],
-        [12.63, 41.45]
+        [12.58, 41.22],
+        [12.53, 41.42]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Anzio"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Anzio",
+      "craft": "landing",
+      "escort": "destroyer"
     },
     {
       "id": "cbo-raf-bomber-command",
@@ -1261,7 +1375,9 @@
         [-0.55, 53.31]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Combined_Bomber_Offensive"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Combined_Bomber_Offensive",
+      "craft": "lancaster",
+      "foe": "bf110"
     },
     {
       "id": "cbo-usaaf-daylight",
@@ -1290,7 +1406,9 @@
         [0.71, 52.25]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Combined_Bomber_Offensive"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Combined_Bomber_Offensive",
+      "craft": "b17",
+      "foe": "fw190"
     },
     {
       "id": "d-day-us-beaches",
@@ -1310,12 +1428,14 @@
       "start": "1944-06-05",
       "end": "1944-06-06",
       "path": [
-        [-2.45, 50.56],
+        [-2.47, 50.42],
         [-1.0, 50.3],
         [-1.0, 49.8],
-        [-0.87, 49.4]
+        [-0.88, 49.57]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Normandy_landings"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Normandy_landings",
+      "craft": "landing",
+      "escort": "destroyer"
     },
     {
       "id": "d-day-anglo-canadian-beaches",
@@ -1335,12 +1455,14 @@
       "start": "1944-06-05",
       "end": "1944-06-06",
       "path": [
-        [-1.1, 50.78],
+        [-1.12, 50.62],
         [-1.0, 50.3],
         [-0.6, 49.8],
-        [-0.4, 49.35]
+        [-0.32, 49.47]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Normandy_landings"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Normandy_landings",
+      "craft": "landing",
+      "escort": "destroyer"
     },
     {
       "id": "d-day-airborne",
@@ -1365,7 +1487,8 @@
         [-2.9, 49.5],
         [-1.32, 49.41]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/American_airborne_landings_in_Normandy"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/American_airborne_landings_in_Normandy",
+      "craft": "c47"
     },
     {
       "id": "cobra-breakout-to-paris",
@@ -1413,11 +1536,13 @@
       "start": "1944-08-14",
       "end": "1944-08-15",
       "path": [
-        [8.74, 41.92],
+        [8.48, 41.88],
         [7.5, 42.8],
-        [6.64, 43.27]
+        [6.73, 43.12]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Dragoon"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Dragoon",
+      "craft": "landing",
+      "escort": "destroyer"
     },
     {
       "id": "dragoon-rhone-valley",
@@ -1471,7 +1596,8 @@
         [-1.86, 51.66]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Market_Garden"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Market_Garden",
+      "craft": "c47"
     },
     {
       "id": "market-garden-xxx-corps",
@@ -1627,6 +1753,1254 @@
         [11.5, 47.0]
       ],
       "wikipediaEn": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+    },
+    {
+      "id": "luftwaffe-warsaw-1939",
+      "era": "ww2",
+      "name": {
+        "en": "Stukas over Warsaw",
+        "es": "Los Stuka sobre Varsovia"
+      },
+      "summary": {
+        "en": "The Luftwaffe bombs Warsaw from the first day of the war; on 8 September 1939, 140 Ju 87 Stukas attack the city.",
+        "es": "La Luftwaffe bombardea Varsovia desde el primer día de la guerra; el 8 de septiembre de 1939 atacan la ciudad 140 Ju 87 Stuka."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju87",
+      "count": 4,
+      "start": "1939-09-01",
+      "end": "1939-09-27",
+      "path": [
+        [17.0, 51.1],
+        [19.2, 51.6],
+        [21.0, 52.25]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Warsaw_in_World_War_II"
+    },
+    {
+      "id": "british-coastal-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "British east coast convoys",
+        "es": "Convoyes de la costa este británica"
+      },
+      "summary": {
+        "en": "Coal and cargo sail between the Forth and the Thames in the FS and FN convoys, two of each usually at sea.",
+        "es": "El carbón y la carga navegan entre el Forth y el Támesis en los convoyes FS y FN, con dos de cada serie casi siempre en el mar."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "count": 2,
+      "start": "1939-09-06",
+      "end": "1945-05-31",
+      "path": [
+        [-2.6, 56.1],
+        [-2.17, 56.12],
+        [-0.9, 55.1],
+        [0.7, 53.6],
+        [2.1, 52.8],
+        [1.9, 51.9],
+        [1.23, 51.57]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Convoy_FS_271"
+    },
+    {
+      "id": "sl-convoys-1939",
+      "era": "ww2",
+      "name": {
+        "en": "SL convoys: Freetown to Liverpool",
+        "es": "Convoyes SL: de Freetown a Liverpool"
+      },
+      "summary": {
+        "en": "Ships from South America, Africa and the Indian Ocean gather at Freetown, in Sierra Leone, and sail to Liverpool with a cruiser as escort.",
+        "es": "Barcos de Sudamérica, África y el Índico se reúnen en Freetown, en Sierra Leona, y navegan a Liverpool con un crucero de escolta."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "cruiser",
+      "count": 2,
+      "start": "1939-09-14",
+      "end": "1940-12-31",
+      "path": [
+        [-13.6, 8.4],
+        [-19, 14],
+        [-21, 28],
+        [-17, 43],
+        [-13, 51],
+        [-9.97, 54.67],
+        [-9, 55.6],
+        [-10.52, 54.02],
+        [-10.82, 52.12],
+        [-9.82, 51.12],
+        [-7.02, 51.57],
+        [-6.07, 52.23],
+        [-4.52, 53.73],
+        [-3.4, 53.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SL_convoys"
+    },
+    {
+      "id": "sl-convoys-1941",
+      "era": "ww2",
+      "name": {
+        "en": "SL convoys: Freetown to Liverpool",
+        "es": "Convoyes SL: de Freetown a Liverpool"
+      },
+      "summary": {
+        "en": "With anti-submarine escorts based at Freetown from 1941, the convoys cross the gaps without air cover where the U-boats wait.",
+        "es": "Con escoltas antisubmarinas en Freetown desde 1941, los convoyes cruzan las zonas sin cobertura aérea donde esperan los U-Boote."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "corvette",
+      "foe": "uboatVii",
+      "count": 2,
+      "start": "1941-01-01",
+      "end": "1942-10-31",
+      "path": [
+        [-13.6, 8.4],
+        [-19, 14],
+        [-21, 28],
+        [-17, 43],
+        [-13, 51],
+        [-9.97, 54.67],
+        [-9, 55.6],
+        [-10.52, 54.02],
+        [-10.82, 52.12],
+        [-9.82, 51.12],
+        [-7.02, 51.57],
+        [-6.07, 52.23],
+        [-4.52, 53.73],
+        [-3.4, 53.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SL_convoys"
+    },
+    {
+      "id": "sl-mks-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "SL and MKS convoys: Africa to Britain",
+        "es": "Convoyes SL y MKS: de África a Gran Bretaña"
+      },
+      "summary": {
+        "en": "From April 1943 the Freetown ships join those from the Mediterranean off Gibraltar and sail north together.",
+        "es": "Desde abril de 1943 los barcos de Freetown se unen frente a Gibraltar a los del Mediterráneo y siguen juntos al norte."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "corvette",
+      "count": 2,
+      "start": "1943-04-01",
+      "end": "1944-11-25",
+      "path": [
+        [-13.6, 8.4],
+        [-19, 14],
+        [-16.62, 27.47],
+        [-15.72, 28.67],
+        [-15.5, 30],
+        [-10.5, 36.2],
+        [-14, 45],
+        [-13, 51],
+        [-9.97, 54.67],
+        [-9, 55.6],
+        [-10.52, 54.02],
+        [-10.82, 52.12],
+        [-9.82, 51.12],
+        [-7.02, 51.57],
+        [-6.07, 52.23],
+        [-4.52, 53.73],
+        [-3.4, 53.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SL_convoys"
+    },
+    {
+      "id": "luftwaffe-france-1940",
+      "era": "ww2",
+      "name": {
+        "en": "Stukas over the Meuse and Flanders",
+        "es": "Los Stuka sobre el Mosa y Flandes"
+      },
+      "summary": {
+        "en": "Ju 87 dive-bombers open the way for the panzers in France and Belgium in May 1940.",
+        "es": "Los bombarderos en picado Ju 87 abren paso a los panzer en Francia y Bélgica en mayo de 1940."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju87",
+      "escort": "bf109",
+      "foe": "hurricane",
+      "count": 4,
+      "start": "1940-05-10",
+      "end": "1940-06-22",
+      "path": [
+        [6.9, 50.5],
+        [4.95, 49.7],
+        [3.3, 49.9],
+        [2.4, 51.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_France"
+    },
+    {
+      "id": "raf-night-raids-ruhr",
+      "era": "ww2",
+      "name": {
+        "en": "RAF night raids on the Ruhr",
+        "es": "La RAF de noche sobre el Ruhr"
+      },
+      "summary": {
+        "en": "On the night of 15 May 1940, 96 bombers attack east of the Rhine; Wellingtons keep crossing the North Sea night after night.",
+        "es": "La noche del 15 de mayo de 1940, 96 bombarderos atacan al este del Rin; los Wellington siguen cruzando el mar del Norte noche tras noche."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "wellington",
+      "count": 3,
+      "start": "1940-05-15",
+      "end": "1943-03-04",
+      "path": [
+        [0.5, 52.4],
+        [3.2, 52.2],
+        [6.9, 51.45]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/RAF_Bomber_Command"
+    },
+    {
+      "id": "swedish-iron-ore-1940",
+      "era": "ww2",
+      "name": {
+        "en": "Swedish iron ore for Germany",
+        "es": "Hierro sueco para Alemania"
+      },
+      "summary": {
+        "en": "From May to November, when the ice is gone, ore ships sail from Luleå to Stettin, Swinemünde and Lübeck.",
+        "es": "De mayo a noviembre, sin hielo, los barcos con mineral bajan de Luleå a Stettin, Swinemünde y Lübeck."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 2,
+      "start": "1940-05-15",
+      "end": "1940-11-15",
+      "path": [
+        [22.4, 65.4],
+        [20.9, 63.2],
+        [18.9, 60.6],
+        [19.6, 59.2],
+        [17.83, 57.57],
+        [17.6, 56.4],
+        [14.5, 54.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Swedish_iron-ore_industry_during_World_War_II"
+    },
+    {
+      "id": "swedish-iron-ore-1941",
+      "era": "ww2",
+      "name": {
+        "en": "Swedish iron ore for Germany",
+        "es": "Hierro sueco para Alemania"
+      },
+      "summary": {
+        "en": "From May to November, when the ice is gone, ore ships sail from Luleå to Stettin, Swinemünde and Lübeck.",
+        "es": "De mayo a noviembre, sin hielo, los barcos con mineral bajan de Luleå a Stettin, Swinemünde y Lübeck."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 2,
+      "start": "1941-05-15",
+      "end": "1941-11-15",
+      "path": [
+        [22.4, 65.4],
+        [20.9, 63.2],
+        [18.9, 60.6],
+        [19.6, 59.2],
+        [17.83, 57.57],
+        [17.6, 56.4],
+        [14.5, 54.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Swedish_iron-ore_industry_during_World_War_II"
+    },
+    {
+      "id": "swedish-iron-ore-1942",
+      "era": "ww2",
+      "name": {
+        "en": "Swedish iron ore for Germany",
+        "es": "Hierro sueco para Alemania"
+      },
+      "summary": {
+        "en": "From May to November, when the ice is gone, ore ships sail from Luleå to Stettin, Swinemünde and Lübeck.",
+        "es": "De mayo a noviembre, sin hielo, los barcos con mineral bajan de Luleå a Stettin, Swinemünde y Lübeck."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 2,
+      "start": "1942-05-15",
+      "end": "1942-11-15",
+      "path": [
+        [22.4, 65.4],
+        [20.9, 63.2],
+        [18.9, 60.6],
+        [19.6, 59.2],
+        [17.83, 57.57],
+        [17.6, 56.4],
+        [14.5, 54.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Swedish_iron-ore_industry_during_World_War_II"
+    },
+    {
+      "id": "swedish-iron-ore-1943",
+      "era": "ww2",
+      "name": {
+        "en": "Swedish iron ore for Germany",
+        "es": "Hierro sueco para Alemania"
+      },
+      "summary": {
+        "en": "From May to November, when the ice is gone, ore ships sail from Luleå to Stettin, Swinemünde and Lübeck.",
+        "es": "De mayo a noviembre, sin hielo, los barcos con mineral bajan de Luleå a Stettin, Swinemünde y Lübeck."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 2,
+      "start": "1943-05-15",
+      "end": "1943-11-15",
+      "path": [
+        [22.4, 65.4],
+        [20.9, 63.2],
+        [18.9, 60.6],
+        [19.6, 59.2],
+        [17.83, 57.57],
+        [17.6, 56.4],
+        [14.5, 54.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Swedish_iron-ore_industry_during_World_War_II"
+    },
+    {
+      "id": "swedish-iron-ore-1944",
+      "era": "ww2",
+      "name": {
+        "en": "Swedish iron ore for Germany",
+        "es": "Hierro sueco para Alemania"
+      },
+      "summary": {
+        "en": "From May to November, when the ice is gone, ore ships sail from Luleå to Stettin, Swinemünde and Lübeck.",
+        "es": "De mayo a noviembre, sin hielo, los barcos con mineral bajan de Luleå a Stettin, Swinemünde y Lübeck."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 2,
+      "start": "1944-05-15",
+      "end": "1944-08-31",
+      "path": [
+        [22.4, 65.4],
+        [20.9, 63.2],
+        [18.9, 60.6],
+        [19.6, 59.2],
+        [17.83, 57.57],
+        [17.6, 56.4],
+        [14.5, 54.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Swedish_iron-ore_industry_during_World_War_II"
+    },
+    {
+      "id": "italian-convoys-libya",
+      "era": "ww2",
+      "name": {
+        "en": "Italian convoys to Libya",
+        "es": "Convoyes italianos a Libia"
+      },
+      "summary": {
+        "en": "Supplies for the Axis armies in Africa sail from Italy to Tripoli, the largest port in Libya, under attack from Malta.",
+        "es": "Los suministros del Eje para África navegan de Italia a Trípoli, el mayor puerto de Libia, bajo los ataques lanzados desde Malta."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "foe": "sClass",
+      "count": 3,
+      "start": "1940-06-10",
+      "end": "1943-01-22",
+      "path": [
+        [14.2, 40.6],
+        [14.12, 40.57],
+        [12.2, 38.6],
+        [11.6, 37.2],
+        [12.0, 35.0],
+        [13.2, 33.1]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Mediterranean"
+    },
+    {
+      "id": "malta-siege-italian-bombers",
+      "era": "ww2",
+      "name": {
+        "en": "Siege of Malta: Italian bombers",
+        "es": "Asedio de Malta: bombarderos italianos"
+      },
+      "summary": {
+        "en": "From June 1940 the Italian air force bombs the island from its bases in Sicily.",
+        "es": "Desde junio de 1940 la aviación italiana bombardea la isla desde sus bases de Sicilia."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "sm79",
+      "count": 2,
+      "start": "1940-06-11",
+      "end": "1941-01-09",
+      "path": [
+        [14.9, 37.4],
+        [14.6, 36.6],
+        [14.5, 35.9]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)"
+    },
+    {
+      "id": "malta-siege-1941",
+      "era": "ww2",
+      "name": {
+        "en": "Siege of Malta: Fliegerkorps X",
+        "es": "Asedio de Malta: el X Fliegerkorps"
+      },
+      "summary": {
+        "en": "German aircraft arrive in Sicily in January 1941 and strike Malta and its convoys; Hurricanes defend the island.",
+        "es": "Los aviones alemanes llegan a Sicilia en enero de 1941 y atacan Malta y sus convoyes; los Hurricane defienden la isla."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju87",
+      "escort": "bf109",
+      "foe": "hurricane",
+      "count": 3,
+      "start": "1941-01-10",
+      "end": "1941-05-31",
+      "path": [
+        [14.9, 37.4],
+        [14.6, 36.6],
+        [14.5, 35.9]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)"
+    },
+    {
+      "id": "malta-siege-1942",
+      "era": "ww2",
+      "name": {
+        "en": "Siege of Malta: the Spitfires arrive",
+        "es": "Asedio de Malta: llegan los Spitfire"
+      },
+      "summary": {
+        "en": "Fliegerkorps II and the Italians attack Malta every day in 1942, now against Spitfires flown in from aircraft carriers.",
+        "es": "El II Fliegerkorps y los italianos atacan Malta a diario en 1942, ahora contra los Spitfire llegados desde portaaviones."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju88",
+      "escort": "bf109",
+      "foe": "spitfireMk1",
+      "count": 3,
+      "start": "1942-03-07",
+      "end": "1942-10-31",
+      "path": [
+        [14.9, 37.4],
+        [14.6, 36.6],
+        [14.5, 35.9]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)"
+    },
+    {
+      "id": "malta-convoys-gibraltar",
+      "era": "ww2",
+      "name": {
+        "en": "Malta convoys from Gibraltar",
+        "es": "Convoyes a Malta desde Gibraltar"
+      },
+      "summary": {
+        "en": "Merchant ships fight their way to the besieged island; in August 1942 Operation Pedestal brings in the tanker Ohio.",
+        "es": "Los mercantes se abren paso hasta la isla asediada; en agosto de 1942 la Operación Pedestal logra meter al petrolero Ohio."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "foe": "sm79",
+      "count": 3,
+      "start": "1940-08-30",
+      "end": "1942-08-15",
+      "path": [
+        [-6.8, 35.85],
+        [-5.67, 35.92],
+        [-5.52, 35.97],
+        [-4, 36.2],
+        [1.28, 37.02],
+        [4, 38.2],
+        [10.3, 37.7],
+        [14.48, 36.27],
+        [14.68, 35.97]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Malta_convoys"
+    },
+    {
+      "id": "malta-convoys-alexandria",
+      "era": "ww2",
+      "name": {
+        "en": "Malta convoys from Alexandria",
+        "es": "Convoyes a Malta desde Alejandría"
+      },
+      "summary": {
+        "en": "The Mediterranean Fleet escorts freighters from Egypt to Malta; all the merchant ships of Operation Stoneage arrive in November 1942.",
+        "es": "La flota del Mediterráneo escolta cargueros de Egipto a Malta; en noviembre de 1942 llegan todos los mercantes de la operación Stoneage."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "cruiser",
+      "count": 2,
+      "start": "1940-08-30",
+      "end": "1943-01-02",
+      "path": [
+        [29.7, 31.4],
+        [24, 33.6],
+        [18, 34.8],
+        [14.7, 35.75]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Malta_convoys"
+    },
+    {
+      "id": "condor-atlantic-patrols",
+      "era": "ww2",
+      "name": {
+        "en": "Fw 200 Condors over the Atlantic",
+        "es": "Los Fw 200 Condor en el Atlántico"
+      },
+      "summary": {
+        "en": "From Bordeaux, the Condors of KG 40 attack ships west of Ireland and claim over 343,000 tons by February 1941.",
+        "es": "Desde Burdeos, los Condor del KG 40 atacan barcos al oeste de Irlanda y dicen haber hundido más de 343 000 toneladas hasta febrero de 1941."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "fw200",
+      "count": 2,
+      "start": "1940-08-01",
+      "end": "1943-06-30",
+      "path": [
+        [-0.7, 44.83],
+        [-8, 46.5],
+        [-14.5, 51],
+        [-14.5, 54.5],
+        [-17, 50],
+        [-9, 45.8],
+        [-0.7, 44.83]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Kampfgeschwader_40"
+    },
+    {
+      "id": "sunderland-patrols",
+      "era": "ww2",
+      "name": {
+        "en": "Sunderland patrols: U-boat hunt",
+        "es": "Los Sunderland: caza de submarinos"
+      },
+      "summary": {
+        "en": "Coastal Command flying boats search for U-boats from the south-west of Britain and over the Bay of Biscay.",
+        "es": "Los hidroaviones del Mando Costero buscan submarinos desde el suroeste de Gran Bretaña y sobre el golfo de Vizcaya."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "sunderland",
+      "count": 2,
+      "start": "1939-09-03",
+      "end": "1945-05-08",
+      "path": [
+        [-5.0, 51.7],
+        [-10, 50.2],
+        [-14, 48],
+        [-9, 47],
+        [-5.5, 49.3],
+        [-5.0, 51.7]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/RAF_Coastal_Command_during_World_War_II"
+    },
+    {
+      "id": "taranto-swordfish",
+      "era": "ww2",
+      "name": {
+        "en": "Taranto: the Swordfish raid",
+        "es": "Tarento: el ataque de los Swordfish"
+      },
+      "summary": {
+        "en": "On the night of 11 November 1940, 21 Swordfish from HMS Illustrious torpedo the Italian battleships in port.",
+        "es": "La noche del 11 de noviembre de 1940, 21 Swordfish del HMS Illustrious torpedean a los acorazados italianos en el puerto."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "swordfish",
+      "count": 4,
+      "start": "1940-11-11",
+      "end": "1940-11-12",
+      "path": [
+        [19.6, 38.2],
+        [18.3, 39.3],
+        [17.2, 40.45]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Taranto"
+    },
+    {
+      "id": "cape-matapan",
+      "era": "ww2",
+      "name": {
+        "en": "Battle of Cape Matapan",
+        "es": "Batalla del cabo Matapán"
+      },
+      "summary": {
+        "en": "The Mediterranean Fleet surprises the Italian fleet south of Greece and sinks the cruisers Fiume, Zara and Pola.",
+        "es": "La flota del Mediterráneo sorprende a la italiana al sur de Grecia y hunde los cruceros Fiume, Zara y Pola."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "battleship",
+      "escort": "destroyer",
+      "foe": "cruiser",
+      "count": 3,
+      "start": "1941-03-27",
+      "end": "1941-03-29",
+      "path": [
+        [29.7, 31.4],
+        [24.5, 34.2],
+        [21, 35.6]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan"
+    },
+    {
+      "id": "crete-airborne",
+      "era": "ww2",
+      "name": {
+        "en": "Crete: the airborne invasion",
+        "es": "Creta: la invasión aerotransportada"
+      },
+      "summary": {
+        "en": "From 20 May 1941 German paratroops and mountain troops land on Crete from the air.",
+        "es": "Desde el 20 de mayo de 1941 paracaidistas y tropas de montaña alemanas llegan a Creta por el aire."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju52",
+      "count": 5,
+      "start": "1941-05-20",
+      "end": "1941-05-28",
+      "path": [
+        [23.7, 37.9],
+        [23.9, 36.6],
+        [23.85, 35.53]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Crete"
+    },
+    {
+      "id": "barbarossa-air-offensive",
+      "era": "ww2",
+      "name": {
+        "en": "Barbarossa: the Luftwaffe strikes",
+        "es": "Barbarroja: el golpe de la Luftwaffe"
+      },
+      "summary": {
+        "en": "The Luftwaffe attacks Soviet airfields and claims 1,489 aircraft destroyed on the first day of the invasion.",
+        "es": "La Luftwaffe ataca los aeródromos soviéticos y dice haber destruido 1489 aviones el primer día de la invasión."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju87",
+      "escort": "bf109",
+      "foe": "i16",
+      "count": 4,
+      "start": "1941-06-22",
+      "end": "1941-09-30",
+      "path": [
+        [23.2, 52.1],
+        [27.6, 53.9],
+        [32.0, 54.8]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
+    },
+    {
+      "id": "odessa-sea-supply",
+      "era": "ww2",
+      "name": {
+        "en": "Siege of Odessa: supply by sea",
+        "es": "Sitio de Odesa: suministro por mar"
+      },
+      "summary": {
+        "en": "The Black Sea Fleet supplies the besieged port for 73 days and then evacuates the garrison to Crimea.",
+        "es": "La Flota del Mar Negro abastece el puerto sitiado durante 73 días y luego evacúa a la guarnición a Crimea."
+      },
+      "faction": "soviet",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "count": 2,
+      "start": "1941-08-08",
+      "end": "1941-10-16",
+      "path": [
+        [33.2, 44.6],
+        [32.0, 45.2],
+        [30.95, 46.3]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Odessa"
+    },
+    {
+      "id": "sevastopol-sea-supply",
+      "era": "ww2",
+      "name": {
+        "en": "Sevastopol: warships bring supplies",
+        "es": "Sebastopol: los buques llevan suministros"
+      },
+      "summary": {
+        "en": "Soviet warships run supplies to besieged Sevastopol under German dive-bombers until 27 June 1942.",
+        "es": "Los buques soviéticos abastecen Sebastopol bajo los bombarderos en picado alemanes hasta el 27 de junio de 1942."
+      },
+      "faction": "soviet",
+      "unit": "ship",
+      "craft": "cruiser",
+      "escort": "destroyer",
+      "foe": "ju87",
+      "count": 2,
+      "start": "1941-10-30",
+      "end": "1942-06-27",
+      "path": [
+        [37.6, 44.5],
+        [35.4, 44.2],
+        [33.58, 44.22],
+        [33.3, 44.4]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Black_Sea_campaigns_(1941%E2%80%931944)"
+    },
+    {
+      "id": "tallinn-evacuation",
+      "era": "ww2",
+      "name": {
+        "en": "Soviet evacuation of Tallinn",
+        "es": "Evacuación soviética de Tallin"
+      },
+      "summary": {
+        "en": "The Baltic Fleet leaves Tallinn for Kronstadt through mines and air attacks, with some of the heaviest Soviet naval losses of the war.",
+        "es": "La Flota del Báltico sale de Tallin a Kronstadt entre minas y ataques aéreos, con unas de las mayores pérdidas navales soviéticas de la guerra."
+      },
+      "faction": "soviet",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "foe": "ju88",
+      "count": 5,
+      "start": "1941-08-27",
+      "end": "1941-08-31",
+      "path": [
+        [24.7, 59.65],
+        [26.5, 59.9],
+        [28.93, 59.97]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Soviet_evacuation_of_Tallinn"
+    },
+    {
+      "id": "uboats-american-coast",
+      "era": "ww2",
+      "name": {
+        "en": "Second Happy Time: U-boats off America",
+        "es": "Segunda época feliz: U-Boote en América"
+      },
+      "summary": {
+        "en": "Operation Drumbeat sends U-boats from Lorient to hunt along the lit coast of the United States from January 1942.",
+        "es": "La Operación Drumbeat envía U-Boote de Lorient a cazar frente a la costa iluminada de Estados Unidos desde enero de 1942."
+      },
+      "faction": "axis",
+      "unit": "submarine",
+      "craft": "uboatVii",
+      "count": 3,
+      "start": "1942-01-12",
+      "end": "1942-08-31",
+      "path": [
+        [-3.9, 47.4],
+        [-20, 47],
+        [-50, 42],
+        [-65, 42.3],
+        [-72.5, 39.8],
+        [-74.6, 35.2],
+        [-65, 36.5],
+        [-40, 42],
+        [-20, 46],
+        [-3.9, 47.4]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Second_Happy_Time"
+    },
+    {
+      "id": "channel-dash",
+      "era": "ww2",
+      "name": {
+        "en": "The Channel Dash",
+        "es": "La carrera del Canal"
+      },
+      "summary": {
+        "en": "Scharnhorst, Gneisenau and Prinz Eugen leave Brest on 11 February 1942 and reach the Strait of Dover before they are discovered.",
+        "es": "El Scharnhorst, el Gneisenau y el Prinz Eugen salen de Brest el 11 de febrero de 1942 y llegan al paso de Calais antes de ser descubiertos."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "bismarck",
+      "escort": "destroyer",
+      "foe": "swordfish",
+      "count": 3,
+      "start": "1942-02-11",
+      "end": "1942-02-13",
+      "path": [
+        [-5.0, 48.4],
+        [-4.92, 48.77],
+        [-3, 49.6],
+        [-1.62, 50.07],
+        [0, 50.15],
+        [1.33, 50.88],
+        [1.45, 50.98],
+        [3.43, 52.32],
+        [3.6, 52.4],
+        [5, 53.7],
+        [7.9, 53.95]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Channel_Dash"
+    },
+    {
+      "id": "doolittle-task-force",
+      "era": "ww2",
+      "name": {
+        "en": "Hornet sails towards Tokyo",
+        "es": "El Hornet navega hacia Tokio"
+      },
+      "summary": {
+        "en": "USS Hornet leaves San Francisco on 2 April 1942 with sixteen B-25 bombers on deck.",
+        "es": "El USS Hornet sale de San Francisco el 2 de abril de 1942 con dieciséis bombarderos B-25 en cubierta."
+      },
+      "faction": "allies",
+      "unit": "carrier",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "count": 1,
+      "start": "1942-04-02",
+      "end": "1942-04-18",
+      "path": [
+        [-122.9, 37.6],
+        [-160, 40],
+        [178, 38.5],
+        [153.7, 35.7]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Doolittle_Raid"
+    },
+    {
+      "id": "luftwaffe-arctic-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "Luftwaffe against the Arctic convoys",
+        "es": "Convoyes árticos: ataques aéreos"
+      },
+      "summary": {
+        "en": "From Banak, Ju 88 and He 111 bombers attack convoys PQ 17 and PQ 18 in the summer of 1942.",
+        "es": "Desde Banak, bombarderos Ju 88 y He 111 atacan los convoyes PQ 17 y PQ 18 en el verano de 1942."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju88",
+      "count": 3,
+      "start": "1942-06-01",
+      "end": "1942-09-21",
+      "path": [
+        [25.0, 70.07],
+        [25, 72.5],
+        [31, 75],
+        [35, 74],
+        [29, 71.5],
+        [25.0, 70.07]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Convoy_PQ_17"
+    },
+    {
+      "id": "alsib-air-route",
+      "era": "ww2",
+      "name": {
+        "en": "Alaska to Siberia air route",
+        "es": "Ruta aérea de Alaska a Siberia"
+      },
+      "summary": {
+        "en": "Aircraft built in the United States fly to Fairbanks, where Soviet crews take them across the Bering Strait to Krasnoyarsk.",
+        "es": "Aviones fabricados en Estados Unidos vuelan a Fairbanks, donde tripulaciones soviéticas los llevan por el estrecho de Bering a Krasnoyarsk."
+      },
+      "faction": "soviet",
+      "unit": "bomber",
+      "craft": "b25",
+      "count": 2,
+      "start": "1942-10-01",
+      "end": "1945-08-31",
+      "path": [
+        [-111.3, 47.5],
+        [-113.5, 53.55],
+        [-135.1, 60.7],
+        [-147.6, 64.8],
+        [-165.4, 64.5],
+        [177.6, 64.75],
+        [150.8, 62.8],
+        [129.7, 62.0],
+        [92.9, 56.0]
+      ],
+      "loop": true,
+      "oneWay": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Northwest_Staging_Route"
+    },
+    {
+      "id": "ug-convoys-oran",
+      "era": "ww2",
+      "name": {
+        "en": "UG convoys: America to North Africa",
+        "es": "Convoyes UG: de EE. UU. al norte de África"
+      },
+      "summary": {
+        "en": "Food, ammunition and vehicles for the American army sail from Hampton Roads to Gibraltar and Oran.",
+        "es": "Comida, munición y vehículos para el ejército de EE. UU. navegan de Hampton Roads a Gibraltar y Orán."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "foe": "uboatVii",
+      "count": 3,
+      "start": "1942-11-13",
+      "end": "1943-06-15",
+      "path": [
+        [-75.5, 36.9],
+        [-55, 33],
+        [-25, 33],
+        [-8, 35.8],
+        [-5.67, 35.92],
+        [-5.52, 35.97],
+        [-4, 36.1],
+        [-0.8, 36.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/UG_convoys"
+    },
+    {
+      "id": "ug-convoys-mediterranean",
+      "era": "ww2",
+      "name": {
+        "en": "UG convoys: America to the Mediterranean",
+        "es": "Convoyes UG: de EE. UU. al Mediterráneo"
+      },
+      "summary": {
+        "en": "With Tunisia taken, the slow UGS convoys cross the whole Mediterranean; 100 of them sail before the end of the war.",
+        "es": "Con Túnez en manos aliadas, los convoyes lentos UGS cruzan todo el Mediterráneo; salen 100 antes del final de la guerra."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "count": 4,
+      "start": "1943-06-16",
+      "end": "1945-05-08",
+      "path": [
+        [-75.5, 36.9],
+        [-55, 33],
+        [-25, 33],
+        [-8, 35.8],
+        [-5.67, 35.92],
+        [-5.52, 35.97],
+        [-4, 36.1],
+        [4, 37.6],
+        [11.2, 37.5],
+        [14.48, 35.47],
+        [15, 35.4],
+        [25, 33],
+        [32.3, 31.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/List_of_Allied_convoy_codes_during_World_War_II"
+    },
+    {
+      "id": "stalingrad-airlift",
+      "era": "ww2",
+      "name": {
+        "en": "Stalingrad: the failed airlift",
+        "es": "Stalingrado: el puente aéreo que falló"
+      },
+      "summary": {
+        "en": "Ju 52 transports try to feed the encircled 6th Army; they bring 105 tons a day of the 750 it needs.",
+        "es": "Los transportes Ju 52 intentan alimentar al 6.º Ejército cercado; llevan 105 toneladas diarias de las 750 que necesita."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ju52",
+      "foe": "yak9",
+      "count": 3,
+      "start": "1942-11-24",
+      "end": "1943-01-31",
+      "path": [
+        [41.8, 48.35],
+        [43.2, 48.6],
+        [44.1, 48.75]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+    },
+    {
+      "id": "kursk-sturmoviks",
+      "era": "ww2",
+      "name": {
+        "en": "Kursk: the Il-2 attack aircraft",
+        "es": "Kursk: los aviones de asalto Il-2"
+      },
+      "summary": {
+        "en": "Large numbers of Il-2 Shturmovik attack aircraft hit the German tanks over the Kursk salient.",
+        "es": "Gran número de aviones de asalto Il-2 Shturmovik golpea a los tanques alemanes en el saliente de Kursk."
+      },
+      "faction": "soviet",
+      "unit": "bomber",
+      "craft": "il2",
+      "escort": "la5",
+      "foe": "fw190",
+      "count": 4,
+      "start": "1943-07-05",
+      "end": "1943-08-23",
+      "path": [
+        [37.6, 51.6],
+        [36.6, 51.0],
+        [36.2, 50.7],
+        [36.9, 50.9],
+        [37.6, 51.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Kursk"
+    },
+    {
+      "id": "ploiesti-tidal-wave",
+      "era": "ww2",
+      "name": {
+        "en": "Tidal Wave: low-level raid on Ploiești",
+        "es": "Tidal Wave: ataque rasante a Ploiești"
+      },
+      "summary": {
+        "en": "B-24 bombers from Benghazi attack nine oil refineries in Romania at low level on 1 August 1943; 53 aircraft are lost.",
+        "es": "Bombarderos B-24 de Bengasi atacan a baja altura nueve refinerías de Rumanía el 1 de agosto de 1943; se pierden 53 aviones."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b24",
+      "foe": "bf109",
+      "count": 5,
+      "start": "1943-08-01",
+      "end": "1943-08-01",
+      "path": [
+        [20.1, 32.1],
+        [19.7, 39.5],
+        [23.5, 43.6],
+        [26.02, 44.95]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Tidal_Wave"
+    },
+    {
+      "id": "fifteenth-air-force",
+      "era": "ww2",
+      "name": {
+        "en": "Fifteenth Air Force from Foggia",
+        "es": "Decimoquinta Fuerza Aérea: Foggia"
+      },
+      "summary": {
+        "en": "B-24 bombers with P-38 escort fly from Italy over the Adriatic to factories and refineries in Austria and the Balkans.",
+        "es": "Bombarderos B-24 con escolta de P-38 vuelan desde Italia sobre el Adriático a fábricas y refinerías de Austria y los Balcanes."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b24",
+      "escort": "p38",
+      "foe": "bf109",
+      "count": 3,
+      "start": "1943-12-13",
+      "end": "1945-04-25",
+      "path": [
+        [15.55, 41.46],
+        [15.3, 44],
+        [16.2, 48.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Fifteenth_Air_Force"
+    },
+    {
+      "id": "battle-north-cape",
+      "era": "ww2",
+      "name": {
+        "en": "Battle of the North Cape",
+        "es": "Batalla del Cabo Norte"
+      },
+      "summary": {
+        "en": "Scharnhorst leaves Altafjord to attack an Arctic convoy and is sunk by HMS Duke of York on 26 December 1943.",
+        "es": "El Scharnhorst sale de Altafjord para atacar un convoy ártico y el HMS Duke of York lo hunde el 26 de diciembre de 1943."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "bismarck",
+      "escort": "destroyer",
+      "foe": "battleship",
+      "count": 1,
+      "start": "1943-12-25",
+      "end": "1943-12-26",
+      "path": [
+        [22.3, 70.75],
+        [23, 72.3],
+        [28.7, 72.3]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape"
+    },
+    {
+      "id": "axis-evacuation-crimea",
+      "era": "ww2",
+      "name": {
+        "en": "Axis evacuation of Crimea",
+        "es": "Evacuación del Eje de Crimea"
+      },
+      "summary": {
+        "en": "German and Romanian ships carry troops from Sevastopol to Constanța under attack from Soviet bombers.",
+        "es": "Barcos alemanes y rumanos llevan tropas de Sebastopol a Constanza bajo el ataque de bombarderos soviéticos."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "destroyer",
+      "foe": "pe2",
+      "count": 3,
+      "start": "1944-04-08",
+      "end": "1944-05-12",
+      "path": [
+        [33.3, 44.5],
+        [31.5, 44.1],
+        [28.95, 44.1]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Crimean_offensive"
+    },
+    {
+      "id": "bagration-air-offensive",
+      "era": "ww2",
+      "name": {
+        "en": "Bagration: Soviet air armies",
+        "es": "Bagration: los ejércitos aéreos soviéticos"
+      },
+      "summary": {
+        "en": "The Red Army opens the offensive in Belarus with 7,799 aircraft against 602 operational German ones.",
+        "es": "El Ejército Rojo abre la ofensiva de Bielorrusia con 7799 aviones frente a 602 alemanes en condiciones de volar."
+      },
+      "faction": "soviet",
+      "unit": "bomber",
+      "craft": "il2",
+      "escort": "yak9",
+      "count": 4,
+      "start": "1944-06-22",
+      "end": "1944-08-19",
+      "path": [
+        [31.6, 54.6],
+        [29, 54.1],
+        [27.5, 53.9],
+        [29.5, 53.6],
+        [31.6, 54.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Bagration"
+    },
+    {
+      "id": "operation-hannibal",
+      "era": "ww2",
+      "name": {
+        "en": "Operation Hannibal: Baltic evacuation",
+        "es": "Operación Hannibal: evacuación del Báltico"
+      },
+      "summary": {
+        "en": "Between 800,000 and 900,000 German civilians and 350,000 soldiers cross the Baltic by ship; Soviet submarines sink the Wilhelm Gustloff.",
+        "es": "Entre 800 000 y 900 000 civiles alemanes y 350 000 soldados cruzan el Báltico en barco; submarinos soviéticos hunden el Wilhelm Gustloff."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "destroyer",
+      "foe": "sClass",
+      "count": 4,
+      "start": "1945-01-23",
+      "end": "1945-05-08",
+      "path": [
+        [18.9, 54.65],
+        [18.12, 55.07],
+        [16.5, 55.1],
+        [14.98, 54.73],
+        [13.9, 54.95],
+        [12.98, 54.82],
+        [12.2, 54.45],
+        [11.38, 54.32],
+        [10.83, 54.62],
+        [10.4, 54.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Hannibal"
+    },
+    {
+      "id": "berlin-air-armies",
+      "era": "ww2",
+      "name": {
+        "en": "Berlin: 7,500 Soviet aircraft",
+        "es": "Berlín: 7500 aviones soviéticos"
+      },
+      "summary": {
+        "en": "Three Soviet fronts bring 7,500 aircraft to the last battle in Europe.",
+        "es": "Tres frentes soviéticos reúnen 7500 aviones para la última batalla de Europa."
+      },
+      "faction": "soviet",
+      "unit": "bomber",
+      "craft": "il2",
+      "escort": "yak9",
+      "foe": "fw190",
+      "count": 5,
+      "start": "1945-04-16",
+      "end": "1945-05-02",
+      "path": [
+        [15.2, 52.75],
+        [14.2, 52.5],
+        [13.4, 52.52],
+        [14.2, 52.8],
+        [15.2, 52.75]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
     }
   ]
 }

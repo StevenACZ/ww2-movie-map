@@ -73,8 +73,19 @@ with no material groups, for one instanced draw per type. Target budgets are
 
 ## Aviation and atomic scenes
 
-`aviation.ts` supplies Bf 109, Fw 190, Spitfire IX, P-51D and B-29 models in
-`map` and `scene` detail, plus a Spitfire I map model. The globe rotates these
-from arsenal +Z forward to its +X convention and preserves their baked paint.
-The scene IDs are `bf109`, `fw190`, `spitfire-mk9`, `p51d` and `b29`.
+`aviation.ts` supplies the Bf 109, Fw 190, Spitfire IX, P-51D and B-29 of the
+scenes. The scene IDs are `bf109`, `fw190`, `spitfire-mk9`, `p51d` and `b29`.
 `atomic-models.ts` supplies the exterior-only `little-boy` and `fat-man` models.
+
+## Map crafts
+
+The globe loads `map.ts` in its own chunk and never the scene models above.
+`map-air.ts`, `map-sea.ts` and `map-land.ts` hold one light model per id of
+`shared/crafts.ts` (about 150 to 600 triangles), built with `map-kit.ts`:
+`+x` is forward, length 1, paint baked per vertex, and the propeller disc is the
+only translucent part. No model carries an emblem of the Nazi regime; German
+aircraft wear the plain cross.
+
+To add one: write its builder, add its id to `shared/crafts.ts`, and use it in
+`craft`, `escort` or `foe` of `data/operations`. `check:data` rejects an id that
+does not fit the unit.

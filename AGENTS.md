@@ -31,6 +31,7 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 ## Structure
 
 - `app/globe/`: own three.js globe engine (countries, historical borders, front lines, units, overlay, palette). No map tiles, no map API keys.
+- Units of the globe: `units.ts` picks formations by view and budget, `rails.ts` holds the routes, `encounters.ts` the fights, `cast.ts` the craft of each date and side, `craft-layer.ts` and `effects.ts` the drawing. `land-mask.ts` keeps ships off land. Models live in `arsenal/map*.ts`, loaded apart from the scenes.
 - `app/pages/`: `/` (globe with 1914–1945 timeline, sections below it), `/events`, `/events/[id]`, `/curiosities`, `/films`, `/films/[id]`, `/era/{ww1,interwar,ww2}`, `/places`, `/places/[id]`, `/timeline`, `/about`, `/privacy`.
 - `app/components/{map,home,scene,short,title,collection,place,timeline,about}/`: page areas; shared `Icon.vue`, `TitlePoster.vue`, `TitleTile.vue`, `AppHeader`, `AppFooter`, `AppLogo`.
 - `app/composables/`: `usePageSeo`, `useIndexData`, `useMapIndex` (home: full index after the first paint), `useScenes`, `useShorts`, `useSheet`, `useSwipePanel`, `useSound`, `useLenis`.
@@ -54,7 +55,7 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 
 - `data/titles/*.json`: 342 films and series (WW1, interwar, WW2), bilingual text, journeys with stops.
 - `data/events.json`: historical events. `data/places.json`: place descriptions.
-- `data/operations/{europe,world}.json`: animated units and front-line snapshots.
+- `data/operations/{europe,world}.json`: animated units and front-line snapshots. `craft`, `escort`, and `foe` take ids of `shared/crafts.ts`; without them the globe picks by date, side, and area. `foe` only where that attacker really fought there. Sea routes must not cross land (`check:data`).
 - `data/geo/countries.json` and `public/geo/borders-{1914,1920,1930,1938,1945}.json`: country metadata and historical borders.
 - `data/tmdb.json` and `public/data/watch/{id}.json`: written only by `scripts/tmdb/sync.ts`; never edit by hand. Empty until a TMDB key exists; `bun run watch` reads the second one.
 - `data/watch.json`: where to watch each title, by country; written only by `bun run watch` (`scripts/watch/sync.ts`) from `data/watch-sources.json`, the only part edited by hand. The script always exits 0 and keeps the previous data of a source that fails.

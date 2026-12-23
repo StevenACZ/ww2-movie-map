@@ -20,7 +20,8 @@
 
 - **342 films and series** about the First World War, the years between the wars and the Second World War.
 - **A 3D globe of its own:** historical borders for 1914, 1920, 1930, 1938 and 1945, with no map provider or API keys.
-- **A timeline from 1914 to 1945:** move the date and countries change sides while front lines, tanks, ships and planes move.
+- **A timeline from 1914 to 1945:** move the date and countries change sides while the front lines move.
+- **A map that is alive:** the aircraft, ships and submarines of each year cross both hemispheres and fight where it happened, from the Sopwith Camel to the Spitfire, the Zero and the B-29.
 - **Key events in 3D, with sound:** Pearl Harbor, D-Day, Hiroshima and others play on the globe, and each one has its own page with the facts minute by minute.
 - **Director mode in every 3D event:** a timeline, four speeds, a free camera, full screen, and links to an exact second.
 - **Curiosities:** short videos about the machines and strange stories of both wars, linked to their events, places and films.

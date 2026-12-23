@@ -30,6 +30,7 @@ import {
 } from "./overlay";
 import { retry, type GlobeStatus } from "./boot";
 import type { PaletteMode } from "./palette";
+import { LandMask } from "./land-mask";
 import { UnitLayer } from "./units";
 
 export interface GlobeLayers {
@@ -151,6 +152,8 @@ export class GlobeEngine {
   private ocean: Mesh<SphereGeometry, ShaderMaterial>;
   private atmosphere: Mesh<SphereGeometry, ShaderMaterial>;
   private units: UnitLayer;
+  private readonly landMask = new LandMask();
+  private masking: Generator<void> | null = null;
   private fronts: FrontLayer;
   private journey = new JourneyLayer();
   private pulses = new PulseLayer();
@@ -280,7 +283,10 @@ export class GlobeEngine {
     this.scene.add(new AmbientLight(0xd8d2c0, 1.1));
     this.scene.add(this.light);
 
-    this.units = new UnitLayer(world.operations, { mobile });
+    this.units = new UnitLayer(world.operations, this.landMask, {
+      mobile,
+      onReady: () => (this.dirty = true),
+    });
     this.fronts = new FrontLayer(world.frontlines);
     this.scene.add(
       this.lands,
@@ -380,6 +386,8 @@ export class GlobeEngine {
         if (this.disposed || this.lastSet !== key) return;
         const previous = this.activeLayer;
         this.activeLayer = layer;
+        if (!this.landMask.ready && !this.masking)
+          this.masking = this.landMask.paint(layer.outlines);
         layer.apply((id) => this.statusAt(id, this.t), this.mode, false);
         const now = performance.now();
         this.fading = this.fading.filter(
@@ -800,8 +808,6 @@ export class GlobeEngine {
     }
 
     const zoom = Math.max(0.2, Math.min(1.25, (distance - 1) / 1.75));
-    if (this.layers.units)
-      this.units.update(this.t, time, zoom, still, this.camera.position);
     if (this.layers.fronts) this.fronts.update(this.t, time);
     if (this.layers.events) this.pulses.update(this.t, time, zoom, still);
     if (this.journey.update(time, still)) this.dirty = true;
@@ -822,6 +828,20 @@ export class GlobeEngine {
       this.adaptQuality(dt * 1000);
     this.lastRender = now;
     this.dirty = false;
+    if (this.masking && !this.interacting && !this.flight)
+      if (this.masking.next().done) this.masking = null;
+    if (this.layers.units)
+      this.units.update(
+        this.t,
+        time,
+        {
+          camera: this.camera.position,
+          height: this.height,
+          aspect: this.camera.aspect,
+          fov: this.camera.fov,
+        },
+        still
+      );
 
     const lightDir = this.lightDir
       .copy(this.camera.position)
