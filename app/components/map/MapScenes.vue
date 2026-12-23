@@ -28,7 +28,7 @@
         >
           <SceneArt
             :scene="scene"
-            :live="hovered === scene.id || featured === scene.id"
+            :live="hovered === scene.id || (inView && featured === scene.id)"
             sizes="(min-width: 900px) 232px, 46vw"
           />
           <span class="shot__play" aria-hidden="true"
@@ -85,13 +85,23 @@ function syncEdges() {
   box.style.setProperty("--fade-bottom", fade(below));
 }
 
+const inView = ref(false);
+let sight: IntersectionObserver | undefined;
+
 onMounted(() => {
   if (!list.value) return;
+  sight = new IntersectionObserver((entries) => {
+    inView.value = entries.at(-1)!.isIntersecting;
+  });
+  sight.observe(list.value);
   resize = new ResizeObserver(syncEdges);
   resize.observe(list.value);
 });
 
-onBeforeUnmount(() => resize?.disconnect());
+onBeforeUnmount(() => {
+  resize?.disconnect();
+  sight?.disconnect();
+});
 </script>
 
 <style lang="scss" scoped>

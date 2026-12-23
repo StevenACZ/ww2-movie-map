@@ -522,7 +522,11 @@ export class UnitLayer {
   constructor(
     operations: WorldData["operations"],
     mask: LandMask,
-    options: { mobile?: boolean; onReady?: () => void } = {}
+    options: {
+      mobile?: boolean;
+      warm: (group: Group) => Promise<void>;
+      onReady?: () => void;
+    }
   ) {
     this.budget = options.mobile ? 38 : 68;
     this.fights = options.mobile ? 1 : 3;
@@ -592,11 +596,13 @@ export class UnitLayer {
       if (!(track.op.id in CLASH)) track.clash = this.meeting(track);
     this.pair();
     this.group.add(this.fx.group);
-    void import("./arsenal/map").then((arsenal) => {
-      if (this.disposed) return;
-      this.craft = new CraftLayer(arsenal);
-      this.stage = new Stage(this.craft, this.fx, mask);
-      this.group.add(this.craft.group);
+    void import("./arsenal/map").then(async (arsenal) => {
+      const craft = new CraftLayer(arsenal);
+      await options.warm(craft.group);
+      if (this.disposed) return craft.dispose();
+      this.craft = craft;
+      this.stage = new Stage(craft, this.fx, mask);
+      this.group.add(craft.group);
       options.onReady?.();
     });
   }

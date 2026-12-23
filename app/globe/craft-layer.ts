@@ -190,6 +190,7 @@ export class CraftLayer {
     this.flat.frustumCulled = false;
     this.flat.renderOrder = 4.5;
     this.group.add(this.flat);
+    this.slot("infantry");
   }
 
   private slot(model: MapModel): Slot {

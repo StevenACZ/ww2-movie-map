@@ -353,12 +353,7 @@
 
 <script setup lang="ts">
 import type { Era } from "~~/types/data";
-import type {
-  EventCard,
-  TitleCard,
-  TitleDetail,
-  WorldData,
-} from "~~/types/view";
+import type { MapEvent, MapTitle, TitleDetail, WorldData } from "~~/types/view";
 import type { HomePayload } from "~~/types/scenes";
 import type { GlobeStatus } from "~/globe/boot";
 import type { GlobeContext, GlobeHover, GlobeLayers } from "~/globe/engine";
@@ -432,8 +427,8 @@ usePageSeo(() => ({
   description: t("site.description", { count: config.public.titleCount }),
 }));
 
-const titles = computed<TitleCard[]>(() => index.value?.titles ?? []);
-const events = computed<EventCard[]>(() => index.value?.events ?? []);
+const titles = computed<MapTitle[]>(() => index.value?.titles ?? []);
+const events = computed<MapEvent[]>(() => index.value?.events ?? []);
 const titleById = computed(
   () => new Map(titles.value.map((title) => [title.id, title]))
 );
@@ -600,7 +595,7 @@ function onSetPieceTime(value: number) {
   time.value = value;
 }
 
-function primaryStop(title: TitleCard) {
+function primaryStop(title: MapTitle) {
   return title.stops.find((stop) => stop.primary) ?? title.stops[0];
 }
 
@@ -799,7 +794,7 @@ const journey = computed(() => {
 const dispatch = computed(() => {
   if (!dateFilter.value && !playing.value) return null;
   const now = time.value;
-  let best: EventCard | null = null;
+  let best: MapEvent | null = null;
   for (const event of events.value) {
     const at = toMonths(event.date);
     if (

@@ -18,7 +18,7 @@ import {
 import { LineMaterial } from "three/examples/jsm/lines/LineMaterial.js";
 import { LineSegments2 } from "three/examples/jsm/lines/LineSegments2.js";
 import { LineSegmentsGeometry } from "three/examples/jsm/lines/LineSegmentsGeometry.js";
-import { feature, mesh as topoMesh } from "topojson-client";
+import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
 import { densify, toVec3, unwrapRing, type LonLat } from "./geo";
 import { belligerent, camp, swatch, type PaletteMode } from "./palette";
@@ -146,6 +146,46 @@ function segmentsObject(
   line.visible = positions.length > 0;
   line.renderOrder = 2;
   return line;
+}
+
+type Country = BordersTopology["objects"]["countries"]["geometries"][number];
+
+/** A line of the map with the first and last country that share it. */
+interface Border {
+  line: LonLat[];
+  a: Country;
+  b: Country;
+}
+
+/** Same lines as `mesh` of topojson, without joining them end to end. */
+function bordersOf(topology: BordersTopology): Border[] {
+  const { transform, arcs, objects } = topology;
+  const [kx, ky] = transform?.scale ?? [1, 1];
+  const [x0, y0] = transform?.translate ?? [0, 0];
+  const used = new Map<number, [Country, Country]>();
+  const visit = (value: unknown, country: Country) => {
+    if (Array.isArray(value)) {
+      for (const inner of value) visit(inner, country);
+      return;
+    }
+    const arc = value as number;
+    const index = arc < 0 ? ~arc : arc;
+    const pair = used.get(index);
+    if (pair) pair[1] = country;
+    else used.set(index, [country, country]);
+  };
+  for (const country of objects.countries.geometries)
+    if ("arcs" in country) visit(country.arcs, country);
+  return [...used].map(([index, [a, b]]) => {
+    let x = 0;
+    let y = 0;
+    const line = arcs[index]!.map((point): LonLat => {
+      x = transform ? x + point[0]! : point[0]!;
+      y = transform ? y + point[1]! : point[1]!;
+      return [x * kx + x0, y * ky + y0];
+    });
+    return { line, a, b };
+  });
 }
 
 interface Shape {
@@ -302,10 +342,11 @@ export class CountryLayer {
   private readonly byId = new Map<string, number>();
   private readonly shapes: Shape[] = [];
   private readonly fill: Mesh;
+  private readonly borders: Border[];
 
   constructor(
     readonly key: string,
-    private readonly topology: BordersTopology
+    topology: BordersTopology
   ) {
     const fill = buildFill(topology, this.ids, this.shapes);
     this.ids.forEach((id, i) => this.byId.set(id, i));
@@ -331,20 +372,24 @@ export class CountryLayer {
     this.fill.renderOrder = 1;
     this.group.add(this.fill);
 
-    const object = topology.objects.countries;
-    const inner = topoMesh(topology, object, (a, b) => a !== b)
-      .coordinates as LonLat[][];
-    const coast = topoMesh(topology, object, (a, b) => a === b)
-      .coordinates as LonLat[][];
+    this.borders = bordersOf(topology);
+    const inner = this.borders.filter(({ a, b }) => a !== b);
+    const coast = this.borders.filter(({ a, b }) => a === b);
     this.group.add(
       segmentsObject(
-        segmentsFrom(inner, LINE_RADIUS),
+        segmentsFrom(
+          inner.map(({ line }) => line),
+          LINE_RADIUS
+        ),
         lineMaterial("#0a0b08", 1, 0.6)
       )
     );
     this.group.add(
       segmentsObject(
-        segmentsFrom(coast, LINE_RADIUS),
+        segmentsFrom(
+          coast.map(({ line }) => line),
+          LINE_RADIUS
+        ),
         lineMaterial("#d9cfae", 1, 0.28)
       )
     );
@@ -417,18 +462,18 @@ export class CountryLayer {
   }
 
   private warBorders(statuses: string[]): LonLat[][] {
-    const statusOf = (country: { properties?: unknown }) =>
+    const statusOf = ({ properties }: Country) =>
       statuses[
-        this.byId.get(
-          (country.properties as CountryProps | undefined)?.id ?? ""
-        ) ?? -1
+        this.byId.get((properties as CountryProps | undefined)?.id ?? "") ?? -1
       ] ?? "neutral";
-    return topoMesh(this.topology, this.topology.objects.countries, (a, b) => {
-      if (a === b) return false;
-      const sa = statusOf(a);
-      const sb = statusOf(b);
-      return camp(sa) !== camp(sb) && (belligerent(sa) || belligerent(sb));
-    }).coordinates as LonLat[][];
+    return this.borders
+      .filter(({ a, b }) => {
+        if (a === b) return false;
+        const sa = statusOf(a);
+        const sb = statusOf(b);
+        return camp(sa) !== camp(sb) && (belligerent(sa) || belligerent(sb));
+      })
+      .map(({ line }) => line);
   }
 
   pick(lon: number, lat: number): string | undefined {

@@ -144,12 +144,12 @@
 </template>
 
 <script setup lang="ts">
-import type { TitleCard } from "~~/types/view";
+import type { MapTitle } from "~~/types/view";
 
 const KINDS = ["all", "film", "series"] as const;
 
 const props = defineProps<{
-  titles: TitleCard[];
+  titles: MapTitle[];
   query: string;
   kind: "all" | "film" | "series";
   goldOnly: boolean;
@@ -204,7 +204,7 @@ watch(sentinel, (element) => {
 
 onBeforeUnmount(() => observer?.disconnect());
 
-function placeOf(title: TitleCard) {
+function placeOf(title: MapTitle) {
   const stop = title.stops.find((s) => s.primary) ?? title.stops[0];
   if (!stop) return "";
   const extra = new Set(title.stops.map((s) => s.place)).size - 1;

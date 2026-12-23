@@ -191,13 +191,13 @@
 </template>
 
 <script setup lang="ts">
-import type { StopCard, TitleCard, TitleDetail } from "~~/types/view";
+import type { StopCard, MapTitle, TitleDetail } from "~~/types/view";
 import { formatDate } from "~~/shared/utils/time";
 import { TMDB_IMAGE } from "~/utils/seo";
 import type { SetPieceId } from "~/globe/setpieces/catalog";
 
 const props = defineProps<{
-  card: TitleCard;
+  card: MapTitle;
   detail: TitleDetail | null;
   activeStop: number | null;
   touring: boolean;

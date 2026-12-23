@@ -1,14 +1,15 @@
 <template>
   <article class="short">
-    <div class="short__media">
+    <div ref="media" class="short__media">
       <img
-        :src="short.cover"
+        :src="near ? short.cover : undefined"
         alt=""
         width="405"
         height="720"
         :loading="eager ? 'eager' : 'lazy'"
         decoding="async"
       />
+      <HeldImage v-if="held" :src="short.cover" />
       <span class="short__play" aria-hidden="true"><Icon name="play" /></span>
     </div>
     <div class="short__body">
@@ -47,6 +48,8 @@ withDefaults(
 );
 
 const { t, locale } = useI18n();
+const media = ref<HTMLElement>();
+const { near, held } = useNearImage(media);
 </script>
 
 <style lang="scss" scoped>

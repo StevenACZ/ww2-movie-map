@@ -57,6 +57,7 @@ export interface GlobeOptions {
   zoom?: boolean;
   onSelect: (id: string) => void;
   onCluster: (ids: string[], x: number, y: number) => void;
+  clusterName: (count: number) => string;
   onHover: (hover: GlobeHover | null) => void;
   onSetPiece?: (id: string) => void;
   onError?: (error: unknown) => void;
@@ -86,6 +87,7 @@ const CINEMATIC_MIN_DISTANCE = 1.012;
 const MAX_DISTANCE = 4.6;
 const WHEEL_TICK = 4.000244140625;
 const AMBIENT_FRAME_MS = 33;
+const WARM_MS = 4000;
 
 const oceanVertex = /* glsl */ `
 varying vec3 vPos;
@@ -166,6 +168,8 @@ export class GlobeEngine {
   };
   private countryLayers = new Map<string, Promise<CountryLayer>>();
   private activeLayer: CountryLayer | null = null;
+  private readonly settled = new WeakSet<object>();
+  private readonly warmed: Promise<void>;
   private readonly lands = new Group();
   private fading: {
     layer: CountryLayer;
@@ -220,6 +224,7 @@ export class GlobeEngine {
       alpha: true,
       powerPreference: "high-performance",
     });
+    this.renderer.debug.checkShaderErrors = import.meta.dev;
     this.dpr = Math.min(window.devicePixelRatio, 1.5);
     this.renderer.setPixelRatio(this.dpr);
     this.renderer.outputColorSpace = SRGBColorSpace;
@@ -285,6 +290,7 @@ export class GlobeEngine {
 
     this.units = new UnitLayer(world.operations, this.landMask, {
       mobile,
+      warm: (group) => this.warm(group),
       onReady: () => (this.dirty = true),
     });
     this.fronts = new FrontLayer(world.frontlines);
@@ -302,6 +308,7 @@ export class GlobeEngine {
     this.overlay = new Overlay(container, {
       select: (id) => options.onSelect(id),
       cluster: (ids, x, y) => options.onCluster(ids, x, y),
+      clusterName: options.clusterName,
       setpiece: (id) => options.onSetPiece?.(id),
     });
 
@@ -323,6 +330,7 @@ export class GlobeEngine {
         capture: true,
       });
 
+    this.warmed = this.warm(this.scene);
     this.loop();
   }
 
@@ -356,6 +364,40 @@ export class GlobeEngine {
     return key;
   }
 
+  /**
+   * Compiles away from the main thread, so no frame waits for the driver. The
+   * fence covers the browsers that cannot tell when a program is ready, and
+   * reading each program once here keeps those blocking queries out of a frame.
+   */
+  private async warm(object: Object3D) {
+    if (this.renderer.extensions.has("KHR_parallel_shader_compile"))
+      await this.renderer
+        .compileAsync(object, this.camera, this.scene)
+        .catch(() => {});
+    else this.renderer.compile(object, this.camera, this.scene);
+    if (this.disposed) return;
+    const gl = this.renderer.getContext() as WebGL2RenderingContext;
+    const fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+    if (!fence) return;
+    gl.flush();
+    const limit = performance.now() + WARM_MS;
+    while (
+      !this.disposed &&
+      performance.now() < limit &&
+      gl.getSyncParameter(fence, gl.SYNC_STATUS) === gl.UNSIGNALED
+    )
+      await new Promise((resolve) => setTimeout(resolve, 16));
+    gl.deleteSync(fence);
+    for (const program of this.renderer.info.programs ?? []) {
+      if (this.disposed) return;
+      if (this.settled.has(program)) continue;
+      this.settled.add(program);
+      program.getUniforms();
+      program.getAttributes();
+      await new Promise((resolve) => setTimeout(resolve));
+    }
+  }
+
   private loadLayer(key: string): Promise<CountryLayer> {
     let pending = this.countryLayers.get(key);
     if (!pending) {
@@ -363,9 +405,10 @@ export class GlobeEngine {
         const response = await fetch(`/geo/borders-${key}.json`);
         if (!response.ok) throw new Error(`borders ${key}: ${response.status}`);
         return (await response.json()) as BordersTopology;
-      }).then((topology) => {
+      }).then(async (topology) => {
         const layer = new CountryLayer(key, topology);
         layer.setOpacity(0);
+        await Promise.all([this.warmed, this.warm(layer.group)]);
         this.lands.add(layer.group);
         return layer;
       });
@@ -824,6 +867,7 @@ export class GlobeEngine {
     if (!moving && !(ambient && now - this.lastRender >= AMBIENT_FRAME_MS))
       return;
     const view = this.presentation;
+    if (!this.activeLayer && !view) return;
     if (moving && !view && now - this.lastRender < 40)
       this.adaptQuality(dt * 1000);
     this.lastRender = now;

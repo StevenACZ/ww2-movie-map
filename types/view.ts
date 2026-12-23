@@ -209,6 +209,18 @@ export interface IndexPayload {
   events: EventCard[];
 }
 
+export type MapTitle = Omit<TitleCard, "theaters" | "tags">;
+export type MapEvent = Pick<
+  EventCard,
+  "id" | "date" | "category" | "title" | "coordinates" | "major"
+>;
+
+/** The part of the index the map needs. */
+export interface MapPayload {
+  titles: MapTitle[];
+  events: MapEvent[];
+}
+
 /** Compact globe dataset, fetched lazily by the map. */
 export interface WorldData {
   operations: {

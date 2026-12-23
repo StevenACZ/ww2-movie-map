@@ -1,5 +1,5 @@
 <template>
-  <div class="more">
+  <div ref="root" class="more">
     <section class="more__block container" aria-labelledby="more-scenes">
       <header class="more__head">
         <h2 id="more-scenes" class="more__title">{{ t("scenes.h1") }}</h2>
@@ -14,7 +14,7 @@
       </header>
       <ul ref="rail" class="more__scenes" data-lenis-prevent-horizontal>
         <li v-for="scene in playableFirst" :key="scene.id">
-          <SceneCard :scene="scene" />
+          <SceneCard :scene="scene" sizes="(min-width: 475px) 380px, 80vw" />
         </li>
       </ul>
     </section>
@@ -60,6 +60,8 @@ const { scenes, playableFirst } = useScenes();
 const { shorts } = useShorts();
 const { placeCount } = useRuntimeConfig().public;
 const rail = ref<HTMLElement>();
+const root = ref<HTMLElement>();
+provideNearImages(root);
 const latest = computed(() => shorts.value.slice(0, 8));
 </script>
 
