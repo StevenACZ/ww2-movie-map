@@ -6,7 +6,10 @@ import borders from "../../public/geo/borders-1938.json";
 
 type Pt = [number, number];
 
-const OUT = join(import.meta.dir, "../../public/img/globe/coast-1938.svg");
+const OUT = join(
+  import.meta.dir,
+  "../../public/img/globe/coast-1938-20261223.svg"
+);
 const TOLERANCE = 0.08;
 const MIN_SIDE = 0.18;
 
@@ -74,6 +77,6 @@ const lines = mesh(topology, countries as never, (a, b) => a !== b)
   .coordinates.map((line) => path(simplify(line as Pt[]), false))
   .join("");
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180-90 360 180" width="3600" height="1800"><path d="${land}" fill="#2e3426" stroke="#8b8a6c" stroke-width=".06" stroke-linejoin="round"/><path d="${lines}" fill="none" stroke="#8b8a6c" stroke-opacity=".5" stroke-width=".04"/></svg>\n`;
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -90 360 180" width="3600" height="1800"><path d="${land}" fill="#2e3426" stroke="#8b8a6c" stroke-width=".06" stroke-linejoin="round"/><path d="${lines}" fill="none" stroke="#8b8a6c" stroke-opacity=".5" stroke-width=".04"/></svg>\n`;
 await Bun.write(OUT, svg);
 console.log(`${OUT} ${(svg.length / 1024).toFixed(1)} KB`);

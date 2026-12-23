@@ -9,7 +9,7 @@
   >
     <g :transform="`scale(${squeeze} 1) translate(${-x} ${-y})`">
       <image
-        :href="near ? '/img/globe/coast-1938.svg' : undefined"
+        :href="near ? '/img/globe/coast-1938-20261223.svg' : undefined"
         x="-180"
         y="-90"
         width="360"
