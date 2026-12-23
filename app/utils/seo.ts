@@ -82,6 +82,7 @@ export function siteGraph(
         "@id": `${home}#app`,
         name: SITE_NAME,
         url: home,
+        image: OG_IMAGE,
         applicationCategory: "EducationalApplication",
         operatingSystem: "Any",
         browserRequirements: "Requires WebGL for the 3D globe",

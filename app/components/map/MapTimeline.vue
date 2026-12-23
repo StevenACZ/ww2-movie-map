@@ -245,6 +245,7 @@ onMounted(() => {
 const majorEvents = computed(() => props.events.filter((event) => event.major));
 
 const MARK_GAP = 2.2;
+const MARK_END = 99;
 
 const marks = computed(() => {
   const groups: { left: number; scenes: Scene[] }[] = [];
@@ -256,6 +257,11 @@ const marks = computed(() => {
     const left = Math.max(real, last ? last.left + MARK_GAP : 0);
     if (last && left - real > MARK_GAP) last.scenes.push(scene);
     else groups.push({ left, scenes: [scene] });
+  }
+  let end = MARK_END;
+  for (const group of [...groups].reverse()) {
+    group.left = Math.min(group.left, end);
+    end = group.left - MARK_GAP;
   }
   return groups;
 });
