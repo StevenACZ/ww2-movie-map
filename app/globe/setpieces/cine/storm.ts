@@ -3,7 +3,7 @@ import {
   BufferAttribute,
   BufferGeometry,
   Color,
-  ConeGeometry,
+  CylinderGeometry,
   GLSL3,
   InstancedBufferAttribute,
   InstancedBufferGeometry,
@@ -358,57 +358,53 @@ void main() {
 
 export class Beam {
   readonly mesh: Mesh<BufferGeometry, ShaderMaterial>;
-  private readonly uniforms = {
-    uPower: { value: 1 },
-    uT: { value: 0 },
-    uWetAir: { value: 0 },
-  };
+  private readonly uniforms = { uPower: { value: 1 } };
 
   constructor(stage: CineStage, from: Vector3, to: Vector3, wide: number) {
     const length = from.distanceTo(to) * 1.03;
-    const geometry = new ConeGeometry(1, 1, 40, 1, true)
+    const geometry = new CylinderGeometry(0.22, 1, 1, 48, 1, true)
       .translate(0, -0.5, 0)
       .rotateX(-Math.PI / 2);
     this.mesh = new Mesh(
       geometry,
       new ShaderMaterial({
         glslVersion: GLSL3,
-        uniforms: this.uniforms,
+        uniforms: { ...stage.lens, ...this.uniforms },
         vertexShader: /* glsl */ `
 out float vAlong;
-out vec3 vAt;
+out float vDeep;
 out vec3 vNormalView;
 out vec3 vView;
 void main() {
   vAlong = position.z;
-  vAt = (modelMatrix * vec4(position, 1.0)).xyz;
   vec4 p = modelViewMatrix * vec4(position, 1.0);
+  vDeep = -p.z;
   vNormalView = normalize(normalMatrix * normal);
   vView = normalize(-p.xyz);
   gl_Position = projectionMatrix * p;
 }`,
         fragmentShader: /* glsl */ `
 in float vAlong;
-in vec3 vAt;
+in float vDeep;
 in vec3 vNormalView;
 in vec3 vView;
 out vec4 outColor;
 uniform float uPower;
-uniform float uT;
-uniform float uWetAir;
-float hash(vec2 p) { return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5453); }
+uniform sampler2D tDepth;
+uniform vec2 uView;
+uniform vec2 uClip;
 void main() {
-  float edge = pow(abs(dot(normalize(vNormalView), normalize(vView))), 2.2);
-  float along = 0.16 / (0.16 + vAlong) * smoothstep(1.0, 0.93, vAlong);
-  vec2 cell = vec2((vAt.x - vAt.z) * 2600.0 + vAt.y * 700.0, vAt.y * 190.0 + uT * 1.7);
-  cell.y += hash(vec2(floor(cell.x), 3.0)) * 7.0;
-  float drop = step(0.72, hash(floor(cell))) * smoothstep(0.5, 0.1, abs(fract(cell.x) - 0.5));
-  along *= 1.0 + uWetAir * (drop * 2.4 - 0.35);
+  float z = texture(tDepth, gl_FragCoord.xy / uView).r;
+  float scene = uClip.x * uClip.y / (uClip.y - z * (uClip.y - uClip.x));
+  float edge = pow(abs(dot(normalize(vNormalView), normalize(vView))), 3.4);
+  float along = 0.5 / (0.5 + vAlong) * smoothstep(0.0, 0.05, vAlong) * smoothstep(1.0, 0.95, vAlong);
+  along *= smoothstep(0.0, 0.0006, scene - vDeep);
   outColor = vec4(vec3(0.82, 0.92, 1.0) * edge * along * uPower, 1.0);
 }`,
         transparent: true,
         blending: AdditiveBlending,
         depthWrite: false,
+        depthTest: false,
         side: 2,
       })
     );
@@ -417,13 +413,11 @@ void main() {
     this.mesh.scale.set(wide * 1.6, wide * 1.6, length);
     this.mesh.frustumCulled = false;
     this.mesh.visible = false;
-    stage.scene.add(this.mesh);
+    stage.after.add(this.mesh);
   }
 
-  update(t: number, power: number, wet: number) {
+  update(power: number) {
     this.mesh.visible = power > 0.002;
     this.uniforms.uPower.value = power;
-    this.uniforms.uT.value = t;
-    this.uniforms.uWetAir.value = wet;
   }
 }

@@ -296,7 +296,7 @@ usePageSeo(() => {
       ...(event ? { sameAs: event.wikipedia } : {}),
     },
     temporalCoverage: event?.endDate
-      ? `${item.date}/${event.endDate}`
+      ? `${event.date}/${event.endDate}`
       : item.date,
     spatialCoverage: {
       "@type": "Place",

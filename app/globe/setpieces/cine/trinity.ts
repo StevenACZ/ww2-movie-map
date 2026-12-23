@@ -937,12 +937,7 @@ const scene: CineDef = {
         stage.shadow(x, z, reach);
       }
 
-      for (const beam of beams)
-        beam.update(
-          t,
-          index === 3 ? 0.17 : index === 5 ? 0.05 : 0,
-          index === 3 ? 1 : 0
-        );
+      for (const beam of beams) beam.update(index === 3 ? 0.036 : 0);
       stars.update(index === 5 ? 1.2 : index === 4 ? 0.8 : 0);
       glow.intensity =
         index === 2

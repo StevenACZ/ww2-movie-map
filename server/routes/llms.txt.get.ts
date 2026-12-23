@@ -23,12 +23,14 @@ export default defineEventHandler((event) => {
   const dubbed = shorts.filter(({ dubs }) => dubs?.includes("en")).length;
   const films = titles.filter(({ kind }) => kind === "film").length;
   const inEra = (era: string) => titles.filter((t) => t.era === era).length;
-  const when = (scene: (typeof scenes)[number]) =>
-    formatRange(
-      scene.date,
-      history.get(scene.event ?? "")?.endDate,
+  const when = (scene: (typeof scenes)[number]) => {
+    const past = history.get(scene.event ?? "");
+    return formatRange(
+      past?.endDate ? past.date : scene.date,
+      past?.endDate,
       "en"
     ).replace(/ ?– ?/, " to ");
+  };
 
   setHeader(event, "content-type", "text/plain; charset=utf-8");
   return `# WW2 Film Map
