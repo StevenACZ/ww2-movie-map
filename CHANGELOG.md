@@ -22,6 +22,8 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Fixed the last mark of the map timeline touching the edge of the panel on wide screens.
+- Added the site image to the structured data of the home page.
 - Fixed the small maps of places and filming locations, which were empty in Firefox.
 - Fixed the cards of the 3D events strip on the map: the border is whole at rest, on hover, on the active card, and on keyboard focus, the list fades at both ends only while there is more to see, and posters no longer show behind the strip.
 
