@@ -18,17 +18,19 @@
       "es": "¿Qué batallas de la Segunda Guerra Mundial se pueden ver en 3D?"
     },
     "a": {
-      "en": "WW2 Film Map has 3D scenes of the Dunkirk evacuation, the attack on Pearl Harbor, the battles of Midway and Stalingrad, the bombing of Berlin, D-Day, the Trinity test, and the atomic bombings of Hiroshima and Nagasaki. Another shows the First World War: the mines of Messines. Each one plays with sound. More than 150 other events, without a scene, are on the timeline from 1914 to 1945.",
-      "es": "WW2 Film Map tiene escenas 3D de la evacuación de Dunkerque, el ataque a Pearl Harbor, las batallas de Midway y Stalingrado, el bombardeo de Berlín, el Día D, la prueba Trinity y las bombas atómicas de Hiroshima y Nagasaki. Otra es de la Primera Guerra Mundial: las minas de Messines. Todas tienen sonido. Más de 150 eventos sin escena están en la línea de tiempo de 1914 a 1945."
+      "en": "WW2 Film Map has 3D scenes of Dunkirk, the Battle of Britain, Pearl Harbor, Midway, Stalingrad, the bombing of Berlin, D-Day, the bridge at Remagen, the Trinity test, and the atomic bombings of Hiroshima and Nagasaki. Another shows the First World War: the mines of Messines. Each one plays with sound. More than 150 other events, without a scene, are on the timeline from 1914 to 1945.",
+      "es": "WW2 Film Map tiene escenas 3D de Dunkerque, la batalla de Inglaterra, Pearl Harbor, Midway, Stalingrado, el bombardeo de Berlín, el Día D, el puente de Remagen, la prueba Trinity y las bombas atómicas de Hiroshima y Nagasaki. Otra es de la Primera Guerra Mundial: las minas de Messines. Todas tienen sonido. Más de 150 eventos sin escena están en la línea de tiempo de 1914 a 1945."
     },
     "links": [
       "/events/messines/",
       "/events/dunkirk/",
+      "/events/battle-of-britain/",
       "/events/pearl-harbor/",
       "/events/midway/",
       "/events/stalingrad/",
       "/events/bombing-of-berlin/",
       "/events/d-day/",
+      "/events/remagen/",
       "/events/trinity/",
       "/events/hiroshima/",
       "/events/nagasaki/",
@@ -42,10 +44,22 @@
       "es": "¿Es gratis? ¿Hay que descargar una app o registrarse?"
     },
     "a": {
-      "en": "WW2 Film Map is free, and there is nothing to download and no account to create. It is a website: open it, choose a scene and press play. It is available in English and Spanish, and its source code is public on GitHub. The films themselves are not hosted here; each film page shows the trailer when there is one and where to watch it.",
-      "es": "WW2 Film Map es gratis, no hay que descargar nada ni crear una cuenta. Es una página web: la abres, eliges una escena y la reproduces. Está en español y en inglés, y su código fuente es público en GitHub. Las películas no se alojan aquí; la ficha de cada una muestra el tráiler, si lo hay, y dónde verla."
+      "en": "WW2 Film Map is free, and there is nothing to download and no account to create. It is a website: open it, choose a scene and press play. It is available in English and Spanish, and its source code is public on GitHub. The films themselves are not hosted here; each film page tells you where to watch it.",
+      "es": "WW2 Film Map es gratis, no hay que descargar nada ni crear una cuenta. Es una página web: la abres, eliges una escena y la reproduces. Está en español y en inglés, y su código fuente es público en GitHub. Las películas no se alojan aquí; la ficha de cada una te dice dónde verla."
     },
     "links": ["/", "/about/"]
+  },
+  {
+    "id": "where-to-watch-films",
+    "q": {
+      "en": "Where can I watch these films in my country?",
+      "es": "¿Dónde puedo ver estas películas en mi país?"
+    },
+    "a": {
+      "en": "On WW2 Film Map, the page of each film starts with where to watch it in your country: free, with a subscription, to rent or to buy, with the local price and the date it was checked. It covers the United States, Spain, Mexico, Peru, Argentina, Colombia and Chile. When a film is not confirmed in your country, the page says so and takes you to search for it on streaming or on disc. The Films page filters by platform.",
+      "es": "En WW2 Film Map, la ficha de cada película empieza por dónde verla en tu país: gratis, con suscripción, en alquiler o en compra, con el precio local y la fecha en que se consultó. Cubre Perú, México, España, Argentina, Colombia, Chile y Estados Unidos. Si una película no está confirmada en tu país, la ficha lo dice y te lleva a buscarla en streaming o en disco. La página Películas filtra por plataforma."
+    },
+    "links": ["/films/", "/era/ww2/"]
   },
   {
     "id": "phone",
@@ -78,8 +92,8 @@
       "es": "¿De dónde sale la información?"
     },
     "a": {
-      "en": "The history on WW2 Film Map was researched in Wikipedia and Wikidata, and some events also link to museums and archives such as the Imperial War Museums and the Australian War Memorial. Film data, trailers and streaming availability come from TMDB and JustWatch. Historical borders come from the historical-basemaps project. Event photos show their author and license.",
-      "es": "La historia de WW2 Film Map se investigó en Wikipedia y Wikidata, y algunos eventos enlazan también museos y archivos, como los Imperial War Museums y el Australian War Memorial. Los datos de las películas, los tráileres y las plataformas vienen de TMDB y JustWatch. Las fronteras históricas son del proyecto historical-basemaps. Las fotos de los eventos llevan su autor y su licencia."
+      "en": "The history on WW2 Film Map was researched in Wikipedia and Wikidata, and some events also link to museums and archives such as the Imperial War Museums and the Australian War Memorial. Film posters come from Wikipedia. Prices come from Apple TV, and the other places to watch were checked on the official page of each title. Historical borders come from the historical-basemaps project. Event photos show their author and license.",
+      "es": "La historia de WW2 Film Map se investigó en Wikipedia y Wikidata, y algunos eventos enlazan también museos y archivos, como los Imperial War Museums y el Australian War Memorial. Los pósters de las películas vienen de Wikipedia. Los precios vienen de Apple TV, y las demás opciones para verlas se comprobaron en la página oficial de cada título. Las fronteras históricas son del proyecto historical-basemaps. Las fotos de los eventos llevan su autor y su licencia."
     },
     "links": ["/about/"]
   },
@@ -90,16 +104,17 @@
       "es": "¿Qué película ver sobre cada evento de la Segunda Guerra Mundial?"
     },
     "a": {
-      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017), Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019), Stalingrad (1993), The Longest Day (1962) or Saving Private Ryan (1998) for D-Day, Oppenheimer (2023) for the Trinity test, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series, each with its real story.",
-      "es": "WW2 Film Map reúne las películas ambientadas en cada evento. Para empezar: Dunkerque (2017), Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019), Stalingrado (1993), El día más largo (1962) o Rescatando al soldado Ryan (1998) para el Día D, Oppenheimer (2023) para la prueba Trinity y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series, cada una con su historia real."
+      "en": "WW2 Film Map lists the films set at each event. To start: Dunkirk (2017), Battle of Britain (1969), Tora! Tora! Tora! (1970) for Pearl Harbor, Midway (2019), Stalingrad (1993), Saving Private Ryan (1998) for D-Day, The Bridge at Remagen (1969), Oppenheimer (2023) for the Trinity test, and In This Corner of the World (2016) for Hiroshima. There are 342 films and series, each with its real story.",
+      "es": "WW2 Film Map reúne las películas de cada evento. Para empezar: Dunkerque (2017), La batalla de Inglaterra (1969), Tora! Tora! Tora! (1970) para Pearl Harbor, Midway (2019), Stalingrado (1993), Rescatando al soldado Ryan (1998) para el Día D, El puente de Remagen (1969), Oppenheimer (2023) para la prueba Trinity y En este rincón del mundo (2016) para Hiroshima. Hay 342 películas y series, cada una con su historia real."
     },
     "links": [
       "/films/dunkirk-2017/",
+      "/films/battle-of-britain-1969/",
       "/films/tora-tora-tora-1970/",
       "/films/midway-2019/",
       "/films/stalingrad-1993/",
-      "/films/the-longest-day-1962/",
       "/films/saving-private-ryan-1998/",
+      "/films/the-bridge-at-remagen-1969/",
       "/films/oppenheimer-2023/",
       "/films/in-this-corner-of-the-world-2016/",
       "/films/"
@@ -134,6 +149,34 @@
       "es": "WW2 Film Map cuenta el Día D hora por hora en una escena 3D: a las 00:16 aterrizan planeadores británicos junto al puente Pegasus, a la 01:30 saltan paracaidistas estadounidenses tras Utah, a las 05:50 empieza el bombardeo naval, a las 06:30 desembarcan en Omaha y Utah, y a las 07:25 en Gold y Sword. Al anochecer había unos 156 000 soldados aliados en tierra."
     },
     "links": ["/events/d-day/", "/places/normandy/"]
+  },
+  {
+    "id": "battle-of-britain-day",
+    "q": {
+      "en": "What happened on 15 September 1940 in the Battle of Britain?",
+      "es": "¿Qué pasó el 15 de septiembre de 1940 en la batalla de Inglaterra?"
+    },
+    "a": {
+      "en": "WW2 Film Map shows that day in a 3D scene. On 15 September 1940 the RAF met two large German attacks on London. Squadrons took off from 11:05 and fought the first over the city around noon; the second, much larger, came after 14:00. The RAF claimed 185 aircraft, but the real figure was about 60. Two days later Hitler postponed the invasion.",
+      "es": "WW2 Film Map muestra ese día en una escena 3D. El 15 de septiembre de 1940 la RAF enfrentó dos grandes ataques alemanes contra Londres. Los escuadrones despegaron desde las 11:05 y combatieron el primero sobre la ciudad hacia el mediodía; el segundo, mucho mayor, llegó después de las 14:00. La RAF anunció 185 derribos, pero fueron unos 60. Dos días después, Hitler aplazó la invasión."
+    },
+    "links": [
+      "/events/battle-of-britain/",
+      "/films/battle-of-britain-1969/",
+      "/places/london/"
+    ]
+  },
+  {
+    "id": "remagen-true-story",
+    "q": {
+      "en": "Is The Bridge at Remagen a true story?",
+      "es": "¿El puente de Remagen es una historia real?"
+    },
+    "a": {
+      "en": "In its main facts, yes: WW2 Film Map links the film to the real capture of the Ludendorff Bridge on 7 March 1945. The 1969 film is based on a history book by Ken Hechler, but it changes the names: its Lieutenant Hartman stands for Karl Timmermann, the first officer to cross. The real bridge withstood the German explosion and collapsed ten days later.",
+      "es": "En lo principal, sí: WW2 Film Map enlaza la película con la captura real del puente Ludendorff, el 7 de marzo de 1945. La película de 1969 se basa en un libro de historia de Ken Hechler, pero cambia los nombres: su teniente Hartman representa a Karl Timmermann, el primer oficial en cruzar. El puente real resistió la explosión alemana y se derrumbó diez días después."
+    },
+    "links": ["/events/remagen/", "/films/the-bridge-at-remagen-1969/"]
   },
   {
     "id": "classroom",

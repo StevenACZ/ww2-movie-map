@@ -69,6 +69,11 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: bun scripts/tmdb/sync.ts
 
+      - name: Refresh where-to-watch data
+        continue-on-error: true
+        timeout-minutes: 5
+        run: bun run watch
+
       - name: Format check
         run: |
           if node -e "const s=require('./package.json').scripts||{}; process.exit(s['format:check'] ? 0 : 1)"; then

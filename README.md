@@ -42,8 +42,8 @@ Then open `http://localhost:3000`. It is a static site made with Nuxt 4, Vue 3, 
 
 ## Data and credits
 
-- **[TMDB](https://www.themoviedb.org/):** ratings and metadata. This product uses the TMDB API but is not endorsed or certified by TMDB.
-- **[JustWatch](https://www.justwatch.com/):** where to watch each title, supplied through TMDB.
+- **[Apple TV](https://tv.apple.com/):** rental and purchase prices, read from the store of each country.
+- **YouTube, Netflix, HBO Max, Wikimedia Commons and The Criterion Collection:** the other places to watch, checked on the official page of each title.
 - **[historical-basemaps](https://github.com/aourednik/historical-basemaps):** historical borders, under GPL-3.0. See [its license](public/geo/LICENSE-historical-basemaps.txt).
 - **Wikipedia and Wikidata:** historical context and identifiers, under CC BY-SA.
 - **Posters:** they come from the Wikipedia article of each title and are shown at small size to identify it.

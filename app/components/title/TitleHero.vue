@@ -102,6 +102,13 @@
           </li>
         </ul>
 
+        <TitleWatchAnswer
+          class="hero__watch"
+          :watch="film.watch"
+          :query="film.altTitle ?? film.title"
+          anchor
+        />
+
         <ul
           v-if="film.genres?.length"
           class="hero__genres"
@@ -125,7 +132,7 @@
           <button
             v-if="film.trailer"
             type="button"
-            class="btn btn--gold"
+            class="btn"
             @click="playTrailer"
           >
             <Icon name="play" />{{ t("title.trailer") }}
@@ -136,9 +143,6 @@
           >
             <Icon name="globe" />{{ t("title.backToMap") }}
           </NuxtLinkLocale>
-          <a href="#watch" class="btn btn--ghost"
-            ><Icon name="tv" />{{ t("title.watch") }}</a
-          >
         </div>
       </div>
     </div>
@@ -289,7 +293,7 @@ function playTrailer() {
   @include up($bp-md) {
     grid-template-columns: 300px minmax(0, 1fr);
     column-gap: clamp(32px, 4vw, 64px);
-    align-items: end;
+    align-items: start;
   }
 }
 
@@ -323,6 +327,14 @@ function playTrailer() {
     color: var(--muted);
     transition: color 0.2s $ease-out;
 
+    @media (pointer: coarse), (max-width: 899px) {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      margin: -12px -6px;
+      padding-inline: 6px;
+    }
+
     &:hover {
       color: var(--gold-2);
     }
@@ -348,7 +360,7 @@ function playTrailer() {
   @include up($bp-md) {
     width: 300px;
     rotate: -1.2deg;
-    margin-top: clamp(40px, 8vw, 120px);
+    margin-top: 10px;
   }
 
   @include motion {

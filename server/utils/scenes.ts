@@ -52,6 +52,7 @@ export function sceneDetail(
     ...(photo ? { photo } : {}),
     sources: SOURCES.get(scene.event ?? "") ?? [],
     films,
+    guide: scene.event ? eventGuide(scene.event, locale) : [],
     places,
     updated: (lastmod as Record<string, string>)[`/events/${id}`] ?? "",
   };

@@ -16,10 +16,8 @@
     },
     "credits": {
       "eyebrow": "Dossier",
-      "tmdb": "Films, series and trailers",
-      "justwatch": "Streaming availability",
       "borders": "Historical borders",
-      "wiki": "History, places, events and posters",
+      "wiki": "History, places, filming locations and posters",
       "fonts": "Typefaces",
       "three": "3D globe engine",
       "sounds": "Sound effects",
@@ -27,7 +25,13 @@
       "flags": "Historical flags",
       "flagsNote": "Flags as flown on each date, from Wikimedia Commons; authors and licenses in /flags/CREDITS.md.",
       "music": "Scene music",
-      "musicNote": "“Heartbreaking”, “Dark Times”, “Crypto”, “Industrial Cinematic” and “At Launch” by Kevin MacLeod (incompetech.com). Excerpts trimmed, faded and level-adjusted; “Crypto” and “Industrial Cinematic” also filtered. Details in /audio/CREDITS.md."
+      "musicNote": "“Heartbreaking”, “Dark Times”, “Crypto”, “Industrial Cinematic” and “At Launch” by Kevin MacLeod (incompetech.com). Excerpts trimmed, faded and level-adjusted; “Crypto” and “Industrial Cinematic” also filtered. Details in /audio/CREDITS.md.",
+      "wikiNote": "Posters belong to their studios and come from the Wikipedia article of each title.",
+      "apple": "Rental and purchase prices",
+      "appleNote": "Read from the Apple TV store of each country. They can change.",
+      "platforms": "Free and subscription titles",
+      "platformsNote": "Checked on the official page of each title. Logos belong to their owners.",
+      "discs": "Disc editions"
     },
     "authorEyebrow": "Author",
     "error": {

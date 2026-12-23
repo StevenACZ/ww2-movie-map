@@ -10,7 +10,9 @@ export type SetPieceId =
   | "nagasaki"
   | "stalingrad"
   | "trinity"
-  | "bombing-of-berlin";
+  | "bombing-of-berlin"
+  | "battle-of-britain"
+  | "remagen";
 
 export interface SetPieceMeta {
   id: SetPieceId;
@@ -51,6 +53,19 @@ export const SET_PIECES: SetPieceMeta[] = [
     stills: [1.8, 12.5, 22.5, 41, 49.1, 58.2, 71],
     vignette:
       '<path d="M4 46c6 2 10 2 16 0s10-2 16 0 10 2 16 0 6-2 8-1" /><path d="M14 40h14l-3 4H17z" fill="currentColor" fill-opacity=".35"/><path d="M36 38h16l-3 5H39z" fill="currentColor" fill-opacity=".35"/><path d="M21 40v-8l5 6M44 38v-7" /><path d="M50 10c-4 2-5 6-3 10s0 8-4 10M56 8c-3 3-3 7-1 10" stroke-width="2.4" opacity=".7"/>',
+  },
+  {
+    id: "battle-of-britain",
+    event: "battle-of-britain",
+    date: "1940-09-15",
+    at: [0.0325, 51.3308],
+    clock: "11:05",
+    era: "ww2",
+    duration: 67,
+    beats: [0, 6, 12, 18, 23, 26, 33, 39.5, 45.5, 51, 58, 62.2],
+    stills: [4.5, 8.6, 16, 22.7, 25.2, 30.4, 37.4, 44, 48, 56.4, 59.6, 65],
+    vignette:
+      '<path d="M4 46h56" /><path d="M4 46v-9l9-2 5 3 8-1 6 4 9 1 5 4z" fill="currentColor" fill-opacity=".18"/><g transform="rotate(-28 36 23)"><path d="M36 6c1.6 0 2.2 3 2.2 7l-.8 19h-2.8l-.8-19c0-4 .6-7 2.2-7z" fill="currentColor" fill-opacity=".35"/><path d="M34 15c-9 0-17 1.8-17 4s8 4 17 4.6M38 15c9 0 17 1.8 17 4s-8 4-17 4.6" fill="currentColor" fill-opacity=".35"/><path d="M35 29c-4 0-6 1-6 2s3 1.5 6 1.5M37 29c4 0 6 1 6 2s-3 1.5-6 1.5" /></g><path d="M7 26c5-9 13-9 13-3s-9 5-7-2S22 9 27 6" stroke-opacity=".45"/>',
   },
   {
     id: "pearl-harbor",
@@ -116,6 +131,19 @@ export const SET_PIECES: SetPieceMeta[] = [
     stills: [2.5, 17.5, 23, 28.95, 34.5, 42.2, 55.5, 62, 71],
     vignette:
       '<path d="M4 34c10 3 22 3 30 0s18-3 26 0" /><path d="M4 46h56" /><path d="M10 44l2-4h10v4zM28 44l2-4h10v4zM46 44l2-4h10v4z" fill="currentColor" fill-opacity=".35"/><circle cx="18" cy="12" r="4" /><path d="M14 12l4 8 4-8M44 8l3 6 3-6" />',
+  },
+  {
+    id: "remagen",
+    event: "battle-of-remagen",
+    date: "1945-03-07",
+    at: [7.2442, 50.5793],
+    clock: "16:00",
+    era: "ww2",
+    duration: 62,
+    beats: [0, 4, 7.4, 12.6, 16.5, 23.8, 34.6, 37.8, 42.8, 47.2, 58],
+    stills: [2.5, 5.2, 7.95, 14.4, 18.1, 26, 35.6, 39.3, 45.2, 51.9, 60],
+    vignette:
+      '<path d="M2 40h60M14 40C22 18 42 18 50 40M14 40c8-14 28-14 36 0M20 40v-9M26 40V26M32 40V24M38 40V26M44 40v-9" /><path d="M4 40V24h6v16zM54 40V24h6v16z" fill="currentColor" fill-opacity=".35"/><path d="M12 40h5v8h-5zM47 40h5v8h-5z" fill="currentColor" fill-opacity=".3"/><path d="M2 50c5-3 9 3 15 0s9 3 15 0 9 3 15 0 9 3 15 0" />',
   },
   {
     id: "trinity",

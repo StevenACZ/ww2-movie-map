@@ -2,12 +2,10 @@
   <section class="browser" :aria-labelledby="headingId">
     <div class="browser__head container">
       <h2 :id="headingId" class="browser__heading">{{ t("films.all") }}</h2>
-      <p class="browser__count mono" aria-live="polite">
-        {{
-          t("filmsPage.results", { n: results.length, total: titles.length })
-        }}
-      </p>
+      <p class="browser__count mono" aria-live="polite">{{ summary }}</p>
     </div>
+
+    <CollectionPlatforms v-model="platforms" :titles="titles" />
 
     <div class="bar" role="search">
       <div class="bar__inner container">
@@ -50,6 +48,18 @@
         </div>
 
         <div class="bar__row bar__row--chips">
+          <div v-if="picked.length" class="bar__picked">
+            <button
+              v-for="platform in picked"
+              :key="platform.id"
+              type="button"
+              class="chip"
+              aria-pressed="true"
+              @click="toggle(platforms, platform.id)"
+            >
+              {{ platformName(platform) }}<Icon name="x" />
+            </button>
+          </div>
           <div class="bar__chips">
             <div
               v-if="!lockedEra"
@@ -189,6 +199,7 @@
           <TitleTile
             v-else
             :title="item.title"
+            :platforms="marksOf(item.title.id)"
             :level="showDividers ? 4 : 3"
             sizes="(min-width: 1200px) 230px, (min-width: 900px) 22vw, (min-width: 640px) 30vw, 45vw"
           />
@@ -266,10 +277,16 @@ const kind = ref<KindOption>("all");
 const theaters = ref<Theater[]>([]);
 const tags = ref<Tag[]>([]);
 const goldOnly = ref(false);
+const platforms = ref<string[]>([]);
 const sort = ref<SortOption>("story");
 const panelOpen = ref<boolean | null>(null);
 const live = ref(false);
 let syncTimer: ReturnType<typeof setTimeout> | undefined;
+const { platforms: allPlatforms, platformsOf, marksOf } = useWatchIndex();
+const { platformName, platformPhrase } = useOfferText();
+const picked = computed(() =>
+  allPlatforms.value.filter(({ id }) => platforms.value.includes(id))
+);
 const panelExpanded = computed(() => panelOpen.value ?? false);
 
 const theaterOptions = computed(() =>
@@ -319,6 +336,8 @@ const results = computed(() => {
         theaters.value.some((option) => title.theaters.includes(option))) &&
       (!tags.value.length ||
         tags.value.some((option) => title.tags.includes(option))) &&
+      (!platforms.value.length ||
+        platformsOf(title.id).some((id) => platforms.value.includes(id))) &&
       (!needle || haystacks.value.get(title.id)!.includes(needle))
   );
   const sorted = [...filtered];
@@ -336,6 +355,16 @@ const results = computed(() => {
     sorted.sort((a, b) => a.title.localeCompare(b.title, locale.value));
   }
   return sorted;
+});
+
+const summary = computed(() => {
+  const n = results.value.length;
+  if (!picked.value.length)
+    return t("filmsPage.results", { n, total: props.titles.length });
+  const where = new Intl.ListFormat(locale.value, {
+    type: "disjunction",
+  }).format(picked.value.map(platformPhrase));
+  return `${t("films.count", { n })} ${where}`;
 });
 
 const showDividers = computed(
@@ -380,6 +409,7 @@ function clearFilters() {
   theaters.value = [];
   tags.value = [];
   goldOnly.value = false;
+  platforms.value = [];
 }
 
 function pick<T extends string>(
@@ -409,6 +439,10 @@ function readFilters(params: typeof route.query) {
   theaters.value = pickList(params.theater, THEATERS);
   tags.value = pickList(params.tag, TAGS);
   goldOnly.value = params.gold === "1";
+  platforms.value = pickList(
+    params.watch,
+    allPlatforms.value.map(({ id }) => id)
+  );
   sort.value =
     pick(params.sort, ["year", "rating", "title"] as const) ?? "story";
   if (tags.value.length) panelOpen.value = true;
@@ -427,7 +461,7 @@ onMounted(() => {
   readFilters(route.query);
 
   watch(
-    [query, era, kind, theaters, tags, goldOnly, sort],
+    [query, era, kind, theaters, tags, goldOnly, platforms, sort],
     () => {
       clearTimeout(syncTimer);
       syncTimer = setTimeout(syncUrl, 250);
@@ -450,6 +484,7 @@ function syncUrl() {
   if (theaters.value.length) next.theater = theaters.value.join(",");
   if (tags.value.length) next.tag = tags.value.join(",");
   if (goldOnly.value) next.gold = "1";
+  if (platforms.value.length) next.watch = platforms.value.join(",");
   if (sort.value !== "story") next.sort = sort.value;
   written = JSON.stringify(next);
   void router.replace({ query: next });
@@ -476,7 +511,7 @@ function syncUrl() {
 .browser__count {
   font-size: 0.8rem;
   color: var(--muted);
-  white-space: nowrap;
+  text-align: right;
 }
 
 .bar {
@@ -670,7 +705,24 @@ function syncUrl() {
 }
 
 .bar__row--chips {
+  flex-wrap: wrap;
   gap: 8px;
+
+  @include up($bp-md) {
+    flex-wrap: nowrap;
+  }
+}
+
+.bar__picked {
+  flex: 0 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  @include up($bp-md) {
+    flex: none;
+    flex-wrap: nowrap;
+  }
 }
 
 .bar__chips {
@@ -686,6 +738,11 @@ function syncUrl() {
 
   &::-webkit-scrollbar {
     display: none;
+  }
+
+  .chip,
+  .chip svg {
+    flex: none;
   }
 }
 

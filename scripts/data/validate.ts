@@ -14,6 +14,13 @@ import type {
   Title,
   TitlesFile,
 } from "../../types/data";
+import type {
+  FilmingFile,
+  GuidesFile,
+  WatchFile,
+  WatchOffer,
+  WatchSources,
+} from "../../types/watch";
 
 const ROOT = join(import.meta.dir, "../..");
 const ERA = ["ww1", "interwar", "ww2"];
@@ -517,6 +524,212 @@ function checkPlaces(path: string) {
   console.log(`${path}: ${Object.keys(data.places).length} places`);
 }
 
+const OFFER_TYPES = ["free", "ads", "sub", "rent", "buy"];
+const WATCH_HOSTS = [
+  "www.youtube.com",
+  "commons.wikimedia.org",
+  "www.netflix.com",
+  "www.hbomax.com",
+  "tv.apple.com",
+  "itunes.apple.com",
+  "www.justwatch.com",
+  "www.themoviedb.org",
+  "www.criterion.com",
+  "archive.org",
+];
+
+function titleIds(): Set<string> {
+  return new Set(
+    jsonFiles("data/titles").flatMap(
+      (file) => readJson<TitlesFile>(file)?.titles.map((t) => t.id) ?? []
+    )
+  );
+}
+
+function checkHost(where: string, value: unknown, hosts: string[]) {
+  const filled = String(value).replace(/\{(cc|CC|q)\}/g, "pe");
+  if (!URL.canParse(filled)) return err(where, `invalid URL ${value}`);
+  const { protocol, hostname } = new URL(filled);
+  if (protocol !== "https:") err(where, "URL must be https");
+  if (!hosts.includes(hostname)) err(where, `host ${hostname} not allowed`);
+}
+
+function checkUiText(where: string, value: Localized | undefined) {
+  checkLocalized(where, value, 4, 160);
+  for (const text of [value?.en, value?.es])
+    if (UI_BANNED.test(text ?? "")) err(where, `banned character in "${text}"`);
+}
+
+function checkOffer(w: string, o: WatchOffer, file: WatchFile) {
+  if (!OFFER_TYPES.includes(o.type)) err(w, `unknown type ${o.type}`);
+  if (!file.providers[o.provider]) err(w, `unknown provider ${o.provider}`);
+  if (!file.sources[o.via]) err(w, `unknown source ${o.via}`);
+  if (Number.isNaN(Date.parse(o.checkedAt))) err(w, "invalid checkedAt");
+  if (Date.parse(o.checkedAt) > Date.now() + 86_400_000)
+    err(w, "checkedAt is in the future");
+  if (o.in !== "*" && (!Array.isArray(o.in) || !o.in.length))
+    err(w, 'in must be "*" or a list of countries');
+  if (Array.isArray(o.in))
+    for (const cc of o.in)
+      if (!file.countries[cc]) err(w, `unknown country ${cc}`);
+  for (const link of new Set([o.url, ...(o.parts ?? [])]))
+    checkHost(w, link, WATCH_HOSTS);
+  if (o.parts && o.parts[0] !== o.url) err(w, "url must be the first part");
+  if (o.channel && !file.channels[o.channel])
+    err(w, `unknown channel ${o.channel}`);
+  if (o.via === "youtube" && !o.channel) err(w, "missing channel");
+  if (o.note) checkUiText(`${w}.note`, o.note);
+  if (["rent", "buy"].includes(o.type) && o.via === "apple")
+    for (const cc of o.in)
+      if (!(o.price?.[cc]! > 0) || !/^[A-Z]{3}$/.test(o.currency?.[cc] ?? ""))
+        err(w, `missing price in ${cc}`);
+}
+
+function checkWatch(path: string) {
+  const data = readJson<WatchFile>(path);
+  if (!data) return;
+  const ids = titleIds();
+  for (const [cc, country] of Object.entries(data.countries)) {
+    const w = `${path} countries.${cc}`;
+    checkUiText(`${w}.name`, country.name);
+    if (![country.search, country.physical].every((u) => u.includes("{q}")))
+      err(w, "templates need {q}");
+  }
+  for (const [id, title] of Object.entries(data.titles)) {
+    if (!ids.has(id)) err(`${path} ${id}`, "unknown title");
+    const seen = new Set<string>();
+    title.offers.forEach((o, i) => {
+      const w = `${path} ${id}.offers[${i}]`;
+      checkOffer(w, o, data);
+      for (const cc of o.in) {
+        const key = [o.provider, o.type, cc, o.audio, o.subs, o.channel].join();
+        if (seen.has(key)) err(w, `repeats ${o.provider} ${o.type} in ${cc}`);
+        seen.add(key);
+      }
+    });
+    title.disc?.forEach((d) => checkHost(`${path} ${id}`, d.url, WATCH_HOSTS));
+  }
+  for (const [via, source] of Object.entries(data.sources))
+    if (via !== "tmdb" && !source.ok)
+      warn(path, `${via} failed on the last sync, showing older data`);
+  console.log(`${path}: ${Object.keys(data.titles).length} titles`);
+}
+
+function checkWatchSources(path: string) {
+  const data = readJson<WatchSources>(path);
+  if (!data) return;
+  const ids = titleIds();
+  const seen = new Map<string, string>();
+  const once = (w: string, id: string, key: string) => {
+    if (seen.has(key) && seen.get(key) !== id)
+      err(w, `${key} already belongs to ${seen.get(key)}`);
+    seen.set(key, id);
+  };
+  for (const [id, entry] of Object.entries(data.titles)) {
+    const w = `${path} ${id}`;
+    if (!ids.has(id)) err(w, "unknown title");
+    entry.apple?.forEach((track) => {
+      if (!/^\d{6,12}$/.test(track)) err(w, `invalid Apple id ${track}`);
+      once(w, id, track);
+    });
+    entry.youtube?.forEach((video) => {
+      if (!data.channels[video.channel])
+        err(w, `unknown channel ${video.channel}`);
+      video.ids.forEach((key) => {
+        if (!/^[\w-]{11}$/.test(key)) err(w, `invalid YouTube id ${key}`);
+        once(w, id, key);
+      });
+    });
+    entry.editorial?.forEach((o) => {
+      if (!URL.canParse(o.evidence)) err(w, "editorial offer needs evidence");
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(o.checkedAt))
+        err(w, "checkedAt must be YYYY-MM-DD");
+      if (Date.now() - Date.parse(o.checkedAt) > 150 * 86_400_000)
+        warn(w, `${o.provider} was checked on ${o.checkedAt}, check it again`);
+    });
+  }
+  console.log(`${path}: ${Object.keys(data.titles).length} titles`);
+}
+
+function checkFilming(path: string) {
+  const data = readJson<FilmingFile>(path);
+  if (!data) return;
+  const stops = new Map(
+    jsonFiles("data/titles")
+      .flatMap((file) => readJson<TitlesFile>(file)?.titles ?? [])
+      .map((t) => [t.id, new Set(t.journey.map((s) => s.place))])
+  );
+  for (const [id, entry] of Object.entries(data.titles)) {
+    const places = stops.get(id);
+    if (!places) {
+      err(`${path} ${id}`, "unknown title");
+      continue;
+    }
+    if (!entry.animated && !entry.spots.length)
+      err(`${path} ${id}`, "no filming spots");
+    const names = new Set<string>();
+    entry.spots.forEach((spot, i) => {
+      const w = `${path} ${id}.spots[${i}]`;
+      for (const text of [spot.name?.en, spot.name?.es])
+        if (!text?.trim() || UI_BANNED.test(text))
+          err(w, `invalid name "${text}"`);
+      if (spot.scene) checkUiText(`${w}.scene`, spot.scene);
+      if (names.has(spot.name?.en)) err(w, `repeats ${spot.name.en}`);
+      names.add(spot.name?.en);
+      checkCoords(`${w}.coordinates`, spot.coordinates);
+      if (!/^[A-Z]{2}$/.test(spot.country ?? ""))
+        err(w, "country must be ISO alpha-2");
+      if (!spot.sources?.length) err(w, "needs a source");
+      spot.sources?.forEach((url) => {
+        if (!/^https?:\/\//.test(url) || !URL.canParse(url))
+          err(w, `invalid source ${url}`);
+      });
+      if (spot.exact && (new Set(spot.sources).size < 2 || spot.wide))
+        err(w, "an exact spot needs two sources and cannot be wide");
+      if (spot.atStory && !places.has(spot.atStory))
+        err(w, `${spot.atStory} is not a stop of this title`);
+    });
+  }
+  console.log(`${path}: ${Object.keys(data.titles).length} titles`);
+}
+
+const GUIDE_ROLES = [
+  "start",
+  "faithful",
+  "awarded",
+  "other-side",
+  "documentary",
+];
+
+function checkGuides(path: string) {
+  const data = readJson<GuidesFile>(path);
+  if (!data) return;
+  const ids = titleIds();
+  const events = new Set(
+    readJson<EventsFile>(join(ROOT, "data/events.json"))?.events.map(
+      (e) => e.id
+    )
+  );
+  const check = (w: string, picks: GuidesFile["events"][string]) => {
+    const seen = new Set<string>();
+    if (!picks.length) err(w, "empty guide");
+    picks.forEach((pick, i) => {
+      if (!ids.has(pick.title)) err(w, `unknown title ${pick.title}`);
+      if (seen.has(pick.title)) err(w, `repeats ${pick.title}`);
+      seen.add(pick.title);
+      if (!GUIDE_ROLES.includes(pick.role)) err(w, `unknown role ${pick.role}`);
+      checkUiText(`${w}[${i}].why`, pick.why);
+    });
+  };
+  for (const era of ERA)
+    check(`${path} ${era}`, data.eras[era as keyof typeof data.eras] ?? []);
+  for (const [id, picks] of Object.entries(data.events)) {
+    if (!events.has(id)) err(`${path} ${id}`, "unknown event");
+    check(`${path} ${id}`, picks);
+  }
+  console.log(`${path}: ${Object.keys(data.events).length} event guides`);
+}
+
 const args = process.argv.slice(2);
 const jsonFiles = (dir: string) =>
   existsSync(join(ROOT, dir))
@@ -531,6 +744,10 @@ const all = [
   join(ROOT, "data/fronts.json"),
   join(ROOT, "data/places.json"),
   join(ROOT, "data/shorts.json"),
+  join(ROOT, "data/watch.json"),
+  join(ROOT, "data/watch-sources.json"),
+  join(ROOT, "data/filming.json"),
+  join(ROOT, "data/guides.json"),
 ];
 const targets = args.length ? args.map((a) => join(ROOT, a)) : all;
 
@@ -558,6 +775,10 @@ for (const path of targets) {
   else if (path.endsWith("fronts.json")) checkFronts(path);
   else if (path.endsWith("places.json")) checkPlaces(path);
   else if (path.endsWith("shorts.json")) checkShorts(path);
+  else if (path.endsWith("watch.json")) checkWatch(path);
+  else if (path.endsWith("watch-sources.json")) checkWatchSources(path);
+  else if (path.endsWith("filming.json")) checkFilming(path);
+  else if (path.endsWith("guides.json")) checkGuides(path);
 }
 
 warnings.forEach((w) => console.log(`warn  ${w}`));

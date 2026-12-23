@@ -39,8 +39,7 @@
 
       <div class="footer__col footer__credits">
         <p class="eyebrow">{{ t("about.sources") }}</p>
-        <p>{{ t("footer.tmdb") }}</p>
-        <p>{{ t("about.tmdbNotice") }}</p>
+        <p>{{ t("footer.sources") }}</p>
         <p>
           <a href="https://stevenacz.com" rel="author">{{
             t("footer.made")
@@ -178,6 +177,10 @@ const marks = computed(() => [
   align-items: flex-start;
   gap: 8px;
 
+  @include down($bp-md) {
+    gap: 0;
+  }
+
   .eyebrow {
     margin-bottom: 6px;
   }
@@ -185,6 +188,13 @@ const marks = computed(() => [
   a {
     color: var(--text);
     transition: color 0.2s $ease-out;
+
+    @media (pointer: coarse), (max-width: 899px) {
+      display: inline-flex;
+      align-items: center;
+      min-width: 44px;
+      min-height: 44px;
+    }
 
     &:hover {
       color: var(--gold);

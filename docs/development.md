@@ -35,7 +35,7 @@ bun scripts/tmdb/sync.ts
 
 `bun run check:seo` reads the generated site, so run it after `bun run generate`. `bun run verify` runs every check and both builds.
 
-`bun scripts/tmdb/sync.ts` refreshes posters, ratings, cast, trailers, and watch providers. It needs a TMDB API key in `TMDB_API_KEY` (or a read token in `TMDB_READ_TOKEN`).
+`bun scripts/tmdb/sync.ts` refreshes posters, ratings, cast, and trailers. It needs a TMDB API key in `TMDB_API_KEY` (or a read token in `TMDB_READ_TOKEN`).
 
 ## Project Structure
 
@@ -44,14 +44,14 @@ bun scripts/tmdb/sync.ts
 - `app/components/`: page areas and shared UI.
 - `server/`: build-time dataset and prerendered JSON payloads.
 - `shared/`: scene, date, and last-modified helpers used by the app, the server, and the scripts.
-- `data/`: titles, events, operations, places, short videos, questions and answers, and TMDB metadata.
+- `data/`: titles, events, operations, places, short videos, questions and answers, where to watch and where it was filmed, guides, and TMDB metadata.
 - `public/geo/`: historical border files and their license.
 - `scripts/`: data and SEO checks, Wikipedia lookup, border builder, TMDB sync, and event image, flag, poster, and social card builders.
 - `i18n/locales/`: English and Spanish strings.
 
 ## Deployment
 
-Pushes to `main` and a daily schedule run a GitHub Actions workflow that installs dependencies, refreshes TMDB data when a key is configured, runs the checks, generates the static site, and publishes it to the production host.
+Pushes to `main` and a daily schedule run a GitHub Actions workflow that installs dependencies, refreshes TMDB data when a key is configured, refreshes where to watch each title, runs the checks, generates the static site, and publishes it to the production host.
 
 ## Feature list
 

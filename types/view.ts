@@ -10,6 +10,7 @@ import type {
   Theater,
   UnitKind,
 } from "./data";
+import type { GuideRole, OfferType, WatchRegions } from "./watch";
 
 export interface TmdbExtra {
   poster?: string;
@@ -73,6 +74,70 @@ export interface StopDetail extends StopCard {
   history?: string;
 }
 
+export interface WatchOption {
+  provider: string;
+  name: string;
+  logo?: string;
+  type: OfferType;
+  in: WatchRegions;
+  url: string;
+  price?: Record<string, number>;
+  currency?: Record<string, string>;
+  channel?: string;
+  audio?: string;
+  subs?: string[];
+  parts?: string[];
+  note?: string;
+  checkedAt: IsoDate;
+}
+
+export interface TitleWatch {
+  options: WatchOption[];
+  disc?: { name: string; url: string };
+  physical: Record<string, string>;
+}
+
+export interface FilmingPlace {
+  name: string;
+  country: string;
+  coordinates: LonLat;
+  scene?: string;
+  exact?: boolean;
+  wide?: boolean;
+  atStory?: boolean;
+  sources: string[];
+}
+
+export interface TitleFilming {
+  animated: boolean;
+  places: FilmingPlace[];
+}
+
+export interface GuidePickView {
+  role: GuideRole;
+  why: string;
+  title: Omit<TitleCard, "stops" | "synopsis">;
+  options: WatchOption[];
+}
+
+/** First title of the guide of an event, for the timeline. */
+export interface EventStarter {
+  id: string;
+  title: string;
+  why: string;
+}
+
+export interface EraDetail {
+  places: PlaceSummary[];
+  guide: GuidePickView[];
+}
+
+/** Platforms of every title, for the filter of the collection. */
+export interface WatchIndex {
+  platforms: { id: string; name: string; logo?: string }[];
+  titles: Record<string, Record<string, WatchRegions>>;
+}
+
 export interface TitleDetail extends Omit<TitleCard, "stops"> {
   originalTitle?: string;
   goldReason?: string;
@@ -84,7 +149,8 @@ export interface TitleDetail extends Omit<TitleCard, "stops"> {
   genres?: string[];
   cast?: string[];
   trailer?: string;
-  streaming?: boolean;
+  watch: TitleWatch;
+  filming?: TitleFilming;
   history: string[];
   journey: StopDetail[];
   ids: {

@@ -1250,14 +1250,14 @@
     "source": "https://commons.wikimedia.org/wiki/File:General_Castellano_signs_the_armistice_on_behalf_of_Badoglio.jpg"
   },
   "bombing-of-berlin": {
-    "src": "/img/events/bombing-of-berlin.webp",
-    "width": 720,
-    "height": 405,
-    "title": "File:Bundesarchiv Bild 183-J30142, Berlin, Brände nach Luftangriff.jpg",
-    "author": "Bundesarchiv, Bild 183-J30142",
+    "src": "/img/events/bombing-of-berlin-charlottenburg.webp",
+    "width": 630,
+    "height": 354,
+    "title": "File:Bundesarchiv Bild 146-1980-121-13, Berlin, zerstörtes Schloss Charlottenburg.jpg",
+    "author": "Güll, Bundesarchiv, Bild 146-1980-121-13",
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J30142,_Berlin,_Br%C3%A4nde_nach_Luftangriff.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1980-121-13,_Berlin,_zerst%C3%B6rtes_Schloss_Charlottenburg.jpg"
   },
   "battle-of-tarawa": {
     "src": "/img/events/battle-of-tarawa.webp",

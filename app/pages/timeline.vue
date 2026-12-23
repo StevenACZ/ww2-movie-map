@@ -139,6 +139,7 @@
                   :key="event.id"
                   :event="event"
                   :films="filmsFor(event)"
+                  :starter="starters?.[event.id]"
                   :side="order % 2 === 0 ? 'left' : 'right'"
                   :rank="n === 0 ? order : events.length"
                   :first="i === 0"
@@ -156,7 +157,7 @@
 
 <script setup lang="ts">
 import type { Era, Locale } from "~~/types/data";
-import type { EventCard, TitleCard } from "~~/types/view";
+import type { EventCard, EventStarter, TitleCard } from "~~/types/view";
 
 const ERAS: Era[] = ["ww1", "interwar", "ww2"];
 const TICKS = Array.from({ length: 32 }, (_, i) => {
@@ -171,6 +172,10 @@ const TICKS = Array.from({ length: 32 }, (_, i) => {
 const { t, locale } = useI18n();
 const { play } = useSound();
 const { data } = await useIndexData();
+const { data: starters } = await useFetch<Record<string, EventStarter>>(
+  () => `/api/guides/${locale.value}`,
+  { key: `starters-${locale.value}` }
+);
 
 const events = computed(() => data.value?.events ?? []);
 const titles = computed(() => data.value?.titles ?? []);

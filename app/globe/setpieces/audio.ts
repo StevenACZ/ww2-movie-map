@@ -84,7 +84,46 @@ export type SoundName =
   | "charge"
   | "barrage"
   | "pond"
-  | "grass";
+  | "grass"
+  | "merlin"
+  | "merlin-start"
+  | "merlin-low"
+  | "merlin-near"
+  | "merlin-high"
+  | "merlin-idle"
+  | "dogfight"
+  | "brownings"
+  | "brownings-b"
+  | "brownings-c"
+  | "brownings-d"
+  | "mg-nose"
+  | "merlin-dive"
+  | "merlin-wide"
+  | "spitfire"
+  | "daimler"
+  | "hand-bell"
+  | "plotting"
+  | "turf"
+  | "rend"
+  | "canopy"
+  | "rooks"
+  | "halyard"
+  | "dash"
+  | "lone"
+  | "key"
+  | "tunnel"
+  | "fuse"
+  | "heave"
+  | "pings"
+  | "wires"
+  | "wreck"
+  | "river"
+  | "snap"
+  | "plops"
+  | "surge"
+  | "nades"
+  | "bursts"
+  | "column";
 
 export interface SoundCue {
   at: number;
@@ -191,6 +230,45 @@ const VOICES: Record<SoundName, Voice> = {
   barrage: { file: "sp-barrage", gain: 0.8 },
   pond: { file: "sp-pond", gain: 0.5, loop: [0.2, 9.6] },
   grass: { file: "sp-grass", gain: 0.6 },
+  merlin: { file: "sp-merlin", gain: 0.62, loop: [0.2, 14.2] },
+  "merlin-start": { file: "sp-merlin-start", gain: 0.7 },
+  "merlin-low": { file: "sp-merlin-low", gain: 0.85 },
+  "merlin-near": { file: "sp-merlin-near", gain: 0.9 },
+  "merlin-high": { file: "sp-merlin-high", gain: 0.9 },
+  "merlin-idle": { file: "sp-merlin-idle", gain: 0.6 },
+  dogfight: { file: "sp-dogfight", gain: 0.6 },
+  brownings: { file: "sp-brownings", gain: 0.8 },
+  "brownings-b": { file: "sp-brownings-b", gain: 0.8 },
+  "brownings-c": { file: "sp-brownings-c", gain: 0.85 },
+  "brownings-d": { file: "sp-brownings-d", gain: 0.85 },
+  "mg-nose": { file: "sp-mg-nose", gain: 0.85 },
+  "merlin-dive": { file: "sp-merlin-dive", gain: 0.9 },
+  "merlin-wide": { file: "sp-merlin-wide", gain: 0.9 },
+  spitfire: { file: "sp-spitfire", gain: 0.62, loop: [0.2, 12.2] },
+  daimler: { file: "sp-daimler", gain: 0.62, loop: [0.2, 12.2] },
+  "hand-bell": { file: "sp-hand-bell", gain: 0.4 },
+  plotting: { file: "sp-plotting", gain: 0.8 },
+  turf: { file: "sp-turf", gain: 0.5 },
+  rend: { file: "sp-rend", gain: 0.95 },
+  canopy: { file: "sp-canopy", gain: 0.85 },
+  rooks: { file: "sp-rooks", gain: 0.35 },
+  halyard: { file: "sp-halyard", gain: 0.4 },
+  dash: { file: "sp-dash", gain: 0.7 },
+  lone: { file: "sp-lone", gain: 0.6 },
+  key: { file: "sp-key", gain: 0.7 },
+  tunnel: { file: "sp-tunnel", gain: 0.5 },
+  fuse: { file: "sp-fuse", gain: 0.55 },
+  heave: { file: "sp-heave", gain: 0.7 },
+  pings: { file: "sp-pings", gain: 0.55 },
+  wires: { file: "sp-wires", gain: 0.8 },
+  wreck: { file: "sp-wreck", gain: 0.95 },
+  river: { file: "sp-river", gain: 0.55 },
+  snap: { file: "sp-snap", gain: 1 },
+  plops: { file: "sp-plops", gain: 0.7 },
+  surge: { file: "sp-surge", gain: 0.9 },
+  nades: { file: "sp-nades", gain: 0.9 },
+  bursts: { file: "sp-bursts", gain: 0.8 },
+  column: { file: "sp-column", gain: 0.8 },
 };
 
 const LOUD = 0.82;

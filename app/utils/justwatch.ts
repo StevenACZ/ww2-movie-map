@@ -20,3 +20,14 @@ export function justWatchSearch(region: string, title: string): string {
         : "us/search";
   return `https://www.justwatch.com/${page}?q=${encodeURIComponent(title)}`;
 }
+
+export function discSearch(
+  physical: Record<string, string>,
+  region: string,
+  title: string
+): string {
+  return (physical[region] ?? physical[OTHER_COUNTRY]!).replace(
+    "{q}",
+    encodeURIComponent(title)
+  );
+}

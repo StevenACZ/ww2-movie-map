@@ -173,12 +173,10 @@
         </NuxtLinkLocale>
       </section>
 
-      <section class="panel__section">
-        <h3>{{ t("title.watch") }}</h3>
-        <TitleWatchProviders
-          :id="card.id"
-          :title="detail?.originalTitle ?? card.altTitle ?? card.title"
-          :available="detail?.streaming"
+      <section v-if="detail" class="panel__section">
+        <TitleWatchAnswer
+          :watch="detail.watch"
+          :query="card.altTitle ?? card.title"
         />
       </section>
     </div>

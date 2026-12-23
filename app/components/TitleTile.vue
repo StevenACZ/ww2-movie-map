@@ -21,6 +21,17 @@
       <span v-if="title.gold" class="gold-badge tile__badge">
         <Icon name="medal" />{{ t("gold.label") }}
       </span>
+      <span v-if="platforms?.length" class="tile__platforms">
+        <template v-for="platform in platforms" :key="platform.id">
+          <span v-if="platform.id === 'free'" class="tile__free">{{
+            t("watch.free")
+          }}</span>
+          <template v-else>
+            <TitlePlatformLogo :id="platform.id" :image="platform.image" />
+            <span class="visually-hidden">{{ platform.name }}</span>
+          </template>
+        </template>
+      </span>
     </div>
     <div class="tile__body">
       <component :is="`h${level}`" class="tile__title">{{
@@ -43,15 +54,17 @@
 
 <script setup lang="ts">
 import type { TitleCard } from "~~/types/view";
+import type { PlatformMark } from "~/composables/useWatchIndex";
 
 withDefaults(
   defineProps<{
-    title: TitleCard;
+    title: Omit<TitleCard, "stops" | "synopsis">;
+    platforms?: PlatformMark[];
     level?: 2 | 3 | 4;
     sizes?: string;
     eager?: boolean;
   }>(),
-  { level: 3, sizes: undefined }
+  { level: 3, sizes: undefined, platforms: undefined }
 );
 
 const { t } = useI18n();
@@ -136,6 +149,32 @@ function reset() {
   left: 8px;
   top: 8px;
   box-shadow: 0 4px 14px rgb(0 0 0 / 0.5);
+}
+
+.tile__platforms {
+  --logo: 30px;
+  position: absolute;
+  inset: auto 8px 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  :deep(.logo) {
+    box-shadow: 0 4px 14px rgb(0 0 0 / 0.55);
+  }
+}
+
+.tile__free {
+  display: grid;
+  place-items: center;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 7px;
+  background: var(--paper);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.55);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #12130d;
 }
 
 .tile__title {

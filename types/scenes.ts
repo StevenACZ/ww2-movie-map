@@ -1,5 +1,11 @@
 import type { Era } from "./data";
-import type { EventCard, PlaceLink, PlaceSummary, TitleCard } from "./view";
+import type {
+  EventCard,
+  GuidePickView,
+  PlaceLink,
+  PlaceSummary,
+  TitleCard,
+} from "./view";
 
 export interface ScenePhoto {
   src: string;
@@ -16,6 +22,7 @@ export interface SceneDetail {
   photo?: ScenePhoto;
   sources: string[];
   films: TitleCard[];
+  guide: GuidePickView[];
   places: PlaceLink[];
   updated: string;
 }

@@ -1,0 +1,1158 @@
+{
+  "eras": {
+    "ww1": [
+      {
+        "title": "1917-2019",
+        "role": "start",
+        "why": {
+          "en": "Two soldiers, one message and the front crossed in what looks like a single shot.",
+          "es": "Dos soldados, un mensaje y el frente recorrido en lo que parece una sola toma."
+        }
+      },
+      {
+        "title": "all-quiet-on-the-western-front-1930",
+        "role": "awarded",
+        "why": {
+          "en": "Best Picture at the Oscars in 1930, and still the reference for every trench film since.",
+          "es": "Óscar a la mejor película en 1930 y todavía la referencia de todo el cine de trincheras."
+        }
+      },
+      {
+        "title": "paths-of-glory-1957",
+        "role": "faithful",
+        "why": {
+          "en": "Kubrick on French soldiers shot by their own army, inspired by real executions.",
+          "es": "Kubrick y los soldados franceses fusilados por su propio ejército, a partir de ejecuciones reales."
+        }
+      },
+      {
+        "title": "lawrence-of-arabia-1962",
+        "role": "awarded",
+        "why": {
+          "en": "Seven Oscars, and the war far from the trenches: the Arab Revolt.",
+          "es": "Siete premios Óscar y la guerra lejos de las trincheras: la rebelión árabe."
+        }
+      },
+      {
+        "title": "they-shall-not-grow-old-2018",
+        "role": "documentary",
+        "why": {
+          "en": "Original footage, restored and in colour, told by the voices of veterans.",
+          "es": "Imágenes de la época, restauradas y en color, contadas por la voz de los veteranos."
+        }
+      },
+      {
+        "title": "la-grande-illusion-1937",
+        "role": "other-side",
+        "why": {
+          "en": "French prisoners and a German officer who respects them, by Jean Renoir.",
+          "es": "Prisioneros franceses y un oficial alemán que los respeta, de Jean Renoir."
+        }
+      }
+    ],
+    "interwar": [
+      {
+        "title": "cabaret-1972",
+        "role": "start",
+        "why": {
+          "en": "Berlin in 1931: the party goes on while the Nazis fill the room. Eight Oscars.",
+          "es": "Berlín en 1931: la fiesta sigue mientras los nazis llenan la sala. Ocho premios Óscar."
+        }
+      },
+      {
+        "title": "the-last-emperor-1987",
+        "role": "awarded",
+        "why": {
+          "en": "China from the empire to the Japanese occupation, with nine Oscars.",
+          "es": "China, del imperio a la ocupación japonesa, con nueve premios Óscar."
+        }
+      },
+      {
+        "title": "babylon-berlin-2017",
+        "role": "start",
+        "why": {
+          "en": "A series to live in the Berlin of the Weimar Republic, crime by crime.",
+          "es": "Una serie para vivir en el Berlín de la República de Weimar, crimen a crimen."
+        }
+      },
+      {
+        "title": "land-and-freedom-1995",
+        "role": "faithful",
+        "why": {
+          "en": "The Spanish Civil War seen by a volunteer, with the quarrels inside his own side.",
+          "es": "La guerra civil española vista por un voluntario, con las peleas dentro de su propio bando."
+        }
+      },
+      {
+        "title": "the-great-dictator-1940",
+        "role": "start",
+        "why": {
+          "en": "Chaplin laughs at Hitler while the war was already under way.",
+          "es": "Chaplin se ríe de Hitler con la guerra ya en marcha."
+        }
+      }
+    ],
+    "ww2": [
+      {
+        "title": "band-of-brothers-2001",
+        "role": "start",
+        "why": {
+          "en": "One American company from D-Day to the end, with the real veterans speaking. Ten episodes.",
+          "es": "Una compañía estadounidense desde el Día D hasta el final, con los veteranos reales. Diez episodios."
+        }
+      },
+      {
+        "title": "schindlers-list-1993",
+        "role": "awarded",
+        "why": {
+          "en": "The Holocaust in Kraków, filmed in the city itself. Seven Oscars.",
+          "es": "El Holocausto en Cracovia, rodado en la propia ciudad. Siete premios Óscar."
+        }
+      },
+      {
+        "title": "come-and-see-1985",
+        "role": "other-side",
+        "why": {
+          "en": "Occupied Belarus through the eyes of a boy. Hard to watch and impossible to forget.",
+          "es": "La Bielorrusia ocupada en los ojos de un niño. Dura de ver, imposible de olvidar."
+        }
+      },
+      {
+        "title": "das-boot-1981",
+        "role": "other-side",
+        "why": {
+          "en": "The Atlantic from inside a German submarine.",
+          "es": "El Atlántico desde dentro de un submarino alemán."
+        }
+      },
+      {
+        "title": "letters-from-iwo-jima-2006",
+        "role": "other-side",
+        "why": {
+          "en": "The Pacific told by the Japanese who defended the island.",
+          "es": "El Pacífico contado por los japoneses que defendían la isla."
+        }
+      },
+      {
+        "title": "the-world-at-war-1973",
+        "role": "documentary",
+        "why": {
+          "en": "The whole war in 26 episodes, with those who lived it still alive to tell it.",
+          "es": "Toda la guerra en 26 episodios, contada por quienes la vivieron."
+        }
+      }
+    ]
+  },
+  "events": {
+    "christmas-truce": [
+      {
+        "title": "joyeux-noel-2005",
+        "role": "start",
+        "why": {
+          "en": "Scots, French and Germans stop shooting on Christmas Eve.",
+          "es": "Escoceses, franceses y alemanes dejan de disparar en Nochebuena."
+        }
+      },
+      {
+        "title": "oh-what-a-lovely-war-1969",
+        "role": "other-side",
+        "why": {
+          "en": "The truce inside a bitter musical built on the songs of the soldiers.",
+          "es": "La tregua dentro de un musical amargo, hecho con las canciones de los soldados."
+        }
+      }
+    ],
+    "gallipoli-campaign": [
+      {
+        "title": "gallipoli-1981",
+        "role": "start",
+        "why": {
+          "en": "Two Australian runners and the charge at the Nek, by Peter Weir.",
+          "es": "Dos corredores australianos y la carga del Nek, de Peter Weir."
+        }
+      },
+      {
+        "title": "the-water-diviner-2014",
+        "role": "other-side",
+        "why": {
+          "en": "An Australian father looks for his sons after the battle, with Turks who fought there.",
+          "es": "Un padre australiano busca a sus hijos tras la batalla, junto a turcos que pelearon allí."
+        }
+      }
+    ],
+    "battle-of-the-somme": [
+      {
+        "title": "they-shall-not-grow-old-2018",
+        "role": "documentary",
+        "why": {
+          "en": "Restored footage of British soldiers, with their own voices.",
+          "es": "Imágenes restauradas de soldados británicos, con sus propias voces."
+        }
+      },
+      {
+        "title": "tolkien-2019",
+        "role": "start",
+        "why": {
+          "en": "The battle that the author of The Lord of the Rings lived through.",
+          "es": "La batalla que vivió el autor de El Señor de los Anillos."
+        }
+      }
+    ],
+    "battle-of-messines": [
+      {
+        "title": "beneath-hill-60-2010",
+        "role": "faithful",
+        "why": {
+          "en": "The Australian miners who dug under the German lines, from a real diary.",
+          "es": "Los mineros australianos que cavaron bajo las líneas alemanas, a partir de un diario real."
+        }
+      },
+      {
+        "title": "the-red-baron-2008",
+        "role": "other-side",
+        "why": {
+          "en": "The same months from the air, with the German ace.",
+          "es": "Los mismos meses desde el aire, con el as alemán."
+        }
+      }
+    ],
+    "battle-of-passchendaele": [
+      {
+        "title": "passchendaele-2008",
+        "role": "start",
+        "why": {
+          "en": "The mud of the third battle of Ypres, with a Canadian sergeant.",
+          "es": "El barro de la tercera batalla de Ypres, con un sargento canadiense."
+        }
+      },
+      {
+        "title": "hedd-wyn-1992",
+        "role": "faithful",
+        "why": {
+          "en": "The Welsh poet who died on the first day of the battle.",
+          "es": "El poeta galés que murió el primer día de la batalla."
+        }
+      }
+    ],
+    "october-revolution": [
+      {
+        "title": "reds-1981",
+        "role": "start",
+        "why": {
+          "en": "The American journalist who wrote about it as it happened, with real witnesses on screen.",
+          "es": "El periodista estadounidense que la contó mientras ocurría, con testigos reales en pantalla."
+        }
+      },
+      {
+        "title": "october-1928",
+        "role": "other-side",
+        "why": {
+          "en": "Eisenstein's official version, made for the tenth anniversary.",
+          "es": "La versión oficial de Eisenstein, hecha para el décimo aniversario."
+        }
+      },
+      {
+        "title": "doctor-zhivago-1965",
+        "role": "awarded",
+        "why": {
+          "en": "The years that came after, with five Oscars.",
+          "es": "Los años que vinieron después, con cinco premios Óscar."
+        }
+      }
+    ],
+    "spanish-civil-war": [
+      {
+        "title": "land-and-freedom-1995",
+        "role": "start",
+        "why": {
+          "en": "Ken Loach and the war within the Republican side.",
+          "es": "Ken Loach y la guerra dentro del bando republicano."
+        }
+      },
+      {
+        "title": "for-whom-the-bell-tolls-1943",
+        "role": "awarded",
+        "why": {
+          "en": "The Hemingway novel, with an Oscar for Katina Paxinou.",
+          "es": "La novela de Hemingway, con un Óscar para Katina Paxinou."
+        }
+      },
+      {
+        "title": "while-at-war-2019",
+        "role": "faithful",
+        "why": {
+          "en": "Unamuno in Salamanca in 1936, between the two sides.",
+          "es": "Unamuno en la Salamanca de 1936, entre los dos bandos."
+        }
+      },
+      {
+        "title": "ay-carmela-1990",
+        "role": "awarded",
+        "why": {
+          "en": "Two comedians caught by the other side. Thirteen Goya Awards.",
+          "es": "Dos cómicos atrapados por el otro bando. Trece premios Goya."
+        }
+      }
+    ],
+    "berlin-olympics": [
+      {
+        "title": "race-2016",
+        "role": "start",
+        "why": {
+          "en": "Jesse Owens wins four gold medals in front of Hitler.",
+          "es": "Jesse Owens gana cuatro medallas de oro delante de Hitler."
+        }
+      },
+      {
+        "title": "the-boys-in-the-boat-2023",
+        "role": "start",
+        "why": {
+          "en": "The American rowers who beat Germany and Italy by less than a second.",
+          "es": "Los remeros estadounidenses que vencieron a Alemania e Italia por menos de un segundo."
+        }
+      }
+    ],
+    "nanjing-massacre": [
+      {
+        "title": "city-of-life-and-death-2009",
+        "role": "start",
+        "why": {
+          "en": "The fall of the city in black and white, with a Japanese soldier among its witnesses.",
+          "es": "La caída de la ciudad en blanco y negro, con un soldado japonés entre sus testigos."
+        }
+      },
+      {
+        "title": "john-rabe-2009",
+        "role": "faithful",
+        "why": {
+          "en": "The German businessman whose safety zone sheltered around 200,000 people.",
+          "es": "El empresario alemán cuya zona de seguridad protegió a unas 200.000 personas."
+        }
+      },
+      {
+        "title": "the-flowers-of-war-2011",
+        "role": "start",
+        "why": {
+          "en": "A church, a group of schoolgirls and a false priest, by Zhang Yimou.",
+          "es": "Una iglesia, un grupo de alumnas y un falso sacerdote, de Zhang Yimou."
+        }
+      }
+    ],
+    "munich-agreement": [
+      {
+        "title": "munich-the-edge-of-war-2021",
+        "role": "start",
+        "why": {
+          "en": "Two friends, one British and one German, in the days of the agreement.",
+          "es": "Dos amigos, uno británico y otro alemán, en los días del acuerdo."
+        }
+      }
+    ],
+    "invasion-of-poland": [
+      {
+        "title": "westerplatte-1967",
+        "role": "faithful",
+        "why": {
+          "en": "The Polish garrison that held out for seven days, in black and white.",
+          "es": "La guarnición polaca que resistió siete días, en blanco y negro."
+        }
+      },
+      {
+        "title": "the-tin-drum-1979",
+        "role": "awarded",
+        "why": {
+          "en": "Danzig seen by a boy who refuses to grow. Oscar and Palme d'Or.",
+          "es": "Danzig vista por un niño que se niega a crecer. Óscar y Palma de Oro."
+        }
+      }
+    ],
+    "winter-war": [
+      {
+        "title": "the-winter-war-1989",
+        "role": "faithful",
+        "why": {
+          "en": "A Finnish regiment at the Taipale front, day by day.",
+          "es": "Un regimiento finlandés en el frente de Taipale, día a día."
+        }
+      }
+    ],
+    "battle-of-the-atlantic": [
+      {
+        "title": "das-boot-1981",
+        "role": "start",
+        "why": {
+          "en": "Life and fear inside a German submarine.",
+          "es": "La vida y el miedo dentro de un submarino alemán."
+        }
+      },
+      {
+        "title": "greyhound-2020",
+        "role": "other-side",
+        "why": {
+          "en": "The other side: the escort that protects the convoy, over two days.",
+          "es": "El otro lado: la escolta que protege el convoy, durante dos días."
+        }
+      },
+      {
+        "title": "war-sailor-2022",
+        "role": "faithful",
+        "why": {
+          "en": "The Norwegian merchant seamen of the convoys, and their families at home.",
+          "es": "Los marinos mercantes noruegos de los convoyes, y sus familias en casa."
+        }
+      },
+      {
+        "title": "the-cruel-sea-1953",
+        "role": "start",
+        "why": {
+          "en": "A British escort crew through the years of the battle.",
+          "es": "Una tripulación británica de escolta a lo largo de los años de la batalla."
+        }
+      }
+    ],
+    "battle-of-the-river-plate": [
+      {
+        "title": "the-battle-of-the-river-plate-1956",
+        "role": "faithful",
+        "why": {
+          "en": "One of the cruisers that fought in the battle appears in the film.",
+          "es": "Uno de los cruceros que pelearon en la batalla aparece en la película."
+        }
+      }
+    ],
+    "norwegian-campaign": [
+      {
+        "title": "narvik-2022",
+        "role": "start",
+        "why": {
+          "en": "The Norwegian town that saw Hitler's first setback on land.",
+          "es": "El pueblo noruego que vio el primer revés de Hitler en tierra."
+        }
+      }
+    ],
+    "dunkirk-evacuation": [
+      {
+        "title": "dunkirk-2017",
+        "role": "start",
+        "why": {
+          "en": "Land, sea and air, shot on the real beach. Three Oscars.",
+          "es": "Tierra, mar y aire, rodada en la playa real. Tres premios Óscar."
+        }
+      },
+      {
+        "title": "darkest-hour-2017",
+        "role": "start",
+        "why": {
+          "en": "The same days from London: negotiate or keep fighting.",
+          "es": "Los mismos días desde Londres: negociar o seguir peleando."
+        }
+      },
+      {
+        "title": "atonement-2007",
+        "role": "awarded",
+        "why": {
+          "en": "Five minutes on the beach without a cut, and an Oscar for its music.",
+          "es": "Cinco minutos en la playa sin un corte, y un Óscar por su música."
+        }
+      },
+      {
+        "title": "mrs-miniver-1942",
+        "role": "awarded",
+        "why": {
+          "en": "The little boats seen from home. Six Oscars, in the middle of the war.",
+          "es": "Los barcos civiles vistos desde casa. Seis premios Óscar, en plena guerra."
+        }
+      }
+    ],
+    "battle-of-britain": [
+      {
+        "title": "battle-of-britain-1969",
+        "role": "start",
+        "why": {
+          "en": "Dozens of real aircraft in the air, with no digital effects.",
+          "es": "Decenas de aviones reales en el aire, sin efectos digitales."
+        }
+      },
+      {
+        "title": "hope-and-glory-1987",
+        "role": "other-side",
+        "why": {
+          "en": "The bombing as a boy remembers it, by John Boorman.",
+          "es": "Los bombardeos como los recuerda un niño, de John Boorman."
+        }
+      },
+      {
+        "title": "their-finest-2016",
+        "role": "other-side",
+        "why": {
+          "en": "How the film industry helped to keep morale up.",
+          "es": "Cómo el cine ayudó a sostener la moral."
+        }
+      }
+    ],
+    "sinking-of-the-bismarck": [
+      {
+        "title": "sink-the-bismarck-1960",
+        "role": "start",
+        "why": {
+          "en": "The hunt followed from the war rooms in London.",
+          "es": "La persecución seguida desde las salas de guerra de Londres."
+        }
+      }
+    ],
+    "operation-barbarossa": [
+      {
+        "title": "brest-fortress-2010",
+        "role": "start",
+        "why": {
+          "en": "The first days of the invasion, in the fortress that did not surrender.",
+          "es": "Los primeros días de la invasión, en la fortaleza que no se rendía."
+        }
+      },
+      {
+        "title": "the-dawns-here-are-quiet-1972",
+        "role": "other-side",
+        "why": {
+          "en": "Five young women and a sergeant against a German patrol.",
+          "es": "Cinco mujeres jóvenes y un sargento contra una patrulla alemana."
+        }
+      },
+      {
+        "title": "the-cranes-are-flying-1957",
+        "role": "awarded",
+        "why": {
+          "en": "Those who stayed waiting in Moscow. Palme d'Or at Cannes.",
+          "es": "Quienes se quedaron esperando en Moscú. Palma de Oro en Cannes."
+        }
+      }
+    ],
+    "battle-of-moscow": [
+      {
+        "title": "panfilovs-28-2016",
+        "role": "start",
+        "why": {
+          "en": "A Soviet legend of the defence of Moscow. Historians dispute the story.",
+          "es": "Una leyenda soviética de la defensa de Moscú. Los historiadores discuten el relato."
+        }
+      },
+      {
+        "title": "the-last-frontier-2020",
+        "role": "faithful",
+        "why": {
+          "en": "The cadets of Podolsk, sent to hold the line in October 1941.",
+          "es": "Los cadetes de Podolsk, enviados a sostener la línea en octubre de 1941."
+        }
+      }
+    ],
+    "attack-on-pearl-harbor": [
+      {
+        "title": "tora-tora-tora-1970",
+        "role": "faithful",
+        "why": {
+          "en": "Told from both sides, with American and Japanese directors.",
+          "es": "Contada desde los dos lados, con directores estadounidenses y japoneses."
+        }
+      },
+      {
+        "title": "from-here-to-eternity-1953",
+        "role": "awarded",
+        "why": {
+          "en": "The months before the attack, in the real barracks. Eight Oscars.",
+          "es": "Los meses previos al ataque, en el cuartel real. Ocho premios Óscar."
+        }
+      },
+      {
+        "title": "pearl-harbor-2001",
+        "role": "start",
+        "why": {
+          "en": "The most spectacular attack, inside an invented love story.",
+          "es": "El ataque más espectacular, dentro de una historia de amor inventada."
+        }
+      }
+    ],
+    "fall-of-singapore": [
+      {
+        "title": "the-railway-man-2013",
+        "role": "faithful",
+        "why": {
+          "en": "A British prisoner of the Burma railway meets his jailer decades later.",
+          "es": "Un prisionero británico del ferrocarril de Birmania encuentra a su carcelero décadas después."
+        }
+      },
+      {
+        "title": "paradise-road-1997",
+        "role": "other-side",
+        "why": {
+          "en": "The women interned in Sumatra who formed a choir.",
+          "es": "Las mujeres internadas en Sumatra que formaron un coro."
+        }
+      }
+    ],
+    "operation-anthropoid": [
+      {
+        "title": "anthropoid-2016",
+        "role": "start",
+        "why": {
+          "en": "The attack on Heydrich, filmed in Prague.",
+          "es": "El atentado contra Heydrich, rodado en Praga."
+        }
+      }
+    ],
+    "battle-of-midway": [
+      {
+        "title": "midway-2019",
+        "role": "start",
+        "why": {
+          "en": "From Pearl Harbor to Midway, with the codebreakers and the pilots.",
+          "es": "De Pearl Harbor a Midway, con los descifradores y los pilotos."
+        }
+      }
+    ],
+    "vel-d-hiv-roundup": [
+      {
+        "title": "au-revoir-les-enfants-1987",
+        "role": "awarded",
+        "why": {
+          "en": "A school that hides Jewish children, from Louis Malle's own memory. Golden Lion.",
+          "es": "Un colegio que esconde a niños judíos, del recuerdo de Louis Malle. León de Oro."
+        }
+      },
+      {
+        "title": "the-round-up-2010",
+        "role": "faithful",
+        "why": {
+          "en": "The raid of July 1942 and the days inside the Vélodrome d'Hiver.",
+          "es": "La redada de julio de 1942 y los días dentro del Velódromo de Invierno."
+        }
+      },
+      {
+        "title": "sarahs-key-2010",
+        "role": "start",
+        "why": {
+          "en": "A girl in 1942 and a journalist who finds her story today.",
+          "es": "Una niña de 1942 y una periodista que encuentra su historia hoy."
+        }
+      },
+      {
+        "title": "mr-klein-1976",
+        "role": "other-side",
+        "why": {
+          "en": "A dealer who profits from the persecution is mistaken for a Jew.",
+          "es": "Un marchante que se aprovecha de la persecución es confundido con un judío."
+        }
+      }
+    ],
+    "battle-of-stalingrad": [
+      {
+        "title": "stalingrad-1993",
+        "role": "start",
+        "why": {
+          "en": "A German platoon from the heat of August to the frozen steppe.",
+          "es": "Un pelotón alemán, del calor de agosto a la estepa helada."
+        }
+      },
+      {
+        "title": "enemy-at-the-gates-2001",
+        "role": "other-side",
+        "why": {
+          "en": "The sniper Vasily Zaitsev. The duel with the German is doubtful.",
+          "es": "El francotirador Vasili Záitsev. El duelo con el alemán es dudoso."
+        }
+      },
+      {
+        "title": "they-fought-for-their-country-1975",
+        "role": "other-side",
+        "why": {
+          "en": "The Soviet retreat towards the city, by Sergei Bondarchuk.",
+          "es": "La retirada soviética hacia la ciudad, de Serguéi Bondarchuk."
+        }
+      },
+      {
+        "title": "stalingrad-2013",
+        "role": "other-side",
+        "why": {
+          "en": "The Russian version for the big screen: one house against an army.",
+          "es": "La versión rusa para la gran pantalla: una casa contra un ejército."
+        }
+      }
+    ],
+    "guadalcanal-campaign": [
+      {
+        "title": "the-thin-red-line-1998",
+        "role": "awarded",
+        "why": {
+          "en": "The battle as a meditation, by Terrence Malick. Golden Bear.",
+          "es": "La batalla como meditación, de Terrence Malick. Oso de Oro."
+        }
+      },
+      {
+        "title": "the-pacific-2010",
+        "role": "start",
+        "why": {
+          "en": "The same Marines from Guadalcanal to Okinawa, in ten episodes.",
+          "es": "Los mismos marines de Guadalcanal a Okinawa, en diez episodios."
+        }
+      }
+    ],
+    "heavy-water-sabotage": [
+      {
+        "title": "the-heavy-water-war-2015",
+        "role": "faithful",
+        "why": {
+          "en": "The whole story in six episodes, from the scientists to the saboteurs.",
+          "es": "Toda la historia en seis episodios, de los científicos a los saboteadores."
+        }
+      },
+      {
+        "title": "the-heroes-of-telemark-1965",
+        "role": "start",
+        "why": {
+          "en": "The classic adventure version, with Kirk Douglas.",
+          "es": "La versión clásica de aventuras, con Kirk Douglas."
+        }
+      }
+    ],
+    "warsaw-ghetto-uprising": [
+      {
+        "title": "shoah-1985",
+        "role": "documentary",
+        "why": {
+          "en": "Only witnesses, with no archive footage. More than nine hours.",
+          "es": "Solo testigos, sin imágenes de archivo. Más de nueve horas."
+        }
+      },
+      {
+        "title": "the-pianist-2002",
+        "role": "start",
+        "why": {
+          "en": "The uprising seen from a window on the other side of the wall.",
+          "es": "El levantamiento visto desde una ventana al otro lado del muro."
+        }
+      }
+    ],
+    "battle-of-kursk": [
+      {
+        "title": "liberation-1970",
+        "role": "start",
+        "why": {
+          "en": "The great Soviet production on the battle, with thousands of soldiers as extras.",
+          "es": "La gran producción soviética sobre la batalla, con miles de soldados como extras."
+        }
+      },
+      {
+        "title": "generation-war-2013",
+        "role": "other-side",
+        "why": {
+          "en": "Five German friends separated by the war.",
+          "es": "Cinco amigos alemanes separados por la guerra."
+        }
+      }
+    ],
+    "invasion-of-sicily": [
+      {
+        "title": "operation-mincemeat-2021",
+        "role": "start",
+        "why": {
+          "en": "The dead man with false papers that fooled Hitler before the landing.",
+          "es": "El muerto con papeles falsos que engañó a Hitler antes del desembarco."
+        }
+      },
+      {
+        "title": "patton-1970",
+        "role": "awarded",
+        "why": {
+          "en": "The American general in the race to Messina. Seven Oscars.",
+          "es": "El general estadounidense en la carrera hacia Mesina. Siete premios Óscar."
+        }
+      },
+      {
+        "title": "paisan-1946",
+        "role": "faithful",
+        "why": {
+          "en": "Rossellini filmed it just after the war, with many people who had never acted.",
+          "es": "Rossellini la rodó apenas terminada la guerra, con mucha gente que nunca había actuado."
+        }
+      }
+    ],
+    "battle-of-monte-cassino": [
+      {
+        "title": "the-story-of-gi-joe-1945",
+        "role": "faithful",
+        "why": {
+          "en": "The infantry through the eyes of the reporter Ernie Pyle, with real soldiers.",
+          "es": "La infantería según el reportero Ernie Pyle, con soldados reales."
+        }
+      },
+      {
+        "title": "days-of-glory-2006",
+        "role": "other-side",
+        "why": {
+          "en": "The North African soldiers who fought for France.",
+          "es": "Los soldados norteafricanos que pelearon por Francia."
+        }
+      },
+      {
+        "title": "two-women-1960",
+        "role": "awarded",
+        "why": {
+          "en": "A mother and her daughter among the troops. Oscar for Sophia Loren.",
+          "es": "Una madre y su hija entre las tropas. Óscar para Sophia Loren."
+        }
+      }
+    ],
+    "d-day": [
+      {
+        "title": "saving-private-ryan-1998",
+        "role": "start",
+        "why": {
+          "en": "The first half hour on Omaha changed the way war is filmed. Five Oscars.",
+          "es": "La primera media hora en Omaha cambió la forma de filmar la guerra. Cinco premios Óscar."
+        }
+      },
+      {
+        "title": "the-longest-day-1962",
+        "role": "faithful",
+        "why": {
+          "en": "The whole day from every side, filmed in part in the real places.",
+          "es": "El día entero desde todos los lados, rodada en parte en los lugares reales."
+        }
+      },
+      {
+        "title": "band-of-brothers-2001",
+        "role": "faithful",
+        "why": {
+          "en": "The paratroopers of Easy Company, with the real veterans.",
+          "es": "Los paracaidistas de la compañía Easy, con los veteranos reales."
+        }
+      },
+      {
+        "title": "overlord-1975",
+        "role": "other-side",
+        "why": {
+          "en": "A recruit on his way to the beach, mixed with real archive footage.",
+          "es": "Un recluta camino de la playa, mezclado con imágenes reales de archivo."
+        }
+      }
+    ],
+    "july-20-plot": [
+      {
+        "title": "valkyrie-2008",
+        "role": "start",
+        "why": {
+          "en": "The plot step by step, filmed in the building where it was run.",
+          "es": "El complot paso a paso, rodado en el edificio donde se dirigió."
+        }
+      }
+    ],
+    "warsaw-uprising": [
+      {
+        "title": "kanal-1957",
+        "role": "faithful",
+        "why": {
+          "en": "The fighters in the sewers, by Andrzej Wajda. Special jury prize at Cannes.",
+          "es": "Los combatientes en las alcantarillas, de Andrzej Wajda. Premio especial del jurado en Cannes."
+        }
+      },
+      {
+        "title": "warsaw-44-2014",
+        "role": "start",
+        "why": {
+          "en": "The uprising with today's means, from hope to ruin.",
+          "es": "El alzamiento con medios actuales, de la esperanza a la ruina."
+        }
+      },
+      {
+        "title": "the-pianist-2002",
+        "role": "awarded",
+        "why": {
+          "en": "The empty city that was left. Palme d'Or and three Oscars.",
+          "es": "La ciudad vacía que quedó. Palma de Oro y tres premios Óscar."
+        }
+      }
+    ],
+    "liberation-of-paris": [
+      {
+        "title": "is-paris-burning-1966",
+        "role": "start",
+        "why": {
+          "en": "The great cast version, shot in the streets of Paris.",
+          "es": "La versión con gran reparto, rodada en las calles de París."
+        }
+      },
+      {
+        "title": "diplomacy-2014",
+        "role": "other-side",
+        "why": {
+          "en": "One night between the German general and the Swedish consul.",
+          "es": "Una noche entre el general alemán y el cónsul sueco."
+        }
+      },
+      {
+        "title": "the-train-1964",
+        "role": "start",
+        "why": {
+          "en": "Railwaymen against a train full of stolen paintings, with real trains.",
+          "es": "Ferroviarios contra un tren lleno de cuadros robados, con trenes reales."
+        }
+      }
+    ],
+    "operation-market-garden": [
+      {
+        "title": "a-bridge-too-far-1977",
+        "role": "start",
+        "why": {
+          "en": "The whole operation, bridge by bridge, with a cast of stars.",
+          "es": "Toda la operación, puente a puente, con un reparto de estrellas."
+        }
+      },
+      {
+        "title": "band-of-brothers-2001",
+        "role": "other-side",
+        "why": {
+          "en": "Episode 4: the paratroopers in the Netherlands.",
+          "es": "Episodio 4: los paracaidistas en los Países Bajos."
+        }
+      }
+    ],
+    "battle-of-the-bulge": [
+      {
+        "title": "band-of-brothers-2001",
+        "role": "start",
+        "why": {
+          "en": "Episodes 6 and 7: the winter in Bastogne.",
+          "es": "Episodios 6 y 7: el invierno en Bastoña."
+        }
+      },
+      {
+        "title": "battleground-1949",
+        "role": "faithful",
+        "why": {
+          "en": "Written by a veteran of the battle. Two Oscars.",
+          "es": "Escrita por un veterano de la batalla. Dos premios Óscar."
+        }
+      },
+      {
+        "title": "battle-of-the-bulge-1965",
+        "role": "other-side",
+        "why": {
+          "en": "The spectacle of the sixties: many tanks and little accuracy.",
+          "es": "El espectáculo de los sesenta: muchos tanques y poca exactitud."
+        }
+      }
+    ],
+    "liberation-of-auschwitz": [
+      {
+        "title": "schindlers-list-1993",
+        "role": "awarded",
+        "why": {
+          "en": "Those who were saved, and those who were not. Seven Oscars.",
+          "es": "Quienes se salvaron y quienes no. Siete premios Óscar."
+        }
+      },
+      {
+        "title": "son-of-saul-2015",
+        "role": "start",
+        "why": {
+          "en": "A day and a half beside a prisoner forced to work in the crematoria.",
+          "es": "Un día y medio junto a un prisionero obligado a trabajar en los crematorios."
+        }
+      },
+      {
+        "title": "the-zone-of-interest-2023",
+        "role": "other-side",
+        "why": {
+          "en": "The commandant's family, on the other side of the wall.",
+          "es": "La familia del comandante, al otro lado del muro."
+        }
+      },
+      {
+        "title": "shoah-1985",
+        "role": "documentary",
+        "why": {
+          "en": "The survivors, the neighbours and the guilty, in their own words.",
+          "es": "Los supervivientes, los vecinos y los culpables, con sus palabras."
+        }
+      }
+    ],
+    "battle-of-iwo-jima": [
+      {
+        "title": "letters-from-iwo-jima-2006",
+        "role": "start",
+        "why": {
+          "en": "The Japanese defence, in Japanese, by Clint Eastwood.",
+          "es": "La defensa japonesa, en japonés, de Clint Eastwood."
+        }
+      },
+      {
+        "title": "flags-of-our-fathers-2006",
+        "role": "other-side",
+        "why": {
+          "en": "The men of the photograph and what came after.",
+          "es": "Los hombres de la fotografía y lo que vino después."
+        }
+      }
+    ],
+    "battle-of-remagen": [
+      {
+        "title": "the-bridge-at-remagen-1969",
+        "role": "start",
+        "why": {
+          "en": "The last bridge over the Rhine, told from both banks.",
+          "es": "El último puente sobre el Rin, contado desde las dos orillas."
+        }
+      }
+    ],
+    "battle-of-okinawa": [
+      {
+        "title": "hacksaw-ridge-2016",
+        "role": "start",
+        "why": {
+          "en": "The medic who saved 75 men without touching a weapon. Two Oscars.",
+          "es": "El médico de combate que salvó a 75 hombres sin tocar un arma. Dos premios Óscar."
+        }
+      },
+      {
+        "title": "the-pacific-2010",
+        "role": "other-side",
+        "why": {
+          "en": "Episode 9: what the battle did to the Marines.",
+          "es": "Episodio 9: lo que la batalla les hizo a los marines."
+        }
+      }
+    ],
+    "battle-of-berlin": [
+      {
+        "title": "downfall-2004",
+        "role": "start",
+        "why": {
+          "en": "The last days in Hitler's bunker, from the account of his secretary.",
+          "es": "Los últimos días en el búnker de Hitler, según el relato de su secretaria."
+        }
+      },
+      {
+        "title": "a-woman-in-berlin-2008",
+        "role": "other-side",
+        "why": {
+          "en": "The women of the city when the Soviets arrive, from a real diary.",
+          "es": "Las mujeres de la ciudad cuando llegan los soviéticos, a partir de un diario real."
+        }
+      },
+      {
+        "title": "liberation-1970",
+        "role": "other-side",
+        "why": {
+          "en": "The Soviet version, up to the Reichstag.",
+          "es": "La versión soviética, hasta el Reichstag."
+        }
+      }
+    ],
+    "death-of-hitler": [
+      {
+        "title": "downfall-2004",
+        "role": "start",
+        "why": {
+          "en": "The end inside the bunker, hour by hour.",
+          "es": "El final dentro del búnker, hora a hora."
+        }
+      }
+    ],
+    "trinity-test": [
+      {
+        "title": "oppenheimer-2023",
+        "role": "start",
+        "why": {
+          "en": "The first atomic bomb and the man behind it. Seven Oscars.",
+          "es": "La primera bomba atómica y el hombre detrás de ella. Siete premios Óscar."
+        }
+      },
+      {
+        "title": "manhattan-2014",
+        "role": "other-side",
+        "why": {
+          "en": "The secret town of the scientists, in two seasons with invented characters.",
+          "es": "El pueblo secreto de los científicos, en dos temporadas con personajes inventados."
+        }
+      }
+    ],
+    "atomic-bombing-of-hiroshima": [
+      {
+        "title": "barefoot-gen-1983",
+        "role": "faithful",
+        "why": {
+          "en": "Animation by a survivor: the author was six years old that day.",
+          "es": "Animación de un superviviente: el autor tenía seis años aquel día."
+        }
+      },
+      {
+        "title": "in-this-corner-of-the-world-2016",
+        "role": "start",
+        "why": {
+          "en": "Everyday life near Hiroshima before and after the bomb. Animation.",
+          "es": "La vida diaria cerca de Hiroshima antes y después de la bomba. Animación."
+        }
+      },
+      {
+        "title": "black-rain-1989",
+        "role": "other-side",
+        "why": {
+          "en": "The years that followed, for those who carried the radiation.",
+          "es": "Los años que siguieron, para quienes cargaron con la radiación."
+        }
+      },
+      {
+        "title": "hiroshima-mon-amour-1959",
+        "role": "other-side",
+        "why": {
+          "en": "Love and memory in the rebuilt city, by Alain Resnais.",
+          "es": "Amor y memoria en la ciudad reconstruida, de Alain Resnais."
+        }
+      }
+    ],
+    "atomic-bombing-of-nagasaki": [
+      {
+        "title": "nagasaki-memories-of-my-son-2015",
+        "role": "start",
+        "why": {
+          "en": "A mother and the ghost of the son she lost to the bomb.",
+          "es": "Una madre y el fantasma del hijo que perdió con la bomba."
+        }
+      }
+    ],
+    "surrender-of-japan": [
+      {
+        "title": "japans-longest-day-1967",
+        "role": "faithful",
+        "why": {
+          "en": "The 24 hours before the surrender, almost minute by minute.",
+          "es": "Las 24 horas previas a la rendición, casi minuto a minuto."
+        }
+      },
+      {
+        "title": "emperor-2012",
+        "role": "start",
+        "why": {
+          "en": "An American general must decide the fate of Hirohito.",
+          "es": "Un general estadounidense debe decidir la suerte de Hirohito."
+        }
+      }
+    ],
+    "nuremberg-trials": [
+      {
+        "title": "judgment-at-nuremberg-1961",
+        "role": "awarded",
+        "why": {
+          "en": "The trial of the judges, with an Oscar for Maximilian Schell.",
+          "es": "El juicio a los jueces, con un Óscar para Maximilian Schell."
+        }
+      },
+      {
+        "title": "nuremberg-2025",
+        "role": "start",
+        "why": {
+          "en": "Göring and the psychiatrist who had to examine him.",
+          "es": "Göring y el psiquiatra que tuvo que examinarlo."
+        }
+      }
+    ]
+  }
+}

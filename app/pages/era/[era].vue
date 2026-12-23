@@ -37,6 +37,15 @@
 
     <SceneSection :scenes="scenes" label="era" />
 
+    <section
+      v-if="detail?.guide.length"
+      class="guide container"
+      :aria-labelledby="guideId"
+    >
+      <h2 :id="guideId" class="others__heading">{{ t("guide.title") }}</h2>
+      <GuidePicks :picks="detail.guide" />
+    </section>
+
     <CollectionGold v-if="gold.length" class="era__gold" :titles="gold" />
 
     <CollectionBrowser :titles="titles" :locked-era="era" />
@@ -46,7 +55,7 @@
         {{ t("filmsPage.places") }}
       </h2>
       <ul class="places__list">
-        <li v-for="place in places" :key="place.id">
+        <li v-for="place in detail?.places" :key="place.id">
           <PlaceCard :place="place" />
         </li>
       </ul>
@@ -82,7 +91,7 @@
 
 <script setup lang="ts">
 import type { Era, Locale } from "~~/types/data";
-import type { PlaceSummary } from "~~/types/view";
+import type { EraDetail } from "~~/types/view";
 
 const ERAS: Era[] = ["ww1", "interwar", "ww2"];
 
@@ -95,9 +104,9 @@ const era = param as Era;
 
 const { t, locale } = useI18n();
 const { data } = await useIndexData();
-const { data: places } = await useFetch<PlaceSummary[]>(
+const { data: detail } = await useFetch<EraDetail>(
   () => `/api/eras/${locale.value}/${era}`,
-  { key: `era-places-${locale.value}-${era}` }
+  { key: `era-detail-${locale.value}-${era}` }
 );
 const { scenes: allScenes } = useScenes();
 const { shortsAbout } = useShorts();
@@ -106,6 +115,7 @@ const scenes = computed(() =>
 );
 const shorts = computed(() => shortsAbout([era], 8));
 const placesId = useId();
+const guideId = useId();
 const othersId = useId();
 
 const all = computed(() => data.value?.titles ?? []);
@@ -216,6 +226,13 @@ usePageSeo(() => {
 .hero__crumb {
   color: var(--text);
 
+  @media (pointer: coarse), (max-width: 899px) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: -12px;
+  }
+
   &:hover {
     color: var(--gold-2);
   }
@@ -314,6 +331,12 @@ usePageSeo(() => {
   .stats__item:first-child & {
     color: var(--accent);
   }
+}
+
+.guide {
+  display: grid;
+  gap: 22px;
+  padding-top: clamp(56px, 8vw, 96px);
 }
 
 .places {

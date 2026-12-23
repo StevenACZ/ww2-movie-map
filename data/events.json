@@ -1807,8 +1807,8 @@
         "es": "Batalla de Inglaterra"
       },
       "summary": {
-        "en": "The Luftwaffe tried to destroy the Royal Air Force as a prelude to invading Britain. Guided by the Chain Home radar network, RAF fighters inflicted losses Germany could not sustain, and the invasion was postponed indefinitely.",
-        "es": "La Luftwaffe intentó destruir a la Real Fuerza Aérea como paso previo a invadir el Reino Unido. Guiados por la red de radares Chain Home, los cazas de la RAF causaron pérdidas que Alemania no pudo sostener, y la invasión se aplazó indefinidamente."
+        "en": "The Battle of Britain was fought in the skies over southern England from 10 July to 31 October 1940. The German air force tried to defeat the RAF so that Britain could be invaded. On 15 September two large attacks on London were repelled, and two days later Hitler postponed the invasion indefinitely.",
+        "es": "La batalla de Inglaterra se libró en el cielo del sur de Inglaterra del 10 de julio al 31 de octubre de 1940. La aviación alemana intentó derrotar a la RAF para poder invadir el país. El 15 de septiembre, dos grandes ataques contra Londres fueron rechazados, y dos días después Hitler aplazó la invasión sin fecha."
       },
       "coordinates": [0.0325, 51.3308],
       "place": {
@@ -3365,8 +3365,8 @@
         "es": "Puente de Remagen"
       },
       "summary": {
-        "en": "American soldiers found the Ludendorff Bridge still standing and crossed the Rhine before it could be blown up. The Germans even fired V-2 rockets at it, and it collapsed ten days later.",
-        "es": "Soldados estadounidenses encontraron en pie el puente Ludendorff y cruzaron el Rin antes de que lo volaran. Los alemanes hasta le lanzaron cohetes V-2, y se derrumbó diez días después."
+        "en": "On 7 March 1945, soldiers of the US 9th Armored Division found the Ludendorff Bridge at Remagen, in Germany, still standing. The Germans set off explosives, but the bridge held, and the Americans ran across under fire to win the first Allied foothold east of the Rhine. The damaged bridge collapsed ten days later while engineers were repairing it, and 28 of them died.",
+        "es": "El 7 de marzo de 1945, soldados de la 9.ª División Blindada de Estados Unidos encontraron en pie el puente Ludendorff, en Remagen, Alemania. Los alemanes detonaron explosivos, pero el puente resistió y los estadounidenses cruzaron corriendo bajo el fuego: fue la primera cabeza de puente aliada al otro lado del Rin. El puente dañado se derrumbó diez días después, mientras lo reparaban, y murieron 28 ingenieros."
       },
       "coordinates": [7.2442, 50.5792],
       "place": {
@@ -3374,7 +3374,11 @@
         "es": "Remagen, Alemania"
       },
       "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Remagen",
-      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Remagen"
+      "wikipediaEs": "https://es.wikipedia.org/wiki/Batalla_de_Remagen",
+      "sources": [
+        "https://www.ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-11.html",
+        "https://encyclopedia.ushmm.org/content/en/article/remagen"
+      ]
     },
     {
       "id": "bombing-of-tokyo",

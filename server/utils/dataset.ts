@@ -132,6 +132,10 @@ export function titleCard(title: Title, locale: Locale): TitleCard {
   };
 }
 
+export function cardOf(id: string, locale: Locale): TitleCard {
+  return titleCard(byId.get(id)!, locale);
+}
+
 export function allTitleCards(locale: Locale): TitleCard[] {
   return TITLES.map((title) => titleCard(title, locale));
 }
@@ -365,7 +369,8 @@ export function titleDetail(
     ...(extra.genres ? { genres: extra.genres[locale] } : {}),
     ...(extra.cast ? { cast: extra.cast } : {}),
     ...(trailer ? { trailer } : {}),
-    ...(TMDB[id] ? { streaming: true } : {}),
+    watch: titleWatch(id, locale),
+    ...(titleFilming(id, locale) ? { filming: titleFilming(id, locale) } : {}),
     history: title.history[locale].length
       ? title.history[locale]
       : title.history.en,
