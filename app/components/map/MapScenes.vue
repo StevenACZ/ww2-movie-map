@@ -6,7 +6,12 @@
         {{ t("scenes.all") }}<Icon name="arrow-right" />
       </NuxtLinkLocale>
     </header>
-    <ul ref="list" class="scenes__list" data-lenis-prevent>
+    <ul
+      ref="list"
+      class="scenes__list"
+      data-lenis-prevent
+      @scroll.passive="syncEdges"
+    >
       <li v-for="scene in playable" :key="scene.id" :data-scene="scene.id">
         <button
           type="button"
@@ -67,6 +72,26 @@ watch(featured, (id) => {
     behavior: "smooth",
   });
 });
+
+const FADE = 36;
+let resize: ResizeObserver | undefined;
+
+function syncEdges() {
+  const box = list.value;
+  if (!box) return;
+  const below = box.scrollHeight - box.clientHeight - box.scrollTop;
+  const fade = (room: number) => `${Math.min(FADE, Math.max(0, room))}px`;
+  box.style.setProperty("--fade-top", fade(box.scrollTop));
+  box.style.setProperty("--fade-bottom", fade(below));
+}
+
+onMounted(() => {
+  if (!list.value) return;
+  resize = new ResizeObserver(syncEdges);
+  resize.observe(list.value);
+});
+
+onBeforeUnmount(() => resize?.disconnect());
 </script>
 
 <style lang="scss" scoped>
@@ -77,6 +102,8 @@ watch(featured, (id) => {
 }
 
 .scenes__head {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -113,20 +140,29 @@ watch(featured, (id) => {
 }
 
 .scenes__list {
+  --bleed: 6px;
   position: relative;
   display: grid;
   flex: 1;
   align-content: start;
   gap: 10px;
   min-height: 0;
+  margin: calc(var(--bleed) * -1) calc(var(--bleed) * -1) 0;
+  padding: var(--bleed);
   list-style: none;
   overflow-y: auto;
   overscroll-behavior: contain;
+  scroll-padding-block: 40px;
   scrollbar-width: none;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 var(--fade-top, 0px) calc(100% - var(--fade-bottom, 36px)),
+    transparent
+  );
 
   @include up($bp-md) {
     padding-bottom: 28px;
-    mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);
   }
 
   @include down($bp-md) {
@@ -138,33 +174,46 @@ watch(featured, (id) => {
   position: relative;
   display: block;
   width: 100%;
-  overflow: hidden;
   border-radius: 10px;
   text-align: left;
-  box-shadow: 0 0 0 1px var(--line-strong);
-  transition: box-shadow 0.25s $ease-out;
 
+  :deep(.art) {
+    border-radius: inherit;
+
+    @include down($bp-md) {
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  &::before,
   &::after {
     content: "";
     position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgb(8 9 7 / 0.92), transparent 68%);
     pointer-events: none;
   }
 
-  &:hover,
-  &.is-now {
-    box-shadow: 0 0 0 1.5px var(--gold);
+  &::before {
+    z-index: 1;
+    inset: -1px;
+    border: 1px solid var(--line-strong);
+    border-radius: 11px;
+    transition: border-color 0.25s $ease-out;
+  }
+
+  &::after {
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(to top, rgb(8 9 7 / 0.92), transparent 68%);
+  }
+
+  &:hover::before,
+  &.is-now::before {
+    border-width: 2px;
+    border-color: var(--gold);
   }
 
   &:focus-visible {
-    outline-offset: -2px;
-  }
-
-  @include down($bp-md) {
-    :deep(.art) {
-      aspect-ratio: 4 / 3;
-    }
+    outline-offset: 2px;
   }
 }
 

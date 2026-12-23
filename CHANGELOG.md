@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2026-12-23]
+
+### Added
+
+- Added Google AdSense ads to film, event, era, and place pages: one labeled unit per page, requested only when the reader gets near it. The globe and the 3D events never load them.
+
+### Fixed
+
+- Fixed the cards of the 3D events strip on the map: the border is whole at rest, on hover, on the active card, and on keyboard focus, the list fades at both ends only while there is more to see, and posters no longer show behind the strip.
+
 ## [2026-12-22]
 
 ### Added

@@ -1144,6 +1144,12 @@ onBeforeUnmount(() => {
   inherits: false;
   initial-value: 0;
 }
+
+@property --strip-veil {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
 </style>
 
 <style lang="scss" scoped>
@@ -1167,11 +1173,17 @@ onBeforeUnmount(() => {
     --veil: 0;
     --intro-x: calc(var(--edge) + var(--strip-w) + 32px + 380px);
     --intro-y: calc(100% - var(--timeline-h) - var(--edge) - 300px);
+    --strip-x: calc(var(--edge) + var(--strip-w) + 8px);
     mask-image:
       linear-gradient(
         to bottom,
         transparent calc(var(--header-h) - 6px),
         #000 calc(var(--header-h) + 18px)
+      ),
+      linear-gradient(
+        to right,
+        rgb(0 0 0 / calc(1 - var(--strip-veil))) var(--strip-x),
+        #000 calc(var(--strip-x) + 22px)
       ),
       linear-gradient(
         to right,
@@ -1183,8 +1195,10 @@ onBeforeUnmount(() => {
         #000 var(--intro-y),
         rgb(0 0 0 / calc(1 - var(--veil))) calc(var(--intro-y) + 40px)
       );
-    mask-composite: intersect, add, add;
-    transition: --veil 0.6s linear;
+    mask-composite: intersect, intersect, add, add;
+    transition:
+      --veil 0.6s linear,
+      --strip-veil 0.4s $ease-out;
 
     @include down($bp-md) {
       --intro-y: calc(var(--header-h) + 136px);
@@ -1205,6 +1219,10 @@ onBeforeUnmount(() => {
 
   &.has-intro :deep(.globe-overlay) {
     --veil: 1;
+  }
+
+  &.side-closed:not(.is-cinematic, .is-touring) :deep(.globe-overlay) {
+    --strip-veil: 1;
   }
 }
 
@@ -1238,6 +1256,15 @@ onBeforeUnmount(() => {
   .map:not(.side-closed) & {
     opacity: 0;
     visibility: hidden;
+  }
+
+  // Posters fade out beside the list toggle too: keep them from taking clicks.
+  @include up($bp-md) {
+    &::before {
+      content: "";
+      position: absolute;
+      inset: -56px 0 100%;
+    }
   }
 }
 
