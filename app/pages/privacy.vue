@@ -118,7 +118,7 @@ import type { Locale } from "~~/types/data";
 import { ADS_ON } from "~~/shared/ads";
 import { formatDate } from "~~/shared/utils/time";
 
-const UPDATED = "2026-12-22";
+const UPDATED = "2026-12-23";
 const KEPT = [
   "ww2_locale",
   "ww2_region",

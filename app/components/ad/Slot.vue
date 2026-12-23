@@ -189,5 +189,14 @@ onBeforeUnmount(() => {
     width: 728px;
     height: 90px;
   }
+
+  // On a dark page the browser paints the light frame of an unfilled ad white.
+  .ad:not(.is-filled) & {
+    color-scheme: light;
+  }
+
+  .is-empty & {
+    visibility: hidden;
+  }
 }
 </style>

@@ -14,8 +14,13 @@ export const ADS: {
   /** Adds 'unsafe-eval' to the CSP. */
   unsafeEval: boolean;
 } = {
-  client: "",
-  slots: { film: "", event: "", era: "", place: "" },
+  client: "ca-pub-7950695633803514",
+  slots: {
+    film: "9722779364",
+    event: "7317117030",
+    era: "9103832269",
+    place: "7790750598",
+  },
   test: false,
   unsafeEval: false,
 };
