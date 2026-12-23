@@ -1,3 +1,5 @@
+import type { CraftId } from "../shared/crafts";
+
 export type Locale = "en" | "es";
 
 export interface Localized {
@@ -195,6 +197,14 @@ export interface Operation {
   loop?: boolean;
   /** Relative importance when the globe picks which operations get units (default 1). */
   weight?: number;
+  /** Aircraft or vessel drawn; without it the globe picks one by date, side, and area. */
+  craft?: CraftId;
+  /** Who sails or flies along with it. */
+  escort?: CraftId;
+  /** Who attacks it now and then, only where that really happened. */
+  foe?: CraftId;
+  /** Aircraft that never fly back along an open looping path. */
+  oneWay?: boolean;
   wikipediaEn?: string;
 }
 

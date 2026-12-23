@@ -20,7 +20,8 @@
 
 - **342 películas y series** sobre la Primera Guerra Mundial, el periodo de entreguerras y la Segunda Guerra Mundial.
 - **Un globo 3D propio:** fronteras históricas de 1914, 1920, 1930, 1938 y 1945, sin proveedor de mapas ni claves de API.
-- **Una línea de tiempo de 1914 a 1945:** mueve la fecha y los países cambian de bando mientras avanzan frentes, tanques, barcos y aviones.
+- **Una línea de tiempo de 1914 a 1945:** mueve la fecha y los países cambian de bando mientras avanzan los frentes.
+- **Un mapa con vida:** los aviones, barcos y submarinos de cada año recorren los dos hemisferios y combaten donde ocurrió, del Sopwith Camel al Spitfire, el Zero y el B-29.
 - **Eventos clave en 3D, con sonido:** Pearl Harbor, el Día D, Hiroshima y otros se reproducen sobre el globo, y cada uno tiene su propia página con los hechos minuto a minuto.
 - **Modo director en cada evento en 3D:** línea de tiempo, cuatro velocidades, cámara libre, pantalla completa y enlaces a un segundo exacto.
 - **Curiosidades:** videos cortos sobre las máquinas y las historias raras de las dos guerras, enlazados con sus eventos, lugares y películas.

@@ -353,6 +353,11 @@ export class CountryLayer {
     this.group.add(this.warGlow, this.warLines);
   }
 
+  /** Rings of every country, for anything that needs to know land from sea. */
+  get outlines(): readonly Shape[] {
+    return this.shapes;
+  }
+
   get index(): Map<string, number> {
     return this.byId;
   }

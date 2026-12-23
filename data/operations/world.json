@@ -146,12 +146,15 @@
       "path": [
         [120.55, 35.85],
         [120.75, 35.98],
-        [120.62, 36.1],
-        [120.42, 35.95],
+        [120.68, 36.02],
+        [120.48, 35.82],
+        [120.43, 35.88],
         [120.55, 35.85]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Tsingtao"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siege_of_Tsingtao",
+      "craft": "cruiser",
+      "escort": "destroyerWw1"
     },
     {
       "id": "tsingtao-landing",
@@ -200,21 +203,26 @@
         [171.2, 7.1],
         [-157.4, 1.9],
         [-140.1, -8.9],
-        [-109.35, -27.12],
+        [-109.52, -27.03],
+        [-109.27, -26.78],
         [-80.78, -33.76],
         [-73.9, -36.9],
         [-76.0, -47.5],
+        [-73.97, -52.62],
+        [-72.62, -53.83],
+        [-70.57, -55.28],
         [-67.3, -56.0],
         [-57.5, -52.0]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands",
+      "craft": "cruiser"
     },
     {
       "id": "sturdee-battlecruisers-falklands",
       "era": "ww1",
       "name": {
-        "en": "Sturdee's battlecruisers sail for the Falklands",
-        "es": "Los cruceros de batalla de Sturdee zarpan hacia las Malvinas"
+        "en": "Falklands: Sturdee's battlecruisers",
+        "es": "Malvinas: los cruceros de Sturdee"
       },
       "summary": {
         "en": "After Coronel the Admiralty sends HMS Invincible and Inflexible from Devonport to the South Atlantic; they reach Port Stanley a day before von Spee arrives.",
@@ -226,13 +234,18 @@
       "start": "1914-11-11",
       "end": "1914-12-08",
       "path": [
-        [-4.17, 50.37],
-        [-17.0, 28.0],
+        [-4.17, 50.17],
+        [-9.82, 42.57],
+        [-15.82, 28.42],
+        [-16.72, 27.67],
+        [-17.02, 27.82],
         [-24.5, 15.5],
         [-38.7, -18.0],
+        [-52.62, -46.33],
         [-57.85, -51.69]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands",
+      "craft": "dreadnought"
     },
     {
       "id": "gallipoli-anzac-landing",
@@ -288,7 +301,7 @@
       "era": "ww1",
       "name": {
         "en": "U-boat campaign west of Britain",
-        "es": "Campaña de los submarinos alemanes al oeste de Gran Bretaña"
+        "es": "Submarinos al oeste de Gran Bretaña"
       },
       "summary": {
         "en": "U-boats from the German Bight sail around Scotland to hunt merchant ships off Ireland and in the Western Approaches, including the sinking of the Lusitania in May 1915.",
@@ -300,24 +313,35 @@
       "start": "1915-02-04",
       "end": "1918-11-11",
       "path": [
-        [7.88, 54.18],
-        [4.0, 57.5],
+        [7.88, 54.4],
+        [4, 57.5],
         [-1.6, 59.6],
-        [-7.5, 58.0],
-        [-11.0, 54.5],
-        [-10.5, 51.0],
-        [-8.55, 51.2],
-        [-6.5, 49.8]
+        [-5.82, 59.52],
+        [-7.5, 58.9],
+        [-11, 54.5],
+        [-10.8, 51],
+        [-8.55, 51.1],
+        [-6.8, 49.6],
+        [-12, 51.5],
+        [-12.5, 55.5],
+        [-8, 59.8],
+        [-1.67, 59.62],
+        [-1.17, 59.62],
+        [-0.82, 60.17],
+        [-0.92, 60.22],
+        [4.8, 57.6],
+        [7.88, 54.4]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/U-boat_campaign"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/U-boat_campaign",
+      "craft": "uboatWw1"
     },
     {
       "id": "uboat-flanders-flotilla",
       "era": "ww1",
       "name": {
-        "en": "Flanders U-boat flotilla in the Channel",
-        "es": "Flotilla de submarinos de Flandes en el canal de la Mancha"
+        "en": "Flanders U-boats in the Channel",
+        "es": "Submarinos de Flandes en el canal"
       },
       "summary": {
         "en": "Small coastal U-boats based at Zeebrugge and Bruges slip through the Dover Strait to attack shipping in the English Channel until the Flanders bases are abandoned in October 1918.",
@@ -329,13 +353,20 @@
       "start": "1915-03-29",
       "end": "1918-10-01",
       "path": [
-        [3.2, 51.33],
-        [1.5, 51.0],
+        [3.0, 51.5],
+        [1.5, 51],
+        [0.53, 50.52],
         [-1.5, 50.2],
-        [-4.5, 49.8]
+        [-4.5, 49.7],
+        [-1.5, 50.0],
+        [1.03, 50.62],
+        [1.38, 50.92],
+        [1.4, 50.95],
+        [3.0, 51.5]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Flanders_U-boat_flotilla"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Flanders_U-boat_flotilla",
+      "craft": "uboatWw1"
     },
     {
       "id": "verdun-german-assault",
@@ -454,12 +485,15 @@
       "start": "1916-05-31",
       "end": "1916-06-01",
       "path": [
-        [-3.05, 58.9],
+        [-2.67, 58.88],
         [0.5, 57.9],
         [5.2, 57.0],
         [6.3, 56.3]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+      "craft": "dreadnought",
+      "escort": "destroyerWw1",
+      "foe": "dreadnought"
     },
     {
       "id": "jutland-battlecruisers",
@@ -478,12 +512,15 @@
       "start": "1916-05-31",
       "end": "1916-06-01",
       "path": [
-        [-3.43, 56.03],
+        [-2.62, 56.12],
         [2.5, 56.6],
         [5.6, 56.8],
         [6.2, 56.4]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+      "craft": "dreadnought",
+      "escort": "destroyerWw1",
+      "foe": "dreadnought"
     },
     {
       "id": "jutland-high-seas-fleet",
@@ -506,9 +543,13 @@
         [7.3, 55.3],
         [6.2, 56.7],
         [7.4, 55.6],
-        [8.1, 53.53]
+        [8.18, 53.73],
+        [8.18, 53.57]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+      "craft": "dreadnought",
+      "escort": "destroyerWw1",
+      "foe": "dreadnought"
     },
     {
       "id": "brusilov-offensive-lutsk",
@@ -777,12 +818,14 @@
       "start": "1918-08-03",
       "end": "1918-08-12",
       "path": [
-        [130.96, 33.95],
+        [131.03, 33.72],
         [129.8, 34.4],
+        [130.58, 37.62],
         [131.2, 38.5],
-        [131.89, 43.1]
+        [131.93, 42.92]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Siberian_intervention"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Siberian_intervention",
+      "craft": "liner"
     },
     {
       "id": "siberian-intervention-usa",
@@ -801,14 +844,23 @@
       "start": "1918-08-07",
       "end": "1918-08-16",
       "path": [
-        [120.97, 14.6],
+        [120.43, 14.22],
+        [119.88, 14.22],
+        [119.82, 14.27],
+        [119.43, 15.92],
+        [119.43, 16.38],
+        [120.32, 18.52],
         [121.3, 19.5],
+        [123.53, 24.52],
         [125.5, 28.5],
+        [128.58, 33.07],
         [129.8, 34.4],
+        [130.58, 37.62],
         [131.2, 38.5],
-        [131.89, 43.1]
+        [131.93, 42.92]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/American_Expeditionary_Force,_Siberia"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/American_Expeditionary_Force,_Siberia",
+      "craft": "liner"
     },
     {
       "id": "north-russia-intervention",
@@ -827,13 +879,22 @@
       "start": "1918-07-31",
       "end": "1918-08-02",
       "path": [
-        [33.08, 68.97],
+        [33.48, 69.33],
+        [33.68, 69.47],
+        [38.12, 69.33],
         [41.0, 68.3],
+        [41.62, 66.92],
         [41.3, 66.5],
-        [40.2, 65.0],
-        [40.54, 64.54]
+        [39.68, 65.78],
+        [39.38, 65.78],
+        [39.28, 65.67],
+        [39.28, 65.17],
+        [39.33, 65.12],
+        [40.08, 64.92],
+        [40.28, 64.67]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/North_Russia_intervention"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/North_Russia_intervention",
+      "craft": "cruiser"
     },
     {
       "id": "denikin-march-on-moscow",
@@ -864,8 +925,8 @@
       "id": "red-army-southern-counteroffensive",
       "era": "interwar",
       "name": {
-        "en": "Red Army counteroffensive in the south",
-        "es": "Contraofensiva del Ejército Rojo en el sur"
+        "en": "Red Army: southern counteroffensive",
+        "es": "Ejército Rojo: contraofensiva del sur"
       },
       "summary": {
         "en": "The Red Army stops Denikin at Oryol, retakes Kursk, Kharkiv and Rostov and drives the Whites to Novorossiysk, where they evacuate to Crimea in March 1920.",
@@ -889,8 +950,8 @@
       "id": "red-army-eastern-front",
       "era": "interwar",
       "name": {
-        "en": "Red Army drives Kolchak across Siberia",
-        "es": "El Ejército Rojo empuja a Kolchak a través de Siberia"
+        "en": "Red Army: Kolchak driven across Siberia",
+        "es": "Ejército Rojo: Kolchak retrocede en Siberia"
       },
       "summary": {
         "en": "After taking Ufa in June 1919 the Red Army crosses the Urals, captures Chelyabinsk and Omsk, and reaches Irkutsk in March 1920 after Kolchak's execution.",
@@ -916,7 +977,7 @@
       "era": "interwar",
       "name": {
         "en": "Tukhachevsky's advance on Warsaw",
-        "es": "El avance de Tujachevski sobre Varsovia"
+        "es": "Tujachevski avanza sobre Varsovia"
       },
       "summary": {
         "en": "The Soviet Western Front drives west from the Berezina through Minsk, Vilnius, Grodno and Białystok and reaches the outskirts of Warsaw at Radzymin in August 1920.",
@@ -1133,14 +1194,15 @@
         [39.63, 11.13]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War",
+      "craft": "sm81"
     },
     {
       "id": "nationalist-advance-on-madrid",
       "era": "interwar",
       "name": {
         "en": "Army of Africa's advance on Madrid",
-        "es": "Avance del Ejército de África sobre Madrid"
+        "es": "Ejército de África: avance a Madrid"
       },
       "summary": {
         "en": "Franco's Army of Africa marches from Seville through Mérida and Badajoz, relieves the Alcázar of Toledo and reaches the Casa de Campo on 8 November 1936, where Madrid holds.",
@@ -1168,7 +1230,7 @@
       "era": "interwar",
       "name": {
         "en": "Condor Legion bombing of Guernica",
-        "es": "Bombardeo de Guernica por la Legión Cóndor"
+        "es": "Bombardeo de Guernica: Legión Cóndor"
       },
       "summary": {
         "en": "On 26 April 1937 German Condor Legion and Italian bombers flying from Burgos and Vitoria destroy the Basque town of Guernica on market day.",
@@ -1185,7 +1247,8 @@
         [-2.67, 42.85],
         [-2.68, 43.32]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Guernica"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Guernica",
+      "craft": "ju52"
     },
     {
       "id": "battle-of-the-ebro",
@@ -1314,14 +1377,16 @@
       "start": "1941-11-26",
       "end": "1941-12-07",
       "path": [
-        [147.67, 44.97],
+        [147.78, 44.77],
         [160.0, 43.0],
         [175.0, 42.0],
         [-170.0, 41.5],
         [-163.0, 38.0],
         [-158.0, 26.0]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+      "craft": "carrierIjn",
+      "escort": "destroyerIjn"
     },
     {
       "id": "pearl-harbor-air-attack",
@@ -1345,7 +1410,10 @@
         [-158.1, 23.5],
         [-157.95, 21.36]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+      "craft": "kate",
+      "escort": "zero",
+      "foe": "p40"
     },
     {
       "id": "malaya-and-singapore",
@@ -1391,12 +1459,17 @@
       "start": "1941-12-08",
       "end": "1941-12-10",
       "path": [
-        [103.98, 1.43],
+        [103.98, 1.22],
+        [104.32, 1.17],
+        [104.53, 1.62],
         [105.0, 3.5],
         [104.7, 5.5],
         [104.4, 3.6]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse",
+      "craft": "battleship",
+      "escort": "destroyer",
+      "foe": "betty"
     },
     {
       "id": "philippines-1941-1942",
@@ -1430,7 +1503,7 @@
       "era": "ww2",
       "name": {
         "en": "Invasion of the Dutch East Indies",
-        "es": "Invasión de las Indias Orientales Neerlandesas"
+        "es": "Indias Neerlandesas: la invasión"
       },
       "summary": {
         "en": "Japanese invasion convoys seize the oil ports of Tarakan and Balikpapan, cross the Java Sea after defeating the ABDA fleet and land on Java, which surrenders on 9 March 1942.",
@@ -1442,14 +1515,21 @@
       "start": "1942-01-11",
       "end": "1942-03-09",
       "path": [
-        [125.61, 7.07],
+        [125.62, 6.97],
+        [125.82, 5.72],
+        [125.18, 5.12],
         [117.6, 3.3],
+        [119.07, 0.92],
+        [118.78, 0.42],
+        [117.43, -1.33],
         [116.83, -1.27],
         [118.0, -4.0],
         [112.5, -6.0],
         [111.5, -6.7]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign",
+      "craft": "maru",
+      "escort": "destroyerIjn"
     },
     {
       "id": "battle-of-the-java-sea",
@@ -1473,7 +1553,10 @@
         [112.5, -6.0],
         [111.8, -6.1]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Java_Sea"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Java_Sea",
+      "craft": "cruiser",
+      "escort": "destroyer",
+      "foe": "destroyerIjn"
     },
     {
       "id": "coral-sea-us-carriers",
@@ -1497,7 +1580,10 @@
         [155.5, -14.5],
         [153.5, -15.3]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "foe": "kate"
     },
     {
       "id": "coral-sea-japanese-carriers",
@@ -1516,13 +1602,21 @@
       "start": "1942-05-01",
       "end": "1942-05-08",
       "path": [
-        [151.8, 7.4],
+        [151.78, 7.27],
         [157.0, -6.0],
+        [158.03, -7.38],
+        [158.08, -7.68],
+        [158.83, -9.23],
+        [160.73, -10.88],
+        [161.93, -11.08],
         [162.0, -11.0],
         [160.0, -13.5],
         [156.5, -13.5]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea",
+      "craft": "carrierIjn",
+      "escort": "destroyerIjn",
+      "foe": "dauntless"
     },
     {
       "id": "midway-japanese-carriers",
@@ -1543,11 +1637,15 @@
       "end": "1942-06-04",
       "path": [
         [132.3, 34.1],
+        [131.03, 29.92],
         [150.0, 32.0],
         [170.0, 31.0],
         [-179.2, 30.8]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+      "craft": "carrierIjn",
+      "escort": "destroyerIjn",
+      "foe": "dauntless"
     },
     {
       "id": "midway-us-carriers",
@@ -1567,12 +1665,17 @@
       "start": "1942-05-28",
       "end": "1942-06-07",
       "path": [
-        [-157.95, 21.35],
+        [-157.93, 21.12],
+        [-158.47, 21.02],
+        [-160.38, 21.58],
         [-166.0, 27.0],
         [-173.6, 32.0],
         [-176.3, 31.6]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "foe": "kate"
     },
     {
       "id": "midway-dive-bombers",
@@ -1595,7 +1698,9 @@
         [-178.0, 31.3],
         [-179.2, 30.8]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+      "craft": "dauntless",
+      "foe": "zero"
     },
     {
       "id": "guadalcanal-landing-convoy",
@@ -1614,12 +1719,24 @@
       "start": "1942-07-31",
       "end": "1942-08-07",
       "path": [
-        [179.3, -17.3],
+        [179.23, -17.33],
+        [178.08, -16.98],
+        [177.48, -16.38],
         [168.0, -14.0],
+        [167.98, -13.58],
+        [165.12, -11.78],
+        [162.23, -11.23],
         [162.0, -11.0],
-        [160.05, -9.4]
+        [161.62, -11.03],
+        [160.93, -10.23],
+        [161.12, -9.78],
+        [160.58, -9.28],
+        [160.12, -9.28],
+        [160.03, -9.23]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+      "craft": "liner",
+      "escort": "destroyer"
     },
     {
       "id": "guadalcanal-campaign",
@@ -1664,14 +1781,19 @@
       "start": "1942-08-29",
       "end": "1943-02-08",
       "path": [
-        [155.87, -7.07],
+        [155.98, -7.08],
+        [157.18, -7.68],
         [157.2, -7.8],
+        [157.78, -7.88],
         [158.2, -8.3],
+        [159.33, -8.83],
         [159.3, -8.9],
-        [159.63, -9.25]
+        [159.58, -9.18]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Tokyo_Express"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Tokyo_Express",
+      "craft": "destroyerIjn",
+      "foe": "dauntless"
     },
     {
       "id": "us-submarine-campaign",
@@ -1690,17 +1812,22 @@
       "start": "1943-01-01",
       "end": "1945-08-15",
       "path": [
-        [121.0, 20.0],
-        [123.0, 22.0],
-        [124.0, 26.0],
-        [125.0, 29.0],
-        [124.0, 31.5],
-        [127.0, 30.0],
-        [127.5, 26.0],
-        [122.5, 20.5]
+        [121, 20.3],
+        [123, 22],
+        [123.53, 24.88],
+        [124, 26],
+        [125, 29],
+        [124, 31.5],
+        [127, 30],
+        [127.3, 28.2],
+        [126.32, 26.17],
+        [126, 25.2],
+        [123.2, 21],
+        [121, 20.3]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Allied_submarines_in_the_Pacific_War"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Allied_submarines_in_the_Pacific_War",
+      "craft": "gato"
     },
     {
       "id": "kokoda-japanese-advance",
@@ -1771,15 +1898,18 @@
       "start": "1943-11-10",
       "end": "1944-08-01",
       "path": [
-        [-157.95, 21.35],
+        [-157.93, 21.12],
         [-175.0, 12.0],
         [172.98, 1.42],
         [167.73, 8.72],
         [162.33, 11.5],
-        [145.75, 15.18],
-        [145.63, 15.0]
+        [145.88, 15.08],
+        [145.88, 14.88],
+        [145.78, 14.88]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign",
+      "craft": "landing",
+      "escort": "destroyer"
     },
     {
       "id": "philippine-sea-us-carriers",
@@ -1804,7 +1934,10 @@
         [138.5, 15.3],
         [136.5, 15.5]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "foe": "zero"
     },
     {
       "id": "philippine-sea-japanese-carriers",
@@ -1824,12 +1957,18 @@
       "end": "1944-06-20",
       "path": [
         [120.0, 5.2],
+        [121.98, 9.77],
+        [122.43, 10.22],
         [122.6, 10.6],
-        [124.3, 12.55],
+        [124.23, 12.57],
+        [124.62, 12.82],
         [130.0, 14.5],
         [135.5, 15.3]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea",
+      "craft": "carrierIjn",
+      "escort": "destroyerIjn",
+      "foe": "gato"
     },
     {
       "id": "leyte-gulf-center-force",
@@ -1849,14 +1988,26 @@
       "start": "1944-10-22",
       "end": "1944-10-26",
       "path": [
-        [114.95, 4.9],
-        [117.5, 9.5],
-        [122.5, 12.7],
-        [124.3, 12.55],
-        [126.0, 11.6],
-        [124.3, 12.55]
+        [115.0, 5.2],
+        [115.1, 6.6],
+        [116.8, 9.3],
+        [118.0, 11.3],
+        [119.0, 12.4],
+        [120.2, 12.0],
+        [121.2, 11.85],
+        [122.0, 12.45],
+        [122.9, 12.75],
+        [124.0, 12.6],
+        [124.7, 12.85],
+        [125.6, 12.75],
+        [126.3, 11.7],
+        [125.9, 12.7],
+        [124.7, 12.85]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+      "craft": "yamato",
+      "escort": "destroyerIjn",
+      "foe": "avenger"
     },
     {
       "id": "leyte-gulf-surigao-strait",
@@ -1875,12 +2026,18 @@
       "start": "1944-10-22",
       "end": "1944-10-25",
       "path": [
-        [114.95, 4.9],
+        [115.03, 5.02],
+        [115.07, 5.67],
+        [116.68, 7.22],
         [121.0, 8.5],
+        [124.03, 8.82],
         [124.5, 9.2],
         [125.4, 10.2]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+      "craft": "cruiser",
+      "escort": "destroyerIjn",
+      "foe": "battleship"
     },
     {
       "id": "leyte-gulf-ozawa-decoy",
@@ -1899,12 +2056,16 @@
       "start": "1944-10-20",
       "end": "1944-10-25",
       "path": [
-        [132.3, 32.9],
+        [132.23, 32.92],
+        [130.33, 28.32],
         [129.0, 26.0],
         [127.0, 21.0],
         [126.3, 19.2]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+      "craft": "carrierIjn",
+      "escort": "destroyerIjn",
+      "foe": "hellcat"
     },
     {
       "id": "leyte-gulf-halsey-third-fleet",
@@ -1929,7 +2090,9 @@
         [126.5, 18.0],
         [126.5, 19.5]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+      "craft": "carrierUs",
+      "escort": "destroyer"
     },
     {
       "id": "imphal-japanese-advance",
@@ -2024,7 +2187,8 @@
         [102.71, 25.04]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/The_Hump"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/The_Hump",
+      "craft": "c47"
     },
     {
       "id": "iwo-jima-fleet",
@@ -2043,11 +2207,15 @@
       "start": "1945-02-16",
       "end": "1945-02-19",
       "path": [
-        [145.75, 15.18],
+        [145.88, 15.08],
+        [146.08, 15.33],
+        [144.83, 17.12],
         [143.5, 20.0],
-        [141.35, 24.7]
+        [141.28, 24.62]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
+      "craft": "landing",
+      "escort": "destroyer"
     },
     {
       "id": "iwo-jima",
@@ -2117,12 +2285,21 @@
       "start": "1945-04-06",
       "end": "1945-04-07",
       "path": [
-        [131.8, 34.05],
+        [132.18, 34.07],
+        [132.18, 33.67],
+        [131.93, 33.32],
         [132.1, 32.9],
-        [130.8, 31.2],
+        [132.03, 32.52],
+        [131.43, 31.22],
+        [131.03, 31.02],
+        [131.03, 30.97],
+        [130.73, 30.67],
         [128.07, 30.72]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato",
+      "craft": "yamato",
+      "escort": "destroyerIjn",
+      "foe": "avenger"
     },
     {
       "id": "kamikaze-attacks-okinawa",
@@ -2146,14 +2323,17 @@
         [127.9, 26.6]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Kamikaze"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Kamikaze",
+      "craft": "zero",
+      "foe": "hellcat",
+      "oneWay": true
     },
     {
       "id": "b29-raids-from-marianas",
       "era": "ww2",
       "name": {
         "en": "B-29 raids from the Marianas",
-        "es": "Bombardeos de B-29 desde las Marianas"
+        "es": "B-29 desde las Marianas"
       },
       "summary": {
         "en": "From November 1944 B-29 Superfortresses fly from Saipan, Tinian and Guam past Iwo Jima to Japan, culminating in the firebombing of Tokyo on 9-10 March 1945.",
@@ -2172,7 +2352,8 @@
         [139.69, 35.69]
       ],
       "loop": true,
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Air_raids_on_Japan"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Air_raids_on_Japan",
+      "craft": "b29"
     },
     {
       "id": "enola-gay-hiroshima",
@@ -2197,7 +2378,8 @@
         [133.5, 33.0],
         [132.45, 34.39]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+      "craft": "b29"
     },
     {
       "id": "bockscar-nagasaki",
@@ -2221,7 +2403,8 @@
         [130.88, 33.88],
         [129.88, 32.75]
       ],
-      "wikipediaEn": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+      "craft": "b29"
     },
     {
       "id": "soviet-manchuria-transbaikal",
@@ -2272,6 +2455,2779 @@
         [126.63, 45.75]
       ],
       "wikipediaEn": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+    },
+    {
+      "id": "goeben-breslau-escape",
+      "era": "ww1",
+      "name": {
+        "en": "Escape of the Goeben and Breslau",
+        "es": "Huida del Goeben y el Breslau"
+      },
+      "summary": {
+        "en": "The battlecruiser Goeben and the cruiser Breslau slip past the British Mediterranean Fleet and reach the Dardanelles on 10 August 1914.",
+        "es": "El crucero de batalla Goeben y el crucero Breslau burlan a la flota británica del Mediterráneo y llegan a los Dardanelos el 10 de agosto de 1914."
+      },
+      "faction": "central",
+      "unit": "ship",
+      "craft": "dreadnought",
+      "escort": "cruiser",
+      "count": 1,
+      "start": "1914-08-03",
+      "end": "1914-08-10",
+      "path": [
+        [7.6, 37.3],
+        [10.38, 37.62],
+        [14.78, 36.42],
+        [15.18, 36.52],
+        [15.68, 37.22],
+        [15.68, 37.82],
+        [16.88, 36.72],
+        [22.6, 36.2],
+        [23.03, 35.82],
+        [25.83, 36.02],
+        [26.23, 36.47],
+        [26.38, 36.97],
+        [25.68, 37.52],
+        [25.53, 39.42],
+        [25.7, 39.9]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Pursuit_of_Goeben_and_Breslau"
+    },
+    {
+      "id": "rfc-crosses-channel",
+      "era": "ww1",
+      "name": {
+        "en": "Royal Flying Corps: first squadrons in France",
+        "es": "Royal Flying Corps: primeros escuadrones en Francia"
+      },
+      "summary": {
+        "en": "On 13 August 1914 three squadrons of the Royal Flying Corps, about 60 machines, cross from Dover to Boulogne and follow the coast and the Somme to Amiens.",
+        "es": "El 13 de agosto de 1914 tres escuadrones del Royal Flying Corps, unos 60 aparatos, cruzan de Dover a Boulogne y siguen la costa y el Somme hasta Amiens."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "be2",
+      "count": 4,
+      "start": "1914-08-13",
+      "end": "1914-08-13",
+      "path": [
+        [1.35, 51.13],
+        [1.6, 50.73],
+        [1.6, 50.2],
+        [2.3, 49.9]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Royal_Flying_Corps"
+    },
+    {
+      "id": "emden-raider",
+      "era": "ww1",
+      "name": {
+        "en": "Raid of the cruiser Emden",
+        "es": "Incursión del crucero Emden"
+      },
+      "summary": {
+        "en": "The light cruiser Emden leaves the East Asia Squadron, raids the Bay of Bengal, Madras and Penang, and is beaten by HMAS Sydney at the Cocos Islands on 9 November 1914.",
+        "es": "El crucero ligero Emden deja la Escuadra de Asia Oriental, ataca en el golfo de Bengala, Madrás y Penang, y cae ante el HMAS Sydney en las islas Cocos el 9 de noviembre de 1914."
+      },
+      "faction": "central",
+      "unit": "ship",
+      "craft": "cruiser",
+      "count": 1,
+      "start": "1914-08-14",
+      "end": "1914-11-09",
+      "path": [
+        [145.6, 18.2],
+        [129.48, 2.07],
+        [128.78, 0.82],
+        [128.58, 0.82],
+        [129.03, 0.17],
+        [128.58, -1.08],
+        [125.78, -3.28],
+        [125.82, -3.62],
+        [126.18, -3.88],
+        [126.23, -3.83],
+        [116.62, -8.43],
+        [115.75, -9.3],
+        [103.62, -7.68],
+        [100, -6],
+        [88, 12],
+        [80.6, 13.2],
+        [79.98, 9.88],
+        [79.32, 8.62],
+        [78, 5],
+        [72.6, -7],
+        [73.5, 8],
+        [80.18, 5.62],
+        [91.07, 7.52],
+        [92, 8],
+        [99.9, 5.6],
+        [95.32, 5.92],
+        [94.5, 5.5],
+        [97, -11.8]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SMS_Emden"
+    },
+    {
+      "id": "northern-patrol",
+      "era": "ww1",
+      "name": {
+        "en": "Northern Patrol: blockade of Germany",
+        "es": "Patrulla del Norte: bloqueo de Alemania"
+      },
+      "summary": {
+        "en": "The 10th Cruiser Squadron stops merchant ships between Scotland, Iceland and Norway and inspects almost 13,000 of them until November 1917.",
+        "es": "El 10.º Escuadrón de Cruceros detiene mercantes entre Escocia, Islandia y Noruega e inspecciona casi 13 000 hasta noviembre de 1917."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "cruiser",
+      "count": 2,
+      "start": "1914-08-15",
+      "end": "1917-11-29",
+      "path": [
+        [-2.5, 61.4],
+        [-9.5, 60.9],
+        [-14, 62.3],
+        [-9, 63.4],
+        [-2, 62.9],
+        [2.8, 61.9],
+        [-2.5, 61.4]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Northern_Patrol"
+    },
+    {
+      "id": "anzac-first-convoy",
+      "era": "ww1",
+      "name": {
+        "en": "First ANZAC convoy to Egypt",
+        "es": "Primer convoy ANZAC a Egipto"
+      },
+      "summary": {
+        "en": "On 1 November 1914 the transports with the first Australian and New Zealand soldiers leave Albany for Colombo and Egypt with cruisers as escort.",
+        "es": "El 1 de noviembre de 1914 los transportes con los primeros soldados australianos y neozelandeses salen de Albany hacia Colombo y Egipto con escolta de cruceros."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "cruiser",
+      "count": 5,
+      "start": "1914-11-01",
+      "end": "1914-12-01",
+      "path": [
+        [117.95, -35.4],
+        [117.43, -35.58],
+        [116.07, -35.33],
+        [114.73, -34.48],
+        [100, -18],
+        [79.5, 6.6],
+        [60, 11.5],
+        [49.73, 12.22],
+        [45.5, 12.1],
+        [43.62, 12.47],
+        [39.33, 17.27],
+        [36.98, 22.22],
+        [33.62, 27.97],
+        [33.18, 28.42],
+        [32.68, 29.27],
+        [32.58, 29.62]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Cocos"
+    },
+    {
+      "id": "mesopotamia-supply-line",
+      "era": "ww1",
+      "name": {
+        "en": "Mesopotamia: ships from India to Basra",
+        "es": "Mesopotamia: barcos de la India a Basora"
+      },
+      "summary": {
+        "en": "Troops and supplies from India reach the head of the Persian Gulf by sea after the landing at Fao in November 1914.",
+        "es": "Tropas y suministros de la India llegan por mar al fondo del golfo Pérsico tras el desembarco de Fao en noviembre de 1914."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 2,
+      "start": "1914-11-06",
+      "end": "1918-10-30",
+      "path": [
+        [72.6, 18.9],
+        [60, 24.6],
+        [57.28, 25.42],
+        [56.73, 26.22],
+        [56.6, 26.5],
+        [54.23, 26.07],
+        [52, 27],
+        [48.8, 29.7]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+    },
+    {
+      "id": "zeppelin-raids-britain",
+      "era": "ww1",
+      "name": {
+        "en": "Zeppelin raids on Britain",
+        "es": "Zepelines sobre Gran Bretaña"
+      },
+      "summary": {
+        "en": "Airships from northern Germany cross the North Sea to bomb Britain from January 1915, with the last raid on 5 August 1918.",
+        "es": "Dirigibles del norte de Alemania cruzan el mar del Norte para bombardear Gran Bretaña desde enero de 1915; la última incursión es la del 5 de agosto de 1918."
+      },
+      "faction": "central",
+      "unit": "bomber",
+      "craft": "zeppelin",
+      "count": 2,
+      "start": "1915-01-19",
+      "end": "1918-08-05",
+      "path": [
+        [8.6, 53.8],
+        [4, 53.6],
+        [1.4, 52.7],
+        [-0.1, 51.55],
+        [1.6, 52.2],
+        [4.5, 53.4],
+        [8.6, 53.8]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/German_bombing_of_Britain,_1914%E2%80%931918"
+    },
+    {
+      "id": "dogger-bank-1915",
+      "era": "ww1",
+      "name": {
+        "en": "Battle of Dogger Bank",
+        "es": "Batalla del banco Dogger"
+      },
+      "summary": {
+        "en": "Warned by decoded messages, British battlecruisers meet the German squadron near the Dogger Bank on 24 January 1915.",
+        "es": "Avisados por mensajes descifrados, los cruceros de batalla británicos encuentran a la escuadra alemana cerca del banco Dogger el 24 de enero de 1915."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "dreadnought",
+      "escort": "destroyerWw1",
+      "foe": "dreadnought",
+      "count": 3,
+      "start": "1915-01-23",
+      "end": "1915-01-24",
+      "path": [
+        [-2.6, 56.1],
+        [-2.02, 56.12],
+        [1.5, 55.3],
+        [4.6, 55.0]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Dogger_Bank_(1915)"
+    },
+    {
+      "id": "dardanelles-naval-attack",
+      "era": "ww1",
+      "name": {
+        "en": "Naval attack on the Dardanelles",
+        "es": "Ataque naval a los Dardanelos"
+      },
+      "summary": {
+        "en": "British and French battleships bombard the forts of the strait from 19 February to 18 March 1915, when mines stop them.",
+        "es": "Acorazados británicos y franceses bombardean los fuertes del estrecho del 19 de febrero al 18 de marzo de 1915, cuando las minas los detienen."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "dreadnought",
+      "escort": "destroyerWw1",
+      "count": 3,
+      "start": "1915-02-19",
+      "end": "1915-03-18",
+      "path": [
+        [25.0, 40.05],
+        [25.6, 40.1],
+        [25.95, 39.98],
+        [25.6, 39.75],
+        [25.0, 40.05]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Naval_operations_in_the_Dardanelles_campaign"
+    },
+    {
+      "id": "fokker-scourge",
+      "era": "ww1",
+      "name": {
+        "en": "The Fokker Scourge",
+        "es": "El azote de los Fokker"
+      },
+      "summary": {
+        "en": "Fokker Eindecker fighters with a gun that fires through the propeller hunt British B.E.2 aircraft from August 1915 until early 1916.",
+        "es": "Los cazas Fokker Eindecker, con ametralladora que dispara a través de la hélice, persiguen a los B.E.2 británicos desde agosto de 1915 hasta comienzos de 1916."
+      },
+      "faction": "central",
+      "unit": "fighter",
+      "craft": "eindecker",
+      "foe": "be2",
+      "count": 2,
+      "start": "1915-08-01",
+      "end": "1916-03-31",
+      "path": [
+        [3.1, 50.37],
+        [2.75, 50.45],
+        [2.7, 50.15],
+        [3.05, 50.1],
+        [3.1, 50.37]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Fokker_Scourge"
+    },
+    {
+      "id": "baltic-british-submarines",
+      "era": "ww1",
+      "name": {
+        "en": "British submarines in the Baltic",
+        "es": "Submarinos británicos en el Báltico"
+      },
+      "summary": {
+        "en": "Based in Reval, today Tallinn, British submarines attack the ships that carry Swedish iron ore to Germany.",
+        "es": "Desde Reval, hoy Tallin, submarinos británicos atacan a los barcos que llevan mineral de hierro sueco a Alemania."
+      },
+      "faction": "entente",
+      "unit": "submarine",
+      "count": 2,
+      "start": "1915-09-01",
+      "end": "1917-10-31",
+      "path": [
+        [24.3, 59.65],
+        [21.5, 59.2],
+        [19.3, 58.2],
+        [18.62, 58.22],
+        [17.78, 57.48],
+        [17.6, 56.8],
+        [18.0, 55.6],
+        [19.8, 57.0],
+        [21.5, 59.0],
+        [24.3, 59.65]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/British_submarine_flotilla_in_the_Baltic"
+    },
+    {
+      "id": "black-sea-fleet-zonguldak",
+      "era": "ww1",
+      "name": {
+        "en": "Black Sea: raids on Zonguldak",
+        "es": "Mar Negro: ataques a Zonguldak"
+      },
+      "summary": {
+        "en": "Russian battleships from Sevastopol bombard the ports of Kozlu, Zonguldak and Ereğli, covered by the new dreadnought Imperatritsa Mariya.",
+        "es": "Acorazados rusos de Sebastopol bombardean los puertos de Kozlu, Zonguldak y Ereğli con la protección del nuevo Imperatritsa Mariya."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "dreadnought",
+      "count": 2,
+      "start": "1915-10-01",
+      "end": "1916-10-20",
+      "path": [
+        [33.3, 44.4],
+        [31.6, 42.6],
+        [31.6, 41.65],
+        [32.8, 42.4],
+        [33.3, 44.4]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Russian_battleship_Imperatritsa_Mariya"
+    },
+    {
+      "id": "mediterranean-uboats-ww1",
+      "era": "ww1",
+      "name": {
+        "en": "Mediterranean U-boat campaign",
+        "es": "Campaña submarina en el Mediterráneo"
+      },
+      "summary": {
+        "en": "German U-boats based at Cattaro and Pola attack Allied shipping across the Mediterranean from October 1915 to October 1918.",
+        "es": "Submarinos alemanes con base en Cattaro y Pola atacan el tráfico aliado en todo el Mediterráneo desde octubre de 1915 hasta octubre de 1918."
+      },
+      "faction": "central",
+      "unit": "submarine",
+      "craft": "uboatWw1",
+      "count": 3,
+      "start": "1915-10-01",
+      "end": "1918-10-31",
+      "path": [
+        [18.4, 42.2],
+        [18.7, 40.4],
+        [18.83, 39.62],
+        [17.8, 37.5],
+        [14.5, 35.2],
+        [11.8, 35.3],
+        [16, 34.2],
+        [21.5, 35.8],
+        [19.3, 38.5],
+        [18.7, 40.4],
+        [18.4, 42.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Mediterranean_U-boat_campaign_of_World_War_I"
+    },
+    {
+      "id": "salonika-troopships",
+      "era": "ww1",
+      "name": {
+        "en": "Salonika front: troopships from Marseille",
+        "es": "Frente de Salónica: transportes de Marsella"
+      },
+      "summary": {
+        "en": "Allied troops land at Salonika from 5 October 1915 and the front in Macedonia lives on what arrives by sea.",
+        "es": "Las tropas aliadas desembarcan en Salónica desde el 5 de octubre de 1915 y el frente de Macedonia vive de lo que llega por mar."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "destroyerWw1",
+      "foe": "uboatWw1",
+      "count": 2,
+      "start": "1915-10-05",
+      "end": "1918-09-29",
+      "path": [
+        [5.2, 43.1],
+        [8.98, 38.32],
+        [11.18, 37.27],
+        [14.4, 35.6],
+        [15.68, 35.57],
+        [22.6, 36.1],
+        [23.12, 35.82],
+        [25.88, 36.02],
+        [26.23, 36.52],
+        [26.38, 36.97],
+        [25.68, 37.52],
+        [24.6, 38.6],
+        [22.98, 39.97],
+        [22.78, 40.27]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Macedonian_front"
+    },
+    {
+      "id": "olympic-canadian-troops",
+      "era": "ww1",
+      "name": {
+        "en": "HMT Olympic: Canadian troops",
+        "es": "HMT Olympic: tropas canadienses"
+      },
+      "summary": {
+        "en": "The sister ship of the Titanic carries Canadian soldiers from Halifax to Britain in 1916 and 1917.",
+        "es": "El barco gemelo del Titanic lleva soldados canadienses de Halifax a Gran Bretaña en 1916 y 1917."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "liner",
+      "count": 1,
+      "start": "1916-01-01",
+      "end": "1917-12-31",
+      "path": [
+        [-63.4, 44.4],
+        [-50, 46.5],
+        [-25, 54],
+        [-9, 55.6],
+        [-10.52, 54.02],
+        [-10.82, 52.12],
+        [-9.82, 51.12],
+        [-7.02, 51.57],
+        [-6.07, 52.23],
+        [-4.52, 53.73],
+        [-3.4, 53.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/RMS_Olympic"
+    },
+    {
+      "id": "nieuports-verdun",
+      "era": "ww1",
+      "name": {
+        "en": "Verdun: the Nieuport squadrons",
+        "es": "Verdún: las escuadrillas de Nieuport"
+      },
+      "summary": {
+        "en": "New French Nieuport 11 fighters gather at Verdun in the spring of 1916 and take the air back from the Fokkers.",
+        "es": "Los nuevos cazas franceses Nieuport 11 se concentran en Verdún en la primavera de 1916 y recuperan el aire frente a los Fokker."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "nieuport11",
+      "foe": "eindecker",
+      "count": 3,
+      "start": "1916-03-01",
+      "end": "1916-08-31",
+      "path": [
+        [5.1, 49.0],
+        [5.3, 49.25],
+        [5.6, 49.25],
+        [5.45, 49.0],
+        [5.1, 49.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Fokker_Scourge"
+    },
+    {
+      "id": "raider-wolf",
+      "era": "ww1",
+      "name": {
+        "en": "Voyage of the raider Wolf",
+        "es": "Viaje del corsario Wolf"
+      },
+      "summary": {
+        "en": "Disguised as a merchant ship, the Wolf lays mines off South Africa, India, Australia and New Zealand and returns to Kiel after 451 days at sea.",
+        "es": "Disfrazado de mercante, el Wolf siembra minas frente a Sudáfrica, la India, Australia y Nueva Zelanda y vuelve a Kiel tras 451 días en el mar."
+      },
+      "faction": "central",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 1,
+      "start": "1916-11-30",
+      "end": "1918-02-24",
+      "path": [
+        [11.3, 56.7],
+        [11.28, 57.48],
+        [10.7, 58.0],
+        [6.68, 57.67],
+        [5.43, 58.33],
+        [3, 61.5],
+        [-7.17, 62.72],
+        [-14, 63],
+        [-30, 55],
+        [-25, 10],
+        [5, -30],
+        [18, -36.5],
+        [26.58, -34.18],
+        [27.73, -33.58],
+        [30.23, -31.38],
+        [43.98, -17.03],
+        [44.28, -16.08],
+        [49.08, -12.03],
+        [60, -10],
+        [71.5, 17],
+        [76.03, 9.12],
+        [78.8, 6],
+        [100, -30],
+        [116.32, -35.48],
+        [150, -46],
+        [178, -31],
+        [162, -6],
+        [132.68, -0.23],
+        [132.08, -0.33],
+        [130.98, -0.93],
+        [130, -1.5],
+        [123.38, -4.12],
+        [122.53, -4.88],
+        [121.68, -5.33],
+        [119.43, -6.12],
+        [108, -4],
+        [105.82, -5.93],
+        [105.57, -6.18],
+        [60, -20],
+        [25, -38],
+        [18.43, -34.68],
+        [-22, 0],
+        [-30, 50],
+        [-14, 63],
+        [0.33, 62.52],
+        [3, 61.5],
+        [5.43, 58.33],
+        [6.78, 57.67],
+        [10.7, 58.0],
+        [11.43, 57.23],
+        [11.3, 56.7]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SMS_Wolf_(1916)"
+    },
+    {
+      "id": "bloody-april-jastas",
+      "era": "ww1",
+      "name": {
+        "en": "Bloody April over Arras",
+        "es": "Abril Sangriento sobre Arrás"
+      },
+      "summary": {
+        "en": "During the Battle of Arras the German fighter squadrons, with the Albatros D.III, inflict very heavy losses on the Royal Flying Corps.",
+        "es": "Durante la batalla de Arrás las escuadrillas de caza alemanas, con el Albatros D.III, causan pérdidas muy altas al Royal Flying Corps."
+      },
+      "faction": "central",
+      "unit": "fighter",
+      "craft": "albatrosD3",
+      "foe": "be2",
+      "count": 3,
+      "start": "1917-04-01",
+      "end": "1917-04-30",
+      "path": [
+        [3.05, 50.35],
+        [2.75, 50.35],
+        [2.8, 50.15],
+        [3.1, 50.2],
+        [3.05, 50.35]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bloody_April"
+    },
+    {
+      "id": "japanese-destroyers-malta",
+      "era": "ww1",
+      "name": {
+        "en": "Japanese escorts: Mediterranean",
+        "es": "Escoltas japoneses en Malta"
+      },
+      "summary": {
+        "en": "From Malta, a Japanese squadron escorts Allied troopships between Alexandria, Taranto, Marseille and Salonika.",
+        "es": "Desde Malta, una escuadra japonesa escolta transportes de tropas aliados entre Alejandría, Tarento, Marsella y Salónica."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "destroyerWw1",
+      "foe": "uboatWw1",
+      "count": 2,
+      "start": "1917-04-16",
+      "end": "1918-11-11",
+      "path": [
+        [29.7, 31.5],
+        [22, 34.3],
+        [14.4, 35.5],
+        [10.83, 37.42],
+        [8.5, 38.3],
+        [5.2, 43.1]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/2nd_Special_Squadron_(Japanese_Navy)"
+    },
+    {
+      "id": "atlantic-convoys-1917",
+      "era": "ww1",
+      "name": {
+        "en": "Atlantic convoys: Hampton Roads",
+        "es": "Convoyes del Atlántico: Hampton Roads"
+      },
+      "summary": {
+        "en": "The first transatlantic convoy leaves Hampton Roads on 24 May 1917; of 16,539 ships that cross in convoy, only 154 are sunk.",
+        "es": "El primer convoy transatlántico sale de Hampton Roads el 24 de mayo de 1917; de 16 539 barcos que cruzan en convoy solo se hunden 154."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "merchant",
+      "escort": "cruiser",
+      "foe": "uboatWw1",
+      "count": 3,
+      "start": "1917-05-24",
+      "end": "1918-11-11",
+      "path": [
+        [-75.5, 36.9],
+        [-60, 40.5],
+        [-30, 48.5],
+        [-10, 49.6],
+        [-5.6, 49.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Convoys_in_World_War_I"
+    },
+    {
+      "id": "gotha-raids-england",
+      "era": "ww1",
+      "name": {
+        "en": "Gotha raids on England",
+        "es": "Los Gotha sobre Inglaterra"
+      },
+      "summary": {
+        "en": "Gotha bombers based around Ghent attack London and the south-east of England; the last and largest raid is on 19 May 1918.",
+        "es": "Los bombarderos Gotha con base en torno a Gante atacan Londres y el sureste de Inglaterra; la última y mayor incursión es la del 19 de mayo de 1918."
+      },
+      "faction": "central",
+      "unit": "bomber",
+      "craft": "gothaG4",
+      "count": 2,
+      "start": "1917-05-25",
+      "end": "1918-05-20",
+      "path": [
+        [3.7, 51.05],
+        [2.2, 51.5],
+        [1.0, 51.7],
+        [-0.1, 51.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/German_bombing_of_Britain,_1914%E2%80%931918"
+    },
+    {
+      "id": "aef-troopships",
+      "era": "ww1",
+      "name": {
+        "en": "American troops sail to France",
+        "es": "Tropas de EE. UU. rumbo a Francia"
+      },
+      "summary": {
+        "en": "Liners and seized German ships carry American soldiers from Hoboken to Saint-Nazaire and Brest from June 1917.",
+        "es": "Transatlánticos y barcos alemanes incautados llevan soldados estadounidenses de Hoboken a Saint-Nazaire y Brest desde junio de 1917."
+      },
+      "faction": "entente",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "destroyerWw1",
+      "foe": "uboatWw1",
+      "count": 3,
+      "start": "1917-06-01",
+      "end": "1918-11-11",
+      "path": [
+        [-73.7, 40.4],
+        [-60, 41.5],
+        [-30, 46],
+        [-8, 46.8],
+        [-2.6, 47.1]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/American_Expeditionary_Forces"
+    },
+    {
+      "id": "flying-circus-flanders",
+      "era": "ww1",
+      "name": {
+        "en": "Richthofen's Flying Circus: Flanders",
+        "es": "El Circo Volador: Flandes"
+      },
+      "summary": {
+        "en": "Jagdgeschwader 1, formed on 24 June 1917 under Manfred von Richthofen, fights over the Allied offensive in Flanders.",
+        "es": "La Jagdgeschwader 1, creada el 24 de junio de 1917 al mando de Manfred von Richthofen, combate sobre la ofensiva aliada en Flandes."
+      },
+      "faction": "central",
+      "unit": "fighter",
+      "craft": "albatrosD3",
+      "foe": "sopwithCamel",
+      "count": 2,
+      "start": "1917-06-24",
+      "end": "1917-11-20",
+      "path": [
+        [3.25, 50.82],
+        [2.95, 50.95],
+        [2.85, 50.75],
+        [3.1, 50.68],
+        [3.25, 50.82]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Jagdgeschwader_I_(World_War_I)"
+    },
+    {
+      "id": "operation-albion",
+      "era": "ww1",
+      "name": {
+        "en": "Operation Albion: the Estonian islands",
+        "es": "Operación Albión: las islas de Estonia"
+      },
+      "summary": {
+        "en": "A German fleet lands troops at Tagga Bay, on Ösel, on 12 October 1917 and takes the islands that close the Gulf of Riga.",
+        "es": "Una flota alemana desembarca en la bahía de Tagga, en Ösel, el 12 de octubre de 1917 y toma las islas que cierran el golfo de Riga."
+      },
+      "faction": "central",
+      "unit": "ship",
+      "craft": "dreadnought",
+      "escort": "destroyerWw1",
+      "count": 4,
+      "start": "1917-10-11",
+      "end": "1917-10-20",
+      "path": [
+        [20.7, 56.6],
+        [20.9, 57.8],
+        [21.6, 58.65]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Albion"
+    },
+    {
+      "id": "u151-american-coast",
+      "era": "ww1",
+      "name": {
+        "en": "U-151 off the American coast",
+        "es": "El U-151 frente a EE. UU."
+      },
+      "summary": {
+        "en": "U-151 leaves Kiel on 14 April 1918, lays mines off Delaware, sinks six ships on 2 June and is back on 20 July.",
+        "es": "El U-151 sale de Kiel el 14 de abril de 1918, siembra minas frente a Delaware, hunde seis barcos el 2 de junio y vuelve el 20 de julio."
+      },
+      "faction": "central",
+      "unit": "submarine",
+      "craft": "uboatWw1",
+      "count": 1,
+      "start": "1918-04-14",
+      "end": "1918-07-20",
+      "path": [
+        [11.3, 56.7],
+        [11.28, 57.48],
+        [10.7, 58.0],
+        [6.78, 57.67],
+        [5.43, 58.33],
+        [3, 61.3],
+        [-8.07, 61.12],
+        [-14, 62],
+        [-45, 48],
+        [-74.4, 38.6],
+        [-72, 40],
+        [-45, 48],
+        [-14, 62],
+        [-6.72, 61.12],
+        [3, 61.3],
+        [5.53, 58.22],
+        [6.88, 57.67],
+        [10.7, 58.0],
+        [11.43, 57.23],
+        [11.3, 56.7]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SM_U-151"
+    },
+    {
+      "id": "flying-circus-1918",
+      "era": "ww1",
+      "name": {
+        "en": "The Flying Circus: Fokker D.VII",
+        "es": "El Circo Volador: Fokker D.VII"
+      },
+      "summary": {
+        "en": "By mid-June 1918 Jagdgeschwader 1 is fully equipped with the Fokker D.VII fighter.",
+        "es": "A mediados de junio de 1918 la Jagdgeschwader 1 ya está equipada por completo con el caza Fokker D.VII."
+      },
+      "faction": "central",
+      "unit": "fighter",
+      "craft": "fokkerD7",
+      "count": 2,
+      "start": "1918-06-15",
+      "end": "1918-11-11",
+      "path": [
+        [3.5, 49.35],
+        [3.3, 49.15],
+        [3.6, 49.05],
+        [3.8, 49.25],
+        [3.5, 49.35]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Jagdgeschwader_I_(World_War_I)"
+    },
+    {
+      "id": "saint-mihiel-air-offensive",
+      "era": "ww1",
+      "name": {
+        "en": "Saint-Mihiel: 1,481 Allied aircraft",
+        "es": "Saint-Mihiel: 1481 aviones aliados"
+      },
+      "summary": {
+        "en": "American, French, British and Italian squadrons join 1,481 aircraft in the largest air operation of the war.",
+        "es": "Escuadrillas de Estados Unidos, Francia, Gran Bretaña e Italia reúnen 1481 aviones en la mayor operación aérea de la guerra."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "spad13",
+      "foe": "fokkerD7",
+      "count": 5,
+      "start": "1918-09-12",
+      "end": "1918-09-15",
+      "path": [
+        [5.75, 48.7],
+        [5.6, 48.95],
+        [5.9, 49.05],
+        [6.1, 48.85],
+        [5.75, 48.7]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_Saint-Mihiel"
+    },
+    {
+      "id": "royal-navy-baltic-1919",
+      "era": "interwar",
+      "name": {
+        "en": "British squadron in the Baltic",
+        "es": "Escuadra británica en el Báltico"
+      },
+      "summary": {
+        "en": "British cruisers and destroyers support Estonia and Latvia against the Bolsheviks and watch the Red fleet at Kronstadt.",
+        "es": "Cruceros y destructores británicos apoyan a Estonia y Letonia contra los bolcheviques y vigilan a la flota roja en Kronstadt."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "cruiser",
+      "escort": "destroyerWw1",
+      "count": 2,
+      "start": "1918-12-01",
+      "end": "1920-02-02",
+      "path": [
+        [24.6, 59.75],
+        [26.5, 59.95],
+        [28.2, 60.05],
+        [26.5, 59.8],
+        [24.6, 59.75]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/British_campaign_in_the_Baltic_(1918%E2%80%931919)"
+    },
+    {
+      "id": "north-atlantic-liners",
+      "era": "interwar",
+      "name": {
+        "en": "Liners on the North Atlantic",
+        "es": "Transatlánticos: Atlántico Norte"
+      },
+      "summary": {
+        "en": "Mauretania returns to the Southampton to New York route on 21 September 1919; Bremen, Normandie and Queen Mary follow in the race for the Blue Riband.",
+        "es": "El Mauretania vuelve a la ruta de Southampton a Nueva York el 21 de septiembre de 1919; le siguen el Bremen, el Normandie y el Queen Mary en la carrera por la Banda Azul."
+      },
+      "faction": "neutral",
+      "unit": "ship",
+      "craft": "liner",
+      "count": 2,
+      "start": "1919-09-21",
+      "end": "1939-08-31",
+      "path": [
+        [-1.6, 50.55],
+        [-2.22, 50.22],
+        [-6, 49.6],
+        [-30, 48],
+        [-55, 42.5],
+        [-72.02, 40.52],
+        [-73.47, 40.38],
+        [-73.6, 40.4]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/RMS_Mauretania_(1906)"
+    },
+    {
+      "id": "crimea-evacuation-1920",
+      "era": "interwar",
+      "name": {
+        "en": "Wrangel's fleet leaves Crimea",
+        "es": "La flota de Wrangel deja Crimea"
+      },
+      "summary": {
+        "en": "The White army evacuates Crimea: 126 ships carry 145,693 soldiers and civilians to Constantinople.",
+        "es": "El ejército blanco evacúa Crimea: 126 barcos llevan a 145 693 soldados y civiles a Constantinopla."
+      },
+      "faction": "neutral",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 5,
+      "start": "1920-11-13",
+      "end": "1920-11-16",
+      "path": [
+        [33.3, 44.45],
+        [31.5, 43],
+        [29.3, 41.4]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Evacuation_of_the_Crimea"
+    },
+    {
+      "id": "empress-of-canada-pacific",
+      "era": "interwar",
+      "name": {
+        "en": "Pacific liners from Vancouver",
+        "es": "Transpacíficos desde Vancouver"
+      },
+      "summary": {
+        "en": "The Empress of Canada links Vancouver with Japan, Hong Kong and China until 1939.",
+        "es": "El Empress of Canada une Vancouver con Japón, Hong Kong y China hasta 1939."
+      },
+      "faction": "neutral",
+      "unit": "ship",
+      "craft": "liner",
+      "count": 1,
+      "start": "1922-05-05",
+      "end": "1939-08-31",
+      "path": [
+        [-125.5, 48.4],
+        [-155.47, 22.08],
+        [-157.32, 21.52],
+        [-157.62, 21.02],
+        [-158, 21.0],
+        [140.2, 34.7],
+        [129.93, 29.42],
+        [129.38, 29.32],
+        [123, 29.5],
+        [118.53, 24.22],
+        [116.32, 22.58],
+        [114.48, 22.02],
+        [114.3, 22.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/RMS_Empress_of_Canada_(1920)"
+    },
+    {
+      "id": "alhucemas-landing",
+      "era": "interwar",
+      "name": {
+        "en": "Alhucemas landing",
+        "es": "Desembarco de Alhucemas"
+      },
+      "summary": {
+        "en": "A Spanish and French fleet lands 13,000 soldiers at Alhucemas on 8 September 1925 and decides the Rif War.",
+        "es": "Una flota española y francesa desembarca a 13 000 soldados en Alhucemas el 8 de septiembre de 1925 y decide la guerra del Rif."
+      },
+      "faction": "neutral",
+      "unit": "ship",
+      "craft": "cruiser",
+      "count": 4,
+      "start": "1925-09-06",
+      "end": "1925-09-08",
+      "path": [
+        [-5.2, 35.95],
+        [-4.5, 35.6],
+        [-3.95, 35.4]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Alhucemas_landing"
+    },
+    {
+      "id": "graf-zeppelin-world-flight",
+      "era": "interwar",
+      "name": {
+        "en": "Graf Zeppelin: around the world",
+        "es": "Graf Zeppelin: vuelta al mundo"
+      },
+      "summary": {
+        "en": "The airship flies around the world in August 1929 from Lakehurst, with stops at Friedrichshafen, Tokyo and Los Angeles.",
+        "es": "El dirigible da la vuelta al mundo en agosto de 1929 desde Lakehurst, con escalas en Friedrichshafen, Tokio y Los Ángeles."
+      },
+      "faction": "neutral",
+      "unit": "bomber",
+      "craft": "zeppelin",
+      "count": 1,
+      "start": "1929-08-08",
+      "end": "1929-08-29",
+      "path": [
+        [-74.35, 40.03],
+        [9.5, 47.65],
+        [60, 60],
+        [129.7, 62],
+        [140.2, 36],
+        [-118.4, 33.9],
+        [-87.6, 41.8],
+        [-74.35, 40.03]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/LZ_127_Graf_Zeppelin"
+    },
+    {
+      "id": "nyk-pacific-liners",
+      "era": "interwar",
+      "name": {
+        "en": "Japanese liners to San Francisco",
+        "es": "Transpacíficos japoneses"
+      },
+      "summary": {
+        "en": "Asama Maru and her sister ships link Yokohama, Honolulu and San Francisco in about 15 days until the summer of 1941.",
+        "es": "El Asama Maru y sus gemelos unen Yokohama, Honolulu y San Francisco en unos 15 días hasta el verano de 1941."
+      },
+      "faction": "neutral",
+      "unit": "ship",
+      "craft": "liner",
+      "count": 2,
+      "start": "1929-10-11",
+      "end": "1941-07-18",
+      "path": [
+        [139.9, 34.7],
+        [175, 30],
+        [-160.07, 21.17],
+        [-157.8, 20.95],
+        [-155.43, 23.12],
+        [-122.9, 37.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/MV_Asama_Maru"
+    },
+    {
+      "id": "graf-zeppelin-brazil",
+      "era": "interwar",
+      "name": {
+        "en": "Graf Zeppelin: service to Brazil",
+        "es": "Graf Zeppelin: servicio a Brasil"
+      },
+      "summary": {
+        "en": "The airship carries passengers and mail between Friedrichshafen and Recife across the South Atlantic.",
+        "es": "El dirigible lleva pasajeros y correo entre Friedrichshafen y Recife, por encima del Atlántico Sur."
+      },
+      "faction": "neutral",
+      "unit": "bomber",
+      "craft": "zeppelin",
+      "count": 1,
+      "start": "1932-01-01",
+      "end": "1937-05-06",
+      "path": [
+        [9.5, 47.65],
+        [4.8, 43.3],
+        [-5.8, 35.9],
+        [-16.5, 28.5],
+        [-23.5, 15],
+        [-34.9, -8.05]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/LZ_127_Graf_Zeppelin"
+    },
+    {
+      "id": "shanghai-1932-fleet",
+      "era": "interwar",
+      "name": {
+        "en": "Japanese ships off Shanghai",
+        "es": "Barcos japoneses frente a Shanghái"
+      },
+      "summary": {
+        "en": "Some 30 Japanese ships gather around Shanghai in January 1932 and support the attack on the city until 3 March.",
+        "es": "Unos 30 barcos japoneses se concentran en torno a Shanghái en enero de 1932 y apoyan el ataque a la ciudad hasta el 3 de marzo."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "cruiser",
+      "count": 2,
+      "start": "1932-01-28",
+      "end": "1932-03-03",
+      "path": [
+        [122.4, 31.3],
+        [123.2, 31.6],
+        [123.4, 30.9],
+        [122.7, 30.95],
+        [122.4, 31.3]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/January_28_incident"
+    },
+    {
+      "id": "spanish-airlift-1936",
+      "era": "interwar",
+      "name": {
+        "en": "Airlift from Tetuán to Seville",
+        "es": "Puente aéreo de Tetuán a Sevilla"
+      },
+      "summary": {
+        "en": "Junkers Ju 52 aircraft carry at least 14,000 rebel soldiers from Morocco to Seville in 85 days.",
+        "es": "Aviones Junkers Ju 52 llevan al menos 14 000 soldados sublevados de Marruecos a Sevilla en 85 días."
+      },
+      "faction": "nationalist",
+      "unit": "bomber",
+      "craft": "ju52",
+      "count": 2,
+      "start": "1936-07-28",
+      "end": "1936-10-11",
+      "path": [
+        [-5.33, 35.6],
+        [-5.7, 36.4],
+        [-6.0, 37.36]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Spanish_airlift_of_1936"
+    },
+    {
+      "id": "japanese-blockade-china",
+      "era": "ww2",
+      "name": {
+        "en": "Japanese blockade of China",
+        "es": "Bloqueo japonés de China"
+      },
+      "summary": {
+        "en": "Japanese cruisers and destroyers patrol the coast from Zhejiang to Shantou and south of it to cut off arms and supplies.",
+        "es": "Cruceros y destructores japoneses patrullan la costa desde Zhejiang hasta Shantou y más al sur para cortar las armas y los suministros."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "cruiser",
+      "escort": "destroyerIjn",
+      "count": 3,
+      "start": "1937-08-01",
+      "end": "1938-10-12",
+      "path": [
+        [122.6, 30.6],
+        [121.6, 27.8],
+        [119.9, 25.2],
+        [117.3, 23.0],
+        [114.6, 21.7],
+        [117.6, 22.6],
+        [120.1, 24.9],
+        [122.3, 27.8],
+        [122.6, 30.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Canton_Operation"
+    },
+    {
+      "id": "bombing-of-barcelona-1938",
+      "era": "interwar",
+      "name": {
+        "en": "Bombing of Barcelona",
+        "es": "Bombardeo de Barcelona"
+      },
+      "summary": {
+        "en": "Italian SM.79 and SM.81 bombers fly from Mallorca and strike Barcelona every three hours from 16 to 18 March 1938.",
+        "es": "Bombarderos italianos SM.79 y SM.81 vuelan desde Mallorca y atacan Barcelona cada tres horas del 16 al 18 de marzo de 1938."
+      },
+      "faction": "nationalist",
+      "unit": "bomber",
+      "craft": "sm79",
+      "count": 3,
+      "start": "1938-03-16",
+      "end": "1938-03-18",
+      "path": [
+        [2.75, 39.55],
+        [2.4, 40.6],
+        [2.17, 41.38]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Barcelona"
+    },
+    {
+      "id": "chongqing-bombing",
+      "era": "ww2",
+      "name": {
+        "en": "Bombing of Chongqing",
+        "es": "Bombardeo de Chongqing"
+      },
+      "summary": {
+        "en": "From airfields around Wuhan, Japanese bombers attack the wartime capital of China and meet Chinese I-16 fighters.",
+        "es": "Desde aeródromos en torno a Wuhan, bombarderos japoneses atacan la capital de guerra de China y se topan con cazas chinos I-16."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ki21",
+      "foe": "i16",
+      "count": 3,
+      "start": "1939-05-03",
+      "end": "1940-09-12",
+      "path": [
+        [114.3, 30.6],
+        [110.5, 30.4],
+        [106.55, 29.56]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Chongqing"
+    },
+    {
+      "id": "khalkhin-gol-air",
+      "era": "ww2",
+      "name": {
+        "en": "Khalkhin Gol: Soviet air offensive",
+        "es": "Jaljin Gol: ofensiva aérea soviética"
+      },
+      "summary": {
+        "en": "On 20 August 1939 Zhukov attacks the Japanese on the Mongolian border with artillery, tanks and 557 aircraft.",
+        "es": "El 20 de agosto de 1939 Zhúkov ataca a los japoneses en la frontera de Mongolia con artillería, tanques y 557 aviones."
+      },
+      "faction": "soviet",
+      "unit": "fighter",
+      "craft": "i16",
+      "count": 3,
+      "start": "1939-08-20",
+      "end": "1939-08-31",
+      "path": [
+        [117.2, 47.5],
+        [118.6, 47.75],
+        [118.9, 47.55],
+        [118.0, 47.3],
+        [117.2, 47.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battles_of_Khalkhin_Gol"
+    },
+    {
+      "id": "graf-spee-raider",
+      "era": "ww2",
+      "name": {
+        "en": "Raid of the Admiral Graf Spee",
+        "es": "Incursión del Admiral Graf Spee"
+      },
+      "summary": {
+        "en": "The German cruiser sinks nine ships in the Atlantic and the Indian Ocean before the Battle of the River Plate on 13 December 1939.",
+        "es": "El crucero alemán hunde nueve barcos en el Atlántico y el Índico antes de la batalla del Río de la Plata, el 13 de diciembre de 1939."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "cruiser",
+      "count": 1,
+      "start": "1939-08-21",
+      "end": "1939-12-17",
+      "path": [
+        [7.9, 54.0],
+        [3, 61],
+        [-13, 64],
+        [-32, 50],
+        [-20, 24],
+        [-30, -5],
+        [5, -20],
+        [20, -38],
+        [42, -30],
+        [17.28, -36.98],
+        [15, -37],
+        [-5, -20],
+        [-30, -28],
+        [-55.2, -35.6]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee"
+    },
+    {
+      "id": "anzac-us-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "US convoys: ANZAC troops to Suez",
+        "es": "Convoyes US: tropas ANZAC a Suez"
+      },
+      "summary": {
+        "en": "Liners such as Queen Mary, Aquitania and Empress of Canada carry Australian and New Zealand soldiers to the Middle East.",
+        "es": "Transatlánticos como el Queen Mary, el Aquitania y el Empress of Canada llevan soldados australianos y neozelandeses a Oriente Medio."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "cruiser",
+      "count": 2,
+      "start": "1940-01-10",
+      "end": "1943-08-31",
+      "path": [
+        [151.6, -34.0],
+        [150.28, -37.58],
+        [147.93, -39.53],
+        [147, -39.6],
+        [141.43, -39.38],
+        [130, -36],
+        [116.43, -35.48],
+        [114.78, -34.53],
+        [114.68, -33.33],
+        [115.2, -32.2],
+        [100, -12],
+        [81.07, 5.57],
+        [80.18, 5.77],
+        [79.4, 6.6],
+        [60, 11.5],
+        [49.73, 12.22],
+        [45.5, 12.1],
+        [43.78, 12.42],
+        [42.62, 13.58],
+        [34.08, 27.12],
+        [33.53, 28.07],
+        [33.18, 28.42],
+        [32.68, 29.27],
+        [32.58, 29.62]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/List_of_Allied_convoy_codes_during_World_War_II"
+    },
+    {
+      "id": "raider-atlantis",
+      "era": "ww2",
+      "name": {
+        "en": "Raider Atlantis",
+        "es": "El corsario Atlantis"
+      },
+      "summary": {
+        "en": "Disguised as a merchant ship, Atlantis hunts in the Atlantic, the Indian Ocean and the Pacific until HMS Devonshire sinks her on 22 November 1941.",
+        "es": "Disfrazado de mercante, el Atlantis caza en el Atlántico, el Índico y el Pacífico hasta que el HMS Devonshire lo hunde el 22 de noviembre de 1941."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 1,
+      "start": "1940-03-31",
+      "end": "1941-11-22",
+      "path": [
+        [7.9, 54.0],
+        [3, 62],
+        [-14, 66.5],
+        [-13.17, 65.17],
+        [-13.67, 64.42],
+        [-28.62, 58.02],
+        [-30, 58],
+        [-25, 10],
+        [5, -30],
+        [19, -37],
+        [60, -22],
+        [85, -20],
+        [92, 5],
+        [69, -48],
+        [50, -5],
+        [32.83, -28.78],
+        [26.28, -35.23],
+        [20, -38],
+        [0, -25],
+        [36.73, -44.47],
+        [40, -45],
+        [110, -45],
+        [175, -48],
+        [-150, -24],
+        [-90, -55],
+        [-66, -57.5],
+        [-30, -30],
+        [-18.6, -4.3]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Atlantis"
+    },
+    {
+      "id": "raider-orion",
+      "era": "ww2",
+      "name": {
+        "en": "Raider Orion",
+        "es": "El corsario Orion"
+      },
+      "summary": {
+        "en": "Orion rounds Cape Horn in May 1940, mines the approaches to Auckland in June and sinks ships off Nauru before returning to Bordeaux.",
+        "es": "El Orion dobla el cabo de Hornos en mayo de 1940, mina los accesos de Auckland en junio y hunde barcos frente a Nauru antes de volver a Burdeos."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 1,
+      "start": "1940-04-06",
+      "end": "1941-08-23",
+      "path": [
+        [7.9, 54.0],
+        [3, 62],
+        [-12.32, 62.97],
+        [-19.32, 63.08],
+        [-22.77, 63.58],
+        [-22.97, 63.58],
+        [-23.02, 63.62],
+        [-23.02, 64.12],
+        [-21.57, 64.33],
+        [-23.47, 63.67],
+        [-35, 45],
+        [-28, -20],
+        [-60, -57.5],
+        [-90, -56],
+        [-150, -42],
+        [176, -35.5],
+        [168, -20],
+        [168.93, -17.48],
+        [171, 6],
+        [166.9, -1.2],
+        [162.62, -10.73],
+        [155, -20],
+        [158, -46],
+        [110, -42],
+        [70, -25],
+        [25, -39],
+        [-10, -20],
+        [-25, 20],
+        [-15, 45],
+        [-2, 45.6]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Orion"
+    },
+    {
+      "id": "ws-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "WS convoys: Britain to Suez by the Cape",
+        "es": "Convoyes WS: a Suez por el Cabo"
+      },
+      "summary": {
+        "en": "With the Mediterranean closed, troopships for the Middle East sail by Freetown and the Cape of Good Hope to the Red Sea.",
+        "es": "Con el Mediterráneo cerrado, los transportes de tropas para Oriente Medio van por Freetown y el cabo de Buena Esperanza al mar Rojo."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "cruiser",
+      "count": 3,
+      "start": "1940-07-01",
+      "end": "1943-08-31",
+      "path": [
+        [-5.0, 55.3],
+        [-5.47, 55.07],
+        [-5.72, 55.07],
+        [-6.12, 55.38],
+        [-8.77, 55.62],
+        [-9, 55.7],
+        [-24, 45],
+        [-24, 20],
+        [-14, 8.2],
+        [-8, -5],
+        [8, -28],
+        [18, -35.2],
+        [27, -35.5],
+        [33, -29.5],
+        [41.8, -14],
+        [44, -4],
+        [51.93, 10.92],
+        [52.5, 12.3],
+        [45.5, 12.1],
+        [43.78, 12.42],
+        [42.62, 13.58],
+        [34.08, 27.12],
+        [33.53, 28.07],
+        [33.18, 28.42],
+        [32.68, 29.27],
+        [32.58, 29.62]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/List_of_Allied_convoy_codes_during_World_War_II"
+    },
+    {
+      "id": "japan-enters-indochina",
+      "era": "ww2",
+      "name": {
+        "en": "Japanese troops enter Indochina",
+        "es": "Tropas japonesas entran en Indochina"
+      },
+      "summary": {
+        "en": "A convoy waiting off Hainan lands Japanese troops near Haiphong in September 1940 to cut the railway to China.",
+        "es": "Un convoy que esperaba frente a Hainan desembarca tropas japonesas cerca de Haiphong en septiembre de 1940 para cortar el ferrocarril a China."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "maru",
+      "escort": "destroyerIjn",
+      "count": 3,
+      "start": "1940-09-22",
+      "end": "1940-09-26",
+      "path": [
+        [109.2, 20.3],
+        [108, 20.3],
+        [107.1, 20.6]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Japanese_invasion_of_French_Indochina"
+    },
+    {
+      "id": "chongqing-zero-debut",
+      "era": "ww2",
+      "name": {
+        "en": "Zeros over Chongqing",
+        "es": "Los Zero sobre Chongqing"
+      },
+      "summary": {
+        "en": "On 13 September 1940 the Mitsubishi Zero fights for the first time, escorting bombers against Chinese I-16 fighters.",
+        "es": "El 13 de septiembre de 1940 el Mitsubishi Zero combate por primera vez, como escolta de bombarderos, contra cazas chinos I-16."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "ki21",
+      "escort": "zero",
+      "count": 3,
+      "start": "1940-09-13",
+      "end": "1941-08-31",
+      "path": [
+        [114.3, 30.6],
+        [110.5, 30.4],
+        [106.55, 29.56]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Chongqing"
+    },
+    {
+      "id": "pacific-route-lend-lease",
+      "era": "ww2",
+      "name": {
+        "en": "Pacific Route: Lend-Lease to Vladivostok",
+        "es": "Ruta del Pacífico: ayuda a Vladivostok"
+      },
+      "summary": {
+        "en": "Ships under the Soviet flag carry over eight million tons from the American west coast past the Japanese islands to Vladivostok.",
+        "es": "Barcos con bandera soviética llevan más de ocho millones de toneladas desde la costa oeste de EE. UU., junto a las islas japonesas, a Vladivostok."
+      },
+      "faction": "soviet",
+      "unit": "ship",
+      "craft": "merchant",
+      "count": 3,
+      "start": "1941-10-01",
+      "end": "1945-08-08",
+      "path": [
+        [-125.2, 48.3],
+        [-150, 53],
+        [-170, 51.3],
+        [172, 50.5],
+        [157, 48.5],
+        [153.08, 48.38],
+        [148, 45.8],
+        [142.0, 45.8],
+        [141.88, 45.67],
+        [133.68, 42.52],
+        [132.83, 42.42],
+        [132.2, 42.7]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Pacific_Route"
+    },
+    {
+      "id": "flying-tigers",
+      "era": "ww2",
+      "name": {
+        "en": "The Flying Tigers in China",
+        "es": "Los Tigres Voladores en China"
+      },
+      "summary": {
+        "en": "American volunteers in P-40 fighters defend Kunming and the Burma Road from 20 December 1941.",
+        "es": "Voluntarios estadounidenses con cazas P-40 defienden Kunming y la carretera de Birmania desde el 20 de diciembre de 1941."
+      },
+      "faction": "allies",
+      "unit": "fighter",
+      "craft": "p40",
+      "foe": "ki21",
+      "count": 3,
+      "start": "1941-12-20",
+      "end": "1942-07-04",
+      "path": [
+        [102.75, 25.0],
+        [101, 24.3],
+        [99.8, 24.9],
+        [101.3, 25.7],
+        [102.75, 25.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Flying_Tigers"
+    },
+    {
+      "id": "american-coast-tankers",
+      "era": "ww2",
+      "name": {
+        "en": "Tankers along the American coast",
+        "es": "Petroleros en la costa de EE. UU."
+      },
+      "summary": {
+        "en": "Tankers sail alone and with their lights on past New Jersey and Cape Hatteras, easy targets for the U-boats.",
+        "es": "Los petroleros navegan solos y con luces frente a Nueva Jersey y el cabo Hatteras, blancos fáciles para los U-Boote."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "tanker",
+      "foe": "uboatVii",
+      "count": 2,
+      "start": "1942-01-14",
+      "end": "1942-08-31",
+      "path": [
+        [-69.9, 12.8],
+        [-74.22, 18.12],
+        [-74.57, 18.22],
+        [-74.77, 18.83],
+        [-73.88, 20.27],
+        [-74.2, 21.2],
+        [-76.97, 24.27],
+        [-77.07, 25.12],
+        [-77.52, 25.42],
+        [-77.97, 25.52],
+        [-79.02, 26.57],
+        [-79.4, 27.5],
+        [-75, 34.6],
+        [-73.82, 39.77],
+        [-73.72, 40.17],
+        [-73.8, 40.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Second_Happy_Time"
+    },
+    {
+      "id": "us-troopships-australia",
+      "era": "ww2",
+      "name": {
+        "en": "American troopships to Australia",
+        "es": "Transportes de EE. UU. a Australia"
+      },
+      "summary": {
+        "en": "The first large convoy sails on 12 January 1942 with President Coolidge and Mariposa, carrying troops and P-40 fighters.",
+        "es": "El primer gran convoy sale el 12 de enero de 1942 con el President Coolidge y el Mariposa, cargado de tropas y cazas P-40."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "cruiser",
+      "count": 2,
+      "start": "1942-01-12",
+      "end": "1942-10-26",
+      "path": [
+        [-122.9, 37.6],
+        [-157, 16],
+        [-172, -10],
+        [179.93, -17.78],
+        [178, -21],
+        [160, -35],
+        [149.5, -39.3],
+        [146.23, -39.43],
+        [145.0, -38.9]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SS_President_Coolidge"
+    },
+    {
+      "id": "bombing-of-darwin",
+      "era": "ww2",
+      "name": {
+        "en": "Bombing of Darwin",
+        "es": "Bombardeo de Darwin"
+      },
+      "summary": {
+        "en": "On 19 February 1942, 188 aircraft from Japanese carriers and 54 from land bases bomb the Australian port.",
+        "es": "El 19 de febrero de 1942, 188 aviones de portaaviones japoneses y 54 con base en tierra bombardean el puerto australiano."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "kate",
+      "escort": "zero",
+      "foe": "p40",
+      "count": 5,
+      "start": "1942-02-19",
+      "end": "1942-02-19",
+      "path": [
+        [129.3, -9.2],
+        [130.6, -11.2],
+        [130.84, -12.46]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Darwin"
+    },
+    {
+      "id": "indian-ocean-raid",
+      "era": "ww2",
+      "name": {
+        "en": "Japanese raid in the Indian Ocean",
+        "es": "Incursión japonesa en el Índico"
+      },
+      "summary": {
+        "en": "Nagumo's carriers leave Celebes on 26 March 1942 and attack Colombo and Trincomalee, in Ceylon.",
+        "es": "Los portaaviones de Nagumo salen de Célebes el 26 de marzo de 1942 y atacan Colombo y Trincomalee, en Ceilán."
+      },
+      "faction": "axis",
+      "unit": "carrier",
+      "craft": "carrierIjn",
+      "escort": "destroyerIjn",
+      "count": 4,
+      "start": "1942-03-26",
+      "end": "1942-04-10",
+      "path": [
+        [123.0, -4.4],
+        [125, -8.0],
+        [119.07, -11.48],
+        [118, -11.5],
+        [95, -5],
+        [82, 3.5],
+        [84.5, 8],
+        [93, 7],
+        [96.5, 6.3]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Indian_Ocean_raid"
+    },
+    {
+      "id": "doolittle-raid",
+      "era": "ww2",
+      "name": {
+        "en": "Doolittle Raid on Tokyo",
+        "es": "Incursión de Doolittle sobre Tokio"
+      },
+      "summary": {
+        "en": "On 18 April 1942 sixteen B-25 bombers take off from a carrier, bomb Japan and fly on to China.",
+        "es": "El 18 de abril de 1942 dieciséis B-25 despegan de un portaaviones, bombardean Japón y siguen hacia China."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b25",
+      "count": 4,
+      "start": "1942-04-18",
+      "end": "1942-04-18",
+      "path": [
+        [153.7, 35.7],
+        [139.75, 35.68],
+        [131.5, 31.5],
+        [119.5, 28.8]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Doolittle_Raid"
+    },
+    {
+      "id": "south-atlantic-air-route",
+      "era": "ww2",
+      "name": {
+        "en": "South Atlantic air route: Natal to Accra",
+        "es": "Ruta aérea del Atlántico Sur: Natal a Accra"
+      },
+      "summary": {
+        "en": "Aircraft and supplies for Africa, the Soviet Union and China cross from Natal, in Brazil, by way of Ascension Island.",
+        "es": "Aviones y suministros para África, la Unión Soviética y China cruzan desde Natal, en Brasil, por la isla Ascensión."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "c47",
+      "count": 2,
+      "start": "1942-06-26",
+      "end": "1945-04-30",
+      "path": [
+        [-35.25, -5.9],
+        [-14.4, -7.95],
+        [-0.2, 5.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/South_Atlantic_Wing,_Air_Transport_Command"
+    },
+    {
+      "id": "rabaul-guadalcanal-raids",
+      "era": "ww2",
+      "name": {
+        "en": "Rabaul bombers against Guadalcanal",
+        "es": "Guadalcanal: bombarderos de Rabaul"
+      },
+      "summary": {
+        "en": "Almost every day at noon, G4M bombers and Zeros from Rabaul attack Henderson Field and its Wildcats.",
+        "es": "Casi cada mediodía, bombarderos G4M y cazas Zero de Rabaul atacan el campo Henderson y a sus Wildcat."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "betty",
+      "escort": "zero",
+      "foe": "wildcat",
+      "count": 3,
+      "start": "1942-08-21",
+      "end": "1942-12-31",
+      "path": [
+        [152.2, -4.2],
+        [155.5, -6.6],
+        [160.05, -9.43]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Cactus_Air_Force"
+    },
+    {
+      "id": "kiska-air-campaign",
+      "era": "ww2",
+      "name": {
+        "en": "Aleutians: bombers against Kiska",
+        "es": "Aleutianas: bombarderos contra Kiska"
+      },
+      "summary": {
+        "en": "From a new airfield on Adak, B-24 bombers and P-38 fighters attack the Japanese garrison on Kiska.",
+        "es": "Desde un campo nuevo en Adak, bombarderos B-24 y cazas P-38 atacan a la guarnición japonesa de Kiska."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b24",
+      "escort": "p38",
+      "count": 2,
+      "start": "1942-09-12",
+      "end": "1943-08-15",
+      "path": [
+        [-176.6, 51.88],
+        [-179.5, 52.3],
+        [177.55, 51.98]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Eleventh_Air_Force"
+    },
+    {
+      "id": "bismarck-sea-convoy",
+      "era": "ww2",
+      "name": {
+        "en": "Battle of the Bismarck Sea",
+        "es": "Batalla del mar de Bismarck"
+      },
+      "summary": {
+        "en": "Eight transports and eight destroyers sail from Rabaul to Lae; American and Australian aircraft destroy the convoy.",
+        "es": "Ocho transportes y ocho destructores salen de Rabaul hacia Lae; aviones de EE. UU. y Australia destruyen el convoy."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "maru",
+      "escort": "destroyerIjn",
+      "foe": "b25",
+      "count": 4,
+      "start": "1943-02-28",
+      "end": "1943-03-04",
+      "path": [
+        [152.3, -4.1],
+        [151.43, -4.18],
+        [150, -4.9],
+        [148.3, -5.0],
+        [147.9, -5.9],
+        [147.98, -6.83],
+        [147.68, -6.98],
+        [147.6, -6.9]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Battle_of_the_Bismarck_Sea"
+    },
+    {
+      "id": "hi-convoys-south",
+      "era": "ww2",
+      "name": {
+        "en": "Hi convoys: Japan to Singapore",
+        "es": "Convoyes Hi: de Japón a Singapur"
+      },
+      "summary": {
+        "en": "Fast tankers and troopships sail in convoy from Moji by the Formosa Strait to Singapore, hunted by American submarines.",
+        "es": "Petroleros y transportes rápidos van en convoy de Moji a Singapur por el estrecho de Formosa, perseguidos por submarinos de EE. UU."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "maru",
+      "escort": "destroyerIjn",
+      "foe": "gato",
+      "count": 2,
+      "start": "1943-07-10",
+      "end": "1945-03-18",
+      "path": [
+        [130.2, 33.8],
+        [129.18, 33.38],
+        [128.33, 32.82],
+        [127, 31],
+        [121.3, 26.0],
+        [119.6, 23.6],
+        [117, 19],
+        [111.3, 13],
+        [109, 9.5],
+        [104.6, 1.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Hi_convoys"
+    },
+    {
+      "id": "hi-convoys-north",
+      "era": "ww2",
+      "name": {
+        "en": "Hi convoys: oil for Japan",
+        "es": "Convoyes Hi: petróleo para Japón"
+      },
+      "summary": {
+        "en": "On the way back the tankers carry oil from Singapore to Japan through the South China Sea.",
+        "es": "En el viaje de vuelta los petroleros llevan crudo de Singapur a Japón por el mar de China Meridional."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "tanker",
+      "escort": "destroyerIjn",
+      "foe": "gato",
+      "count": 2,
+      "start": "1943-07-23",
+      "end": "1945-03-18",
+      "path": [
+        [104.6, 1.6],
+        [109.6, 9],
+        [112, 13],
+        [118, 19],
+        [119.8, 23.4],
+        [120.28, 24.58],
+        [121.6, 26.2],
+        [127.4, 31],
+        [128.48, 32.97],
+        [129.68, 33.62],
+        [130.2, 33.8]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Hi_convoys"
+    },
+    {
+      "id": "monsun-uboats",
+      "era": "ww2",
+      "name": {
+        "en": "Monsun Group: U-boats from Penang",
+        "es": "Grupo Monsun: U-Boote desde Penang"
+      },
+      "summary": {
+        "en": "From August 1943 German submarines work from the Japanese base at Penang and patrol the Indian Ocean.",
+        "es": "Desde agosto de 1943 los submarinos alemanes operan desde la base japonesa de Penang y patrullan el Índico."
+      },
+      "faction": "axis",
+      "unit": "submarine",
+      "craft": "uboatVii",
+      "count": 2,
+      "start": "1943-08-26",
+      "end": "1944-08-31",
+      "path": [
+        [99.6, 5.6],
+        [95, 6.6],
+        [82, 2.5],
+        [66, 6],
+        [58, 14],
+        [62, 2],
+        [75, -8],
+        [92, 0],
+        [95, 6.6],
+        [99.6, 5.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Gruppe_Monsun"
+    },
+    {
+      "id": "rabaul-solomons-fighters",
+      "era": "ww2",
+      "name": {
+        "en": "Rabaul: fighters from Bougainville",
+        "es": "Rabaul: cazas desde Bougainville"
+      },
+      "summary": {
+        "en": "Corsairs from Torokina, on Bougainville, wear down the Zeros that defend the great Japanese base.",
+        "es": "Los Corsair de Torokina, en Bougainville, desgastan a los Zero que defienden la gran base japonesa."
+      },
+      "faction": "allies",
+      "unit": "fighter",
+      "craft": "corsair",
+      "foe": "zero",
+      "count": 4,
+      "start": "1943-12-17",
+      "end": "1944-02-19",
+      "path": [
+        [155.05, -6.2],
+        [153.6, -5.2],
+        [152.2, -4.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Neutralisation_of_Rabaul"
+    },
+    {
+      "id": "hailstone-truk",
+      "era": "ww2",
+      "name": {
+        "en": "Operation Hailstone: Truk",
+        "es": "Operación Hailstone: Truk"
+      },
+      "summary": {
+        "en": "Nine American carriers with more than 500 aircraft strike the Japanese base at Truk on 17 and 18 February 1944.",
+        "es": "Nueve portaaviones de EE. UU. con más de 500 aviones golpean la base japonesa de Truk el 17 y 18 de febrero de 1944."
+      },
+      "faction": "allies",
+      "unit": "carrier",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "count": 5,
+      "start": "1944-02-12",
+      "end": "1944-02-18",
+      "path": [
+        [171.0, 7.3],
+        [162, 10],
+        [153.2, 8.2]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Hailstone"
+    },
+    {
+      "id": "matterhorn-b29-chengdu",
+      "era": "ww2",
+      "name": {
+        "en": "Matterhorn: B-29s from China",
+        "es": "Matterhorn: los B-29 desde China"
+      },
+      "summary": {
+        "en": "Boeing B-29s that stage through Chengdu bomb the steelworks of Yawata on 15 June 1944, the first raid on Japan since Doolittle's.",
+        "es": "Los Boeing B-29 que hacen escala en Chengdu bombardean la acería de Yawata el 15 de junio de 1944, el primer ataque a Japón desde el de Doolittle."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b29",
+      "count": 3,
+      "start": "1944-06-15",
+      "end": "1945-01-31",
+      "path": [
+        [104.0, 30.6],
+        [117, 32],
+        [130.85, 33.87]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_Matterhorn"
+    },
+    {
+      "id": "lingayen-invasion-fleet",
+      "era": "ww2",
+      "name": {
+        "en": "Invasion fleet to Lingayen Gulf",
+        "es": "Golfo de Lingayen: flota de invasión"
+      },
+      "summary": {
+        "en": "The fleet sails from Leyte Gulf through the southern Philippines under kamikaze attack and lands on Luzon on 9 January 1945.",
+        "es": "La flota sale del golfo de Leyte por el sur de Filipinas, atacada por kamikazes, y desembarca en Luzón el 9 de enero de 1945."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "landing",
+      "escort": "destroyer",
+      "foe": "zero",
+      "count": 5,
+      "start": "1945-01-03",
+      "end": "1945-01-09",
+      "path": [
+        [125.4, 10.3],
+        [125.23, 9.72],
+        [123.43, 8.72],
+        [122.98, 8.72],
+        [122.43, 8.72],
+        [121.3, 10.5],
+        [119.6, 14],
+        [119.23, 16.17],
+        [119.23, 16.62],
+        [119.28, 16.67],
+        [120.07, 16.67]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Invasion_of_Lingayen_Gulf"
+    },
+    {
+      "id": "british-pacific-fleet",
+      "era": "ww2",
+      "name": {
+        "en": "British Pacific Fleet off Sakishima",
+        "es": "Flota británica frente a Sakishima"
+      },
+      "summary": {
+        "en": "British carriers neutralise the airfields of the Sakishima Islands during the Battle of Okinawa.",
+        "es": "Los portaaviones británicos neutralizan los aeródromos de las islas Sakishima durante la batalla de Okinawa."
+      },
+      "faction": "allies",
+      "unit": "carrier",
+      "craft": "carrierUk",
+      "escort": "destroyer",
+      "count": 3,
+      "start": "1945-03-26",
+      "end": "1945-05-25",
+      "path": [
+        [126.5, 23.4],
+        [125.4, 24.0],
+        [124.6, 23.5],
+        [125.4, 22.9],
+        [126.5, 23.4]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/British_Pacific_Fleet"
+    },
+    {
+      "id": "p51-iwo-jima-escorts",
+      "era": "ww2",
+      "name": {
+        "en": "Mustangs from Iwo Jima to Tokyo",
+        "es": "Los Mustang de Iwo Jima a Tokio"
+      },
+      "summary": {
+        "en": "On 7 April 1945 P-51 Mustangs take off from Iwo Jima to escort the B-29s over Japan for the first time.",
+        "es": "El 7 de abril de 1945 los P-51 Mustang despegan de Iwo Jima para escoltar por primera vez a los B-29 sobre Japón."
+      },
+      "faction": "allies",
+      "unit": "fighter",
+      "craft": "p51d",
+      "count": 3,
+      "start": "1945-04-07",
+      "end": "1945-08-14",
+      "path": [
+        [141.3, 24.8],
+        [139.5, 33],
+        [139.7, 35.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/VII_Fighter_Command"
+    },
+    {
+      "id": "task-force-38-japan",
+      "era": "ww2",
+      "name": {
+        "en": "Fast carriers off Japan",
+        "es": "Portaaviones rápidos frente a Japón"
+      },
+      "summary": {
+        "en": "Halsey's Third Fleet strikes airfields around Tokyo, Honshu and Hokkaido until the morning of 15 August 1945.",
+        "es": "La Tercera Flota de Halsey ataca los aeródromos de Tokio, Honshu y Hokkaido hasta la mañana del 15 de agosto de 1945."
+      },
+      "faction": "allies",
+      "unit": "carrier",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "count": 5,
+      "start": "1945-07-10",
+      "end": "1945-08-15",
+      "path": [
+        [143.5, 34.5],
+        [145, 38],
+        [146.5, 41],
+        [148.5, 38],
+        [146.5, 34.2],
+        [143.5, 34.5]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Air_raids_on_Japan"
+    },
+    {
+      "id": "jasta-11-arras",
+      "era": "ww1",
+      "name": {
+        "en": "Richthofen's Jasta 11 near Arras",
+        "es": "La Jasta 11 de Richthofen en Arrás"
+      },
+      "summary": {
+        "en": "Under Manfred von Richthofen, and with the Albatros D.III, Jasta 11 claims 36 victories between 22 January and the end of March 1917.",
+        "es": "Al mando de Manfred von Richthofen y con el Albatros D.III, la Jasta 11 se atribuye 36 victorias entre el 22 de enero y finales de marzo de 1917."
+      },
+      "faction": "central",
+      "unit": "fighter",
+      "craft": "albatrosD3",
+      "foe": "be2",
+      "count": 2,
+      "start": "1917-01-22",
+      "end": "1917-03-31",
+      "path": [
+        [3.02, 50.35],
+        [2.75, 50.45],
+        [2.7, 50.25],
+        [2.95, 50.2],
+        [3.02, 50.35]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Jagdstaffel_11"
+    },
+    {
+      "id": "escadrille-65-aisne",
+      "era": "ww1",
+      "name": {
+        "en": "Second Battle of the Aisne: French fighters",
+        "es": "Segunda batalla del Aisne: cazas franceses"
+      },
+      "summary": {
+        "en": "Escadrille N 65, with Nieuport and SPAD fighters, supports the French Sixth Army on the Aisne from 17 March to 3 June 1917.",
+        "es": "La escadrilla N 65, con cazas Nieuport y SPAD, apoya al Sexto Ejército francés en el Aisne del 17 de marzo al 3 de junio de 1917."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "nieuport11",
+      "foe": "albatrosD3",
+      "count": 2,
+      "start": "1917-03-17",
+      "end": "1917-06-03",
+      "path": [
+        [3.35, 49.3],
+        [3.55, 49.45],
+        [3.85, 49.42],
+        [3.75, 49.27],
+        [3.35, 49.3]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Escadrille_65"
+    },
+    {
+      "id": "escadrille-65-malmaison",
+      "era": "ww1",
+      "name": {
+        "en": "SPAD fighters on the Aisne",
+        "es": "Los SPAD en el Aisne"
+      },
+      "summary": {
+        "en": "In September 1917 Escadrille 65 returns to the French Sixth Army, which attacks at La Malmaison from 23 to 27 October.",
+        "es": "En septiembre de 1917 la escadrilla 65 vuelve con el Sexto Ejército francés, que ataca en La Malmaison del 23 al 27 de octubre."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "spad13",
+      "count": 2,
+      "start": "1917-09-01",
+      "end": "1917-10-27",
+      "path": [
+        [3.3, 49.32],
+        [3.45, 49.47],
+        [3.75, 49.45],
+        [3.6, 49.3],
+        [3.3, 49.32]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Escadrille_65"
+    },
+    {
+      "id": "storks-aisne-marne",
+      "era": "ww1",
+      "name": {
+        "en": "The Storks: Aisne and Marne",
+        "es": "Las Cigüeñas: Aisne y Marne"
+      },
+      "summary": {
+        "en": "Groupe de Combat 12, the most successful French fighter group, supports the Sixth, Tenth and Fifth Armies from December 1917 to July 1918.",
+        "es": "El Groupe de Combat 12, el grupo de caza francés con más victorias, apoya a los ejércitos Sexto, Décimo y Quinto de diciembre de 1917 a julio de 1918."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "spad13",
+      "count": 3,
+      "start": "1917-12-11",
+      "end": "1918-07-28",
+      "path": [
+        [3.2, 49.25],
+        [3.45, 49.45],
+        [3.9, 49.35],
+        [3.6, 49.15],
+        [3.2, 49.25]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Groupe_de_Combat_12"
+    },
+    {
+      "id": "storks-champagne",
+      "era": "ww1",
+      "name": {
+        "en": "The Storks: Champagne",
+        "es": "Las Cigüeñas: Champaña"
+      },
+      "summary": {
+        "en": "On 18 September 1918 Groupe de Combat 12 moves to the French Fourth Army and stays with it until the end of the war.",
+        "es": "El 18 de septiembre de 1918 el Groupe de Combat 12 pasa al Cuarto Ejército francés y sigue con él hasta el final de la guerra."
+      },
+      "faction": "entente",
+      "unit": "fighter",
+      "craft": "spad13",
+      "count": 3,
+      "start": "1918-09-18",
+      "end": "1918-11-11",
+      "path": [
+        [4.35, 48.95],
+        [4.5, 49.2],
+        [4.95, 49.25],
+        [4.8, 49.0],
+        [4.35, 48.95]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Groupe_de_Combat_12"
+    },
+    {
+      "id": "fokker-triplanes-1918",
+      "era": "ww1",
+      "name": {
+        "en": "Richthofen's triplanes",
+        "es": "Los triplanos de Richthofen"
+      },
+      "summary": {
+        "en": "By January 1918 Jastas 6 and 11 fly only the Fokker Dr.I; Manfred von Richthofen is killed in one on 21 April.",
+        "es": "En enero de 1918 las Jastas 6 y 11 ya vuelan solo con el Fokker Dr.I; Manfred von Richthofen muere en uno el 21 de abril."
+      },
+      "faction": "central",
+      "unit": "fighter",
+      "craft": "fokkerDr1",
+      "foe": "sopwithCamel",
+      "count": 2,
+      "start": "1918-01-01",
+      "end": "1918-05-31",
+      "path": [
+        [3.35, 50.15],
+        [3.05, 50.1],
+        [2.75, 49.9],
+        [3.1, 49.85],
+        [3.35, 50.15]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Fokker_Dr.I"
+    },
+    {
+      "id": "independent-air-force",
+      "era": "ww1",
+      "name": {
+        "en": "Independent Air Force: raids on Germany",
+        "es": "Independent Air Force: Alemania"
+      },
+      "summary": {
+        "en": "From bases near Nancy, British bombers, among them the big Handley Page O/400, attack factories, railways and airfields in Germany.",
+        "es": "Desde bases cercanas a Nancy, bombarderos británicos, entre ellos el gran Handley Page O/400, atacan fábricas, trenes y aeródromos en Alemania."
+      },
+      "faction": "entente",
+      "unit": "bomber",
+      "craft": "handleyPage",
+      "count": 2,
+      "start": "1918-06-06",
+      "end": "1918-11-11",
+      "path": [
+        [6.1, 48.55],
+        [6.6, 49.1],
+        [7.6, 49.6],
+        [8.45, 49.45]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Independent_Air_Force"
+    },
+    {
+      "id": "gotha-raids-paris",
+      "era": "ww1",
+      "name": {
+        "en": "Gotha raids on Paris",
+        "es": "Los Gotha sobre París"
+      },
+      "summary": {
+        "en": "Gotha bombers attack Paris on 30 January 1918 and again on 8 and 11 March.",
+        "es": "Los bombarderos Gotha atacan París el 30 de enero de 1918 y de nuevo el 8 y el 11 de marzo."
+      },
+      "faction": "central",
+      "unit": "bomber",
+      "craft": "gothaG4",
+      "count": 2,
+      "start": "1918-01-30",
+      "end": "1918-03-11",
+      "path": [
+        [3.45, 49.65],
+        [2.9, 49.2],
+        [2.35, 48.86]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Paris_in_World_War_I"
+    },
+    {
+      "id": "president-coolidge-1941",
+      "era": "ww2",
+      "name": {
+        "en": "Troopships to Hawaii and Manila",
+        "es": "Transportes a Hawái y Manila"
+      },
+      "summary": {
+        "en": "In June 1941 the liner President Coolidge becomes a troopship and carries reinforcements to the American garrisons in the Pacific.",
+        "es": "En junio de 1941 el transatlántico President Coolidge pasa a ser transporte de tropas y lleva refuerzos a las guarniciones de EE. UU. en el Pacífico."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "liner",
+      "count": 1,
+      "start": "1941-06-01",
+      "end": "1941-12-07",
+      "path": [
+        [-122.8, 37.6],
+        [-154.97, 22.77],
+        [-157.28, 21.58],
+        [-157.6, 21.0],
+        [150, 15.5],
+        [144.98, 14.62],
+        [125.2, 12.9],
+        [121.32, 12.12],
+        [121.03, 11.92],
+        [120.32, 12.67],
+        [120.03, 13.42],
+        [120.3, 14.1]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/SS_President_Coolidge"
+    },
+    {
+      "id": "b17s-to-hawaii",
+      "era": "ww2",
+      "name": {
+        "en": "B-17s from California to Hawaii",
+        "es": "B-17 de California a Hawái"
+      },
+      "summary": {
+        "en": "On the night of 13 May 1941, 21 B-17 bombers fly from Hamilton Field to Hickam Field.",
+        "es": "La noche del 13 de mayo de 1941, 21 bombarderos B-17 vuelan de Hamilton Field a Hickam Field."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b17",
+      "count": 3,
+      "start": "1941-05-13",
+      "end": "1941-05-14",
+      "path": [
+        [-122.5, 38.05],
+        [-140, 31],
+        [-157.95, 21.33]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/19th_Operations_Group"
+    },
+    {
+      "id": "b17s-to-philippines",
+      "era": "ww2",
+      "name": {
+        "en": "B-17s to the Philippines",
+        "es": "Los B-17 a Filipinas"
+      },
+      "summary": {
+        "en": "The 19th Bombardment Group flies 26 B-17s by Midway, Wake, Port Moresby and Darwin to Clark Field, on Luzon.",
+        "es": "El 19.º Grupo de Bombardeo lleva 26 B-17 por Midway, Wake, Port Moresby y Darwin hasta Clark Field, en Luzón."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b17",
+      "count": 3,
+      "start": "1941-10-16",
+      "end": "1941-11-04",
+      "path": [
+        [-157.95, 21.33],
+        [-177.4, 28.2],
+        [166.6, 19.3],
+        [147.2, -9.4],
+        [130.9, -12.4],
+        [120.55, 15.2]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/19th_Operations_Group"
+    },
+    {
+      "id": "pensacola-convoy",
+      "era": "ww2",
+      "name": {
+        "en": "Pensacola convoy: Hawaii to Brisbane",
+        "es": "Convoy Pensacola: Hawái a Brisbane"
+      },
+      "summary": {
+        "en": "The convoy leaves Hawaii for Manila on 29 November 1941 and is turned away after the attack on Pearl Harbor; it reaches Brisbane on 22 December.",
+        "es": "El convoy sale de Hawái hacia Manila el 29 de noviembre de 1941 y cambia de rumbo tras el ataque a Pearl Harbor; llega a Brisbane el 22 de diciembre."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "liner",
+      "escort": "cruiser",
+      "count": 2,
+      "start": "1941-11-29",
+      "end": "1941-12-22",
+      "path": [
+        [-158, 21.0],
+        [-165, 5],
+        [-171, -9],
+        [-179.82, -17.53],
+        [179.12, -18.58],
+        [178.6, -18.8],
+        [178.38, -18.58],
+        [166, -24],
+        [153.6, -26.9]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Pensacola_Convoy"
+    },
+    {
+      "id": "palau-solomons-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "Japanese convoys: Palau to Rabaul",
+        "es": "Convoyes japoneses: Palaos a Rabaul"
+      },
+      "summary": {
+        "en": "Destroyers such as the Oite escort troop convoys from Palau towards the Solomons, on lanes watched by American submarines.",
+        "es": "Destructores como el Oite escoltan convoyes de tropas desde Palaos hacia las Salomón, por rutas vigiladas por submarinos de EE. UU."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "maru",
+      "escort": "destroyerIjn",
+      "foe": "gato",
+      "count": 2,
+      "start": "1942-09-01",
+      "end": "1943-09-30",
+      "path": [
+        [134.8, 7.2],
+        [142, 3.5],
+        [149.5, -1.6],
+        [152.4, -3.9]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Japanese_destroyer_Oite_(1924)"
+    },
+    {
+      "id": "saipan-rabaul-convoys",
+      "era": "ww2",
+      "name": {
+        "en": "Japanese convoys: Saipan to Rabaul",
+        "es": "Convoyes japoneses: Saipán a Rabaul"
+      },
+      "summary": {
+        "en": "Convoys from Japan to Saipan and Rabaul lose more and more ships to American submarines until February 1944.",
+        "es": "Los convoyes de Japón a Saipán y Rabaul pierden cada vez más barcos ante los submarinos de EE. UU. hasta febrero de 1944."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "maru",
+      "escort": "destroyerIjn",
+      "foe": "gato",
+      "count": 2,
+      "start": "1943-10-01",
+      "end": "1944-02-16",
+      "path": [
+        [139.7, 34.7],
+        [143.5, 25],
+        [145.4, 15.3],
+        [145.33, 14.88],
+        [150, 5],
+        [152.9, -3.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Japanese_destroyer_Oite_(1924)"
+    },
+    {
+      "id": "wahoo-off-japan-1943",
+      "era": "ww2",
+      "name": {
+        "en": "US submarines off Japan",
+        "es": "Submarinos de EE. UU. frente a Japón"
+      },
+      "summary": {
+        "en": "From Midway, the Wahoo and other submarines hunt along the Kurils and Honshu; Wahoo is sunk in October 1943.",
+        "es": "Desde Midway, el Wahoo y otros submarinos cazan junto a las Kuriles y Honshu; el Wahoo es hundido en octubre de 1943."
+      },
+      "faction": "allies",
+      "unit": "submarine",
+      "craft": "gato",
+      "count": 2,
+      "start": "1943-02-23",
+      "end": "1943-10-11",
+      "path": [
+        [-177.7, 28.0],
+        [165, 40],
+        [155.5, 45.8],
+        [147.5, 42.0],
+        [142.8, 38.5],
+        [141.8, 34.4],
+        [155, 30],
+        [-177.7, 28.0]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/USS_Wahoo_(SS-238)"
+    },
+    {
+      "id": "solomons-corsairs-1943",
+      "era": "ww2",
+      "name": {
+        "en": "Corsairs over the Solomons",
+        "es": "Los Corsair en las Salomón"
+      },
+      "summary": {
+        "en": "VMF-124, the first Marine squadron with the F4U Corsair, reaches Guadalcanal on 12 February 1943 and fights over the Russells, New Georgia and Vella Lavella.",
+        "es": "El VMF-124, primer escuadrón de Marines con el F4U Corsair, llega a Guadalcanal el 12 de febrero de 1943 y combate sobre las Russell, Nueva Georgia y Vella Lavella."
+      },
+      "faction": "allies",
+      "unit": "fighter",
+      "craft": "corsair",
+      "foe": "zero",
+      "count": 4,
+      "start": "1943-02-12",
+      "end": "1943-09-30",
+      "path": [
+        [160.05, -9.43],
+        [158.6, -8.6],
+        [157.0, -7.6],
+        [155.9, -6.8]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/VMFA-124"
+    },
+    {
+      "id": "operation-i-go",
+      "era": "ww2",
+      "name": {
+        "en": "Operation I-Go: Japanese air offensive",
+        "es": "Operación I-Go: ofensiva aérea japonesa"
+      },
+      "summary": {
+        "en": "Yamamoto sends the aircraft of his carriers and of Rabaul against Guadalcanal and New Guinea from 1 to 16 April 1943.",
+        "es": "Yamamoto lanza los aviones de sus portaaviones y de Rabaul contra Guadalcanal y Nueva Guinea del 1 al 16 de abril de 1943."
+      },
+      "faction": "axis",
+      "unit": "bomber",
+      "craft": "val",
+      "escort": "zero",
+      "foe": "wildcat",
+      "count": 4,
+      "start": "1943-04-01",
+      "end": "1943-04-16",
+      "path": [
+        [152.2, -4.2],
+        [155.7, -6.8],
+        [160.1, -9.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Operation_I-Go"
+    },
+    {
+      "id": "new-georgia-landings",
+      "era": "ww2",
+      "name": {
+        "en": "New Georgia landings",
+        "es": "Desembarco en Nueva Georgia"
+      },
+      "summary": {
+        "en": "On 30 June 1943 American troops land at several points of New Georgia to take the airfield at Munda.",
+        "es": "El 30 de junio de 1943 tropas de EE. UU. desembarcan en varios puntos de Nueva Georgia para tomar el aeródromo de Munda."
+      },
+      "faction": "allies",
+      "unit": "ship",
+      "craft": "landing",
+      "escort": "destroyer",
+      "count": 3,
+      "start": "1943-06-30",
+      "end": "1943-07-02",
+      "path": [
+        [160.03, -9.18],
+        [159.73, -8.88],
+        [158.98, -8.73],
+        [158.6, -9.3],
+        [157.38, -8.98],
+        [157.12, -8.62]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/New_Georgia_campaign"
+    },
+    {
+      "id": "carrier-raids-marcus-wake",
+      "era": "ww2",
+      "name": {
+        "en": "US carrier raids: Marcus, Tarawa, Wake",
+        "es": "Portaaviones: Marcus, Tarawa y Wake"
+      },
+      "summary": {
+        "en": "American carriers raid Marcus on 31 August, Tarawa and Makin on 18 September and Wake on 5 October 1943.",
+        "es": "Portaaviones de EE. UU. atacan Marcus el 31 de agosto, Tarawa y Makin el 18 de septiembre y Wake el 5 de octubre de 1943."
+      },
+      "faction": "allies",
+      "unit": "carrier",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "count": 3,
+      "start": "1943-08-31",
+      "end": "1943-10-06",
+      "path": [
+        [155.5, 23.4],
+        [172.2, 3.0],
+        [167.6, 18.4]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/List_of_aircraft_carrier_operations_during_World_War_II"
+    },
+    {
+      "id": "fifth-air-force-rabaul",
+      "era": "ww2",
+      "name": {
+        "en": "Fifth Air Force against Rabaul",
+        "es": "Quinta Fuerza Aérea contra Rabaul"
+      },
+      "summary": {
+        "en": "From 12 October 1943 bombers from New Guinea attack Rabaul; on 2 November 72 B-25s fly with 80 P-38 fighters.",
+        "es": "Desde el 12 de octubre de 1943 bombarderos de Nueva Guinea atacan Rabaul; el 2 de noviembre van 72 B-25 con 80 cazas P-38."
+      },
+      "faction": "allies",
+      "unit": "bomber",
+      "craft": "b25",
+      "escort": "p38",
+      "foe": "zero",
+      "count": 4,
+      "start": "1943-10-12",
+      "end": "1943-11-05",
+      "path": [
+        [148.4, -8.75],
+        [150.6, -6.6],
+        [152.2, -4.2]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Rabaul_(November_1943)"
+    },
+    {
+      "id": "carrier-raid-rabaul-1943",
+      "era": "ww2",
+      "name": {
+        "en": "Carrier raids on Rabaul",
+        "es": "Portaaviones contra Rabaul"
+      },
+      "summary": {
+        "en": "American carriers come within range by night and strike the cruisers at Rabaul on 5 November 1943, and again on 11 November.",
+        "es": "Los portaaviones de EE. UU. se acercan de noche y golpean a los cruceros de Rabaul el 5 de noviembre de 1943, y otra vez el 11."
+      },
+      "faction": "allies",
+      "unit": "carrier",
+      "craft": "carrierUs",
+      "escort": "destroyer",
+      "count": 2,
+      "start": "1943-11-04",
+      "end": "1943-11-11",
+      "path": [
+        [159.2, -11.2],
+        [156.2, -8.6],
+        [154.5, -7.6]
+      ],
+      "wikipediaEn": "https://en.wikipedia.org/wiki/Bombing_of_Rabaul_(November_1943)"
+    },
+    {
+      "id": "japanese-patrol-china-coast",
+      "era": "ww2",
+      "name": {
+        "en": "Japanese patrols off China",
+        "es": "Patrullas japonesas frente a China"
+      },
+      "summary": {
+        "en": "After the fall of Canton the 5th Fleet, renamed 2nd China Expeditionary Fleet in November 1939, keeps control of trade along the coast.",
+        "es": "Tras la caída de Cantón, la 5.ª Flota, llamada 2.ª Flota Expedicionaria de China desde noviembre de 1939, sigue controlando el comercio de la costa."
+      },
+      "faction": "axis",
+      "unit": "ship",
+      "craft": "cruiser",
+      "escort": "destroyerIjn",
+      "count": 3,
+      "start": "1938-10-13",
+      "end": "1941-12-07",
+      "path": [
+        [122.6, 30.6],
+        [121.6, 27.8],
+        [119.9, 25.2],
+        [117.3, 23.0],
+        [114.6, 21.7],
+        [111.5, 20.6],
+        [114.6, 21.2],
+        [117.6, 22.6],
+        [120.1, 24.9],
+        [122.3, 27.8],
+        [122.6, 30.6]
+      ],
+      "loop": true,
+      "wikipediaEn": "https://en.wikipedia.org/wiki/5th_Fleet_(Imperial_Japanese_Navy)"
     }
   ]
 }

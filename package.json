@@ -11,7 +11,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "nuxt typecheck",
-    "check:data": "bun scripts/data/validate.ts && bun scripts/checks/fronts.ts",
+    "check:data": "bun scripts/data/validate.ts && bun scripts/checks/fronts.ts && bun scripts/checks/operations.ts",
     "check:seo": "bun scripts/checks/seo.ts",
     "watch": "bun scripts/watch/sync.ts",
     "posters": "bun scripts/images/posters.ts",

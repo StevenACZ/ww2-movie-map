@@ -10,6 +10,7 @@ import type {
   Theater,
   UnitKind,
 } from "./data";
+import type { CraftId } from "../shared/crafts";
 import type { GuideRole, OfferType, WatchRegions } from "./watch";
 
 export interface TmdbExtra {
@@ -222,6 +223,10 @@ export interface WorldData {
     path: LonLat[];
     loop?: boolean;
     weight?: number;
+    craft?: CraftId;
+    escort?: CraftId;
+    foe?: CraftId;
+    oneWay?: boolean;
   }[];
   frontlines: {
     id: string;

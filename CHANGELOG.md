@@ -9,6 +9,14 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - Added Google AdSense ads to film, event, era, and place pages: one labeled unit per page, requested only when the reader gets near it. The globe and the 3D events never load them.
+- Added aircraft and ships of their time to the map: 57 aircraft and 22 vessels with their own shape and paint, from the Taube and the Sopwith Camel to the Spitfire, the Bf 109, the Zero, and the B-29.
+- Added 135 operations around the world, 286 in total, with routes at sea that never cross land.
+- Added fights to the map where they happened: submarines against convoys and their escorts, torpedo and dive bombers against fleets, gun duels, and dogfights.
+
+### Changed
+
+- Planes bank in their turns and fly in formation, ships leave a wake, and a thin edge tells each side at a glance.
+- Drawing the units of the map takes less time per frame, on desktop and on phones.
 
 ### Fixed
 

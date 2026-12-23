@@ -431,6 +431,10 @@ export function worldData(): WorldData {
       path: op.path,
       ...(op.loop ? { loop: true } : {}),
       ...(op.weight ? { weight: op.weight } : {}),
+      ...(op.craft ? { craft: op.craft } : {}),
+      ...(op.escort ? { escort: op.escort } : {}),
+      ...(op.foe ? { foe: op.foe } : {}),
+      ...(op.oneWay ? { oneWay: true } : {}),
     })),
     frontlines: fronts.map((front) => ({
       id: front.id,
