@@ -126,9 +126,16 @@
       </div>
 
       <Transition name="dispatch">
-        <aside v-if="sitrep" class="map__dispatch">
+        <aside
+          v-if="sitrep"
+          class="map__dispatch"
+          :class="{
+            'is-bare': !dispatch && !activeOps.length,
+            'is-open': opsOpen && (playing || activeOps.length),
+          }"
+        >
           <p class="map__sitrep-month">{{ formatMonth(time, locale) }}</p>
-          <div aria-live="polite">
+          <div class="map__sitrep-now" aria-live="polite">
             <Transition name="dispatch" mode="out-in">
               <p v-if="dispatch" :key="dispatch.id" class="map__sitrep-event">
                 <span class="map__dispatch-icon"
@@ -143,7 +150,33 @@
               </p>
             </Transition>
           </div>
-          <div v-if="activeOps.length" class="map__sitrep-ops">
+          <Transition name="dispatch">
+            <p
+              v-if="!dispatch && activeOps.length"
+              class="map__sitrep-hint"
+              aria-hidden="true"
+            >
+              <span class="map__dispatch-icon"><Icon name="globe" /></span>
+              <span>{{ activeOps.map((op) => op.label).join(", ") }}</span>
+            </p>
+          </Transition>
+          <button
+            type="button"
+            class="map__sitrep-toggle"
+            aria-controls="sitrep-ops"
+            :aria-expanded="opsOpen"
+            :aria-label="`${t('map.inProgress')}: ${activeOps.length}`"
+            :disabled="!activeOps.length"
+            @click="opsOpen = !opsOpen"
+          >
+            <span class="map__dispatch-date mono">{{
+              t("map.inProgress")
+            }}</span>
+            <span class="map__sitrep-count"
+              >{{ activeOps.length }}<Icon name="chevron-down"
+            /></span>
+          </button>
+          <div v-if="activeOps.length" id="sitrep-ops" class="map__sitrep-ops">
             <span class="map__dispatch-date mono">{{
               t("map.inProgress")
             }}</span>
@@ -712,6 +745,7 @@ const activeOps = computed(() => {
     });
 });
 
+const opsOpen = ref(false);
 const sitrep = computed(() => dateFilter.value || playing.value);
 const tags = computed(() => (sitrep.value ? activeOps.value : []));
 
@@ -1764,9 +1798,39 @@ onBeforeUnmount(() => {
     }
   }
 
+  // One height whatever the date says: it never jumps while the story plays.
   @include down($bp-md) {
-    left: 16px;
-    right: 16px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 54px;
+    gap: 0 10px;
+    padding: 8px 8px 8px 10px;
+
+    &,
+    .has-panel & {
+      left: 16px;
+      right: 16px;
+      top: calc(var(--header-h) + 4px);
+    }
+
+    &.is-open {
+      grid-template-rows: 54px 53px;
+      row-gap: 8px;
+    }
+
+    strong {
+      font-size: 1.02rem;
+    }
+  }
+
+  @media (max-width: 349px) {
+    .map__dispatch-icon {
+      display: none;
+    }
+
+    .map__sitrep-month {
+      padding-left: 0;
+    }
   }
 }
 
@@ -1777,12 +1841,133 @@ onBeforeUnmount(() => {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold);
+
+  @include down($bp-md) {
+    grid-area: 1 / 1;
+    padding-left: 44px;
+    line-height: 16px;
+
+    .is-bare & {
+      align-self: center;
+      padding-left: 2px;
+      font-size: 1.02rem;
+    }
+  }
+}
+
+.map__sitrep-now {
+  @include down($bp-md) {
+    grid-area: 1 / 1;
+  }
 }
 
 .map__sitrep-event {
   display: flex;
   align-items: center;
   gap: 12px;
+
+  @include down($bp-md) {
+    position: relative;
+    gap: 10px;
+    height: 54px;
+
+    > span:last-child {
+      padding-top: 16px;
+    }
+
+    .map__dispatch-date {
+      position: absolute;
+      right: 0;
+      top: 0;
+      letter-spacing: 0.04em;
+      line-height: 16px;
+    }
+  }
+}
+
+.map__sitrep-hint {
+  display: none;
+
+  @include down($bp-md) {
+    grid-area: 1 / 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 54px;
+
+    .map__dispatch-icon {
+      background: rgb(236 230 214 / 0.08);
+      color: var(--gold);
+    }
+
+    > span:last-child {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      align-self: flex-start;
+      margin-top: 18px;
+      font-size: 0.8rem;
+      line-height: 1.25;
+      overflow: hidden;
+    }
+
+    &.dispatch-enter-active {
+      transition-delay: 0.3s;
+    }
+
+    &.dispatch-leave-active {
+      transition-duration: 0.12s;
+    }
+  }
+}
+
+.map__sitrep-toggle {
+  display: none;
+
+  @include down($bp-md) {
+    grid-area: 1 / 2;
+    align-self: center;
+    display: grid;
+    justify-items: center;
+    gap: 1px;
+    min-width: 72px;
+    min-height: 48px;
+    padding: 5px 9px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    color: var(--paper);
+
+    .map__dispatch-date {
+      font-size: 0.6rem;
+      letter-spacing: 0.06em;
+    }
+
+    &:disabled {
+      visibility: hidden;
+    }
+  }
+}
+
+.map__sitrep-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.1;
+
+  svg {
+    width: 15px;
+    height: 15px;
+    color: var(--gold);
+    transition: rotate 0.25s $ease-out;
+
+    .is-open & {
+      rotate: 180deg;
+    }
+  }
 }
 
 .map__sitrep-ops {
@@ -1799,9 +1984,29 @@ onBeforeUnmount(() => {
     list-style: none;
   }
 
-  li:nth-child(n + 3) {
-    @include down($bp-md) {
+  @include down($bp-md) {
+    display: none;
+    grid-area: 2 / 1 / 3 / 3;
+
+    .is-open & {
+      display: block;
+    }
+
+    > .map__dispatch-date {
       display: none;
+    }
+
+    ul {
+      flex-wrap: nowrap;
+      margin-inline: -10px -8px;
+      padding-inline: 10px 8px;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+    }
+
+    li {
+      flex: none;
     }
   }
 
