@@ -115,11 +115,10 @@ The other ${titles.filter(({ gold }) => !gold).length} titles are listed at ${ur
 
 ## Where to watch the films
 
-Each film page starts with where to watch it in Peru, Mexico, Spain, Argentina,
-Colombia, Chile, and the United States: free, with a subscription, to rent, or
-to buy, with the local price and the date it was checked. A film without a
-confirmed option says so. ${url("/films/")} filters by platform: add
-?watch=free, ?watch=netflix, or ?watch=rent.
+Each film page lists the platforms available in Peru, Mexico, Spain, Argentina,
+Colombia, Chile, and the United States and the date we checked them. It shows
+free viewing, subscriptions, rentals and purchases where confirmed.
+Filter ${url("/films/")} by platform with ?watch=free, ?watch=netflix or ?watch=apple-tv.
 
 Free and legal, from official channels, in every country:
 
@@ -169,9 +168,9 @@ ${inSpanish
 ## Credits
 
 Historical context, film posters, and most filming locations from Wikipedia and
-Wikidata (CC BY-SA; posters belong to their studios). Prices from Apple TV; the
-other places to watch checked on the official page of each title. Historical
-borders from historical-basemaps (GPL-3.0).
+Wikidata (CC BY-SA). Posters belong to their studios. We checked where to watch
+each title on Apple TV and on its official page. Historical borders from
+historical-basemaps (GPL-3.0).
 
 Public search engines and AI assistants may crawl, index, summarize, and cite
 this site and its linked public GitHub resources.

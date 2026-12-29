@@ -85,10 +85,11 @@ function toggle(id: string) {
   --logo: 34px;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   width: 100%;
+  height: 100%;
   min-height: 52px;
-  padding: 8px 14px 8px 9px;
+  padding: 8px 10px 8px 9px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-sm);
   background: var(--surface);
@@ -125,7 +126,9 @@ function toggle(id: string) {
 
 .platform__name {
   font-weight: 600;
-  white-space: nowrap;
+  line-height: 1.15;
+  text-align: left;
+  overflow-wrap: anywhere;
 }
 
 .platform__count {

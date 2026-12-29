@@ -1,38 +1,14 @@
 import type { OfferType, WatchRegions } from "~~/types/watch";
 import type { WatchOption } from "~~/types/view";
 
-const PRICE_LOCALES: Record<string, string> = {
-  PE: "es-PE",
-  MX: "es-MX",
-  ES: "es-ES",
-  AR: "es-AR",
-  CO: "es-CO",
-  CL: "es-CL",
-};
-
 export interface WatchChoice {
   key: string;
-  type: OfferType;
+  type: OfferType | "rentBuy";
   provider: string;
   name: string;
   logo?: string;
   url: string;
-  price?: string;
   versions: WatchOption[];
-}
-
-export function formatPrice(
-  amount: number,
-  currency: string,
-  region: string
-): string {
-  const digits = Number.isInteger(amount) ? 0 : 2;
-  return new Intl.NumberFormat(PRICE_LOCALES[region] ?? "en-US", {
-    style: "currency",
-    currency,
-    minimumFractionDigits: digits,
-    maximumFractionDigits: digits,
-  }).format(amount);
 }
 
 function fits(option: WatchOption, language: string): number {
@@ -61,8 +37,6 @@ export function choicesIn(
       known.versions.push(option);
       continue;
     }
-    const amount = option.price?.[region];
-    const currency = option.currency?.[region];
     choices.set(key, {
       key,
       type: option.type,
@@ -70,11 +44,14 @@ export function choicesIn(
       name: option.name,
       logo: option.logo,
       url: offerUrl(option.url, region),
-      ...(amount && currency
-        ? { price: formatPrice(amount, currency, region) }
-        : {}),
       versions: [option],
     });
+  }
+  const rental = choices.get("apple-tv-rent");
+  const purchase = choices.get("apple-tv-buy");
+  if (rental && purchase && rental.url === purchase.url) {
+    rental.type = "rentBuy";
+    choices.delete(purchase.key);
   }
   return [...choices.values()];
 }

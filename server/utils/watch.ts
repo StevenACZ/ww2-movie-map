@@ -35,7 +35,6 @@ export function watchOptions(id: string, locale: Locale): WatchOption[] {
       type: offer.type,
       in: offer.in,
       url: offer.url,
-      ...(offer.price ? { price: offer.price, currency: offer.currency } : {}),
       ...(channel ? { channel } : {}),
       ...(offer.audio ? { audio: offer.audio } : {}),
       ...(offer.subs ? { subs: offer.subs } : {}),
@@ -126,7 +125,14 @@ export function eventStarters(locale: Locale): Record<string, EventStarter> {
   );
 }
 
-const PLATFORM_ORDER = ["free", "netflix", "hbo-max", "apple-tv-plus"];
+const PLATFORM_ORDER = [
+  "free",
+  "youtube",
+  "netflix",
+  "hbo-max",
+  "apple-tv-plus",
+  "apple-tv",
+];
 
 function join(a: WatchRegions | undefined, b: WatchRegions): WatchRegions {
   if (!a) return b;
@@ -144,9 +150,7 @@ export function watchIndex(): WatchIndex {
           const free = type === "free" || type === "ads";
           const keys = free
             ? ["free", ...(provider === "youtube" ? ["youtube"] : [])]
-            : type === "sub"
-              ? [provider]
-              : [type];
+            : [provider];
           for (const key of keys) {
             on[key] = join(on[key], where);
             seen.add(key);
@@ -155,23 +159,17 @@ export function watchIndex(): WatchIndex {
         return [id, on];
       })
   );
-  const subscriptions = [...seen]
-    .filter((id) => !["free", "youtube", "rent", "buy"].includes(id))
-    .sort(
-      (a, b) =>
-        (PLATFORM_ORDER.indexOf(a) + 1 || 99) -
-        (PLATFORM_ORDER.indexOf(b) + 1 || 99)
-    );
+  const platforms = [...seen].sort(
+    (a, b) =>
+      (PLATFORM_ORDER.indexOf(a) + 1 || 99) -
+      (PLATFORM_ORDER.indexOf(b) + 1 || 99)
+  );
   return {
-    platforms: ["free", "youtube", ...subscriptions, "rent", "buy"]
-      .filter((id) => seen.has(id))
-      .map((id) => ({
-        id,
-        name: WATCH.providers[id]?.name ?? id,
-        ...(WATCH.providers[id]?.logo
-          ? { logo: WATCH.providers[id]!.logo }
-          : {}),
-      })),
+    platforms: platforms.map((id) => ({
+      id,
+      name: WATCH.providers[id]?.name ?? id,
+      ...(WATCH.providers[id]?.logo ? { logo: WATCH.providers[id]!.logo } : {}),
+    })),
     titles,
   };
 }

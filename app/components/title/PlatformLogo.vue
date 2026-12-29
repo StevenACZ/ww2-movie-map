@@ -30,8 +30,6 @@ const FALLBACK: Record<string, IconName> = {
   criterion: "disc",
   disc: "disc",
   search: "search",
-  rent: "clock",
-  buy: "check",
 };
 
 const props = defineProps<{ id: string; image?: string }>();

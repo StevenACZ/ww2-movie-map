@@ -93,7 +93,6 @@
               <TitlePlatformLogo :id="choice.provider" :image="choice.logo" />
               <span class="visually-hidden">{{ choice.name }}:</span>
               <span>{{ t(`watch.${choice.type}`) }}</span>
-              <strong v-if="choice.price">{{ choice.price }}</strong>
             </span>
           </button>
         </li>
@@ -102,7 +101,7 @@
 
     <p v-if="checked" class="options__foot">
       {{
-        t(priced ? "watch.applePrices" : "watch.checked", {
+        t("watch.checked", {
           date: formatDate(checked, locale),
         })
       }}
@@ -111,7 +110,7 @@
 </template>
 
 <script setup lang="ts">
-import type { OfferType } from "~~/types/watch";
+import type { WatchChoice } from "~/utils/watch";
 import type { TitleWatch } from "~~/types/view";
 
 const LAND_LIMIT = 3;
@@ -127,31 +126,32 @@ const choices = computed(() =>
 );
 
 const groups = computed(() =>
-  WATCH_RANK.map((type) => ({ type, offers: offersOf(type) })).filter(
-    ({ offers }) => offers.length
-  )
+  [...new Set(choices.value.map(({ type }) => type))].map((type) => ({
+    type,
+    offers: offersOf(type),
+  }))
 );
 
-function offersOf(type: OfferType) {
+function offersOf(type: WatchChoice["type"]) {
   return choices.value
     .filter((choice) => choice.type === type)
     .flatMap((choice) =>
       choice.versions.map((version, index) => {
-        const { main } = offerText(choice);
+        const { main, sub } = offerText(choice);
         const spoken = languages(version);
         return {
           key: `${choice.key}-${index}`,
           provider: choice.provider,
           logo: choice.logo,
           href: offerUrl(version.url, region.value),
-          main: version.channel ? choice.name : (choice.price ?? main),
+          main: version.channel ? choice.name : main,
           sub: version.channel
             ? [t("watch.channel", { name: version.channel }), spoken]
                 .filter(Boolean)
                 .join(". ")
-            : choice.price || type === "free" || type === "ads"
-              ? t("watch.on", { name: choice.name })
-              : t(`watch.${type}`),
+            : type === "free" || type === "ads"
+              ? sub
+              : undefined,
           note: version.note,
           parts: version.parts ?? [],
         };
@@ -168,7 +168,6 @@ const lands = computed(() =>
     ),
   }))
 );
-const priced = computed(() => props.watch.options.some(({ price }) => price));
 const checked = computed(
   () => props.watch.options.map(({ checkedAt }) => checkedAt).sort()[0]
 );
@@ -316,14 +315,6 @@ const checked = computed(
   gap: 7px;
   font-size: 0.86rem;
   color: var(--muted);
-
-  strong {
-    margin-left: auto;
-    font-weight: 600;
-    font-variant-numeric: tabular-nums;
-    white-space: nowrap;
-    color: var(--paper);
-  }
 }
 
 .options__foot {

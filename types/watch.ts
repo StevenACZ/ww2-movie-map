@@ -14,9 +14,6 @@ export interface WatchOffer {
   in: WatchRegions;
   /** May contain "{cc}", replaced with the lowercase country code. */
   url: string;
-  /** Local price per country, in the currency of `currency`. */
-  price?: Record<string, number>;
-  currency?: Record<string, string>;
   /** Official YouTube channel key of `channels`. */
   channel?: string;
   audio?: string;
@@ -59,10 +56,15 @@ export interface WatchSources extends Pick<
   WatchFile,
   "countries" | "elsewhere" | "providers" | "channels"
 > {
+  appleCheckedAt: string;
   titles: Record<
     string,
     {
-      apple?: string[];
+      apple?: {
+        track: string;
+        rent?: string[];
+        buy?: string[];
+      }[];
       youtube?: {
         channel: string;
         ids: string[];

@@ -58,7 +58,7 @@ Public bilingual Nuxt site for WW2 Film Map: a 3D globe, film and series collect
 - `data/operations/{europe,world}.json`: animated units and front-line snapshots. `craft`, `escort`, and `foe` take ids of `shared/crafts.ts`; without them the globe picks by date, side, and area. `foe` only where that attacker really fought there. Sea routes must not cross land (`check:data`).
 - `data/geo/countries.json` and `public/geo/borders-{1914,1920,1930,1938,1945}.json`: country metadata and historical borders.
 - `data/tmdb.json` and `public/data/watch/{id}.json`: written only by `scripts/tmdb/sync.ts`; never edit by hand. Empty until a TMDB key exists; `bun run watch` reads the second one.
-- `data/watch.json`: where to watch each title, by country; written only by `bun run watch` (`scripts/watch/sync.ts`) from `data/watch-sources.json`, the only part edited by hand. The script always exits 0 and keeps the previous data of a source that fails.
+- `data/watch.json`: where to watch each title, by country; written only by `bun run watch` (`scripts/watch/sync.ts`) from `data/watch-sources.json`, the only part edited by hand. Apple TV links use the verified track and countries for each rental or purchase. Update `appleCheckedAt` only after checking them. The script keeps the previous data of a remote source that fails.
 - `data/filming.json`: where each title was filmed, apart from the journey, which is where the story happens. `data/guides.json`: what to watch first, by era and by event.
 - `data/posters.json` and `public/img/posters/{,sm/}{id}.webp`: written only by `bun run posters` (Wikipedia infobox posters, 342x513 and 92x138); they take precedence over TMDB poster paths.
 
@@ -71,7 +71,7 @@ Invariants:
 - Every relief in `app/globe/setpieces/cine/dem/` has a row in `public/geo/CREDITS-terrain.md` with its real sources, read from the `x-amz-meta-x-imagery-sources` header of its tiles. The About credit covers 3DEP, SRTM, GMTED2010, EU-DEM, ETOPO1, and OpenStreetMap; a relief from any other source needs its own wording there.
 - Credit only the sources in use: Wikipedia and Wikidata, Apple TV, and the official page of each title. If TMDB data ever ships, add its logo, the notice "This product uses the TMDB API but is not endorsed or certified by TMDB." and JustWatch for its providers.
 - A title without an offer in a country is "not confirmed", never "not available". Say "only on disc" only if `sources.tmdb.ok` is true in `data/watch.json`.
-- The country comes from `useRegion()` alone (saved choice, time zone, then Peru in Spanish and the United States in English). Price, link, text, and picker read it; never derive a country elsewhere.
+- The country comes from `useRegion()` alone (saved choice, time zone, then Peru in Spanish and the United States in English). Links, text, and the picker read it; never derive a country elsewhere.
 - Offers change on every deploy: never write their counts in `data/answers.json`, the READMEs, or this file.
 - A place page exists only for places referenced by two or more titles; links to other places break static generation.
 - A region page (`/places/normandy`) is an entry of `data/places.json` with `includes`: the listed places count as stops of the region in the dataset, the atlas, and the globe filter.
@@ -93,7 +93,7 @@ bun scripts/data/wiki-lookup.ts "Stalingrad (1993 film)"
 
 - `bun run verify` runs format check, data checks, Nuxt typecheck, build, static generation, `bun run check:seo`, and `bun run audit:deps`.
 - `check:seo` reads `dist/public`: titles (60 characters, no duplicates), place sentences, place links on the timeline and eras, region links, sitemaps, and `404.html`. Add `--places` to print every place sentence.
-- `audit:deps` is `bun audit` minus GHSA-86w9-cpqp-85rv (`node-forge`, no patched release; it only reaches the dev server through `listhen` and never ships in the static output). Drop the ignore once a fixed `node-forge` exists.
+- `audit:deps` runs `bun audit` without exclusions.
 - TMDB sync reads `TMDB_API_KEY` or `TMDB_READ_TOKEN`; supports `--only <id,id>` and `--fixture <dir>`.
 - Never run `nuxt build`, `generate`, `typecheck`, or `prepare` while `nuxt dev` runs on the same checkout; they share `.nuxt`. Typecheck against a running dev server with `bunx vue-tsc -b --noEmit`.
 - Use Bun because this repo tracks `bun.lock`. Do not commit `.output/`, `.nuxt/`, `dist/`, local docs, or env files.
@@ -160,7 +160,7 @@ For SEO work, inspect the generated `dist/public` output for JSON-LD, canonical 
 ## Deploy
 
 - Push to `main` triggers GitHub Actions on the self-hosted runner: install, optional TMDB refresh, `bun run watch`, checks, `generate`, then rsync of `dist/public` to production.
-- A daily schedule rebuilds with fresh prices and offers; neither refresh step blocks the deploy, and the TMDB one runs only when the `TMDB_API_KEY` secret exists.
+- A daily schedule rebuilds with refreshed viewing options; neither refresh step blocks the deploy, and the TMDB one runs only when the `TMDB_API_KEY` secret exists.
 - A failing dependency audit blocks push and manual deploys. On the daily schedule it deploys anyway, warns, and opens or updates one issue titled "Dependency audit failing on scheduled deploys"; that issue is the signal to patch the dependencies.
 - The workflow deploys only when its SSH configuration is present and validates the live site, `robots.txt`, and sitemap after rsync.
 - After pushing, verify the Actions run and the production URL.

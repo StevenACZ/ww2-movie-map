@@ -3,7 +3,7 @@
     <TitlePlatformLogo :id="logo" :image="image" />
     <span class="offer__copy">
       <span class="offer__main">{{ main }}</span>
-      <span class="offer__sub">{{ sub }}</span>
+      <span v-if="sub" class="offer__sub">{{ sub }}</span>
     </span>
     <Icon name="external" class="offer__go" />
     <span class="visually-hidden">{{ t("common.external") }}</span>
@@ -16,7 +16,7 @@ defineProps<{
   logo: string;
   image?: string;
   main: string;
-  sub: string;
+  sub?: string;
 }>();
 
 const { t } = useI18n();

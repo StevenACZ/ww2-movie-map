@@ -8,12 +8,12 @@ export function useOfferText() {
   const { t, locale } = useI18n();
 
   function platformName({ id, name }: { id: string; name: string }): string {
-    return ["free", "rent", "buy"].includes(id) ? t(`watch.${id}`) : name;
+    return id === "free" ? t("watch.free") : name;
   }
 
   function platformPhrase(platform: { id: string; name: string }): string {
-    return ["free", "rent", "buy"].includes(platform.id)
-      ? t(`watch.phrase.${platform.id}`)
+    return platform.id === "free"
+      ? t("watch.phrase.free")
       : t("watch.phrase.on", { name: platform.name });
   }
 
@@ -50,8 +50,7 @@ export function useOfferText() {
   }
 
   function offerText(choice: WatchChoice): { main: string; sub: string } {
-    const { type, name, price } = choice;
-    if (type === "sub") return { main: name, sub: t("watch.sub") };
+    const { type, name } = choice;
     if (type === "free" || type === "ads")
       return {
         main: t(`watch.${type}`),
@@ -59,10 +58,7 @@ export function useOfferText() {
           .filter(Boolean)
           .join(", "),
       };
-    return {
-      main: price ?? t(`watch.${type}`),
-      sub: t(`watch.${type}On`, { name }),
-    };
+    return { main: name, sub: t(`watch.${type}`) };
   }
 
   return { offerText, languages, platformName, platformPhrase };
