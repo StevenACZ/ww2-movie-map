@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Film pages and guides show where to watch without listing prices. Apple TV links use the last verified availability by country. The platform filter lists Apple TV Store directly.
+
 ## [2026-12-23]
 
 ### Added

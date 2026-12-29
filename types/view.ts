@@ -82,8 +82,6 @@ export interface WatchOption {
   type: OfferType;
   in: WatchRegions;
   url: string;
-  price?: Record<string, number>;
-  currency?: Record<string, string>;
   channel?: string;
   audio?: string;
   subs?: string[];

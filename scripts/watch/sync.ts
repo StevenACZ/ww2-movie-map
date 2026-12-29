@@ -19,11 +19,9 @@ const OUT = join(ROOT, "data/watch.json");
 const TMDB_DIR = join(ROOT, "public/data/watch");
 const UA = "film-data-sync/1.0";
 const TIMEOUT = 20_000;
-const APPLE_BATCH = 150;
-const APPLE_PAUSE = 3_200;
 const RETRY_PAUSE = 4_000;
-const MAX_AGE_DAYS: Record<WatchSourceId, number> = {
-  apple: 45,
+type SyncSource = Exclude<WatchSourceId, "apple">;
+const MAX_AGE_DAYS: Record<SyncSource, number> = {
   youtube: 120,
   commons: 120,
   editorial: 180,
@@ -55,7 +53,7 @@ function add(id: string, offer: WatchOffer) {
   offers.set(id, [...(offers.get(id) ?? []), offer]);
 }
 
-function keepPrevious(via: WatchSourceId, only?: Set<string>) {
+function keepPrevious(via: SyncSource, only?: Set<string>) {
   for (const [id, title] of Object.entries(previous?.titles ?? {}))
     for (const offer of title.offers)
       if (
@@ -81,71 +79,21 @@ async function getJson(url: string, retries = 1): Promise<any> {
   }
 }
 
-async function apple() {
-  const owner = new Map<string, string>();
+function apple() {
   for (const [id, entry] of Object.entries(sources.titles))
-    for (const track of entry.apple ?? []) owner.set(track, id);
-  const tracks = [...owner.keys()].sort();
-  const found = new Map<string, any[]>();
-  for (const cc of codes)
-    for (let i = 0; i < tracks.length; i += APPLE_BATCH) {
-      const ids = tracks.slice(i, i + APPLE_BATCH).join(",");
-      const data = await getJson(
-        `https://itunes.apple.com/lookup?id=${ids}&country=${cc}`
-      );
-      for (const item of data.results ?? [])
-        if (item.kind === "feature-movie")
-          found.set(String(item.trackId), [
-            ...(found.get(String(item.trackId)) ?? []),
-            { cc, item },
-          ]);
-      await sleep(APPLE_PAUSE);
-    }
-  if (!found.size) throw new Error("empty response");
-  const byTitle = new Map<string, { track: string; cc: string; item: any }[]>();
-  for (const [track, rows] of found) {
-    const id = owner.get(track);
-    if (id)
-      byTitle.set(id, [
-        ...(byTitle.get(id) ?? []),
-        ...rows.map((row) => ({ track, ...row })),
-      ]);
-  }
-  for (const [id, rows] of byTitle)
-    for (const [type, field] of [
-      ["rent", "trackRentalPrice"],
-      ["buy", "trackPrice"],
-    ] as [OfferType, string][]) {
-      const cheapest = new Map<string, (typeof rows)[number]>();
-      for (const row of rows) {
-        const best = cheapest.get(row.cc);
-        if (
-          row.item[field] > 0 &&
-          (!best || row.item[field] < best.item[field])
-        )
-          cheapest.set(row.cc, row);
-      }
-      for (const track of new Set([...cheapest.values()].map((r) => r.track))) {
-        const priced = codes.flatMap((cc) => {
-          const row = cheapest.get(cc);
-          return row?.track === track ? [row] : [];
-        });
+    for (const listing of entry.apple ?? [])
+      for (const type of ["rent", "buy"] as const) {
+        const regions = listing[type];
+        if (!regions?.length) continue;
         add(id, {
           provider: "apple-tv",
           type,
-          in: priced.map(({ cc }) => cc),
-          url: `https://itunes.apple.com/{cc}/movie/id${track}`,
-          price: Object.fromEntries(
-            priced.map(({ cc, item }) => [cc, item[field]])
-          ),
-          currency: Object.fromEntries(
-            priced.map(({ cc, item }) => [cc, item.currency])
-          ),
+          in: regions,
+          url: `https://itunes.apple.com/{cc}/movie/id${listing.track}`,
           via: "apple",
-          checkedAt: now,
+          checkedAt: sources.appleCheckedAt,
         });
       }
-    }
 }
 
 async function youtube() {
@@ -306,15 +254,16 @@ async function tmdb() {
   }
 }
 
-const steps: Record<WatchSourceId, () => Promise<void>> = {
-  apple,
+apple();
+status.apple = { checkedAt: sources.appleCheckedAt, ok: true };
+const steps: Record<SyncSource, () => Promise<void>> = {
   youtube,
   commons,
   editorial,
   tmdb,
 };
 await Promise.all(
-  (Object.keys(steps) as WatchSourceId[]).map(async (via) => {
+  (Object.keys(steps) as SyncSource[]).map(async (via) => {
     try {
       if (offline && !["editorial", "tmdb"].includes(via))
         throw new Error("offline");
@@ -368,7 +317,7 @@ const { countries, elsewhere, channels } = sources;
 const file: WatchFile = {
   generatedAt: now,
   sources: Object.fromEntries(
-    Object.keys(steps).map((k) => [k, status[k as WatchSourceId]])
+    ["apple", ...Object.keys(steps)].map((k) => [k, status[k as WatchSourceId]])
   ) as WatchFile["sources"],
   countries,
   elsewhere,

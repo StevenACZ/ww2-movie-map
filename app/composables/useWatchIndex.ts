@@ -6,7 +6,6 @@ export interface PlatformMark {
   image?: string;
 }
 
-const STORE = "apple-tv";
 const MARK_LIMIT = 3;
 
 export function useWatchIndex() {
@@ -24,12 +23,10 @@ export function useWatchIndex() {
 
   function marksOf(title: string): PlatformMark[] {
     const ids = platformsOf(title);
-    const marks: PlatformMark[] = platforms.value
-      .filter(({ id }) => ids.includes(id) && !["rent", "buy"].includes(id))
+    return platforms.value
+      .filter(({ id }) => ids.includes(id))
+      .slice(0, MARK_LIMIT)
       .map(({ id, name, logo }) => ({ id, name, image: logo }));
-    if (ids.includes("rent") || ids.includes("buy"))
-      marks.push({ id: STORE, name: "Apple TV Store" });
-    return marks.slice(0, MARK_LIMIT);
   }
 
   return { platforms, platformsOf, marksOf };

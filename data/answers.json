@@ -59,8 +59,8 @@
       "es": "¿Dónde puedo ver estas películas en mi país?"
     },
     "a": {
-      "en": "On WW2 Film Map, the page of each film starts with where to watch it in your country: free, with a subscription, to rent or to buy, with the local price and the date it was checked. It covers the United States, Spain, Mexico, Peru, Argentina, Colombia and Chile. When a film is not confirmed in your country, the page says so and takes you to search for it on streaming or on disc. The Films page filters by platform.",
-      "es": "En WW2 Film Map, la ficha de cada película empieza por dónde verla en tu país: gratis, con suscripción, en alquiler o en compra, con el precio local y la fecha en que se consultó. Cubre Perú, México, España, Argentina, Colombia, Chile y Estados Unidos. Si una película no está confirmada en tu país, la ficha lo dice y te lleva a buscarla en streaming o en disco. La página Películas filtra por plataforma."
+      "en": "Each film page on WW2 Film Map lists the platforms available in your country and the date we checked them. You can see which ones offer free viewing, subscriptions, rentals or purchases. It covers the United States, Spain, Mexico, Peru, Argentina, Colombia and Chile. When a film is not confirmed in your country, the page says so and takes you to search for it on streaming or on disc. The Films page filters by platform.",
+      "es": "Cada ficha de WW2 Film Map indica en qué plataformas puedes ver la película en tu país y cuándo lo comprobamos. Puedes ver si está gratis, con suscripción, en alquiler o en venta. Cubrimos Perú, México, España, Argentina, Colombia, Chile y Estados Unidos. Si una película no está confirmada en tu país, la ficha lo dice y te lleva a buscarla en streaming o en disco. La página Películas filtra por plataforma."
     },
     "links": ["/films/", "/era/ww2/"]
   },
@@ -95,8 +95,8 @@
       "es": "¿De dónde sale la información?"
     },
     "a": {
-      "en": "The history on WW2 Film Map was researched in Wikipedia and Wikidata, and some events also link to museums and archives such as the Imperial War Museums and the Australian War Memorial. Film posters come from Wikipedia. Prices come from Apple TV, and the other places to watch were checked on the official page of each title. Historical borders come from the historical-basemaps project. Event photos show their author and license.",
-      "es": "La historia de WW2 Film Map se investigó en Wikipedia y Wikidata, y algunos eventos enlazan también museos y archivos, como los Imperial War Museums y el Australian War Memorial. Los pósters de las películas vienen de Wikipedia. Los precios vienen de Apple TV, y las demás opciones para verlas se comprobaron en la página oficial de cada título. Las fronteras históricas son del proyecto historical-basemaps. Las fotos de los eventos llevan su autor y su licencia."
+      "en": "The history on WW2 Film Map was researched in Wikipedia and Wikidata, and some events also link to museums and archives such as the Imperial War Museums and the Australian War Memorial. Film posters come from Wikipedia. We checked where to watch each title on Apple TV and on its official page. Historical borders come from the historical-basemaps project. Event photos show their author and license.",
+      "es": "La historia de WW2 Film Map se investigó en Wikipedia y Wikidata, y algunos eventos enlazan también museos y archivos, como los Imperial War Museums y el Australian War Memorial. Los pósters de las películas vienen de Wikipedia. Consultamos Apple TV y la página oficial de cada título para saber dónde verlo. Las fronteras históricas son del proyecto historical-basemaps. Las fotos de los eventos llevan su autor y su licencia."
     },
     "links": ["/about/"]
   },

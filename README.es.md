@@ -43,7 +43,7 @@ Después abre `http://localhost:3000`. Es un sitio estático hecho con Nuxt 4, V
 
 ## Datos y créditos
 
-- **[Apple TV](https://tv.apple.com/):** precios de alquiler y compra, leídos en la tienda de cada país.
+- **[Apple TV](https://tv.apple.com/):** enlaces para alquilar o comprar películas según el país.
 - **YouTube, Netflix, HBO Max, Wikimedia Commons y The Criterion Collection:** las demás opciones para verlas, comprobadas en la página oficial de cada título.
 - **[historical-basemaps](https://github.com/aourednik/historical-basemaps):** fronteras históricas, con licencia GPL-3.0. Mira [su licencia](public/geo/LICENSE-historical-basemaps.txt).
 - **[Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) y [OpenStreetMap](https://www.openstreetmap.org/copyright):** relieve de los eventos en 3D. Mira [los créditos del relieve](public/geo/CREDITS-terrain.md) (en inglés).

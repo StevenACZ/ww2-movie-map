@@ -21,6 +21,7 @@ const MIN_TIMELINE_PLACES = 30;
 const MIN_ERA_PLACES = 8;
 const LINKED_PLACES = ["dunkirk", "stalingrad", "moscow", "new-york"];
 const AD_PAGES = /^(\/es)?\/(films|events|era|places)\/[^/]+\/$/;
+const WATCH_PRICE = /"(?:price|priceCurrency|currency)"\s*:/;
 const LOCALES: Locale[] = ["en", "es"];
 const errors: string[] = [];
 
@@ -145,6 +146,13 @@ for (const locale of LOCALES) {
   let withAd = 0;
   for (const path of pages) {
     const html = read(path);
+    const payload = readFileSync(join(DIST, path, "_payload.json"), "utf8");
+    if (WATCH_PRICE.test(payload)) errors.push(`${path}: price in page data`);
+    for (const [, json] of html.matchAll(
+      /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g
+    ))
+      if (json?.includes('"WatchAction"') && WATCH_PRICE.test(json))
+        errors.push(`${path}: price in a watch action`);
     const title = titleOf(html);
     if (!title) errors.push(`${path}: missing title`);
     if (title.length > TITLE_MAX && title !== bareNames.get(path))
@@ -187,6 +195,12 @@ for (const locale of LOCALES) {
   for (const { id } of titles) {
     const path = `${base}/films/${id}/`;
     const html = read(path);
+    const data = readFileSync(
+      join(DIST, "data/titles", locale, `${id}.json`),
+      "utf8"
+    );
+    if (WATCH_PRICE.test(data))
+      errors.push(`${path}: price in public title data`);
     const count = journeyPlaces(html);
     const intro = (count === 1 ? onePlace : manyPlaces)!.replace(
       "{n}",

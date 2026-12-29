@@ -76,14 +76,11 @@ const choices = computed(() =>
 );
 const shown = computed(() => choices.value.slice(0, LIMIT));
 const more = computed(() => choices.value.length - shown.value.length);
-const moreText = computed(() => {
-  if (more.value > 0) return t("watch.moreOptions", { n: more.value });
-  return t(
-    props.watch.options.some(({ price }) => price)
-      ? "watch.moreCountries"
-      : "watch.allOptions"
-  );
-});
+const moreText = computed(() =>
+  more.value > 0
+    ? t("watch.moreOptions", { n: more.value })
+    : t("watch.allOptions")
+);
 const checked = computed(
   () =>
     shown.value

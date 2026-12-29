@@ -607,10 +607,8 @@ function checkOffer(w: string, o: WatchOffer, file: WatchFile) {
     err(w, `unknown channel ${o.channel}`);
   if (o.via === "youtube" && !o.channel) err(w, "missing channel");
   if (o.note) checkUiText(`${w}.note`, o.note);
-  if (["rent", "buy"].includes(o.type) && o.via === "apple")
-    for (const cc of o.in)
-      if (!(o.price?.[cc]! > 0) || !/^[A-Z]{3}$/.test(o.currency?.[cc] ?? ""))
-        err(w, `missing price in ${cc}`);
+  if ("price" in o || "currency" in o || "priceCurrency" in o)
+    err(w, "watch offers must not include prices");
 }
 
 function checkWatch(path: string) {
@@ -647,6 +645,9 @@ function checkWatchSources(path: string) {
   const data = readJson<WatchSources>(path);
   if (!data) return;
   const ids = titleIds();
+  const checked = Date.parse(data.appleCheckedAt);
+  if (!Number.isFinite(checked) || checked > Date.now())
+    err(path, "invalid appleCheckedAt");
   const seen = new Map<string, string>();
   const once = (w: string, id: string, key: string) => {
     if (seen.has(key) && seen.get(key) !== id)
@@ -656,7 +657,17 @@ function checkWatchSources(path: string) {
   for (const [id, entry] of Object.entries(data.titles)) {
     const w = `${path} ${id}`;
     if (!ids.has(id)) err(w, "unknown title");
-    entry.apple?.forEach((track) => {
+    entry.apple?.forEach((listing) => {
+      const { track, rent, buy } = listing;
+      if (
+        Object.keys(listing).some(
+          (key) => !["track", "rent", "buy"].includes(key)
+        )
+      )
+        err(w, "unexpected Apple listing field");
+      if (!rent?.length && !buy?.length) err(w, "missing Apple regions");
+      for (const cc of [...(rent ?? []), ...(buy ?? [])])
+        if (!data.countries[cc]) err(w, `unknown Apple country ${cc}`);
       if (!/^\d{6,12}$/.test(track)) err(w, `invalid Apple id ${track}`);
       once(w, id, track);
     });
